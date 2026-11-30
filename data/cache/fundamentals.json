@@ -2233,7 +2233,7 @@
   "sector": "Financial Services",
   "industry": "Financial Data & Stock Exchanges",
   "pe": null,
-  "pb": 3.648592,
+  "pb": 3.609147,
   "roe": -0.03378,
   "der": 0.00608,
   "div_yield_raw": 0.0,
@@ -2244,7 +2244,7 @@
   "eps_growth": null,
   "rev_growth": -0.666,
   "shares": 14705882400.0,
-  "ts": "2026-11-23T03:53:44"
+  "ts": "2026-11-30T04:25:18"
  },
  "CYBR.JK": {
   "name": "PT ITSEC Asia Tbk",
