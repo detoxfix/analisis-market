@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-01 14:36",
+ "generated_at": "2026-12-02 00:26",
  "demo": false,
- "universe": 122,
- "holdout_from": "2026-04-30",
+ "universe": 107,
+ "holdout_from": "2026-05-30",
  "rules": {
   "holdout_months": 6,
   "block_months": 6,
@@ -18,26 +18,26 @@
  "horizons": {
   "short": {
    "tried": 16,
-   "passed_selection": 5,
-   "select_cur": -0.002348,
-   "select_n": 839,
-   "holdout_from": "2026-04-30",
+   "passed_selection": 4,
+   "select_cur": -0.006382,
+   "select_n": 858,
+   "holdout_from": "2026-05-30",
    "evidence": {
-    "select_cur": -0.002348,
-    "select_new": 0.007884,
-    "select_n_new": 879,
+    "select_cur": -0.006382,
+    "select_new": 0.00446,
+    "select_n_new": 897,
     "blocks_won": [
-     4,
-     4
+     3,
+     3
     ],
-    "holdout_cur": 0.009908,
-    "holdout_new": 0.008466,
-    "holdout_n_cur": 113,
-    "holdout_n_new": 122,
-    "port_ret_cur": 0.076335,
-    "port_ret_new": 0.394551,
-    "port_dd_cur": -0.278965,
-    "port_dd_new": -0.165517
+    "holdout_cur": 0.006333,
+    "holdout_new": 0.004286,
+    "holdout_n_cur": 117,
+    "holdout_n_new": 139,
+    "port_ret_cur": -0.030734,
+    "port_ret_new": 0.085302,
+    "port_dd_cur": -0.323474,
+    "port_dd_new": -0.194126
    },
    "change": {
     "param": "market_exit",
@@ -50,25 +50,25 @@
   "medium": {
    "tried": 17,
    "passed_selection": 5,
-   "select_cur": 0.020126,
-   "select_n": 603,
-   "holdout_from": "2026-04-30",
+   "select_cur": 0.012114,
+   "select_n": 637,
+   "holdout_from": "2026-05-30",
    "evidence": {
-    "select_cur": 0.020126,
-    "select_new": 0.033755,
-    "select_n_new": 542,
+    "select_cur": 0.012114,
+    "select_new": 0.023393,
+    "select_n_new": 579,
     "blocks_won": [
      3,
      4
     ],
-    "holdout_cur": -0.054998,
-    "holdout_new": -0.100643,
-    "holdout_n_cur": 94,
-    "holdout_n_new": 91,
-    "port_ret_cur": 0.057714,
-    "port_ret_new": 0.328291,
-    "port_dd_cur": -0.249127,
-    "port_dd_new": -0.221186
+    "holdout_cur": -0.053877,
+    "holdout_new": -0.094528,
+    "holdout_n_cur": 96,
+    "holdout_n_new": 96,
+    "port_ret_cur": 0.091519,
+    "port_ret_new": 0.169565,
+    "port_dd_cur": -0.248017,
+    "port_dd_new": -0.314713
    },
    "change": {
     "param": "hold_max_days",
@@ -76,8 +76,8 @@
     "new": 60
    },
    "status": "tetap",
-   "reason": "Kandidat terbaik (hold_max_days 40 → 60) gagal uji akhir: kalah di 6 bulan terakhir. Parameter sekarang tetap dipakai."
+   "reason": "Kandidat terbaik (hold_max_days 40 → 60) gagal uji akhir: kalah di 6 bulan terakhir, drawdown portofolio lebih dalam. Parameter sekarang tetap dipakai."
   }
  },
- "seconds": 59
+ "seconds": 84
 }
