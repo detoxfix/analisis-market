@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01 06:31",
+ "generated_at": "2026-12-01 11:06",
  "as_of": "2026-11-30",
  "demo": false,
  "data_status": {
@@ -31,18 +31,12 @@
   }
  },
  "market": {
-  "bench": 5338.457031,
-  "bench_chg": 0.018367,
+  "bench": 5394.296875,
+  "bench_chg": 0.01046,
   "regime": "Sideways",
   "universe": 107,
   "scanned": 869,
   "series": [
-   [
-    "2026-05-22",
-    6162.04,
-    7166.46,
-    7970.61
-   ],
    [
     "2026-05-25",
     6206.35,
@@ -816,6 +810,12 @@
     5338.46,
     5545.41,
     6490.56
+   ],
+   [
+    "2026-11-30",
+    5394.3,
+    5525.61,
+    6476.37
    ]
   ],
   "above_sma50": false,
@@ -3986,10 +3986,10 @@
        "severity": "tinggi"
       },
       {
-       "date": "2026-11-29",
-       "title": "OJK Buka Suara soal Polisi Tetapkan Tiga Tersangka Kasus Saham DSSA - kumparan.com",
-       "source": "kumparan",
-       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTjdKNWtkNG02bTVVNDhrRDZuMU9ybkdQdGozVmNmMVBOVDN5YklvZVd1UjVDSXBjVDFMUnk5c09MMjFIVElUTjJKWDAzQjNBaFhhTzRMOHJMUXdGM0xXUjhLYzBkb3NEdkZ4X0cwdlVyQngwRnNaeThKM1VTY2RyUnVYZ2ZXOHh5OW5XTzZOb09UcGJqWjZVYXAtMmNLZ1gwcjBpcEVCdGhiVnlEaXFHYWNUWERSd9IBvgFBVV95cUxONjQyOEVVLV95dXN4SHNtRUVoYWJMeWFicmx3aUcwWnBhSWZVYm1rVnFvdHphU29MVzJoX0pwb0FtX2tFOUdhejVnc3NfLTk1VC12cVZCdTFqWE9XNExqZWJDWUZlTmZxdzFuNU8taXotalFYQ05wSk9pVFRXZUNhdG5MaEtQbThfTW00b29IdktpZi10bG5Vb1B3RTFDUzNGZy1xQUNOWFBkOF9MUThfODFWbVZPUVdqRFIzVVV3?oc=5",
+       "date": "2026-11-28",
+       "title": "Bareskrim Geledah Rumah Tersangka R Terkait Dugaan Manipulasi Saham DSSA, Kerugian Ditaksir Rp16 Triliun",
+       "source": "AFU.id",
+       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWjFqMnh5TE93c1BwV004Qms3Sk9TdFZ3dXZqYUoybER1eWR0eHZhcTRrWFJXdUtJMVBHYl9sQXdSS0h1M2gyUnNCMHJWSlhhTDQyVnN1Sm16NkF3d3RHX3I4R1VxdENvTkJzZFZPTnJKcXREVlhzdDBqYXdHZ2xPaGpyMVdqNHBkZWlob1lYUWp1LUVkemxqVUJiWHpqdTNvOFBIVjM2eTU1TS1ZVC1uMEdzeThhVUkwSkpVcC1Hbm9RbzBzTHhoM3RJSFRyUQ?oc=5",
        "categories": [
         "Kasus hukum"
        ],
@@ -4007,9 +4007,9 @@
       },
       {
        "date": "2026-11-28",
-       "title": "Bareskrim Geledah Rumah Tersangka R Terkait Dugaan Manipulasi Saham DSSA, Kerugian Ditaksir Rp16 Triliun",
-       "source": "AFU.id",
-       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWjFqMnh5TE93c1BwV004Qms3Sk9TdFZ3dXZqYUoybER1eWR0eHZhcTRrWFJXdUtJMVBHYl9sQXdSS0h1M2gyUnNCMHJWSlhhTDQyVnN1Sm16NkF3d3RHX3I4R1VxdENvTkJzZFZPTnJKcXREVlhzdDBqYXdHZ2xPaGpyMVdqNHBkZWlob1lYUWp1LUVkemxqVUJiWHpqdTNvOFBIVjM2eTU1TS1ZVC1uMEdzeThhVUkwSkpVcC1Hbm9RbzBzTHhoM3RJSFRyUQ?oc=5",
+       "title": "Tiga Tersangka Manipulasi Saham DSSA Ditahan, OJK Dorong Pengusutan Jaringan Lebih Luas",
+       "source": "auranusantara.com",
+       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRWZjbWRjaTZyVHpKRGVpQlo2Yy1aWGRaZUtPR1NSaVRSLWJjcExFVHZmWXNEOXlsMFNVNmVTbDRYSnVlWmxvWTdhalNUdWhtRXY3eVBSRXdEbVQzWDVJbXhKTEJ2NGRJU3ZHU002OUFKSjRGLWVaaHdGTk5xVU41bTY2SGR5N2p3bFU5MkJqVjBqZGp4b1hTOGRSNnNKR25HMnhNUnVxS3I1MlNTa0FOQWM4UER1b1Y3NTJWbVp0YVFUMTdIeGNQVNIBxwFBVV95cUxNbVIxNnFyaGVmZzNQYTc2MUJNVTVqNzRpVTF1OExWTlVEZUlXa2wycFFCQ216TXJ5SXFKSTZvb1BtSV9Pdk1tT0k4MXp2eF9WRm1YYlktMEM0MkkxY0VLeVdPVDBXTXRkWWpDUU1TU2wyZ2xfV3ptYURQLTV3YXJweGV5bXViYjRFckR1c1pHeTIyWjZJVnJKTm9lem1EeFpYczhWQVpXeVRjeTZIVG1CWFdRTXQ2YkpmWks3dzlLWXJkTHhYQmd3?oc=5",
        "categories": [
         "Kasus hukum"
        ],
@@ -4017,9 +4017,9 @@
       },
       {
        "date": "2026-11-28",
-       "title": "Tiga Tersangka Manipulasi Saham DSSA Ditahan, OJK Dorong Pengusutan Jaringan Lebih Luas",
-       "source": "auranusantara.com",
-       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRWZjbWRjaTZyVHpKRGVpQlo2Yy1aWGRaZUtPR1NSaVRSLWJjcExFVHZmWXNEOXlsMFNVNmVTbDRYSnVlWmxvWTdhalNUdWhtRXY3eVBSRXdEbVQzWDVJbXhKTEJ2NGRJU3ZHU002OUFKSjRGLWVaaHdGTk5xVU41bTY2SGR5N2p3bFU5MkJqVjBqZGp4b1hTOGRSNnNKR25HMnhNUnVxS3I1MlNTa0FOQWM4UER1b1Y3NTJWbVp0YVFUMTdIeGNQVNIBxwFBVV95cUxNbVIxNnFyaGVmZzNQYTc2MUJNVTVqNzRpVTF1OExWTlVEZUlXa2wycFFCQ216TXJ5SXFKSTZvb1BtSV9Pdk1tT0k4MXp2eF9WRm1YYlktMEM0MkkxY0VLeVdPVDBXTXRkWWpDUU1TU2wyZ2xfV3ptYURQLTV3YXJweGV5bXViYjRFckR1c1pHeTIyWjZJVnJKTm9lem1EeFpYczhWQVpXeVRjeTZIVG1CWFdRTXQ2YkpmWks3dzlLWXJkTHhYQmd3?oc=5",
+       "title": "Bareskrim Tahan Tiga Tersangka Dugaan Manipulasi Saham DSSA, Kerugian Ditaksir Sekitar Rp16 Triliun; OJK Dorong Pengembangan Kasus",
+       "source": "Digivestasi",
+       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaVVUSEluNHNrU0VqcHI3b09LUDVxUU5HemlqdGRXeWdncnhmM0JjNGE3TUF5czd5b0xTRG5vRFg5a3ZLMWNJZnNsR0xtNXJBdTIydE90Q3B2bUJsVHdxVERfdDFrSXM4NWhfaW5najUxOUtKWnlFbm9FMU9WWmhCZzVXTFRZWTBxUEpVSEVmbzhuUGhvdDhTWFFxZ0luMFBkaGZnU0xzcTF6cTFqS1h4ZWlDaGZ4WUVDQ1M2WVJlRlRPUXlKWWpRZW9VYw?oc=5",
        "categories": [
         "Kasus hukum"
        ],
@@ -5147,7 +5147,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 23: tren naik kuat",
-      "Outperform IHSG +23.8% (3 bulan)"
+      "Outperform IHSG +23.0% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -5257,7 +5257,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 25: tren naik kuat",
-      "Outperform IHSG +23.1% (3 bulan)"
+      "Outperform IHSG +22.3% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -5367,7 +5367,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 30: tren naik kuat",
-      "Outperform IHSG +22.9% (3 bulan)"
+      "Outperform IHSG +22.1% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -5587,7 +5587,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 29: tren naik kuat",
-      "Outperform IHSG +19.4% (3 bulan)"
+      "Outperform IHSG +18.5% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -5697,7 +5697,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 29: tren naik kuat",
-      "Outperform IHSG +20.6% (3 bulan)"
+      "Outperform IHSG +19.7% (3 bulan)"
      ],
      "risks": [
       "Struktur MA menengah melemah"
@@ -5809,7 +5809,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 23: tren naik kuat",
-      "Outperform IHSG +20.3% (3 bulan)"
+      "Outperform IHSG +19.5% (3 bulan)"
      ],
      "risks": [
       "Struktur MA menengah melemah"
@@ -5921,7 +5921,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 23: tren naik kuat",
-      "Outperform IHSG +20.0% (3 bulan)"
+      "Outperform IHSG +19.2% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -6031,7 +6031,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 31: tren naik kuat",
-      "Outperform IHSG +18.0% (3 bulan)"
+      "Outperform IHSG +17.1% (3 bulan)"
      ],
      "risks": [
       "Struktur MA menengah melemah",
@@ -6144,7 +6144,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 21: tren naik kuat",
-      "Outperform IHSG +16.5% (3 bulan)"
+      "Outperform IHSG +15.6% (3 bulan)"
      ],
      "risks": [
       "Struktur MA menengah melemah",
@@ -6257,7 +6257,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 23: tren naik kuat",
-      "Outperform IHSG +16.1% (3 bulan)"
+      "Outperform IHSG +15.3% (3 bulan)"
      ],
      "risks": [
       "Struktur MA menengah melemah",
@@ -6408,10 +6408,10 @@
        "severity": "tinggi"
       },
       {
-       "date": "2026-11-29",
-       "title": "OJK Buka Suara soal Polisi Tetapkan Tiga Tersangka Kasus Saham DSSA - kumparan.com",
-       "source": "kumparan",
-       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTjdKNWtkNG02bTVVNDhrRDZuMU9ybkdQdGozVmNmMVBOVDN5YklvZVd1UjVDSXBjVDFMUnk5c09MMjFIVElUTjJKWDAzQjNBaFhhTzRMOHJMUXdGM0xXUjhLYzBkb3NEdkZ4X0cwdlVyQngwRnNaeThKM1VTY2RyUnVYZ2ZXOHh5OW5XTzZOb09UcGJqWjZVYXAtMmNLZ1gwcjBpcEVCdGhiVnlEaXFHYWNUWERSd9IBvgFBVV95cUxONjQyOEVVLV95dXN4SHNtRUVoYWJMeWFicmx3aUcwWnBhSWZVYm1rVnFvdHphU29MVzJoX0pwb0FtX2tFOUdhejVnc3NfLTk1VC12cVZCdTFqWE9XNExqZWJDWUZlTmZxdzFuNU8taXotalFYQ05wSk9pVFRXZUNhdG5MaEtQbThfTW00b29IdktpZi10bG5Vb1B3RTFDUzNGZy1xQUNOWFBkOF9MUThfODFWbVZPUVdqRFIzVVV3?oc=5",
+       "date": "2026-11-28",
+       "title": "Bareskrim Geledah Rumah Tersangka R Terkait Dugaan Manipulasi Saham DSSA, Kerugian Ditaksir Rp16 Triliun",
+       "source": "AFU.id",
+       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWjFqMnh5TE93c1BwV004Qms3Sk9TdFZ3dXZqYUoybER1eWR0eHZhcTRrWFJXdUtJMVBHYl9sQXdSS0h1M2gyUnNCMHJWSlhhTDQyVnN1Sm16NkF3d3RHX3I4R1VxdENvTkJzZFZPTnJKcXREVlhzdDBqYXdHZ2xPaGpyMVdqNHBkZWlob1lYUWp1LUVkemxqVUJiWHpqdTNvOFBIVjM2eTU1TS1ZVC1uMEdzeThhVUkwSkpVcC1Hbm9RbzBzTHhoM3RJSFRyUQ?oc=5",
        "categories": [
         "Kasus hukum"
        ],
@@ -6429,9 +6429,9 @@
       },
       {
        "date": "2026-11-28",
-       "title": "Bareskrim Geledah Rumah Tersangka R Terkait Dugaan Manipulasi Saham DSSA, Kerugian Ditaksir Rp16 Triliun",
-       "source": "AFU.id",
-       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWjFqMnh5TE93c1BwV004Qms3Sk9TdFZ3dXZqYUoybER1eWR0eHZhcTRrWFJXdUtJMVBHYl9sQXdSS0h1M2gyUnNCMHJWSlhhTDQyVnN1Sm16NkF3d3RHX3I4R1VxdENvTkJzZFZPTnJKcXREVlhzdDBqYXdHZ2xPaGpyMVdqNHBkZWlob1lYUWp1LUVkemxqVUJiWHpqdTNvOFBIVjM2eTU1TS1ZVC1uMEdzeThhVUkwSkpVcC1Hbm9RbzBzTHhoM3RJSFRyUQ?oc=5",
+       "title": "Tiga Tersangka Manipulasi Saham DSSA Ditahan, OJK Dorong Pengusutan Jaringan Lebih Luas",
+       "source": "auranusantara.com",
+       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRWZjbWRjaTZyVHpKRGVpQlo2Yy1aWGRaZUtPR1NSaVRSLWJjcExFVHZmWXNEOXlsMFNVNmVTbDRYSnVlWmxvWTdhalNUdWhtRXY3eVBSRXdEbVQzWDVJbXhKTEJ2NGRJU3ZHU002OUFKSjRGLWVaaHdGTk5xVU41bTY2SGR5N2p3bFU5MkJqVjBqZGp4b1hTOGRSNnNKR25HMnhNUnVxS3I1MlNTa0FOQWM4UER1b1Y3NTJWbVp0YVFUMTdIeGNQVNIBxwFBVV95cUxNbVIxNnFyaGVmZzNQYTc2MUJNVTVqNzRpVTF1OExWTlVEZUlXa2wycFFCQ216TXJ5SXFKSTZvb1BtSV9Pdk1tT0k4MXp2eF9WRm1YYlktMEM0MkkxY0VLeVdPVDBXTXRkWWpDUU1TU2wyZ2xfV3ptYURQLTV3YXJweGV5bXViYjRFckR1c1pHeTIyWjZJVnJKTm9lem1EeFpYczhWQVpXeVRjeTZIVG1CWFdRTXQ2YkpmWks3dzlLWXJkTHhYQmd3?oc=5",
        "categories": [
         "Kasus hukum"
        ],
@@ -6439,9 +6439,9 @@
       },
       {
        "date": "2026-11-28",
-       "title": "Tiga Tersangka Manipulasi Saham DSSA Ditahan, OJK Dorong Pengusutan Jaringan Lebih Luas",
-       "source": "auranusantara.com",
-       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRWZjbWRjaTZyVHpKRGVpQlo2Yy1aWGRaZUtPR1NSaVRSLWJjcExFVHZmWXNEOXlsMFNVNmVTbDRYSnVlWmxvWTdhalNUdWhtRXY3eVBSRXdEbVQzWDVJbXhKTEJ2NGRJU3ZHU002OUFKSjRGLWVaaHdGTk5xVU41bTY2SGR5N2p3bFU5MkJqVjBqZGp4b1hTOGRSNnNKR25HMnhNUnVxS3I1MlNTa0FOQWM4UER1b1Y3NTJWbVp0YVFUMTdIeGNQVNIBxwFBVV95cUxNbVIxNnFyaGVmZzNQYTc2MUJNVTVqNzRpVTF1OExWTlVEZUlXa2wycFFCQ216TXJ5SXFKSTZvb1BtSV9Pdk1tT0k4MXp2eF9WRm1YYlktMEM0MkkxY0VLeVdPVDBXTXRkWWpDUU1TU2wyZ2xfV3ptYURQLTV3YXJweGV5bXViYjRFckR1c1pHeTIyWjZJVnJKTm9lem1EeFpYczhWQVpXeVRjeTZIVG1CWFdRTXQ2YkpmWks3dzlLWXJkTHhYQmd3?oc=5",
+       "title": "Bareskrim Tahan Tiga Tersangka Dugaan Manipulasi Saham DSSA, Kerugian Ditaksir Sekitar Rp16 Triliun; OJK Dorong Pengembangan Kasus",
+       "source": "Digivestasi",
+       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaVVUSEluNHNrU0VqcHI3b09LUDVxUU5HemlqdGRXeWdncnhmM0JjNGE3TUF5czd5b0xTRG5vRFg5a3ZLMWNJZnNsR0xtNXJBdTIydE90Q3B2bUJsVHdxVERfdDFrSXM4NWhfaW5najUxOUtKWnlFbm9FMU9WWmhCZzVXTFRZWTBxUEpVSEVmbzhuUGhvdDhTWFFxZ0luMFBkaGZnU0xzcTF6cTFqS1h4ZWlDaGZ4WUVDQ1M2WVJlRlRPUXlKWWpRZW9VYw?oc=5",
        "categories": [
         "Kasus hukum"
        ],
@@ -6813,9 +6813,9 @@
      "price": 460.0,
      "chg_1d": -0.033613,
      "mcap": 8526419817300.0,
-     "score": -97.3,
+     "score": -98.6,
      "signal": "STRONG SELL",
-     "confidence": 0.973,
+     "confidence": 0.986,
      "atr_pct": 0.042142,
      "reasons": [
       "Harga di bawah SMA50",
@@ -6907,9 +6907,9 @@
      "price": 1030.0,
      "chg_1d": -0.004831,
      "mcap": 17098000000000.0,
-     "score": -94.8,
+     "score": -96.1,
      "signal": "STRONG SELL",
-     "confidence": 0.948,
+     "confidence": 0.961,
      "atr_pct": 0.053017,
      "reasons": [
       "Harga di bawah SMA50",
@@ -7109,8 +7109,8 @@
       {
        "date": "2026-11-30",
        "title": "Merdeka Gold (EMAS) Raih Restu Private Placement 1,47 Miliar Saham, Ini Prospeknya",
-       "source": "TradingView",
-       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc2U1dHBuM3NNdlpuLUJtNmRHZGp5VGh6SzVNNDdQekNRclRBaTl4VWVrWlNBT2RFR3RDS2lxUnJ6TnlJQW5fdklGUThXS18zSEI3XzdkVW9jbm5rQWF1OFQ4XzItZXQ5ZVRBVmhQWTZMZkFia3BTWmdtME4zMlU1eg?oc=5",
+       "source": "kontan.co.id",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMVZrYzJQa3c3NkMtMTN1cGZOZTFZcjdDdVR0b0ZMWjlyblZzcVZmSWpoVk9mTXBCQ2hQTWkyaEF5YTJWaEducUp5VkNvcTZPMXZSd2h3OXVZZUFNcUdLUkwyeGtfSnFoLXNmajVwVF9GS1UzN1h1SGRsSlVGZ1lreXlvTlNEQzZsUFVwOGIwUnRHVFNJcEJVUGkxc0ItSEJrQW9VdHhfU19GeUl5U2ZGcVN1MzPSAawBQVVfeXFMTVZvMzg4T05kbUFGTkdCalpnV21hemtHMy03eFdyYS1CVDhqU25sN3ZDU3R2WVpGMWM0bGU2SUNNU2hxcHZBY2JQUDlZTXNKVHI5T09QNVA4RDh6Wm5rTDFMWVdzT3RYR3ZocU9weFQybkRxY3k3al92dXM1RXUteE1LTDJ2WVFLUEtjZU9RUmV0eGFJR1BURmxjVEtFT2xaWGdhSG9xcFN1bEFaMQ?oc=5",
        "categories": [
         "Private placement (dilusi)"
        ],
@@ -7962,9 +7962,9 @@
      "price": 860.0,
      "chg_1d": -0.017143,
      "mcap": 36080658079660.0,
-     "score": -80.1,
+     "score": -81.4,
      "signal": "STRONG SELL",
-     "confidence": 0.801,
+     "confidence": 0.814,
      "atr_pct": 0.040144,
      "reasons": [
       "Harga di bawah SMA50",
@@ -7972,7 +7972,7 @@
       "ADX 31: tren turun kuat"
      ],
      "risks": [
-      "Outperform IHSG +3.3% (3 bulan)"
+      "Outperform IHSG +2.4% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": 667073000.0,
@@ -8058,9 +8058,9 @@
      "price": 1680.0,
      "chg_1d": -0.028902,
      "mcap": 33352267200000.0,
-     "score": -75.2,
+     "score": -76.5,
      "signal": "STRONG SELL",
-     "confidence": 0.752,
+     "confidence": 0.765,
      "atr_pct": 0.033454,
      "reasons": [
       "Harga di bawah SMA50",
@@ -8538,18 +8538,7 @@
       "ADX 21: tren turun kuat"
      ],
      "risks": [],
-     "news": [
-      {
-       "date": "2026-11-24",
-       "title": "ARCI RAUP LEDAKAN LABA 54,57 PERSEN",
-       "source": "Lotus Andalan Sekuritas",
-       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5by1LZ0ljNVJ3Rmk0a09pN3NPVjdJdUNmZ1VLRHhhN29MdkM1aXg3RmRDTXZVNFpVb2dpbVl2MVVzX2VvZ2ZSMFZvYVpyTnZMYlpxcVh2MzQ0YVFGSEcwb0licU9nbzFpeWsyWmM2WGVCTlF3bmFDS3pUbjBXZTA?oc=5",
-       "categories": [
-        "PHK / operasi terganggu"
-       ],
-       "severity": "sedang"
-      }
-     ],
+     "news": null,
      "foreign_5d": -18149755500.0,
      "foreign_20d": -76222867500.0,
      "foreign_20d_pct": -0.099497,
@@ -9385,9 +9374,9 @@
      "price": 690.0,
      "chg_1d": 0.022222,
      "mcap": 9327489000000.0,
-     "score": -70.9,
+     "score": -72.1,
      "signal": "STRONG SELL",
-     "confidence": 0.709,
+     "confidence": 0.721,
      "atr_pct": 0.045617,
      "reasons": [
       "Harga di bawah SMA50",
@@ -9479,9 +9468,9 @@
      "price": 2500.0,
      "chg_1d": -0.034749,
      "mcap": 18144678000000.0,
-     "score": -69.3,
+     "score": -70.5,
      "signal": "STRONG SELL",
-     "confidence": 0.693,
+     "confidence": 0.705,
      "atr_pct": 0.03916,
      "reasons": [
       "Harga di bawah SMA50",
@@ -9489,7 +9478,7 @@
       "ADX 23: tren turun kuat"
      ],
      "risks": [
-      "Outperform IHSG +3.8% (3 bulan)"
+      "Outperform IHSG +3.0% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": -16284560000.0,
@@ -9575,9 +9564,9 @@
      "price": 398.0,
      "chg_1d": -0.00995,
      "mcap": 10531080000000.0,
-     "score": -68.4,
+     "score": -69.7,
      "signal": "STRONG SELL",
-     "confidence": 0.684,
+     "confidence": 0.697,
      "atr_pct": 0.050023,
      "reasons": [
       "Harga di bawah SMA50",
@@ -9669,9 +9658,9 @@
      "price": 735.0,
      "chg_1d": 0.013793,
      "mcap": 46377471000000.0,
-     "score": -63.7,
+     "score": -64.9,
      "signal": "STRONG SELL",
-     "confidence": 0.637,
+     "confidence": 0.649,
      "atr_pct": 0.04149,
      "reasons": [
       "Harga di bawah SMA50",
@@ -9878,9 +9867,9 @@
      "price": 605.0,
      "chg_1d": 0.008333,
      "mcap": 9430080209990.0,
-     "score": -58.3,
+     "score": -59.6,
      "signal": "SELL",
-     "confidence": 0.583,
+     "confidence": 0.596,
      "atr_pct": 0.064287,
      "reasons": [
       "Harga di bawah SMA50",
@@ -9888,7 +9877,7 @@
       "MACD di bawah sinyal & di bawah nol"
      ],
      "risks": [
-      "Outperform IHSG +6.4% (3 bulan)"
+      "Outperform IHSG +5.6% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": -777486500.0,
@@ -9981,7 +9970,7 @@
      "reasons": [
       "Harga di bawah SMA50",
       "Momentum 3 bulan -29.3%",
-      "Underperform IHSG -10.0% (3 bulan)"
+      "Underperform IHSG -10.8% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -10068,9 +10057,9 @@
      "price": 2410.0,
      "chg_1d": 0.038793,
      "mcap": 39519180000000.0,
-     "score": -53.4,
+     "score": -54.6,
      "signal": "SELL",
-     "confidence": 0.534,
+     "confidence": 0.546,
      "atr_pct": 0.037479,
      "reasons": [
       "Harga di bawah SMA50",
@@ -10162,9 +10151,9 @@
      "price": 515.0,
      "chg_1d": -0.009615,
      "mcap": 8871892485500.0,
-     "score": -53.2,
+     "score": -54.5,
      "signal": "SELL",
-     "confidence": 0.532,
+     "confidence": 0.545,
      "atr_pct": 0.044514,
      "reasons": [
       "Harga di bawah SMA50",
@@ -10256,9 +10245,9 @@
      "price": 3550.0,
      "chg_1d": 0.053412,
      "mcap": 257439672678800.0,
-     "score": -50.2,
+     "score": -51.5,
      "signal": "SELL",
-     "confidence": 0.502,
+     "confidence": 0.515,
      "atr_pct": 0.05571,
      "reasons": [
       "Harga di bawah SMA50",
@@ -10462,10 +10451,20 @@
      ],
      "news": [
       {
+       "date": "2026-12-01",
+       "title": "BSI (BRIS) Rancang Rights Issue, Bidik Free Float 20,8%",
+       "source": "Bisnis.com",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQVJ1ZFRuWkt2LXRiLTh5bU51aVBZMGNveUt5Q1BaSDdVdm4wcF9OMnlQQU40ZlZlUncxMEtVTGpqVllDSUpGZGpic3hDSU5xeW91NkM2alZ2OG5DRVVEcDVuZ2FPV0RzeE9vTFBHdFFpbzVhcjBVekNMVnFRTFMwbTVLOGo3aGVyV2R0UHNBeHM3aU5ZMjU1cGszS0lUb0Z5RGhZN0xqaw?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
        "date": "2026-11-26",
        "title": "BSI (BRIS) Rights Issue Maksimal 6,8 Miliar Saham, Siap Perkuat Modal",
        "source": "TradingView",
-       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aWC1CLWFqU19NMncxTTdLemEwWnpaZVVqZTU4ZWxsaUpDVmlfV1RWZFp0Q2lNdmRxdHBTUVh3WDZPbTdRNUlTRUJLVDN2ZzF5UWVsRmxaN3dxY2h3bC1aN1c5OFBtd0x5ZFdlVkdhUDVCR2RGdS1DRDNQMzU1RUU?oc=5",
+       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pNVRoajcxSFN5WjBlWDFQVDI2RUotNWtRajBMZlR3dFVqWTdhdXBsYjhONVpfMF9qbUk2amlPcGJjaWpIa3F5OGhTdWV2WDhMRnhoQmNkMkZqbnkzRXpobkVFWGhFUQ?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -10474,8 +10473,18 @@
       {
        "date": "2026-11-26",
        "title": "Dapat Restu, BSI (BRIS) Kebut Right Issue 6,8 Miliar Lembar",
-       "source": "Lotus Andalan Sekuritas",
-       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNGUyRGJIOWxQczRzY0NYc09SejF6OWVzVXY0b0FMUzl6enV1R2kyX08xdnNmdkZDYnVnZk5GU281S3JvRVpJVERVR21PTnFMMl95TXlYVWJFbUsydk5IdHFDbkVNY2padUlFTmZmUFdWVVd6MEdTTUI0amp4aHY5NDNXekdOQkRxNDJSand3NE14RFZKUTRZbXVMdWVMVnc?oc=5",
+       "source": "Emitennews.com",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQak5OTndoSEMwSzZWLUt6dkdWN3M1cGUtSDE1eHowYjVENUlEcFVhOXA4NmoxV2Y1dnFGR21kREFaRmY0Z3A1NGdtbE8xQV9aUGthS2dYdGpVU1dvaUtsakhBN1JsTEhfVThFeDJmNG81aFNjRm55QTJJNWR5MXdORUgtZEYxMHJ6Sllz?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-11-26",
+       "title": "BSI (BRIS) Gelar Rights Issue Februari 2027, Siapkan 6,8 Miliar Saham Baru",
+       "source": "IDX Channel",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNDF3VkdhaHJsblp0aFV3djMxaUhaYUVCQ0Qzdld4RXJ4SjJ2QVFiSDF6ZVhuVGdyeVZON0g4ZmwyQmJOR0ROQnV0UHNWZHBjRUVoT2tBVXoyYkxnT1lTdlZIYkRtSkxDZ3VxeG8wcHg5VVpYMVBOQWcybk55dDVhU3A5RXhfTHlCNjdmcUhMbGJYY1pGNUw5TzQtVW1TS1E2UFFZeE54bVBDNVkwS2fSAbMBQVVfeXFMT2oyQnhMODdyUmhuWWV1RVZQYUozY296dGNkQ3BsX196eW5leFJJcFJwbVZBTm9iVXAxNkFiR01MU2dUcVBuY0JVSDRVZDNSMzdJcnF1SWFOaEhOQ3BKN0lWYnRNN2h0QWJtaTYzVFRLTWhHMEh3QjY0YXBVQklwdTl3LXA4NzE4Y0VyWnptdTFkOWZibGVHT2czYWliVEZ4X0RhWE5KVnpHMmRtekhicmlVOEE?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -10486,26 +10495,6 @@
        "title": "BSI (BRIS) Akui Rights Issue Berpotensi Tekan Laba Per Saham",
        "source": "CNBC Indonesia",
        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLVlrel9lQmdkUm14bTJobjhyT1hrNmJ5VnpjQzdRNDRHRXJWSnRFcDVjWU1MZnZiRUpUN1UwbDFiMUVfTG4wcnNBa0NzVHFyR1BrZGxWN2xXa0FnczBzc1FHSFVtM1VISnlnWHh3Q0QyaXE4UXJqbGdTMzdYMUp2ZVZPM0FGamQwdTZUd3BMeW9TRWlEQVBCUkQ5aUlfUXZqOVJpT0xxRURxVXNYUUhxLUZseE4xdl9pNy1VNFhNb9IBxAFBVV95cUxNM0lvX2JhWEFpMC15blZ4NDBUamlidms1cy1TNHhBXy1YdGtFcEJ6NVcwMm5YR3ZhQlcyYXlJWmlYcGN5cXc4aktYY0tJYk5uaHFpYnZ0eFdtc25YTTdUeC1rQTNGQlp2a1E4WjRfZF9rT015UDFGYldIeUsxQUozbjh1Z25ibWMyLVI5SjdaemdGbXpEWldvZ1NsTHQ5bFhsV0xETWhacFAxd3NWTDlPako4amh3QUJDS3pXemZDWXI3cUJM?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-11-24",
-       "title": "BSI (BRIS) Akui Laba per Saham Berpotensi Terdilusi dalam Jangka Pendek Imbas Rights Issue",
-       "source": "InvestorTrust",
-       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONUQ1VTcyLWpfeGE0S2pEV1gwTzhKRDU2cHNnTVNyMTVURzFNNi1GQ3RNUXdLLW5jQ2REWWk1YWFWd1hZc0FxMkR0dDBFZmpCZU9YR2I0V2pWckpBQmE2RXdVVDhGQmRkUFBfTk90Y2ZVeEc3RmdEcGdBQUZHSnpWZEg3NkJnaTVmRS00UmprUm5FdGx3SmpTV0t0aXhhQ0N5STBZZHdFQ3lTdjFsTGhJTGF6R1VZWFhRS3ZmS1dUWGpXYl9Ka0E?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-11-24",
-       "title": "BSI (BRIS) Bukukan Laba Rp 6,01 Triliun & Bersiap Right Issue, Simak Rekomendasinya",
-       "source": "TradingView",
-       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZY3J1XzBUR3hLWWlfZ1VrVEo5TlFrc1dpaFp6Z0x5MDhoeDhSSjYyQVVIMnR0RlhDX21hejVmQTZFUjkxTWNUdW94OXpEYWlfazk5MEJENEIyQ0FMQUt4d1FUdzJGQQ?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -10691,9 +10680,9 @@
      "price": 2080.0,
      "chg_1d": 0.019608,
      "mcap": 206049410528000.0,
-     "score": -46.4,
+     "score": -47.7,
      "signal": "SELL",
-     "confidence": 0.464,
+     "confidence": 0.477,
      "atr_pct": 0.040395,
      "reasons": [
       "Harga di bawah SMA50",
@@ -10800,9 +10789,9 @@
      "news": [
       {
        "date": "2026-11-25",
-       "title": "Petrosea (PTRO) Rights Issue 170 Juta Saham Baru, Cek Prospek Sahamnya",
-       "source": "TradingView",
-       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HbG9jYlpldW1qRjlJZUR3MnNFcHdVQ2R5dW5HNl9jVHZ1TUMwUVQzSVhUQm1oOHJPZmhuLWRIV2JaT3o2Sm12NXAwUEt5Zi1Qb0JDbTFqOHIyaXEydWUzbnkxQjhRdw?oc=5",
+       "title": "Emiten Prajogo PTRO Kantongi Restu Right Issue dan Penjaminan Aset",
+       "source": "Emitennews.com",
+       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdjg4T0tUaWZ3RDQzejZrMXlrenJWaUR5MVBQa0dwY2pBZi11bnZYYktGSEVZUFlRdzR2azVQTk51TmY1SUhMNkRxZjlWOVhBVjFYSW5Xa1lsV0lHZEh0RnBIVGREM3otU2ZjWDdVd29YeHBoMlRYYWZHZF9IcndpaUVhVWxOWUxXQVNUa09mcFBIai1PRzc3eEdn?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -10810,9 +10799,9 @@
       },
       {
        "date": "2026-11-25",
-       "title": "Emiten Prajogo PTRO Kantongi Restu Right Issue dan Penjaminan Aset",
-       "source": "Emitennews.com",
-       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdjg4T0tUaWZ3RDQzejZrMXlrenJWaUR5MVBQa0dwY2pBZi11bnZYYktGSEVZUFlRdzR2azVQTk51TmY1SUhMNkRxZjlWOVhBVjFYSW5Xa1lsV0lHZEh0RnBIVGREM3otU2ZjWDdVd29YeHBoMlRYYWZHZF9IcndpaUVhVWxOWUxXQVNUa09mcFBIai1PRzc3eEdn?oc=5",
+       "title": "Petrosea (PTRO) Rights Issue 170 Juta Saham Baru, Cek Prospek Sahamnya",
+       "source": "kontan.co.id",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYzM2YWRqLUVtcGJvT0UtLU5fSjlGbzM5Q0lDdkVPd3NsZUdfNDkzdVBOQ0NqeU9jMS1Ha1E0a2MtcWEyb0dwbUloSjVPNTdKeVYwRUc1Z19VVXlhOG1hYUtOcHhjWUhlRmFyMk1KLTRFa3dwNTR5SkRFdFZjaWVzN0JrMUwxRzNXMndCbGhFa0RjMUNYQl9nX21wVzlQbTdROEh0c2t30gGeAUFVX3lxTE5yRXZhb3oxT0Z6dC1NQUp4VVdEeF9HV2xhMUhNRWV5aGFQV3ZrYjdjMnFfWlpwR3JUbkJ2bUNGcWFmV3FZZ2Z4UkZmNWdkbm43SUt3T1k1Rk05NlRLZ2JjSjcyaEJrSzVDd1puR1VNY3loN2QzekRlak1NaGRDeVBwZGFWNHE5NUcxaldXQ2E0YTlIemFtS2R0ZGYwUTdn?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -10919,7 +10908,7 @@
      "reasons": [
       "Harga di bawah SMA50",
       "Momentum 3 bulan -34.5%",
-      "Underperform IHSG -15.1% (3 bulan)"
+      "Underperform IHSG -16.0% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -11013,7 +11002,7 @@
      "reasons": [
       "Harga di bawah SMA50",
       "Momentum 3 bulan -42.1%",
-      "Underperform IHSG -22.8% (3 bulan)"
+      "Underperform IHSG -23.6% (3 bulan)"
      ],
      "risks": [],
      "news": [
@@ -11207,9 +11196,9 @@
      "price": 320.0,
      "chg_1d": 0.038961,
      "mcap": 7000000000000.0,
-     "score": -41.1,
+     "score": -42.4,
      "signal": "SELL",
-     "confidence": 0.411,
+     "confidence": 0.424,
      "atr_pct": 0.045511,
      "reasons": [
       "Harga di bawah SMA50",
@@ -11303,9 +11292,9 @@
      "price": 775.0,
      "chg_1d": 0.0125,
      "mcap": 11655522305500.0,
-     "score": -36.3,
+     "score": -37.5,
      "signal": "SELL",
-     "confidence": 0.363,
+     "confidence": 0.375,
      "atr_pct": 0.038026,
      "reasons": [
       "Harga di bawah SMA50",
@@ -11388,6 +11377,103 @@
       760.65,
       765.43,
       775.0
+     ]
+    },
+    {
+     "ticker": "ANTM.JK",
+     "code": "ANTM",
+     "name": "PT Antam (Persero) Tbk",
+     "sector": "Basic Materials",
+     "horizon": "medium",
+     "price": 2730.0,
+     "chg_1d": 0.003676,
+     "mcap": 65603987699250.0,
+     "score": -35.6,
+     "signal": "SELL",
+     "confidence": 0.356,
+     "atr_pct": 0.038069,
+     "reasons": [
+      "Harga di bawah SMA50",
+      "Struktur MA menengah melemah",
+      "ADX 23: tren turun kuat"
+     ],
+     "risks": [
+      "Outperform IHSG +7.1% (3 bulan)",
+      "RSI 50 di rezim bullish"
+     ],
+     "news": null,
+     "foreign_5d": -118369937000.0,
+     "foreign_20d": -580802046000.0,
+     "foreign_20d_pct": -0.125175,
+     "foreign_days": 20,
+     "foreign_last": "2026-11-20",
+     "action": "Kurangi 50% posisi",
+     "sell_portion": 0.5,
+     "sell_zone_low": 2730.0,
+     "sell_zone_high": 2780.0,
+     "breakdown_level": 2330.0,
+     "when_sell": "Kurangi saat pantulan ke area jual. Sisa posisi: cut loss bila close di bawah level breakdown. Jangan buka posisi beli baru selama sinyal SELL.",
+     "spark": [
+      3080.0,
+      3200.0,
+      3270.0,
+      3270.0,
+      3190.0,
+      3270.0,
+      3220.0,
+      3280.0,
+      3340.0,
+      3240.0,
+      3170.0,
+      3280.0,
+      3270.0,
+      3230.0,
+      3100.0,
+      3160.0,
+      3200.0,
+      3120.0,
+      3140.0,
+      3200.0,
+      3250.0,
+      3230.0,
+      3150.0,
+      3180.0,
+      3050.0,
+      3100.0,
+      3050.0,
+      2990.0,
+      2550.0,
+      2480.0,
+      2740.0,
+      2720.0,
+      2840.0,
+      2860.0,
+      2760.0,
+      2770.0,
+      2800.0,
+      2670.0,
+      2620.0,
+      2580.0,
+      2400.0,
+      2600.0,
+      2720.0,
+      2690.0,
+      2710.0,
+      2760.0,
+      2750.0,
+      2800.0,
+      2810.0,
+      2670.0,
+      2730.0,
+      2630.0,
+      2610.0,
+      2610.0,
+      2670.0,
+      2670.0,
+      2620.0,
+      2640.0,
+      2720.0,
+      2730.0
      ]
     },
     {
@@ -11488,6 +11574,103 @@
      ]
     },
     {
+     "ticker": "MDKA.JK",
+     "code": "MDKA",
+     "name": "PT Merdeka Copper Gold Tbk",
+     "sector": "Basic Materials",
+     "horizon": "medium",
+     "price": 2050.0,
+     "chg_1d": 0.102151,
+     "mcap": 50169616730550.0,
+     "score": -35.0,
+     "signal": "SELL",
+     "confidence": 0.35,
+     "atr_pct": 0.061895,
+     "reasons": [
+      "Harga di bawah SMA50",
+      "Struktur MA menengah melemah",
+      "Momentum 3 bulan -28.8%"
+     ],
+     "risks": [
+      "ADX 26: tren naik kuat",
+      "RSI 52 di rezim bullish"
+     ],
+     "news": null,
+     "foreign_5d": -18807044000.0,
+     "foreign_20d": 116993613000.0,
+     "foreign_20d_pct": 0.054256,
+     "foreign_days": 20,
+     "foreign_last": "2026-11-20",
+     "action": "Kurangi 50% posisi",
+     "sell_portion": 0.5,
+     "sell_zone_low": 2050.0,
+     "sell_zone_high": 2110.0,
+     "breakdown_level": 1710.0,
+     "when_sell": "Kurangi saat pantulan ke area jual. Sisa posisi: cut loss bila close di bawah level breakdown. Jangan buka posisi beli baru selama sinyal SELL.",
+     "spark": [
+      3120.0,
+      3110.0,
+      3060.0,
+      3050.0,
+      2880.0,
+      2810.0,
+      2850.0,
+      2870.0,
+      2900.0,
+      2870.0,
+      2830.0,
+      3080.0,
+      3060.0,
+      3070.0,
+      2920.0,
+      2920.0,
+      2880.0,
+      2820.0,
+      2850.0,
+      2920.0,
+      2970.0,
+      2920.0,
+      2890.0,
+      2940.0,
+      2870.0,
+      2900.0,
+      2900.0,
+      2850.0,
+      2430.0,
+      2260.0,
+      2200.0,
+      2200.0,
+      2240.0,
+      2190.0,
+      2060.0,
+      2000.0,
+      2050.0,
+      1920.0,
+      1855.0,
+      1970.0,
+      1845.0,
+      1840.0,
+      2130.0,
+      2020.0,
+      2000.0,
+      2060.0,
+      2010.0,
+      1985.0,
+      2080.0,
+      1955.0,
+      1940.0,
+      1890.0,
+      1800.0,
+      1710.0,
+      1840.0,
+      1795.0,
+      1750.0,
+      1750.0,
+      1860.0,
+      2050.0
+     ]
+    },
+    {
      "ticker": "CDIA.JK",
      "code": "CDIA",
      "name": "PT Chandra Daya Investasi TBK.",
@@ -11522,9 +11705,9 @@
       },
       {
        "date": "2026-11-27",
-       "title": "Laba CDIA Merosot 61 Persen Meski Pendapatan Naik pada 2026",
-       "source": "Peradaban.id",
-       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ObnVmWllUcDRSQVRlZXFnamFyVXloMmFHbmlMakEzWUZ4b3gzVUphWkZoVjR5RUMwQkE2OEZJbFRnMFhDNGoxZ0ZMX3ZFeHVsajBzMF9NYlN2dkFMTFgwZll5RkZvaEU?oc=5",
+       "title": "CDIA Siapkan Buyback Rp1 Triliun di Tengah Laba Anjlok 61 Persen",
+       "source": "ChatNews.id",
+       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBsdzlxNnlxOENoaUUzSDl0OTh4UUF2Z2dZWDBFeWNUY0NhVzlNRmlRTHg2bE5PRWpXcjU0bFJnbk9NdXQxejZXS0UtWDNneFJpOWJNOUVqdw?oc=5",
        "categories": [
         "Kinerja memburuk"
        ],
@@ -11818,7 +12001,7 @@
       "MACD di bawah sinyal & di bawah nol"
      ],
      "risks": [
-      "Outperform IHSG +14.5% (3 bulan)"
+      "Outperform IHSG +13.6% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": -74793227500.0,
@@ -11896,200 +12079,6 @@
      ]
     },
     {
-     "ticker": "ANTM.JK",
-     "code": "ANTM",
-     "name": "PT Antam (Persero) Tbk",
-     "sector": "Basic Materials",
-     "horizon": "medium",
-     "price": 2730.0,
-     "chg_1d": 0.003676,
-     "mcap": 65603987699250.0,
-     "score": -34.4,
-     "signal": "SELL",
-     "confidence": 0.344,
-     "atr_pct": 0.038069,
-     "reasons": [
-      "Harga di bawah SMA50",
-      "Struktur MA menengah melemah",
-      "ADX 23: tren turun kuat"
-     ],
-     "risks": [
-      "Outperform IHSG +8.0% (3 bulan)",
-      "RSI 50 di rezim bullish"
-     ],
-     "news": null,
-     "foreign_5d": -118369937000.0,
-     "foreign_20d": -580802046000.0,
-     "foreign_20d_pct": -0.125175,
-     "foreign_days": 20,
-     "foreign_last": "2026-11-20",
-     "action": "Kurangi 50% posisi",
-     "sell_portion": 0.5,
-     "sell_zone_low": 2730.0,
-     "sell_zone_high": 2780.0,
-     "breakdown_level": 2330.0,
-     "when_sell": "Kurangi saat pantulan ke area jual. Sisa posisi: cut loss bila close di bawah level breakdown. Jangan buka posisi beli baru selama sinyal SELL.",
-     "spark": [
-      3080.0,
-      3200.0,
-      3270.0,
-      3270.0,
-      3190.0,
-      3270.0,
-      3220.0,
-      3280.0,
-      3340.0,
-      3240.0,
-      3170.0,
-      3280.0,
-      3270.0,
-      3230.0,
-      3100.0,
-      3160.0,
-      3200.0,
-      3120.0,
-      3140.0,
-      3200.0,
-      3250.0,
-      3230.0,
-      3150.0,
-      3180.0,
-      3050.0,
-      3100.0,
-      3050.0,
-      2990.0,
-      2550.0,
-      2480.0,
-      2740.0,
-      2720.0,
-      2840.0,
-      2860.0,
-      2760.0,
-      2770.0,
-      2800.0,
-      2670.0,
-      2620.0,
-      2580.0,
-      2400.0,
-      2600.0,
-      2720.0,
-      2690.0,
-      2710.0,
-      2760.0,
-      2750.0,
-      2800.0,
-      2810.0,
-      2670.0,
-      2730.0,
-      2630.0,
-      2610.0,
-      2610.0,
-      2670.0,
-      2670.0,
-      2620.0,
-      2640.0,
-      2720.0,
-      2730.0
-     ]
-    },
-    {
-     "ticker": "MDKA.JK",
-     "code": "MDKA",
-     "name": "PT Merdeka Copper Gold Tbk",
-     "sector": "Basic Materials",
-     "horizon": "medium",
-     "price": 2050.0,
-     "chg_1d": 0.102151,
-     "mcap": 50169616730550.0,
-     "score": -34.2,
-     "signal": "SELL",
-     "confidence": 0.342,
-     "atr_pct": 0.061895,
-     "reasons": [
-      "Harga di bawah SMA50",
-      "Struktur MA menengah melemah",
-      "Momentum 3 bulan -28.8%"
-     ],
-     "risks": [
-      "ADX 26: tren naik kuat",
-      "RSI 52 di rezim bullish"
-     ],
-     "news": null,
-     "foreign_5d": -18807044000.0,
-     "foreign_20d": 116993613000.0,
-     "foreign_20d_pct": 0.054256,
-     "foreign_days": 20,
-     "foreign_last": "2026-11-20",
-     "action": "Kurangi 50% posisi",
-     "sell_portion": 0.5,
-     "sell_zone_low": 2050.0,
-     "sell_zone_high": 2110.0,
-     "breakdown_level": 1710.0,
-     "when_sell": "Kurangi saat pantulan ke area jual. Sisa posisi: cut loss bila close di bawah level breakdown. Jangan buka posisi beli baru selama sinyal SELL.",
-     "spark": [
-      3120.0,
-      3110.0,
-      3060.0,
-      3050.0,
-      2880.0,
-      2810.0,
-      2850.0,
-      2870.0,
-      2900.0,
-      2870.0,
-      2830.0,
-      3080.0,
-      3060.0,
-      3070.0,
-      2920.0,
-      2920.0,
-      2880.0,
-      2820.0,
-      2850.0,
-      2920.0,
-      2970.0,
-      2920.0,
-      2890.0,
-      2940.0,
-      2870.0,
-      2900.0,
-      2900.0,
-      2850.0,
-      2430.0,
-      2260.0,
-      2200.0,
-      2200.0,
-      2240.0,
-      2190.0,
-      2060.0,
-      2000.0,
-      2050.0,
-      1920.0,
-      1855.0,
-      1970.0,
-      1845.0,
-      1840.0,
-      2130.0,
-      2020.0,
-      2000.0,
-      2060.0,
-      2010.0,
-      1985.0,
-      2080.0,
-      1955.0,
-      1940.0,
-      1890.0,
-      1800.0,
-      1710.0,
-      1840.0,
-      1795.0,
-      1750.0,
-      1750.0,
-      1860.0,
-      2050.0
-     ]
-    },
-    {
      "ticker": "MBMA.JK",
      "code": "MBMA",
      "name": "PT Merdeka Battery Materials Tbk.",
@@ -12098,9 +12087,9 @@
      "price": 366.0,
      "chg_1d": 0.039773,
      "mcap": 39526323683400.0,
-     "score": -33.3,
+     "score": -34.6,
      "signal": "SELL",
-     "confidence": 0.333,
+     "confidence": 0.346,
      "atr_pct": 0.068587,
      "reasons": [
       "Harga di bawah SMA50",
@@ -12195,9 +12184,9 @@
      "price": 382.0,
      "chg_1d": 0.005263,
      "mcap": 5152574088408.0,
-     "score": -30.8,
+     "score": -32.0,
      "signal": "SELL",
-     "confidence": 0.308,
+     "confidence": 0.32,
      "atr_pct": 0.055466,
      "reasons": [
       "Harga di bawah SMA50",
@@ -12292,6 +12281,199 @@
       368.0,
       380.0,
       382.0
+     ]
+    },
+    {
+     "ticker": "AKRA.JK",
+     "code": "AKRA",
+     "name": "PT AKR Corporindo Tbk",
+     "sector": "Energy",
+     "horizon": "medium",
+     "price": 1285.0,
+     "chg_1d": -0.007722,
+     "mcap": 25794414861000.0,
+     "score": -30.7,
+     "signal": "SELL",
+     "confidence": 0.307,
+     "atr_pct": 0.038657,
+     "reasons": [
+      "Harga di bawah SMA50",
+      "Struktur MA menengah melemah",
+      "Momentum 3 bulan -11.4%"
+     ],
+     "risks": [
+      "Outperform IHSG +7.1% (3 bulan)"
+     ],
+     "news": null,
+     "foreign_5d": 4207806500.0,
+     "foreign_20d": -70263767500.0,
+     "foreign_20d_pct": -0.118764,
+     "foreign_days": 20,
+     "foreign_last": "2026-11-20",
+     "action": "Kurangi 50% posisi",
+     "sell_portion": 0.5,
+     "sell_zone_low": 1285.0,
+     "sell_zone_high": 1305.0,
+     "breakdown_level": 1235.0,
+     "when_sell": "Kurangi saat pantulan ke area jual. Sisa posisi: cut loss bila close di bawah level breakdown. Jangan buka posisi beli baru selama sinyal SELL.",
+     "spark": [
+      1525.0,
+      1550.0,
+      1520.0,
+      1520.0,
+      1510.0,
+      1490.0,
+      1475.0,
+      1470.0,
+      1470.0,
+      1455.0,
+      1450.0,
+      1460.0,
+      1490.0,
+      1465.0,
+      1460.0,
+      1435.0,
+      1450.0,
+      1450.0,
+      1460.0,
+      1500.0,
+      1520.0,
+      1500.0,
+      1450.0,
+      1485.0,
+      1470.0,
+      1475.0,
+      1480.0,
+      1470.0,
+      1250.0,
+      1165.0,
+      1210.0,
+      1295.0,
+      1320.0,
+      1390.0,
+      1400.0,
+      1435.0,
+      1405.0,
+      1400.0,
+      1375.0,
+      1355.0,
+      1320.0,
+      1300.0,
+      1310.0,
+      1370.0,
+      1340.0,
+      1275.0,
+      1270.0,
+      1270.0,
+      1280.0,
+      1260.0,
+      1260.0,
+      1255.0,
+      1295.0,
+      1300.0,
+      1245.0,
+      1280.0,
+      1245.0,
+      1265.0,
+      1295.0,
+      1285.0
+     ]
+    },
+    {
+     "ticker": "PNLF.JK",
+     "code": "PNLF",
+     "name": "PT Panin Financial Tbk",
+     "sector": "Financial Services",
+     "horizon": "medium",
+     "price": 170.0,
+     "chg_1d": 0.0,
+     "mcap": 5443752459810.0,
+     "score": -30.4,
+     "signal": "SELL",
+     "confidence": 0.304,
+     "atr_pct": 0.042266,
+     "reasons": [
+      "Harga di bawah SMA50",
+      "Struktur MA menengah melemah",
+      "Momentum 3 bulan -25.4%"
+     ],
+     "risks": [
+      "ADX 27: tren naik kuat",
+      "RSI 50 di rezim bullish"
+     ],
+     "news": null,
+     "foreign_5d": -5770522800.0,
+     "foreign_20d": -9898448200.0,
+     "foreign_20d_pct": -0.062411,
+     "foreign_days": 20,
+     "foreign_last": "2026-11-20",
+     "action": "Kurangi 50% posisi",
+     "sell_portion": 0.5,
+     "sell_zone_low": 170.0,
+     "sell_zone_high": 173.0,
+     "breakdown_level": 150.0,
+     "when_sell": "Kurangi saat pantulan ke area jual. Sisa posisi: cut loss bila close di bawah level breakdown. Jangan buka posisi beli baru selama sinyal SELL.",
+     "spark": [
+      228.0,
+      226.0,
+      224.0,
+      222.0,
+      222.0,
+      220.0,
+      222.0,
+      220.0,
+      210.0,
+      208.0,
+      204.0,
+      208.0,
+      204.0,
+      202.0,
+      196.0,
+      196.0,
+      194.0,
+      191.0,
+      194.0,
+      196.0,
+      198.0,
+      196.0,
+      194.0,
+      196.0,
+      191.0,
+      196.0,
+      193.0,
+      191.0,
+      164.0,
+      162.0,
+      168.0,
+      164.0,
+      168.0,
+      168.0,
+      168.0,
+      169.0,
+      172.0,
+      164.0,
+      162.0,
+      160.0,
+      154.0,
+      158.0,
+      157.0,
+      157.0,
+      155.0,
+      158.0,
+      156.0,
+      160.0,
+      163.0,
+      166.0,
+      179.0,
+      178.0,
+      169.0,
+      169.0,
+      167.0,
+      169.0,
+      167.0,
+      168.0,
+      170.0,
+      170.0
      ]
     }
    ]
@@ -15455,9 +15637,9 @@
      "news": [
       {
        "date": "2026-11-25",
-       "title": "Petrosea (PTRO) Rights Issue 170 Juta Saham Baru, Cek Prospek Sahamnya",
-       "source": "TradingView",
-       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HbG9jYlpldW1qRjlJZUR3MnNFcHdVQ2R5dW5HNl9jVHZ1TUMwUVQzSVhUQm1oOHJPZmhuLWRIV2JaT3o2Sm12NXAwUEt5Zi1Qb0JDbTFqOHIyaXEydWUzbnkxQjhRdw?oc=5",
+       "title": "Emiten Prajogo PTRO Kantongi Restu Right Issue dan Penjaminan Aset",
+       "source": "Emitennews.com",
+       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdjg4T0tUaWZ3RDQzejZrMXlrenJWaUR5MVBQa0dwY2pBZi11bnZYYktGSEVZUFlRdzR2azVQTk51TmY1SUhMNkRxZjlWOVhBVjFYSW5Xa1lsV0lHZEh0RnBIVGREM3otU2ZjWDdVd29YeHBoMlRYYWZHZF9IcndpaUVhVWxOWUxXQVNUa09mcFBIai1PRzc3eEdn?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -15465,9 +15647,9 @@
       },
       {
        "date": "2026-11-25",
-       "title": "Emiten Prajogo PTRO Kantongi Restu Right Issue dan Penjaminan Aset",
-       "source": "Emitennews.com",
-       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdjg4T0tUaWZ3RDQzejZrMXlrenJWaUR5MVBQa0dwY2pBZi11bnZYYktGSEVZUFlRdzR2azVQTk51TmY1SUhMNkRxZjlWOVhBVjFYSW5Xa1lsV0lHZEh0RnBIVGREM3otU2ZjWDdVd29YeHBoMlRYYWZHZF9IcndpaUVhVWxOWUxXQVNUa09mcFBIai1PRzc3eEdn?oc=5",
+       "title": "Petrosea (PTRO) Rights Issue 170 Juta Saham Baru, Cek Prospek Sahamnya",
+       "source": "kontan.co.id",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYzM2YWRqLUVtcGJvT0UtLU5fSjlGbzM5Q0lDdkVPd3NsZUdfNDkzdVBOQ0NqeU9jMS1Ha1E0a2MtcWEyb0dwbUloSjVPNTdKeVYwRUc1Z19VVXlhOG1hYUtOcHhjWUhlRmFyMk1KLTRFa3dwNTR5SkRFdFZjaWVzN0JrMUwxRzNXMndCbGhFa0RjMUNYQl9nX21wVzlQbTdROEh0c2t30gGeAUFVX3lxTE5yRXZhb3oxT0Z6dC1NQUp4VVdEeF9HV2xhMUhNRWV5aGFQV3ZrYjdjMnFfWlpwR3JUbkJ2bUNGcWFmV3FZZ2Z4UkZmNWdkbm43SUt3T1k1Rk05NlRLZ2JjSjcyaEJrSzVDd1puR1VNY3loN2QzekRlak1NaGRDeVBwZGFWNHE5NUcxaldXQ2E0YTlIemFtS2R0ZGYwUTdn?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -16965,9 +17147,9 @@
       },
       {
        "date": "2026-11-27",
-       "title": "Laba CDIA Merosot 61 Persen Meski Pendapatan Naik pada 2026",
-       "source": "Peradaban.id",
-       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ObnVmWllUcDRSQVRlZXFnamFyVXloMmFHbmlMakEzWUZ4b3gzVUphWkZoVjR5RUMwQkE2OEZJbFRnMFhDNGoxZ0ZMX3ZFeHVsajBzMF9NYlN2dkFMTFgwZll5RkZvaEU?oc=5",
+       "title": "CDIA Siapkan Buyback Rp1 Triliun di Tengah Laba Anjlok 61 Persen",
+       "source": "ChatNews.id",
+       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBsdzlxNnlxOENoaUUzSDl0OTh4UUF2Z2dZWDBFeWNUY0NhVzlNRmlRTHg2bE5PRWpXcjU0bFJnbk9NdXQxejZXS0UtWDNneFJpOWJNOUVqdw?oc=5",
        "categories": [
         "Kinerja memburuk"
        ],
@@ -17472,8 +17654,8 @@
       {
        "date": "2026-11-30",
        "title": "Merdeka Gold (EMAS) Raih Restu Private Placement 1,47 Miliar Saham, Ini Prospeknya",
-       "source": "TradingView",
-       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc2U1dHBuM3NNdlpuLUJtNmRHZGp5VGh6SzVNNDdQekNRclRBaTl4VWVrWlNBT2RFR3RDS2lxUnJ6TnlJQW5fdklGUThXS18zSEI3XzdkVW9jbm5rQWF1OFQ4XzItZXQ5ZVRBVmhQWTZMZkFia3BTWmdtME4zMlU1eg?oc=5",
+       "source": "kontan.co.id",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMVZrYzJQa3c3NkMtMTN1cGZOZTFZcjdDdVR0b0ZMWjlyblZzcVZmSWpoVk9mTXBCQ2hQTWkyaEF5YTJWaEducUp5VkNvcTZPMXZSd2h3OXVZZUFNcUdLUkwyeGtfSnFoLXNmajVwVF9GS1UzN1h1SGRsSlVGZ1lreXlvTlNEQzZsUFVwOGIwUnRHVFNJcEJVUGkxc0ItSEJrQW9VdHhfU19GeUl5U2ZGcVN1MzPSAawBQVVfeXFMTVZvMzg4T05kbUFGTkdCalpnV21hemtHMy03eFdyYS1CVDhqU25sN3ZDU3R2WVpGMWM0bGU2SUNNU2hxcHZBY2JQUDlZTXNKVHI5T09QNVA4RDh6Wm5rTDFMWVdzT3RYR3ZocU9weFQybkRxY3k3al92dXM1RXUteE1LTDJ2WVFLUEtjZU9RUmV0eGFJR1BURmxjVEtFT2xaWGdhSG9xcFN1bEFaMQ?oc=5",
        "categories": [
         "Private placement (dilusi)"
        ],
@@ -17885,7 +18067,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": 44.9,
+    "score": 43.6,
     "signal": "BUY"
    },
    "long": {
@@ -17917,7 +18099,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": 31.1,
+    "score": 30.5,
     "signal": "BUY"
    },
    "long": {
@@ -17981,7 +18163,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": 19.8,
+    "score": 18.5,
     "signal": "HOLD"
    },
    "long": {
@@ -18045,7 +18227,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": -50.2,
+    "score": -51.5,
     "signal": "SELL"
    },
    "long": {
@@ -18109,7 +18291,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": -46.4,
+    "score": -47.7,
     "signal": "SELL"
    },
    "long": {
@@ -18206,10 +18388,10 @@
      "severity": "tinggi"
     },
     {
-     "date": "2026-11-29",
-     "title": "OJK Buka Suara soal Polisi Tetapkan Tiga Tersangka Kasus Saham DSSA - kumparan.com",
-     "source": "kumparan",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTjdKNWtkNG02bTVVNDhrRDZuMU9ybkdQdGozVmNmMVBOVDN5YklvZVd1UjVDSXBjVDFMUnk5c09MMjFIVElUTjJKWDAzQjNBaFhhTzRMOHJMUXdGM0xXUjhLYzBkb3NEdkZ4X0cwdlVyQngwRnNaeThKM1VTY2RyUnVYZ2ZXOHh5OW5XTzZOb09UcGJqWjZVYXAtMmNLZ1gwcjBpcEVCdGhiVnlEaXFHYWNUWERSd9IBvgFBVV95cUxONjQyOEVVLV95dXN4SHNtRUVoYWJMeWFicmx3aUcwWnBhSWZVYm1rVnFvdHphU29MVzJoX0pwb0FtX2tFOUdhejVnc3NfLTk1VC12cVZCdTFqWE9XNExqZWJDWUZlTmZxdzFuNU8taXotalFYQ05wSk9pVFRXZUNhdG5MaEtQbThfTW00b29IdktpZi10bG5Vb1B3RTFDUzNGZy1xQUNOWFBkOF9MUThfODFWbVZPUVdqRFIzVVV3?oc=5",
+     "date": "2026-11-28",
+     "title": "Bareskrim Geledah Rumah Tersangka R Terkait Dugaan Manipulasi Saham DSSA, Kerugian Ditaksir Rp16 Triliun",
+     "source": "AFU.id",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWjFqMnh5TE93c1BwV004Qms3Sk9TdFZ3dXZqYUoybER1eWR0eHZhcTRrWFJXdUtJMVBHYl9sQXdSS0h1M2gyUnNCMHJWSlhhTDQyVnN1Sm16NkF3d3RHX3I4R1VxdENvTkJzZFZPTnJKcXREVlhzdDBqYXdHZ2xPaGpyMVdqNHBkZWlob1lYUWp1LUVkemxqVUJiWHpqdTNvOFBIVjM2eTU1TS1ZVC1uMEdzeThhVUkwSkpVcC1Hbm9RbzBzTHhoM3RJSFRyUQ?oc=5",
      "categories": [
       "Kasus hukum"
      ],
@@ -18227,9 +18409,9 @@
     },
     {
      "date": "2026-11-28",
-     "title": "Bareskrim Geledah Rumah Tersangka R Terkait Dugaan Manipulasi Saham DSSA, Kerugian Ditaksir Rp16 Triliun",
-     "source": "AFU.id",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWjFqMnh5TE93c1BwV004Qms3Sk9TdFZ3dXZqYUoybER1eWR0eHZhcTRrWFJXdUtJMVBHYl9sQXdSS0h1M2gyUnNCMHJWSlhhTDQyVnN1Sm16NkF3d3RHX3I4R1VxdENvTkJzZFZPTnJKcXREVlhzdDBqYXdHZ2xPaGpyMVdqNHBkZWlob1lYUWp1LUVkemxqVUJiWHpqdTNvOFBIVjM2eTU1TS1ZVC1uMEdzeThhVUkwSkpVcC1Hbm9RbzBzTHhoM3RJSFRyUQ?oc=5",
+     "title": "Tiga Tersangka Manipulasi Saham DSSA Ditahan, OJK Dorong Pengusutan Jaringan Lebih Luas",
+     "source": "auranusantara.com",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRWZjbWRjaTZyVHpKRGVpQlo2Yy1aWGRaZUtPR1NSaVRSLWJjcExFVHZmWXNEOXlsMFNVNmVTbDRYSnVlWmxvWTdhalNUdWhtRXY3eVBSRXdEbVQzWDVJbXhKTEJ2NGRJU3ZHU002OUFKSjRGLWVaaHdGTk5xVU41bTY2SGR5N2p3bFU5MkJqVjBqZGp4b1hTOGRSNnNKR25HMnhNUnVxS3I1MlNTa0FOQWM4UER1b1Y3NTJWbVp0YVFUMTdIeGNQVNIBxwFBVV95cUxNbVIxNnFyaGVmZzNQYTc2MUJNVTVqNzRpVTF1OExWTlVEZUlXa2wycFFCQ216TXJ5SXFKSTZvb1BtSV9Pdk1tT0k4MXp2eF9WRm1YYlktMEM0MkkxY0VLeVdPVDBXTXRkWWpDUU1TU2wyZ2xfV3ptYURQLTV3YXJweGV5bXViYjRFckR1c1pHeTIyWjZJVnJKTm9lem1EeFpYczhWQVpXeVRjeTZIVG1CWFdRTXQ2YkpmWks3dzlLWXJkTHhYQmd3?oc=5",
      "categories": [
       "Kasus hukum"
      ],
@@ -18237,9 +18419,9 @@
     },
     {
      "date": "2026-11-28",
-     "title": "Tiga Tersangka Manipulasi Saham DSSA Ditahan, OJK Dorong Pengusutan Jaringan Lebih Luas",
-     "source": "auranusantara.com",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRWZjbWRjaTZyVHpKRGVpQlo2Yy1aWGRaZUtPR1NSaVRSLWJjcExFVHZmWXNEOXlsMFNVNmVTbDRYSnVlWmxvWTdhalNUdWhtRXY3eVBSRXdEbVQzWDVJbXhKTEJ2NGRJU3ZHU002OUFKSjRGLWVaaHdGTk5xVU41bTY2SGR5N2p3bFU5MkJqVjBqZGp4b1hTOGRSNnNKR25HMnhNUnVxS3I1MlNTa0FOQWM4UER1b1Y3NTJWbVp0YVFUMTdIeGNQVNIBxwFBVV95cUxNbVIxNnFyaGVmZzNQYTc2MUJNVTVqNzRpVTF1OExWTlVEZUlXa2wycFFCQ216TXJ5SXFKSTZvb1BtSV9Pdk1tT0k4MXp2eF9WRm1YYlktMEM0MkkxY0VLeVdPVDBXTXRkWWpDUU1TU2wyZ2xfV3ptYURQLTV3YXJweGV5bXViYjRFckR1c1pHeTIyWjZJVnJKTm9lem1EeFpYczhWQVpXeVRjeTZIVG1CWFdRTXQ2YkpmWks3dzlLWXJkTHhYQmd3?oc=5",
+     "title": "Bareskrim Tahan Tiga Tersangka Dugaan Manipulasi Saham DSSA, Kerugian Ditaksir Sekitar Rp16 Triliun; OJK Dorong Pengembangan Kasus",
+     "source": "Digivestasi",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaVVUSEluNHNrU0VqcHI3b09LUDVxUU5HemlqdGRXeWdncnhmM0JjNGE3TUF5czd5b0xTRG5vRFg5a3ZLMWNJZnNsR0xtNXJBdTIydE90Q3B2bUJsVHdxVERfdDFrSXM4NWhfaW5najUxOUtKWnlFbm9FMU9WWmhCZzVXTFRZWTBxUEpVSEVmbzhuUGhvdDhTWFFxZ0luMFBkaGZnU0xzcTF6cTFqS1h4ZWlDaGZ4WUVDQ1M2WVJlRlRPUXlKWWpRZW9VYw?oc=5",
      "categories": [
       "Kasus hukum"
      ],
@@ -18352,7 +18534,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": -0.5,
+    "score": -1.8,
     "signal": "HOLD"
    },
    "long": {
@@ -18441,8 +18623,8 @@
     {
      "date": "2026-11-30",
      "title": "Merdeka Gold (EMAS) Raih Restu Private Placement 1,47 Miliar Saham, Ini Prospeknya",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc2U1dHBuM3NNdlpuLUJtNmRHZGp5VGh6SzVNNDdQekNRclRBaTl4VWVrWlNBT2RFR3RDS2lxUnJ6TnlJQW5fdklGUThXS18zSEI3XzdkVW9jbm5rQWF1OFQ4XzItZXQ5ZVRBVmhQWTZMZkFia3BTWmdtME4zMlU1eg?oc=5",
+     "source": "kontan.co.id",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMVZrYzJQa3c3NkMtMTN1cGZOZTFZcjdDdVR0b0ZMWjlyblZzcVZmSWpoVk9mTXBCQ2hQTWkyaEF5YTJWaEducUp5VkNvcTZPMXZSd2h3OXVZZUFNcUdLUkwyeGtfSnFoLXNmajVwVF9GS1UzN1h1SGRsSlVGZ1lreXlvTlNEQzZsUFVwOGIwUnRHVFNJcEJVUGkxc0ItSEJrQW9VdHhfU19GeUl5U2ZGcVN1MzPSAawBQVVfeXFMTVZvMzg4T05kbUFGTkdCalpnV21hemtHMy03eFdyYS1CVDhqU25sN3ZDU3R2WVpGMWM0bGU2SUNNU2hxcHZBY2JQUDlZTXNKVHI5T09QNVA4RDh6Wm5rTDFMWVdzT3RYR3ZocU9weFQybkRxY3k3al92dXM1RXUteE1LTDJ2WVFLUEtjZU9RUmV0eGFJR1BURmxjVEtFT2xaWGdhSG9xcFN1bEFaMQ?oc=5",
      "categories": [
       "Private placement (dilusi)"
      ],
@@ -18501,7 +18683,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": -34.4,
+    "score": -35.6,
     "signal": "SELL"
    },
    "long": {
@@ -18620,10 +18802,20 @@
    "div_yield": 0.028,
    "news": [
     {
+     "date": "2026-12-01",
+     "title": "BSI (BRIS) Rancang Rights Issue, Bidik Free Float 20,8%",
+     "source": "Bisnis.com",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQVJ1ZFRuWkt2LXRiLTh5bU51aVBZMGNveUt5Q1BaSDdVdm4wcF9OMnlQQU40ZlZlUncxMEtVTGpqVllDSUpGZGpic3hDSU5xeW91NkM2alZ2OG5DRVVEcDVuZ2FPV0RzeE9vTFBHdFFpbzVhcjBVekNMVnFRTFMwbTVLOGo3aGVyV2R0UHNBeHM3aU5ZMjU1cGszS0lUb0Z5RGhZN0xqaw?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
      "date": "2026-11-26",
      "title": "BSI (BRIS) Rights Issue Maksimal 6,8 Miliar Saham, Siap Perkuat Modal",
      "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aWC1CLWFqU19NMncxTTdLemEwWnpaZVVqZTU4ZWxsaUpDVmlfV1RWZFp0Q2lNdmRxdHBTUVh3WDZPbTdRNUlTRUJLVDN2ZzF5UWVsRmxaN3dxY2h3bC1aN1c5OFBtd0x5ZFdlVkdhUDVCR2RGdS1DRDNQMzU1RUU?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pNVRoajcxSFN5WjBlWDFQVDI2RUotNWtRajBMZlR3dFVqWTdhdXBsYjhONVpfMF9qbUk2amlPcGJjaWpIa3F5OGhTdWV2WDhMRnhoQmNkMkZqbnkzRXpobkVFWGhFUQ?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
@@ -18632,8 +18824,18 @@
     {
      "date": "2026-11-26",
      "title": "Dapat Restu, BSI (BRIS) Kebut Right Issue 6,8 Miliar Lembar",
-     "source": "Lotus Andalan Sekuritas",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNGUyRGJIOWxQczRzY0NYc09SejF6OWVzVXY0b0FMUzl6enV1R2kyX08xdnNmdkZDYnVnZk5GU281S3JvRVpJVERVR21PTnFMMl95TXlYVWJFbUsydk5IdHFDbkVNY2padUlFTmZmUFdWVVd6MEdTTUI0amp4aHY5NDNXekdOQkRxNDJSand3NE14RFZKUTRZbXVMdWVMVnc?oc=5",
+     "source": "Emitennews.com",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQak5OTndoSEMwSzZWLUt6dkdWN3M1cGUtSDE1eHowYjVENUlEcFVhOXA4NmoxV2Y1dnFGR21kREFaRmY0Z3A1NGdtbE8xQV9aUGthS2dYdGpVU1dvaUtsakhBN1JsTEhfVThFeDJmNG81aFNjRm55QTJJNWR5MXdORUgtZEYxMHJ6Sllz?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-11-26",
+     "title": "BSI (BRIS) Gelar Rights Issue Februari 2027, Siapkan 6,8 Miliar Saham Baru",
+     "source": "IDX Channel",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNDF3VkdhaHJsblp0aFV3djMxaUhaYUVCQ0Qzdld4RXJ4SjJ2QVFiSDF6ZVhuVGdyeVZON0g4ZmwyQmJOR0ROQnV0UHNWZHBjRUVoT2tBVXoyYkxnT1lTdlZIYkRtSkxDZ3VxeG8wcHg5VVpYMVBOQWcybk55dDVhU3A5RXhfTHlCNjdmcUhMbGJYY1pGNUw5TzQtVW1TS1E2UFFZeE54bVBDNVkwS2fSAbMBQVVfeXFMT2oyQnhMODdyUmhuWWV1RVZQYUozY296dGNkQ3BsX196eW5leFJJcFJwbVZBTm9iVXAxNkFiR01MU2dUcVBuY0JVSDRVZDNSMzdJcnF1SWFOaEhOQ3BKN0lWYnRNN2h0QWJtaTYzVFRLTWhHMEh3QjY0YXBVQklwdTl3LXA4NzE4Y0VyWnptdTFkOWZibGVHT2czYWliVEZ4X0RhWE5KVnpHMmRtekhicmlVOEE?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
@@ -18644,26 +18846,6 @@
      "title": "BSI (BRIS) Akui Rights Issue Berpotensi Tekan Laba Per Saham",
      "source": "CNBC Indonesia",
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLVlrel9lQmdkUm14bTJobjhyT1hrNmJ5VnpjQzdRNDRHRXJWSnRFcDVjWU1MZnZiRUpUN1UwbDFiMUVfTG4wcnNBa0NzVHFyR1BrZGxWN2xXa0FnczBzc1FHSFVtM1VISnlnWHh3Q0QyaXE4UXJqbGdTMzdYMUp2ZVZPM0FGamQwdTZUd3BMeW9TRWlEQVBCUkQ5aUlfUXZqOVJpT0xxRURxVXNYUUhxLUZseE4xdl9pNy1VNFhNb9IBxAFBVV95cUxNM0lvX2JhWEFpMC15blZ4NDBUamlidms1cy1TNHhBXy1YdGtFcEJ6NVcwMm5YR3ZhQlcyYXlJWmlYcGN5cXc4aktYY0tJYk5uaHFpYnZ0eFdtc25YTTdUeC1rQTNGQlp2a1E4WjRfZF9rT015UDFGYldIeUsxQUozbjh1Z25ibWMyLVI5SjdaemdGbXpEWldvZ1NsTHQ5bFhsV0xETWhacFAxd3NWTDlPako4amh3QUJDS3pXemZDWXI3cUJM?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-11-24",
-     "title": "BSI (BRIS) Akui Laba per Saham Berpotensi Terdilusi dalam Jangka Pendek Imbas Rights Issue",
-     "source": "InvestorTrust",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONUQ1VTcyLWpfeGE0S2pEV1gwTzhKRDU2cHNnTVNyMTVURzFNNi1GQ3RNUXdLLW5jQ2REWWk1YWFWd1hZc0FxMkR0dDBFZmpCZU9YR2I0V2pWckpBQmE2RXdVVDhGQmRkUFBfTk90Y2ZVeEc3RmdEcGdBQUZHSnpWZEg3NkJnaTVmRS00UmprUm5FdGx3SmpTV0t0aXhhQ0N5STBZZHdFQ3lTdjFsTGhJTGF6R1VZWFhRS3ZmS1dUWGpXYl9Ka0E?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-11-24",
-     "title": "BSI (BRIS) Bukukan Laba Rp 6,01 Triliun & Bersiap Right Issue, Simak Rekomendasinya",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZY3J1XzBUR3hLWWlfZ1VrVEo5TlFrc1dpaFp6Z0x5MDhoeDhSSjYyQVVIMnR0RlhDX21hejVmQTZFUjkxTWNUdW94OXpEYWlfazk5MEJENEIyQ0FMQUt4d1FUdzJGQQ?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
@@ -18744,7 +18926,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": -34.2,
+    "score": -35.0,
     "signal": "SELL"
    },
    "long": {
@@ -18778,9 +18960,9 @@
     },
     {
      "date": "2026-11-27",
-     "title": "Laba CDIA Merosot 61 Persen Meski Pendapatan Naik pada 2026",
-     "source": "Peradaban.id",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ObnVmWllUcDRSQVRlZXFnamFyVXloMmFHbmlMakEzWUZ4b3gzVUphWkZoVjR5RUMwQkE2OEZJbFRnMFhDNGoxZ0ZMX3ZFeHVsajBzMF9NYlN2dkFMTFgwZll5RkZvaEU?oc=5",
+     "title": "CDIA Siapkan Buyback Rp1 Triliun di Tengah Laba Anjlok 61 Persen",
+     "source": "ChatNews.id",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBsdzlxNnlxOENoaUUzSDl0OTh4UUF2Z2dZWDBFeWNUY0NhVzlNRmlRTHg2bE5PRWpXcjU0bFJnbk9NdXQxejZXS0UtWDNneFJpOWJNOUVqdw?oc=5",
      "categories": [
       "Kinerja memburuk"
      ],
@@ -18893,7 +19075,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": -63.7,
+    "score": -64.9,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -18989,7 +19171,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": -0.2,
+    "score": -1.4,
     "signal": "HOLD"
    },
    "long": {
@@ -19085,7 +19267,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": -33.3,
+    "score": -34.6,
     "signal": "SELL"
    },
    "long": {
@@ -19117,7 +19299,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": -53.4,
+    "score": -54.6,
     "signal": "SELL"
    },
    "long": {
@@ -19181,7 +19363,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": -26.8,
+    "score": -28.0,
     "signal": "HOLD"
    },
    "long": {
@@ -19309,7 +19491,7 @@
     "signal": "STRONG SELL"
    },
    "medium": {
-    "score": -80.1,
+    "score": -81.4,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -19501,7 +19683,7 @@
     "signal": "STRONG SELL"
    },
    "medium": {
-    "score": -75.2,
+    "score": -76.5,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -19533,7 +19715,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": 1.7,
+    "score": 0.5,
     "signal": "HOLD"
    },
    "long": {
@@ -19565,7 +19747,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -27.7,
+    "score": -29.0,
     "signal": "HOLD"
    },
    "long": {
@@ -19653,9 +19835,9 @@
    "news": [
     {
      "date": "2026-11-25",
-     "title": "Petrosea (PTRO) Rights Issue 170 Juta Saham Baru, Cek Prospek Sahamnya",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HbG9jYlpldW1qRjlJZUR3MnNFcHdVQ2R5dW5HNl9jVHZ1TUMwUVQzSVhUQm1oOHJPZmhuLWRIV2JaT3o2Sm12NXAwUEt5Zi1Qb0JDbTFqOHIyaXEydWUzbnkxQjhRdw?oc=5",
+     "title": "Emiten Prajogo PTRO Kantongi Restu Right Issue dan Penjaminan Aset",
+     "source": "Emitennews.com",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdjg4T0tUaWZ3RDQzejZrMXlrenJWaUR5MVBQa0dwY2pBZi11bnZYYktGSEVZUFlRdzR2azVQTk51TmY1SUhMNkRxZjlWOVhBVjFYSW5Xa1lsV0lHZEh0RnBIVGREM3otU2ZjWDdVd29YeHBoMlRYYWZHZF9IcndpaUVhVWxOWUxXQVNUa09mcFBIai1PRzc3eEdn?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
@@ -19663,9 +19845,9 @@
     },
     {
      "date": "2026-11-25",
-     "title": "Emiten Prajogo PTRO Kantongi Restu Right Issue dan Penjaminan Aset",
-     "source": "Emitennews.com",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdjg4T0tUaWZ3RDQzejZrMXlrenJWaUR5MVBQa0dwY2pBZi11bnZYYktGSEVZUFlRdzR2azVQTk51TmY1SUhMNkRxZjlWOVhBVjFYSW5Xa1lsV0lHZEh0RnBIVGREM3otU2ZjWDdVd29YeHBoMlRYYWZHZF9IcndpaUVhVWxOWUxXQVNUa09mcFBIai1PRzc3eEdn?oc=5",
+     "title": "Petrosea (PTRO) Rights Issue 170 Juta Saham Baru, Cek Prospek Sahamnya",
+     "source": "kontan.co.id",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYzM2YWRqLUVtcGJvT0UtLU5fSjlGbzM5Q0lDdkVPd3NsZUdfNDkzdVBOQ0NqeU9jMS1Ha1E0a2MtcWEyb0dwbUloSjVPNTdKeVYwRUc1Z19VVXlhOG1hYUtOcHhjWUhlRmFyMk1KLTRFa3dwNTR5SkRFdFZjaWVzN0JrMUwxRzNXMndCbGhFa0RjMUNYQl9nX21wVzlQbTdROEh0c2t30gGeAUFVX3lxTE5yRXZhb3oxT0Z6dC1NQUp4VVdEeF9HV2xhMUhNRWV5aGFQV3ZrYjdjMnFfWlpwR3JUbkJ2bUNGcWFmV3FZZ2Z4UkZmNWdkbm43SUt3T1k1Rk05NlRLZ2JjSjcyaEJrSzVDd1puR1VNY3loN2QzekRlak1NaGRDeVBwZGFWNHE5NUcxaldXQ2E0YTlIemFtS2R0ZGYwUTdn?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
@@ -19724,8 +19906,8 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -29.4,
-    "signal": "HOLD"
+    "score": -30.7,
+    "signal": "SELL"
    },
    "long": {
     "score": 49.3,
@@ -19788,7 +19970,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": -28.5,
+    "score": -29.8,
     "signal": "HOLD"
    },
    "long": {
@@ -19841,18 +20023,7 @@
    "pb": null,
    "roe": 0.36055,
    "div_yield": 0.0519,
-   "news": [
-    {
-     "date": "2026-11-24",
-     "title": "ARCI RAUP LEDAKAN LABA 54,57 PERSEN",
-     "source": "Lotus Andalan Sekuritas",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5by1LZ0ljNVJ3Rmk0a09pN3NPVjdJdUNmZ1VLRHhhN29MdkM1aXg3RmRDTXZVNFpVb2dpbVl2MVVzX2VvZ2ZSMFZvYVpyTnZMYlpxcVh2MzQ0YVFGSEcwb0licU9nbzFpeWsyWmM2WGVCTlF3bmFDS3pUbjBXZTA?oc=5",
-     "categories": [
-      "PHK / operasi terganggu"
-     ],
-     "severity": "sedang"
-    }
-   ],
+   "news": null,
    "foreign_5d": -18149755500.0,
    "foreign_20d": -76222867500.0,
    "foreign_20d_pct": -0.099497,
@@ -19927,7 +20098,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": 20.9,
+    "score": 19.6,
     "signal": "HOLD"
    },
    "long": {
@@ -20119,7 +20290,7 @@
     "signal": "STRONG SELL"
    },
    "medium": {
-    "score": -69.3,
+    "score": -70.5,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -20247,7 +20418,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -94.8,
+    "score": -96.1,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -20343,7 +20514,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": 34.6,
+    "score": 33.4,
     "signal": "BUY"
    },
    "long": {
@@ -20535,7 +20706,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": -36.3,
+    "score": -37.5,
     "signal": "SELL"
    },
    "long": {
@@ -20674,7 +20845,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -68.4,
+    "score": -69.7,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -20738,7 +20909,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": 7.7,
+    "score": 6.4,
     "signal": "HOLD"
    },
    "long": {
@@ -20855,7 +21026,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -58.3,
+    "score": -59.6,
     "signal": "SELL"
    },
    "long": {
@@ -20887,7 +21058,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": -70.9,
+    "score": -72.1,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -20951,7 +21122,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -53.2,
+    "score": -54.5,
     "signal": "SELL"
    },
    "long": {
@@ -20983,7 +21154,7 @@
     "signal": "STRONG SELL"
    },
    "medium": {
-    "score": -97.3,
+    "score": -98.6,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -21047,7 +21218,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": -9.9,
+    "score": -11.1,
     "signal": "HOLD"
    },
    "long": {
@@ -21207,7 +21378,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": -0.1,
+    "score": -1.4,
     "signal": "HOLD"
    },
    "long": {
@@ -21239,7 +21410,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": -41.1,
+    "score": -42.4,
     "signal": "SELL"
    },
    "long": {
@@ -21399,8 +21570,8 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": -29.1,
-    "signal": "HOLD"
+    "score": -30.4,
+    "signal": "SELL"
    },
    "long": {
     "score": -25.0,
@@ -21474,7 +21645,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": -30.8,
+    "score": -32.0,
     "signal": "SELL"
    },
    "long": {
@@ -22693,8 +22864,8 @@
      "items": 50
     },
     "https://www.antaranews.com/rss/ekonomi-bursa.xml": {
-     "status": "ReadTimeout",
-     "items": 0
+     "status": "OK",
+     "items": 20
     },
     "https://rss.tempo.co/bisnis": {
      "status": "OK",
@@ -22708,12 +22879,12 @@
    "google": {
     "ok": 107,
     "fail": 0,
-    "items": 7627
+    "items": 8180
    },
    "skipped_budget": 0,
-   "recent_items": 1221,
-   "stocks_flagged": 9,
-   "seconds": 114
+   "recent_items": 1269,
+   "stocks_flagged": 8,
+   "seconds": 92
   },
   "items": {
    "DSSA": [
@@ -22722,26 +22893,6 @@
      "title": "Saham DSSA Anjlok 6,72 Persen Saat Polisi Geledah Rumah Tersangka",
      "source": "INFOTODAY.ID",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfeGRDaTM2U0h4eG5DTUZmT0dYNy14WUJRalhqLXBnVW9LRnZ1RDBJdm5TblgyeU5mTGMtcDdiZ2twakZoRjBrSkJzaHhZNm05M1ZhbzNaN09yTnh4bnR0RTN4aWhFbWJJb2c?oc=5",
-     "categories": [
-      "Kasus hukum"
-     ],
-     "severity": "tinggi"
-    },
-    {
-     "date": "2026-11-29",
-     "title": "OJK Buka Suara soal Polisi Tetapkan Tiga Tersangka Kasus Saham DSSA - kumparan.com",
-     "source": "kumparan",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTjdKNWtkNG02bTVVNDhrRDZuMU9ybkdQdGozVmNmMVBOVDN5YklvZVd1UjVDSXBjVDFMUnk5c09MMjFIVElUTjJKWDAzQjNBaFhhTzRMOHJMUXdGM0xXUjhLYzBkb3NEdkZ4X0cwdlVyQngwRnNaeThKM1VTY2RyUnVYZ2ZXOHh5OW5XTzZOb09UcGJqWjZVYXAtMmNLZ1gwcjBpcEVCdGhiVnlEaXFHYWNUWERSd9IBvgFBVV95cUxONjQyOEVVLV95dXN4SHNtRUVoYWJMeWFicmx3aUcwWnBhSWZVYm1rVnFvdHphU29MVzJoX0pwb0FtX2tFOUdhejVnc3NfLTk1VC12cVZCdTFqWE9XNExqZWJDWUZlTmZxdzFuNU8taXotalFYQ05wSk9pVFRXZUNhdG5MaEtQbThfTW00b29IdktpZi10bG5Vb1B3RTFDUzNGZy1xQUNOWFBkOF9MUThfODFWbVZPUVdqRFIzVVV3?oc=5",
-     "categories": [
-      "Kasus hukum"
-     ],
-     "severity": "tinggi"
-    },
-    {
-     "date": "2026-11-28",
-     "title": "Kerugian Tembus Rp16 Triliun, Bareskrim Tetapkan 3 Tersangka Goreng Saham DSSA Grup Sinar Mas",
-     "source": "Inilah.com",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ2FLaDd5RUh0d3ZKZERsTlRMcll1OGtvODhEeVVSd2ktRUpVN01mMEZ6cnZXdnp0bDd6OEVhbDVlVFdvZmxkZXl6ckRyeElEWC0tNktaV0JaWDBfbjVZeTd4WGp3YjZKbG1uSjlPajhBRkN1aWxNSzNoRXA5YjljODBQRk50S0Fydl9OcWN0WVBzcTZNcUU3cE01MFh4XzRMR0E?oc=5",
      "categories": [
       "Kasus hukum"
      ],
@@ -22759,9 +22910,29 @@
     },
     {
      "date": "2026-11-28",
+     "title": "Kerugian Tembus Rp16 Triliun, Bareskrim Tetapkan 3 Tersangka Goreng Saham DSSA Grup Sinar Mas",
+     "source": "Inilah.com",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ2FLaDd5RUh0d3ZKZERsTlRMcll1OGtvODhEeVVSd2ktRUpVN01mMEZ6cnZXdnp0bDd6OEVhbDVlVFdvZmxkZXl6ckRyeElEWC0tNktaV0JaWDBfbjVZeTd4WGp3YjZKbG1uSjlPajhBRkN1aWxNSzNoRXA5YjljODBQRk50S0Fydl9OcWN0WVBzcTZNcUU3cE01MFh4XzRMR0E?oc=5",
+     "categories": [
+      "Kasus hukum"
+     ],
+     "severity": "tinggi"
+    },
+    {
+     "date": "2026-11-28",
      "title": "Tiga Tersangka Manipulasi Saham DSSA Ditahan, OJK Dorong Pengusutan Jaringan Lebih Luas",
      "source": "auranusantara.com",
      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRWZjbWRjaTZyVHpKRGVpQlo2Yy1aWGRaZUtPR1NSaVRSLWJjcExFVHZmWXNEOXlsMFNVNmVTbDRYSnVlWmxvWTdhalNUdWhtRXY3eVBSRXdEbVQzWDVJbXhKTEJ2NGRJU3ZHU002OUFKSjRGLWVaaHdGTk5xVU41bTY2SGR5N2p3bFU5MkJqVjBqZGp4b1hTOGRSNnNKR25HMnhNUnVxS3I1MlNTa0FOQWM4UER1b1Y3NTJWbVp0YVFUMTdIeGNQVNIBxwFBVV95cUxNbVIxNnFyaGVmZzNQYTc2MUJNVTVqNzRpVTF1OExWTlVEZUlXa2wycFFCQ216TXJ5SXFKSTZvb1BtSV9Pdk1tT0k4MXp2eF9WRm1YYlktMEM0MkkxY0VLeVdPVDBXTXRkWWpDUU1TU2wyZ2xfV3ptYURQLTV3YXJweGV5bXViYjRFckR1c1pHeTIyWjZJVnJKTm9lem1EeFpYczhWQVpXeVRjeTZIVG1CWFdRTXQ2YkpmWks3dzlLWXJkTHhYQmd3?oc=5",
+     "categories": [
+      "Kasus hukum"
+     ],
+     "severity": "tinggi"
+    },
+    {
+     "date": "2026-11-28",
+     "title": "Bareskrim Tahan Tiga Tersangka Dugaan Manipulasi Saham DSSA, Kerugian Ditaksir Sekitar Rp16 Triliun; OJK Dorong Pengembangan Kasus",
+     "source": "Digivestasi",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaVVUSEluNHNrU0VqcHI3b09LUDVxUU5HemlqdGRXeWdncnhmM0JjNGE3TUF5czd5b0xTRG5vRFg5a3ZLMWNJZnNsR0xtNXJBdTIydE90Q3B2bUJsVHdxVERfdDFrSXM4NWhfaW5najUxOUtKWnlFbm9FMU9WWmhCZzVXTFRZWTBxUEpVSEVmbzhuUGhvdDhTWFFxZ0luMFBkaGZnU0xzcTF6cTFqS1h4ZWlDaGZ4WUVDQ1M2WVJlRlRPUXlKWWpRZW9VYw?oc=5",
      "categories": [
       "Kasus hukum"
      ],
@@ -22772,8 +22943,8 @@
     {
      "date": "2026-11-30",
      "title": "Merdeka Gold (EMAS) Raih Restu Private Placement 1,47 Miliar Saham, Ini Prospeknya",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc2U1dHBuM3NNdlpuLUJtNmRHZGp5VGh6SzVNNDdQekNRclRBaTl4VWVrWlNBT2RFR3RDS2lxUnJ6TnlJQW5fdklGUThXS18zSEI3XzdkVW9jbm5rQWF1OFQ4XzItZXQ5ZVRBVmhQWTZMZkFia3BTWmdtME4zMlU1eg?oc=5",
+     "source": "kontan.co.id",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMVZrYzJQa3c3NkMtMTN1cGZOZTFZcjdDdVR0b0ZMWjlyblZzcVZmSWpoVk9mTXBCQ2hQTWkyaEF5YTJWaEducUp5VkNvcTZPMXZSd2h3OXVZZUFNcUdLUkwyeGtfSnFoLXNmajVwVF9GS1UzN1h1SGRsSlVGZ1lreXlvTlNEQzZsUFVwOGIwUnRHVFNJcEJVUGkxc0ItSEJrQW9VdHhfU19GeUl5U2ZGcVN1MzPSAawBQVVfeXFMTVZvMzg4T05kbUFGTkdCalpnV21hemtHMy03eFdyYS1CVDhqU25sN3ZDU3R2WVpGMWM0bGU2SUNNU2hxcHZBY2JQUDlZTXNKVHI5T09QNVA4RDh6Wm5rTDFMWVdzT3RYR3ZocU9weFQybkRxY3k3al92dXM1RXUteE1LTDJ2WVFLUEtjZU9RUmV0eGFJR1BURmxjVEtFT2xaWGdhSG9xcFN1bEFaMQ?oc=5",
      "categories": [
       "Private placement (dilusi)"
      ],
@@ -22792,10 +22963,20 @@
    ],
    "BRIS": [
     {
+     "date": "2026-12-01",
+     "title": "BSI (BRIS) Rancang Rights Issue, Bidik Free Float 20,8%",
+     "source": "Bisnis.com",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQVJ1ZFRuWkt2LXRiLTh5bU51aVBZMGNveUt5Q1BaSDdVdm4wcF9OMnlQQU40ZlZlUncxMEtVTGpqVllDSUpGZGpic3hDSU5xeW91NkM2alZ2OG5DRVVEcDVuZ2FPV0RzeE9vTFBHdFFpbzVhcjBVekNMVnFRTFMwbTVLOGo3aGVyV2R0UHNBeHM3aU5ZMjU1cGszS0lUb0Z5RGhZN0xqaw?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
      "date": "2026-11-26",
      "title": "BSI (BRIS) Rights Issue Maksimal 6,8 Miliar Saham, Siap Perkuat Modal",
      "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aWC1CLWFqU19NMncxTTdLemEwWnpaZVVqZTU4ZWxsaUpDVmlfV1RWZFp0Q2lNdmRxdHBTUVh3WDZPbTdRNUlTRUJLVDN2ZzF5UWVsRmxaN3dxY2h3bC1aN1c5OFBtd0x5ZFdlVkdhUDVCR2RGdS1DRDNQMzU1RUU?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pNVRoajcxSFN5WjBlWDFQVDI2RUotNWtRajBMZlR3dFVqWTdhdXBsYjhONVpfMF9qbUk2amlPcGJjaWpIa3F5OGhTdWV2WDhMRnhoQmNkMkZqbnkzRXpobkVFWGhFUQ?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
@@ -22804,8 +22985,18 @@
     {
      "date": "2026-11-26",
      "title": "Dapat Restu, BSI (BRIS) Kebut Right Issue 6,8 Miliar Lembar",
-     "source": "Lotus Andalan Sekuritas",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNGUyRGJIOWxQczRzY0NYc09SejF6OWVzVXY0b0FMUzl6enV1R2kyX08xdnNmdkZDYnVnZk5GU281S3JvRVpJVERVR21PTnFMMl95TXlYVWJFbUsydk5IdHFDbkVNY2padUlFTmZmUFdWVVd6MEdTTUI0amp4aHY5NDNXekdOQkRxNDJSand3NE14RFZKUTRZbXVMdWVMVnc?oc=5",
+     "source": "Emitennews.com",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQak5OTndoSEMwSzZWLUt6dkdWN3M1cGUtSDE1eHowYjVENUlEcFVhOXA4NmoxV2Y1dnFGR21kREFaRmY0Z3A1NGdtbE8xQV9aUGthS2dYdGpVU1dvaUtsakhBN1JsTEhfVThFeDJmNG81aFNjRm55QTJJNWR5MXdORUgtZEYxMHJ6Sllz?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-11-26",
+     "title": "BSI (BRIS) Gelar Rights Issue Februari 2027, Siapkan 6,8 Miliar Saham Baru",
+     "source": "IDX Channel",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNDF3VkdhaHJsblp0aFV3djMxaUhaYUVCQ0Qzdld4RXJ4SjJ2QVFiSDF6ZVhuVGdyeVZON0g4ZmwyQmJOR0ROQnV0UHNWZHBjRUVoT2tBVXoyYkxnT1lTdlZIYkRtSkxDZ3VxeG8wcHg5VVpYMVBOQWcybk55dDVhU3A5RXhfTHlCNjdmcUhMbGJYY1pGNUw5TzQtVW1TS1E2UFFZeE54bVBDNVkwS2fSAbMBQVVfeXFMT2oyQnhMODdyUmhuWWV1RVZQYUozY296dGNkQ3BsX196eW5leFJJcFJwbVZBTm9iVXAxNkFiR01MU2dUcVBuY0JVSDRVZDNSMzdJcnF1SWFOaEhOQ3BKN0lWYnRNN2h0QWJtaTYzVFRLTWhHMEh3QjY0YXBVQklwdTl3LXA4NzE4Y0VyWnptdTFkOWZibGVHT2czYWliVEZ4X0RhWE5KVnpHMmRtekhicmlVOEE?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
@@ -22816,26 +23007,6 @@
      "title": "BSI (BRIS) Akui Rights Issue Berpotensi Tekan Laba Per Saham",
      "source": "CNBC Indonesia",
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLVlrel9lQmdkUm14bTJobjhyT1hrNmJ5VnpjQzdRNDRHRXJWSnRFcDVjWU1MZnZiRUpUN1UwbDFiMUVfTG4wcnNBa0NzVHFyR1BrZGxWN2xXa0FnczBzc1FHSFVtM1VISnlnWHh3Q0QyaXE4UXJqbGdTMzdYMUp2ZVZPM0FGamQwdTZUd3BMeW9TRWlEQVBCUkQ5aUlfUXZqOVJpT0xxRURxVXNYUUhxLUZseE4xdl9pNy1VNFhNb9IBxAFBVV95cUxNM0lvX2JhWEFpMC15blZ4NDBUamlidms1cy1TNHhBXy1YdGtFcEJ6NVcwMm5YR3ZhQlcyYXlJWmlYcGN5cXc4aktYY0tJYk5uaHFpYnZ0eFdtc25YTTdUeC1rQTNGQlp2a1E4WjRfZF9rT015UDFGYldIeUsxQUozbjh1Z25ibWMyLVI5SjdaemdGbXpEWldvZ1NsTHQ5bFhsV0xETWhacFAxd3NWTDlPako4amh3QUJDS3pXemZDWXI3cUJM?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-11-24",
-     "title": "BSI (BRIS) Akui Laba per Saham Berpotensi Terdilusi dalam Jangka Pendek Imbas Rights Issue",
-     "source": "InvestorTrust",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONUQ1VTcyLWpfeGE0S2pEV1gwTzhKRDU2cHNnTVNyMTVURzFNNi1GQ3RNUXdLLW5jQ2REWWk1YWFWd1hZc0FxMkR0dDBFZmpCZU9YR2I0V2pWckpBQmE2RXdVVDhGQmRkUFBfTk90Y2ZVeEc3RmdEcGdBQUZHSnpWZEg3NkJnaTVmRS00UmprUm5FdGx3SmpTV0t0aXhhQ0N5STBZZHdFQ3lTdjFsTGhJTGF6R1VZWFhRS3ZmS1dUWGpXYl9Ka0E?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-11-24",
-     "title": "BSI (BRIS) Bukukan Laba Rp 6,01 Triliun & Bersiap Right Issue, Simak Rekomendasinya",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZY3J1XzBUR3hLWWlfZ1VrVEo5TlFrc1dpaFp6Z0x5MDhoeDhSSjYyQVVIMnR0RlhDX21hejVmQTZFUjkxTWNUdW94OXpEYWlfazk5MEJENEIyQ0FMQUt4d1FUdzJGQQ?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
@@ -22855,9 +23026,9 @@
     },
     {
      "date": "2026-11-27",
-     "title": "Laba CDIA Merosot 61 Persen Meski Pendapatan Naik pada 2026",
-     "source": "Peradaban.id",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ObnVmWllUcDRSQVRlZXFnamFyVXloMmFHbmlMakEzWUZ4b3gzVUphWkZoVjR5RUMwQkE2OEZJbFRnMFhDNGoxZ0ZMX3ZFeHVsajBzMF9NYlN2dkFMTFgwZll5RkZvaEU?oc=5",
+     "title": "CDIA Siapkan Buyback Rp1 Triliun di Tengah Laba Anjlok 61 Persen",
+     "source": "ChatNews.id",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBsdzlxNnlxOENoaUUzSDl0OTh4UUF2Z2dZWDBFeWNUY0NhVzlNRmlRTHg2bE5PRWpXcjU0bFJnbk9NdXQxejZXS0UtWDNneFJpOWJNOUVqdw?oc=5",
      "categories": [
       "Kinerja memburuk"
      ],
@@ -22865,16 +23036,6 @@
     }
    ],
    "PTRO": [
-    {
-     "date": "2026-11-25",
-     "title": "Petrosea (PTRO) Rights Issue 170 Juta Saham Baru, Cek Prospek Sahamnya",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HbG9jYlpldW1qRjlJZUR3MnNFcHdVQ2R5dW5HNl9jVHZ1TUMwUVQzSVhUQm1oOHJPZmhuLWRIV2JaT3o2Sm12NXAwUEt5Zi1Qb0JDbTFqOHIyaXEydWUzbnkxQjhRdw?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    },
     {
      "date": "2026-11-25",
      "title": "Emiten Prajogo PTRO Kantongi Restu Right Issue dan Penjaminan Aset",
@@ -22887,23 +23048,21 @@
     },
     {
      "date": "2026-11-25",
+     "title": "Petrosea (PTRO) Rights Issue 170 Juta Saham Baru, Cek Prospek Sahamnya",
+     "source": "kontan.co.id",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYzM2YWRqLUVtcGJvT0UtLU5fSjlGbzM5Q0lDdkVPd3NsZUdfNDkzdVBOQ0NqeU9jMS1Ha1E0a2MtcWEyb0dwbUloSjVPNTdKeVYwRUc1Z19VVXlhOG1hYUtOcHhjWUhlRmFyMk1KLTRFa3dwNTR5SkRFdFZjaWVzN0JrMUwxRzNXMndCbGhFa0RjMUNYQl9nX21wVzlQbTdROEh0c2t30gGeAUFVX3lxTE5yRXZhb3oxT0Z6dC1NQUp4VVdEeF9HV2xhMUhNRWV5aGFQV3ZrYjdjMnFfWlpwR3JUbkJ2bUNGcWFmV3FZZ2Z4UkZmNWdkbm43SUt3T1k1Rk05NlRLZ2JjSjcyaEJrSzVDd1puR1VNY3loN2QzekRlak1NaGRDeVBwZGFWNHE5NUcxaldXQ2E0YTlIemFtS2R0ZGYwUTdn?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-11-25",
      "title": "Rights Issue PTRO Perkuat Modal untuk Ekspansi Proyek EPC",
      "source": "Demokratis.co.id",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCbGpDODlIZ2t1MTZveF9rRWNRLVRpR2hGZ21MV2pVTGxwSFFGZERwcTFWTElnNGduQzFIQUJhYkZab1BlQ2ZNNWtuenRKYjRJWVo0YmJqTjFkR2t1RGZaemxhOXc1TU0?oc=5",
      "categories": [
       "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    }
-   ],
-   "ARCI": [
-    {
-     "date": "2026-11-24",
-     "title": "ARCI RAUP LEDAKAN LABA 54,57 PERSEN",
-     "source": "Lotus Andalan Sekuritas",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5by1LZ0ljNVJ3Rmk0a09pN3NPVjdJdUNmZ1VLRHhhN29MdkM1aXg3RmRDTXZVNFpVb2dpbVl2MVVzX2VvZ2ZSMFZvYVpyTnZMYlpxcVh2MzQ0YVFGSEcwb0licU9nbzFpeWsyWmM2WGVCTlF3bmFDS3pUbjBXZTA?oc=5",
-     "categories": [
-      "PHK / operasi terganggu"
      ],
      "severity": "sedang"
     }
