@@ -1731,11 +1731,11 @@
   "name": "PT Surya Semesta Internusa Tbk",
   "sector": "Industrials",
   "industry": "Engineering & Construction",
-  "pe": 20.520615,
-  "pb": 0.866165,
+  "pe": 20.900627,
+  "pb": 0.882205,
   "roe": 0.0606,
   "der": 0.28441,
-  "div_yield_raw": 0.48,
+  "div_yield_raw": 0.45,
   "eps_ttm": 52.63,
   "bvps": 1246.876,
   "fin_currency": "IDR",
@@ -1743,7 +1743,7 @@
   "eps_growth": 1.057,
   "rev_growth": 0.207,
   "shares": 4705249440.0,
-  "ts": "2026-11-24T20:47:32"
+  "ts": "2026-12-02T08:10:22"
  },
  "ACES.JK": {
   "name": "PT Aspirasi Hidup Indonesia Tbk",
@@ -2340,8 +2340,8 @@
   "name": "PT Mora Telematika Indonesia Tbk",
   "sector": "Communication Services",
   "industry": "Telecom Services",
-  "pe": 48.79182,
-  "pb": 2.756484,
+  "pe": 46.003716,
+  "pb": 2.598971,
   "roe": 0.06203,
   "der": 0.94434,
   "div_yield_raw": 0.0,
@@ -2352,17 +2352,17 @@
   "eps_growth": 0.024,
   "rev_growth": 1.267,
   "shares": 47774192736.0,
-  "ts": "2026-11-24T20:47:31"
+  "ts": "2026-12-02T08:10:21"
  },
  "MTEL.JK": {
   "name": "PT Dayamitra Telekomunikasi Tbk.",
   "sector": "Communication Services",
   "industry": "Telecom Services",
-  "pe": 10.615385,
-  "pb": 0.686931,
+  "pe": 10.153846,
+  "pb": 0.657065,
   "roe": 0.06545,
   "der": 0.6997,
-  "div_yield_raw": 9.43,
+  "div_yield_raw": 9.5,
   "eps_ttm": 26.0,
   "bvps": 401.787,
   "fin_currency": "IDR",
@@ -2370,6 +2370,6 @@
   "eps_growth": -0.091,
   "rev_growth": 0.013,
   "shares": 80303054344.0,
-  "ts": "2026-11-24T20:47:31"
+  "ts": "2026-12-02T08:10:21"
  }
 }
