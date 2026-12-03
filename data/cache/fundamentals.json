@@ -255,11 +255,11 @@
   "name": "PT Hanjaya Mandala Sampoerna Tbk",
   "sector": "Consumer Defensive",
   "industry": "Tobacco",
-  "pe": 8.581081,
-  "pb": 2.614018,
+  "pe": 8.783784,
+  "pb": 2.675767,
   "roe": 0.31578,
   "der": 0.01001,
-  "div_yield_raw": 8.8,
+  "div_yield_raw": 8.34,
   "eps_ttm": 74.0,
   "bvps": 242.921,
   "fin_currency": "IDR",
@@ -267,7 +267,7 @@
   "eps_growth": -0.026,
   "rev_growth": 0.078,
   "shares": 116318076900.0,
-  "ts": "2026-11-19T19:08:00"
+  "ts": "2026-12-03T12:48:06"
  },
  "PANI.JK": {
   "name": "PT Pantai Indah Kapuk Dua Tbk",
@@ -1353,8 +1353,8 @@
   "name": "PT Bumi Serpong Damai Tbk",
   "sector": "Real Estate",
   "industry": "Real Estate - Development",
-  "pe": 4.850361,
-  "pb": 0.217668,
+  "pe": 4.416925,
+  "pb": 0.198216,
   "roe": 0.04552,
   "der": 0.34199,
   "div_yield_raw": 0.0,
@@ -1365,7 +1365,7 @@
   "eps_growth": 2.188,
   "rev_growth": 0.174,
   "shares": 20913395112.0,
-  "ts": "2026-11-19T19:08:49"
+  "ts": "2026-12-03T12:48:06"
  },
  "LSIP.JK": {
   "name": "PT Perusahaan Perkebunan London Sumatra Indonesia Tbk",
