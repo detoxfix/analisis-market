@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03 23:02",
+ "generated_at": "2026-12-04 05:13",
  "as_of": "2026-12-03",
  "demo": false,
  "data_status": {
@@ -31,12 +31,18 @@
   }
  },
  "market": {
-  "bench": 5413.13623,
-  "bench_chg": -0.003946,
+  "bench": 5434.582031,
+  "bench_chg": -0.007596,
   "regime": "Sideways",
   "universe": 110,
   "scanned": 869,
   "series": [
+   [
+    "2026-05-29",
+    6127.38,
+    7071.19,
+    7950.21
+   ],
    [
     "2026-06-02",
     6195.43,
@@ -810,12 +816,6 @@
     5434.58,
     5490.78,
     6449.66
-   ],
-   [
-    "2026-12-03",
-    5413.14,
-    5473.07,
-    6436.12
    ]
   ],
   "above_sma50": false,
@@ -3096,7 +3096,7 @@
      "score": -74.0,
      "signal": "STRONG SELL",
      "confidence": 0.74,
-     "atr_pct": 0.036286,
+     "atr_pct": 0.03662,
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -3852,7 +3852,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "SMA50 > SMA100 & SMA50 menanjak (uptrend menengah)",
-      "Outperform IHSG +29.4% (3 bulan)"
+      "Outperform IHSG +29.0% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -3962,7 +3962,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 21: tren naik kuat",
-      "Outperform IHSG +23.1% (3 bulan)"
+      "Outperform IHSG +22.8% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -4072,7 +4072,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 27: tren naik kuat",
-      "Outperform IHSG +22.8% (3 bulan)"
+      "Outperform IHSG +22.5% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -4182,7 +4182,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 30: tren naik kuat",
-      "Outperform IHSG +19.6% (3 bulan)"
+      "Outperform IHSG +19.2% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -4292,7 +4292,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 32: tren naik kuat",
-      "Outperform IHSG +18.5% (3 bulan)"
+      "Outperform IHSG +18.2% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -4622,7 +4622,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 22: tren naik kuat",
-      "Outperform IHSG +16.8% (3 bulan)"
+      "Outperform IHSG +16.5% (3 bulan)"
      ],
      "risks": [
       "Momentum 3 bulan -1.1%"
@@ -4734,7 +4734,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 21: tren naik kuat",
-      "Outperform IHSG +15.9% (3 bulan)"
+      "Outperform IHSG +15.6% (3 bulan)"
      ],
      "risks": [
       "Momentum 3 bulan -2.0%"
@@ -4845,7 +4845,7 @@
      "atr_pct": 0.033653,
      "reasons": [
       "Harga di atas SMA50",
-      "Outperform IHSG +21.1% (3 bulan)",
+      "Outperform IHSG +20.8% (3 bulan)",
       "MACD di atas sinyal & di atas nol"
      ],
      "risks": [],
@@ -4975,7 +4975,7 @@
      "score": -100.0,
      "signal": "STRONG SELL",
      "confidence": 1.0,
-     "atr_pct": 0.036286,
+     "atr_pct": 0.03662,
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -5066,9 +5066,9 @@
      "price": 462.0,
      "chg_1d": -0.008584,
      "mcap": 8563491207810.0,
-     "score": -96.5,
+     "score": -96.9,
      "signal": "STRONG SELL",
-     "confidence": 0.965,
+     "confidence": 0.969,
      "atr_pct": 0.038996,
      "reasons": [
       "Harga di bawah SMA50",
@@ -5257,7 +5257,7 @@
      "score": -85.0,
      "signal": "STRONG SELL",
      "confidence": 0.85,
-     "atr_pct": 0.142046,
+     "atr_pct": 0.1319,
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -5284,11 +5284,10 @@
      "action": "Jual seluruh posisi",
      "sell_portion": 1.0,
      "sell_zone_low": 990.0,
-     "sell_zone_high": 1060.0,
+     "sell_zone_high": 1055.0,
      "breakdown_level": 970.0,
      "when_sell": "Jual saat pantulan (rebound) ke area jual pada T+1/T+2; jangan menunggu. Jangan buka posisi beli baru selama sinyal SELL.",
      "spark": [
-      5325.0,
       5175.0,
       5050.0,
       5100.0,
@@ -5346,6 +5345,7 @@
       1000.0,
       995.0,
       1000.0,
+      990.0,
       990.0,
       990.0
      ]
@@ -5839,7 +5839,18 @@
       "ADX 26: tren turun kuat"
      ],
      "risks": [],
-     "news": null,
+     "news": [
+      {
+       "date": "2026-12-02",
+       "title": "FORU Beri Pinjaman Rp 555 Miliar ke Anak Usaha dari Hasil Rights Issue",
+       "source": "investor.id",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZzU5czBrU21Ba1FCY19sdzdhc256MFdoMHRtLUtlVDFoLXRSX1M1Qy02NWZDNm1mYUo3NmFkcTNTMFdGRkJaUVlreDVld0stajZhaHFuUkh5Mld1YjNqREtPYU5aTTRIS3RQNlJRMXFIM0UwdUZrYWdxQVBIRTNpSVFKWTNOQWYxT0FLQ3ByWUFtM2RRb2JxR3hSWmpjQ1ZtLUM1YTdOZw?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      }
+     ],
      "foreign_5d": -4306220800.0,
      "foreign_20d": 1788606200.0,
      "foreign_20d_pct": 0.005486,
@@ -5923,9 +5934,9 @@
      "price": 1055.0,
      "chg_1d": -0.004717,
      "mcap": 17513000000000.0,
-     "score": -77.7,
+     "score": -78.2,
      "signal": "STRONG SELL",
-     "confidence": 0.777,
+     "confidence": 0.782,
      "atr_pct": 0.045852,
      "reasons": [
       "Harga di bawah SMA50",
@@ -6029,10 +6040,20 @@
      "risks": [],
      "news": [
       {
-       "date": "2026-12-03",
-       "title": "Bos OJK Buka Suara Soal Kasus 3 Tersangka Penggoreng Saham DSSA",
-       "source": "",
-       "link": "https://www.cnbcindonesia.com/market/20261203135430-17-790858/bos-ojk-buka-suara-soal-kasus-3-tersangka-penggoreng-saham-dssa",
+       "date": "2026-12-04",
+       "title": "OJK Pantau Penyidikan Dugaan Manipulasi Saham DSSA",
+       "source": "Limapagi",
+       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MaG5aSWpXbXJQOEN3ZjNBXzFxY3llVFpQTkUxc1JRQU9GT0NGTms4Q1Y0LXVKd3dneG1VaGZkWFFnWDFPWThSbng0cTFHd01falkyRjhhX1lsNWFTX1ZpXzAwRmxpVXB0aW9zYnlfT2RWSERhR2c?oc=5",
+       "categories": [
+        "Kasus hukum"
+       ],
+       "severity": "tinggi"
+      },
+      {
+       "date": "2026-12-04",
+       "title": "OJK Kawal Penyidikan Dugaan Manipulasi Saham DSSA",
+       "source": "infotoday.id",
+       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lLWdURXhIX204SzJocjVpa2FVUmlENkZYM1RKSlB6U2xFak13S0p0WTd1X0xvVlVHaWRaVFdRWXRXWEhNUlM3OGRHMjZFUGtUSTcwWUFQUkNkVFlQX0dpajlyNU5rZ3c4bnRIcGJYTHpXRG50WFE?oc=5",
        "categories": [
         "Kasus hukum"
        ],
@@ -6040,9 +6061,9 @@
       },
       {
        "date": "2026-12-03",
-       "title": "Bareskrim Tetapkan Tiga Tersangka Manipulasi Saham DSSA",
-       "source": "infotoday.id",
-       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YcS1YSDNuQjRIb3NycGRSRE5LSnVuWkhfTkRZaU55LU5CMUkxTG5GVEtRbnpaVTNxN0hMRkcwSE8zRmxoSEhUZEtDMkdMV0pRM0VBZ2JMOThkU2Q5U1poemtHeC13WnQtbmgwbk5xWTFkNnF6?oc=5",
+       "title": "Bos OJK Buka Suara Soal Kasus 3 Tersangka Penggoreng Saham DSSA",
+       "source": "",
+       "link": "https://www.cnbcindonesia.com/market/20261203135430-17-790858/bos-ojk-buka-suara-soal-kasus-3-tersangka-penggoreng-saham-dssa",
        "categories": [
         "Kasus hukum"
        ],
@@ -6060,19 +6081,9 @@
       },
       {
        "date": "2026-12-03",
-       "title": "Tindaklanjuti Laporan OJK, Polri Tetapkan 3 Tersangka Kasus Saham DSSA",
-       "source": "Emitennews.com",
-       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTld0RmhUTDB5d1c1V3o4NUY4bnVlalo4cGxONGFKelFzV3llNGFVQnhaMEZtYlpDMWU5MXRtSWNGOUR4dGVsYXltRlhGcUNCbjViTFRvRF9tcGF3VG5KQ1FlVTlhaGxjMDZBa2lrR2Z2Wl9NMGU3d3pldklMbUFSOERrRG1VcFMxMzZIYzdUUkhYNjNpaTNId3Fnai1GaEdkZTZZ?oc=5",
-       "categories": [
-        "Kasus hukum"
-       ],
-       "severity": "tinggi"
-      },
-      {
-       "date": "2026-12-03",
-       "title": "OJK Ungkap Perkembangan Penyidikan Manipulasi Saham DSSA",
-       "source": "Demokratis.co.id",
-       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94ZHJBdXBZU19kQmFtT2d0OHpRUmpvUnE0SUxYYmtFcG54dzlKd004YWczY0pFSHVpMkFjTHRwRV9uZDRCbm82eHpkNXRyczRuUzlrNkYzbmdqbW9hX1pKRTcxREhUYXBsUlhuMEVn?oc=5",
+       "title": "Bareskrim Tetapkan Tiga Tersangka Manipulasi Saham DSSA",
+       "source": "infotoday.id",
+       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YcS1YSDNuQjRIb3NycGRSRE5LSnVuWkhfTkRZaU55LU5CMUkxTG5GVEtRbnpaVTNxN0hMRkcwSE8zRmxoSEhUZEtDMkdMV0pRM0VBZ2JMOThkU2Q5U1poemtHeC13WnQtbmgwbk5xWTFkNnF6?oc=5",
        "categories": [
         "Kasus hukum"
        ],
@@ -6820,9 +6831,9 @@
      "price": 1215.0,
      "chg_1d": 0.0,
      "mcap": 49672032772500.0,
-     "score": -72.4,
+     "score": -72.9,
      "signal": "STRONG SELL",
-     "confidence": 0.724,
+     "confidence": 0.729,
      "atr_pct": 0.047142,
      "reasons": [
       "Harga di bawah SMA50",
@@ -7008,9 +7019,9 @@
      "price": 730.0,
      "chg_1d": -0.006803,
      "mcap": 46061978000000.0,
-     "score": -68.6,
+     "score": -69.1,
      "signal": "STRONG SELL",
-     "confidence": 0.686,
+     "confidence": 0.691,
      "atr_pct": 0.040139,
      "reasons": [
       "Harga di bawah SMA50",
@@ -7102,9 +7113,9 @@
      "price": 1730.0,
      "chg_1d": 0.0,
      "mcap": 34344894200000.0,
-     "score": -63.5,
+     "score": -64.0,
      "signal": "STRONG SELL",
-     "confidence": 0.635,
+     "confidence": 0.64,
      "atr_pct": 0.030565,
      "reasons": [
       "Harga di bawah SMA50",
@@ -7781,9 +7792,9 @@
      "price": 406.0,
      "chg_1d": 0.015,
      "mcap": 10742760000000.0,
-     "score": -58.3,
+     "score": -58.8,
      "signal": "SELL",
-     "confidence": 0.583,
+     "confidence": 0.588,
      "atr_pct": 0.0445,
      "reasons": [
       "Harga di bawah SMA50",
@@ -7875,9 +7886,9 @@
      "price": 2080.0,
      "chg_1d": 0.004831,
      "mcap": 206049410528000.0,
-     "score": -49.6,
+     "score": -50.1,
      "signal": "SELL",
-     "confidence": 0.496,
+     "confidence": 0.501,
      "atr_pct": 0.039937,
      "reasons": [
       "Harga di bawah SMA50",
@@ -7969,9 +7980,9 @@
      "price": 890.0,
      "chg_1d": -0.005587,
      "mcap": 37339285687090.0,
-     "score": -49.0,
+     "score": -49.5,
      "signal": "SELL",
-     "confidence": 0.49,
+     "confidence": 0.495,
      "atr_pct": 0.037294,
      "reasons": [
       "Harga di bawah SMA50",
@@ -7979,7 +7990,7 @@
       "ADX 33: tren turun kuat"
      ],
      "risks": [
-      "Outperform IHSG +5.5% (3 bulan)"
+      "Outperform IHSG +5.2% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": 667073000.0,
@@ -8065,9 +8076,9 @@
      "price": 374.0,
      "chg_1d": -0.010582,
      "mcap": 22102690795394.0,
-     "score": -45.7,
+     "score": -46.2,
      "signal": "SELL",
-     "confidence": 0.457,
+     "confidence": 0.462,
      "atr_pct": 0.03849,
      "reasons": [
       "Harga di bawah SMA50",
@@ -8159,9 +8170,9 @@
      "price": 314.0,
      "chg_1d": 0.012903,
      "mcap": 6868750000000.0,
-     "score": -45.5,
+     "score": -46.0,
      "signal": "SELL",
-     "confidence": 0.455,
+     "confidence": 0.46,
      "atr_pct": 0.044788,
      "reasons": [
       "Harga di bawah SMA50",
@@ -8267,18 +8278,7 @@
      "risks": [
       "ADX 31: tren naik kuat"
      ],
-     "news": [
-      {
-       "date": "2026-12-02",
-       "title": "Merdeka Gold (EMAS) Kantongi Restu Pemegang Saham untuk Private Placement 1,47 Miliar Saham",
-       "source": "SWA.co.id",
-       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONWFUcXR1ZjZWcWpvSGV3QWtFdDBFYnZnWll0SUp6N3YxcVV4d180X0tVTlh4RjdZckZ3ZnhOWkYyTURJRXkxVlE2YUMzWlV6WFZYYnFKbGhBYUEyTjBpN2ZmbXFyTWc1YnVqd3VaVmpXem90YXZQSk1acDQ2dU9uME1ONDNfOUNxbWIyMUFoOHZJQnF0V29SaFdxSlM2V0RSQk9zSkRmSmxmT0tUTW53dFdleG0yYzUtVmc?oc=5",
-       "categories": [
-        "Private placement (dilusi)"
-       ],
-       "severity": "sedang"
-      }
-     ],
+     "news": null,
      "foreign_5d": -34230492000.0,
      "foreign_20d": 4128418000.0,
      "foreign_20d_pct": 0.003277,
@@ -8642,6 +8642,100 @@
      ]
     },
     {
+     "ticker": "SINI.JK",
+     "code": "SINI",
+     "name": "PT Singaraja Putra Tbk",
+     "sector": "Basic Materials",
+     "horizon": "medium",
+     "price": 9800.0,
+     "chg_1d": 0.002558,
+     "mcap": 11784500000000.0,
+     "score": -45.0,
+     "signal": "SELL",
+     "confidence": 0.45,
+     "atr_pct": 0.074305,
+     "reasons": [
+      "Harga di bawah SMA50",
+      "Momentum 3 bulan -27.7%",
+      "Underperform IHSG -10.2% (3 bulan)"
+     ],
+     "risks": [],
+     "news": null,
+     "foreign_5d": -25505312500.0,
+     "foreign_20d": -1619327500.0,
+     "foreign_20d_pct": -0.000707,
+     "foreign_days": 20,
+     "foreign_last": "2026-11-20",
+     "action": "Kurangi 50% posisi",
+     "sell_portion": 0.5,
+     "sell_zone_low": 9800.0,
+     "sell_zone_high": 10150.0,
+     "breakdown_level": 7025.0,
+     "when_sell": "Kurangi saat pantulan ke area jual. Sisa posisi: cut loss bila close di bawah level breakdown. Jangan buka posisi beli baru selama sinyal SELL.",
+     "spark": [
+      13100.0,
+      13750.0,
+      13350.0,
+      14475.0,
+      16800.0,
+      16900.0,
+      16450.0,
+      16050.0,
+      18300.0,
+      18300.0,
+      18300.0,
+      18300.0,
+      18300.0,
+      18300.0,
+      18300.0,
+      15850.0,
+      16625.0,
+      16500.0,
+      16750.0,
+      15000.0,
+      15800.0,
+      13700.0,
+      14250.0,
+      14550.0,
+      14075.0,
+      11975.0,
+      11150.0,
+      10375.0,
+      9650.0,
+      10000.0,
+      10300.0,
+      10200.0,
+      10275.0,
+      10175.0,
+      9475.0,
+      8825.0,
+      8600.0,
+      8000.0,
+      7450.0,
+      7650.0,
+      7650.0,
+      7675.0,
+      8675.0,
+      8425.0,
+      9150.0,
+      10975.0,
+      10225.0,
+      10000.0,
+      9425.0,
+      9750.0,
+      9875.0,
+      10000.0,
+      10000.0,
+      9900.0,
+      9700.0,
+      9925.0,
+      9875.0,
+      9975.0,
+      9775.0,
+      9800.0
+     ]
+    },
+    {
      "ticker": "INDY.JK",
      "code": "INDY",
      "name": "PT. Indika Energy Tbk",
@@ -8930,100 +9024,6 @@
      ]
     },
     {
-     "ticker": "SINI.JK",
-     "code": "SINI",
-     "name": "PT Singaraja Putra Tbk",
-     "sector": "Basic Materials",
-     "horizon": "medium",
-     "price": 9800.0,
-     "chg_1d": 0.002558,
-     "mcap": 11784500000000.0,
-     "score": -44.7,
-     "signal": "SELL",
-     "confidence": 0.447,
-     "atr_pct": 0.074305,
-     "reasons": [
-      "Harga di bawah SMA50",
-      "Momentum 3 bulan -27.7%",
-      "Underperform IHSG -9.8% (3 bulan)"
-     ],
-     "risks": [],
-     "news": null,
-     "foreign_5d": -25505312500.0,
-     "foreign_20d": -1619327500.0,
-     "foreign_20d_pct": -0.000707,
-     "foreign_days": 20,
-     "foreign_last": "2026-11-20",
-     "action": "Kurangi 50% posisi",
-     "sell_portion": 0.5,
-     "sell_zone_low": 9800.0,
-     "sell_zone_high": 10150.0,
-     "breakdown_level": 7025.0,
-     "when_sell": "Kurangi saat pantulan ke area jual. Sisa posisi: cut loss bila close di bawah level breakdown. Jangan buka posisi beli baru selama sinyal SELL.",
-     "spark": [
-      13100.0,
-      13750.0,
-      13350.0,
-      14475.0,
-      16800.0,
-      16900.0,
-      16450.0,
-      16050.0,
-      18300.0,
-      18300.0,
-      18300.0,
-      18300.0,
-      18300.0,
-      18300.0,
-      18300.0,
-      15850.0,
-      16625.0,
-      16500.0,
-      16750.0,
-      15000.0,
-      15800.0,
-      13700.0,
-      14250.0,
-      14550.0,
-      14075.0,
-      11975.0,
-      11150.0,
-      10375.0,
-      9650.0,
-      10000.0,
-      10300.0,
-      10200.0,
-      10275.0,
-      10175.0,
-      9475.0,
-      8825.0,
-      8600.0,
-      8000.0,
-      7450.0,
-      7650.0,
-      7650.0,
-      7675.0,
-      8675.0,
-      8425.0,
-      9150.0,
-      10975.0,
-      10225.0,
-      10000.0,
-      9425.0,
-      9750.0,
-      9875.0,
-      10000.0,
-      10000.0,
-      9900.0,
-      9700.0,
-      9925.0,
-      9875.0,
-      9975.0,
-      9775.0,
-      9800.0
-     ]
-    },
-    {
      "ticker": "ANTM.JK",
      "code": "ANTM",
      "name": "PT Antam (Persero) Tbk",
@@ -9032,9 +9032,9 @@
      "price": 2800.0,
      "chg_1d": 0.021898,
      "mcap": 67286141230000.0,
-     "score": -44.2,
+     "score": -44.6,
      "signal": "SELL",
-     "confidence": 0.442,
+     "confidence": 0.446,
      "atr_pct": 0.03589,
      "reasons": [
       "Harga di bawah SMA50",
@@ -9043,7 +9043,7 @@
      ],
      "risks": [
       "RSI 55 di rezim bullish",
-      "Outperform IHSG +3.5% (3 bulan)"
+      "Outperform IHSG +3.2% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": -118369937000.0,
@@ -9129,9 +9129,9 @@
      "price": 1265.0,
      "chg_1d": 0.007968,
      "mcap": 25392945369000.0,
-     "score": -43.4,
+     "score": -43.9,
      "signal": "SELL",
-     "confidence": 0.434,
+     "confidence": 0.439,
      "atr_pct": 0.03853,
      "reasons": [
       "Harga di bawah SMA50",
@@ -9139,7 +9139,7 @@
       "Momentum 3 bulan -16.8%"
      ],
      "risks": [
-      "Outperform IHSG +1.1% (3 bulan)"
+      "Outperform IHSG +0.7% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": 4207806500.0,
@@ -9225,9 +9225,9 @@
      "price": 685.0,
      "chg_1d": 0.0,
      "mcap": 9259898500000.0,
-     "score": -42.1,
+     "score": -42.6,
      "signal": "SELL",
-     "confidence": 0.421,
+     "confidence": 0.426,
      "atr_pct": 0.043544,
      "reasons": [
       "Harga di bawah SMA50",
@@ -9321,9 +9321,9 @@
      "price": 3740.0,
      "chg_1d": 0.044693,
      "mcap": 271218134033440.0,
-     "score": -41.6,
+     "score": -42.1,
      "signal": "SELL",
-     "confidence": 0.416,
+     "confidence": 0.421,
      "atr_pct": 0.051415,
      "reasons": [
       "Harga di bawah SMA50",
@@ -9417,9 +9417,9 @@
      "price": 169.0,
      "chg_1d": -0.011696,
      "mcap": 5411730386517.0,
-     "score": -40.1,
+     "score": -40.5,
      "signal": "SELL",
-     "confidence": 0.401,
+     "confidence": 0.405,
      "atr_pct": 0.039544,
      "reasons": [
       "Harga di bawah SMA50",
@@ -9513,9 +9513,9 @@
      "price": 615.0,
      "chg_1d": 0.016529,
      "mcap": 9585949304370.0,
-     "score": -39.7,
+     "score": -40.2,
      "signal": "SELL",
-     "confidence": 0.397,
+     "confidence": 0.402,
      "atr_pct": 0.059399,
      "reasons": [
       "Harga di bawah SMA50",
@@ -9523,7 +9523,7 @@
       "Momentum 3 bulan -14.6%"
      ],
      "risks": [
-      "Outperform IHSG +3.3% (3 bulan)"
+      "Outperform IHSG +2.9% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": -777486500.0,
@@ -10288,9 +10288,9 @@
      "price": 382.0,
      "chg_1d": -0.005208,
      "mcap": 5152574088408.0,
-     "score": -33.0,
+     "score": -33.5,
      "signal": "SELL",
-     "confidence": 0.33,
+     "confidence": 0.335,
      "atr_pct": 0.055264,
      "reasons": [
       "Harga di bawah SMA50",
@@ -10396,9 +10396,9 @@
      "price": 9675.0,
      "chg_1d": 0.0,
      "mcap": 322500016125000.0,
-     "score": -32.4,
+     "score": -32.9,
      "signal": "SELL",
-     "confidence": 0.324,
+     "confidence": 0.329,
      "atr_pct": 0.050666,
      "reasons": [
       "Harga di bawah SMA50",
@@ -11089,7 +11089,7 @@
      "reasons": [
       "Harga di atas SMA200 (uptrend primer)",
       "Momentum 12 bulan +42%",
-      "PER 6.1x lebih murah dari median sektor"
+      "PER 6.6x lebih murah dari median sektor"
      ],
      "risks": [],
      "news": null,
@@ -11326,7 +11326,7 @@
       "Momentum 12 bulan +28%"
      ],
      "risks": [
-      "PBV 2.89x di atas median sektor"
+      "PBV 2.93x di atas median sektor"
      ],
      "news": null,
      "foreign_5d": -4850606000.0,
@@ -11775,6 +11775,116 @@
      ]
     },
     {
+     "ticker": "BFIN.JK",
+     "code": "BFIN",
+     "name": "PT BFI Finance Indonesia Tbk",
+     "sector": "Financial Services",
+     "horizon": "long",
+     "price": 770.0,
+     "chg_1d": 0.013158,
+     "mcap": 11580325387400.0,
+     "score": 61.5,
+     "signal": "STRONG BUY",
+     "confidence": 0.553,
+     "atr_pct": 0.035885,
+     "reasons": [
+      "Harga di atas SMA200 (uptrend primer)",
+      "ROE 15.5% (profitabilitas tinggi)",
+      "Laba tumbuh +29% YoY"
+     ],
+     "risks": [],
+     "news": null,
+     "foreign_5d": -1997903500.0,
+     "foreign_20d": -80251500.0,
+     "foreign_20d_pct": -0.000504,
+     "foreign_days": 20,
+     "foreign_last": "2026-11-20",
+     "entry": 770.0,
+     "entry_low": 730.0,
+     "entry_high": 770.0,
+     "tp1": 940.0,
+     "tp2": 1115.0,
+     "sl": 655.0,
+     "tp1_pct": 0.220779,
+     "tp2_pct": 0.448052,
+     "sl_pct": -0.149351,
+     "rr1": 1.41346,
+     "rr2": 2.895409,
+     "max_hold_days": 500,
+     "entry_mode": "open",
+     "limit_days": 3,
+     "trail_ma": 0,
+     "market_exit": "none",
+     "market_exit_ma": "sma50",
+     "market_exit_confirm": 1,
+     "hold": "6-24 bulan",
+     "when_buy": "Cicil 3 tahap (mis. 40/30/30) dalam 2-4 minggu di area beli; tambah saat koreksi ke SMA50. Jangan beli di atas 770.",
+     "when_sell": "Ambil sebagian di TP1, sisanya dibiarkan berjalan selama fundamental & tren primer utuh. Keluar bila close mingguan di bawah SL / SMA200, atau sinyal berubah STRONG SELL. Review tiap rilis laporan keuangan kuartalan.",
+     "held": "Di luar kuota posisi",
+     "spark": [
+      961.57,
+      952.01,
+      937.65,
+      937.65,
+      942.44,
+      923.3,
+      908.95,
+      894.6,
+      913.73,
+      908.95,
+      928.09,
+      899.38,
+      889.81,
+      880.25,
+      861.11,
+      870.68,
+      889.81,
+      885.03,
+      885.03,
+      904.17,
+      894.6,
+      875.46,
+      880.25,
+      870.68,
+      861.11,
+      731.94,
+      684.1,
+      712.81,
+      712.81,
+      779.78,
+      770.22,
+      741.51,
+      760.65,
+      765.43,
+      746.3,
+      712.81,
+      712.81,
+      698.46,
+      684.1,
+      679.32,
+      688.89,
+      693.67,
+      693.67,
+      708.02,
+      736.73,
+      765.43,
+      741.51,
+      751.08,
+      746.3,
+      736.73,
+      736.73,
+      751.08,
+      755.86,
+      760.65,
+      760.65,
+      765.43,
+      775.0,
+      780.0,
+      760.0,
+      770.0
+     ]
+    },
+    {
      "ticker": "INDF.JK",
      "code": "INDF",
      "name": "PT Indofood Sukses Makmur Tbk",
@@ -11789,8 +11899,8 @@
      "atr_pct": 0.02767,
      "reasons": [
       "Harga di atas SMA200 (uptrend primer)",
-      "PER 5.9x lebih murah dari median sektor",
-      "PBV 0.78x di bawah median sektor"
+      "PER 6.1x lebih murah dari median sektor",
+      "PBV 0.81x di bawah median sektor"
      ],
      "risks": [
       "Momentum 12 bulan -3%"
@@ -11887,230 +11997,6 @@
      ]
     },
     {
-     "ticker": "BFIN.JK",
-     "code": "BFIN",
-     "name": "PT BFI Finance Indonesia Tbk",
-     "sector": "Financial Services",
-     "horizon": "long",
-     "price": 770.0,
-     "chg_1d": 0.013158,
-     "mcap": 11580325387400.0,
-     "score": 54.9,
-     "signal": "BUY",
-     "confidence": 0.494,
-     "atr_pct": 0.035885,
-     "reasons": [
-      "Harga di atas SMA200 (uptrend primer)",
-      "ROE 15.5% (profitabilitas tinggi)",
-      "Laba tumbuh +29% YoY"
-     ],
-     "risks": [
-      "PBV 1.03x di atas median sektor"
-     ],
-     "news": null,
-     "foreign_5d": -1997903500.0,
-     "foreign_20d": -80251500.0,
-     "foreign_20d_pct": -0.000504,
-     "foreign_days": 20,
-     "foreign_last": "2026-11-20",
-     "entry": 770.0,
-     "entry_low": 730.0,
-     "entry_high": 770.0,
-     "tp1": 940.0,
-     "tp2": 1115.0,
-     "sl": 655.0,
-     "tp1_pct": 0.220779,
-     "tp2_pct": 0.448052,
-     "sl_pct": -0.149351,
-     "rr1": 1.41346,
-     "rr2": 2.895409,
-     "max_hold_days": 500,
-     "entry_mode": "open",
-     "limit_days": 3,
-     "trail_ma": 0,
-     "market_exit": "none",
-     "market_exit_ma": "sma50",
-     "market_exit_confirm": 1,
-     "hold": "6-24 bulan",
-     "when_buy": "Cicil 3 tahap (mis. 40/30/30) dalam 2-4 minggu di area beli; tambah saat koreksi ke SMA50. Jangan beli di atas 770.",
-     "when_sell": "Ambil sebagian di TP1, sisanya dibiarkan berjalan selama fundamental & tren primer utuh. Keluar bila close mingguan di bawah SL / SMA200, atau sinyal berubah STRONG SELL. Review tiap rilis laporan keuangan kuartalan.",
-     "held": "Di luar kuota posisi",
-     "spark": [
-      961.57,
-      952.01,
-      937.65,
-      937.65,
-      942.44,
-      923.3,
-      908.95,
-      894.6,
-      913.73,
-      908.95,
-      928.09,
-      899.38,
-      889.81,
-      880.25,
-      861.11,
-      870.68,
-      889.81,
-      885.03,
-      885.03,
-      904.17,
-      894.6,
-      875.46,
-      880.25,
-      870.68,
-      861.11,
-      731.94,
-      684.1,
-      712.81,
-      712.81,
-      779.78,
-      770.22,
-      741.51,
-      760.65,
-      765.43,
-      746.3,
-      712.81,
-      712.81,
-      698.46,
-      684.1,
-      679.32,
-      688.89,
-      693.67,
-      693.67,
-      708.02,
-      736.73,
-      765.43,
-      741.51,
-      751.08,
-      746.3,
-      736.73,
-      736.73,
-      751.08,
-      755.86,
-      760.65,
-      760.65,
-      765.43,
-      775.0,
-      780.0,
-      760.0,
-      770.0
-     ]
-    },
-    {
-     "ticker": "GGRM.JK",
-     "code": "GGRM",
-     "name": "PT Gudang Garam Tbk",
-     "sector": "Consumer Defensive",
-     "horizon": "long",
-     "price": 17400.0,
-     "chg_1d": 0.023529,
-     "mcap": 33479131200000.0,
-     "score": 54.5,
-     "signal": "BUY",
-     "confidence": 0.491,
-     "atr_pct": 0.033974,
-     "reasons": [
-      "Harga di atas SMA200 (uptrend primer)",
-      "PER 6.1x lebih murah dari median sektor",
-      "PBV 0.46x di bawah median sektor"
-     ],
-     "risks": [
-      "ROE 7.8% (profitabilitas rendah)"
-     ],
-     "news": null,
-     "foreign_5d": 4191940000.0,
-     "foreign_20d": -11013360000.0,
-     "foreign_20d_pct": -0.031044,
-     "foreign_days": 20,
-     "foreign_last": "2026-11-20",
-     "entry": 17400.0,
-     "entry_low": 16525.0,
-     "entry_high": 17400.0,
-     "tp1": 20950.0,
-     "tp2": 24525.0,
-     "sl": 15025.0,
-     "tp1_pct": 0.204023,
-     "tp2_pct": 0.409483,
-     "sl_pct": -0.136494,
-     "rr1": 1.423536,
-     "rr2": 2.885839,
-     "max_hold_days": 500,
-     "entry_mode": "open",
-     "limit_days": 3,
-     "trail_ma": 0,
-     "market_exit": "none",
-     "market_exit_ma": "sma50",
-     "market_exit_confirm": 1,
-     "hold": "6-24 bulan",
-     "when_buy": "Cicil 3 tahap (mis. 40/30/30) dalam 2-4 minggu di area beli; tambah saat koreksi ke SMA50. Jangan beli di atas 17.400.",
-     "when_sell": "Ambil sebagian di TP1, sisanya dibiarkan berjalan selama fundamental & tren primer utuh. Keluar bila close mingguan di bawah SL / SMA200, atau sinyal berubah STRONG SELL. Review tiap rilis laporan keuangan kuartalan.",
-     "held": "Di luar kuota posisi",
-     "spark": [
-      19375.0,
-      19000.0,
-      17875.0,
-      17750.0,
-      17500.0,
-      17900.0,
-      17650.0,
-      17700.0,
-      17700.0,
-      17350.0,
-      17150.0,
-      17300.0,
-      16850.0,
-      16825.0,
-      16575.0,
-      16900.0,
-      17000.0,
-      17100.0,
-      16925.0,
-      16975.0,
-      18000.0,
-      17925.0,
-      17950.0,
-      17600.0,
-      17400.0,
-      15300.0,
-      14950.0,
-      15625.0,
-      16500.0,
-      16750.0,
-      16950.0,
-      16450.0,
-      17150.0,
-      16200.0,
-      16025.0,
-      16400.0,
-      16100.0,
-      15450.0,
-      15050.0,
-      14900.0,
-      15075.0,
-      15350.0,
-      15250.0,
-      15125.0,
-      15700.0,
-      16075.0,
-      16075.0,
-      16300.0,
-      16150.0,
-      16400.0,
-      15975.0,
-      15800.0,
-      15850.0,
-      15775.0,
-      15750.0,
-      16100.0,
-      17100.0,
-      16650.0,
-      17000.0,
-      17400.0
-     ]
-    },
-    {
      "ticker": "INTP.JK",
      "code": "INTP",
      "name": "PT Indocement Tunggal Prakarsa Tbk",
@@ -12125,7 +12011,7 @@
      "atr_pct": 0.031249,
      "reasons": [
       "Harga di atas SMA200 (uptrend primer)",
-      "PBV 0.89x di bawah median sektor",
+      "PBV 0.91x di bawah median sektor",
       "DER 0.11x (utang rendah)"
      ],
      "risks": [
@@ -12224,6 +12110,118 @@
      ]
     },
     {
+     "ticker": "GGRM.JK",
+     "code": "GGRM",
+     "name": "PT Gudang Garam Tbk",
+     "sector": "Consumer Defensive",
+     "horizon": "long",
+     "price": 17400.0,
+     "chg_1d": 0.023529,
+     "mcap": 33479131200000.0,
+     "score": 52.2,
+     "signal": "BUY",
+     "confidence": 0.47,
+     "atr_pct": 0.033974,
+     "reasons": [
+      "Harga di atas SMA200 (uptrend primer)",
+      "PER 6.7x lebih murah dari median sektor",
+      "PBV 0.51x di bawah median sektor"
+     ],
+     "risks": [
+      "ROE 7.8% (profitabilitas rendah)"
+     ],
+     "news": null,
+     "foreign_5d": 4191940000.0,
+     "foreign_20d": -11013360000.0,
+     "foreign_20d_pct": -0.031044,
+     "foreign_days": 20,
+     "foreign_last": "2026-11-20",
+     "entry": 17400.0,
+     "entry_low": 16525.0,
+     "entry_high": 17400.0,
+     "tp1": 20950.0,
+     "tp2": 24525.0,
+     "sl": 15025.0,
+     "tp1_pct": 0.204023,
+     "tp2_pct": 0.409483,
+     "sl_pct": -0.136494,
+     "rr1": 1.423536,
+     "rr2": 2.885839,
+     "max_hold_days": 500,
+     "entry_mode": "open",
+     "limit_days": 3,
+     "trail_ma": 0,
+     "market_exit": "none",
+     "market_exit_ma": "sma50",
+     "market_exit_confirm": 1,
+     "hold": "6-24 bulan",
+     "when_buy": "Cicil 3 tahap (mis. 40/30/30) dalam 2-4 minggu di area beli; tambah saat koreksi ke SMA50. Jangan beli di atas 17.400.",
+     "when_sell": "Ambil sebagian di TP1, sisanya dibiarkan berjalan selama fundamental & tren primer utuh. Keluar bila close mingguan di bawah SL / SMA200, atau sinyal berubah STRONG SELL. Review tiap rilis laporan keuangan kuartalan.",
+     "held": "Di luar kuota posisi",
+     "spark": [
+      19375.0,
+      19000.0,
+      17875.0,
+      17750.0,
+      17500.0,
+      17900.0,
+      17650.0,
+      17700.0,
+      17700.0,
+      17350.0,
+      17150.0,
+      17300.0,
+      16850.0,
+      16825.0,
+      16575.0,
+      16900.0,
+      17000.0,
+      17100.0,
+      16925.0,
+      16975.0,
+      18000.0,
+      17925.0,
+      17950.0,
+      17600.0,
+      17400.0,
+      15300.0,
+      14950.0,
+      15625.0,
+      16500.0,
+      16750.0,
+      16950.0,
+      16450.0,
+      17150.0,
+      16200.0,
+      16025.0,
+      16400.0,
+      16100.0,
+      15450.0,
+      15050.0,
+      14900.0,
+      15075.0,
+      15350.0,
+      15250.0,
+      15125.0,
+      15700.0,
+      16075.0,
+      16075.0,
+      16300.0,
+      16150.0,
+      16400.0,
+      15975.0,
+      15800.0,
+      15850.0,
+      15775.0,
+      15750.0,
+      16100.0,
+      17100.0,
+      16650.0,
+      17000.0,
+      17400.0
+     ]
+    },
+    {
      "ticker": "PKPK.JK",
      "code": "PKPK",
      "name": "PT Paragon Karya Perkasa Tbk",
@@ -12242,8 +12240,8 @@
       "ROE 32.0% (profitabilitas tinggi)"
      ],
      "risks": [
-      "PER 57.6x mahal / laba negatif",
-      "PBV 39.65x di atas median sektor"
+      "PER 56.3x mahal / laba negatif",
+      "PBV 38.79x di atas median sektor"
      ],
      "news": null,
      "foreign_5d": -5293880000.0,
@@ -12464,7 +12462,7 @@
      "atr_pct": 0.036114,
      "reasons": [
       "Harga di atas SMA200 (uptrend primer)",
-      "PER 7.6x lebih murah dari median sektor",
+      "PER 7.5x lebih murah dari median sektor",
       "DER 0.39x (utang rendah)"
      ],
      "risks": [
@@ -12582,7 +12580,7 @@
      ],
      "risks": [
       "ROE -13.0% (profitabilitas rendah)",
-      "PBV 3.59x di atas median sektor"
+      "PBV 3.52x di atas median sektor"
      ],
      "news": null,
      "foreign_5d": 4974500.0,
@@ -12899,122 +12897,9 @@
       1255.0,
       1265.0
      ]
-    },
-    {
-     "ticker": "TINS.JK",
-     "code": "TINS",
-     "name": "PT TIMAH Tbk",
-     "sector": "Basic Materials",
-     "horizon": "long",
-     "price": 3270.0,
-     "chg_1d": 0.028302,
-     "mcap": 24354153794580.0,
-     "score": 31.4,
-     "signal": "BUY",
-     "confidence": 0.314,
-     "atr_pct": 0.053125,
-     "reasons": [
-      "ROE 49.3% (profitabilitas tinggi)",
-      "PER 4.4x lebih murah dari median sektor",
-      "DER 0.08x (utang rendah)"
-     ],
-     "risks": [
-      "Harga di bawah SMA200 (downtrend primer)",
-      "PBV 1.77x di atas median sektor"
-     ],
-     "news": null,
-     "foreign_5d": -61839044000.0,
-     "foreign_20d": -279856568000.0,
-     "foreign_20d_pct": -0.08367,
-     "foreign_days": 20,
-     "foreign_last": "2026-11-20",
-     "entry": 3270.0,
-     "entry_low": 3010.0,
-     "entry_high": 3270.0,
-     "tp1": 4260.0,
-     "tp2": 5250.0,
-     "sl": 2610.0,
-     "tp1_pct": 0.302752,
-     "tp2_pct": 0.605505,
-     "sl_pct": -0.201835,
-     "rr1": 1.451298,
-     "rr2": 2.922077,
-     "max_hold_days": 500,
-     "entry_mode": "open",
-     "limit_days": 3,
-     "trail_ma": 0,
-     "market_exit": "none",
-     "market_exit_ma": "sma50",
-     "market_exit_confirm": 1,
-     "hold": "6-24 bulan",
-     "when_buy": "Cicil 3 tahap (mis. 40/30/30) dalam 2-4 minggu di area beli; tambah saat koreksi ke SMA50. Jangan beli di atas 3.270.",
-     "when_sell": "Ambil sebagian di TP1, sisanya dibiarkan berjalan selama fundamental & tren primer utuh. Keluar bila close mingguan di bawah SL / SMA200, atau sinyal berubah STRONG SELL. Review tiap rilis laporan keuangan kuartalan.",
-     "held": "Harga di bawah SMA200 (filter tren)",
-     "spark": [
-      4740.0,
-      4700.0,
-      4740.0,
-      4680.0,
-      4700.0,
-      4750.0,
-      4900.0,
-      4610.0,
-      4800.0,
-      4850.0,
-      4720.0,
-      4510.0,
-      4620.0,
-      4650.0,
-      4590.0,
-      4630.0,
-      4630.0,
-      4670.0,
-      4620.0,
-      4560.0,
-      4450.0,
-      4260.0,
-      4380.0,
-      4310.0,
-      4170.0,
-      3550.0,
-      3380.0,
-      3740.0,
-      3780.0,
-      3840.0,
-      3900.0,
-      3800.0,
-      3730.0,
-      3820.0,
-      3600.0,
-      3660.0,
-      3640.0,
-      3390.0,
-      3360.0,
-      3480.0,
-      3390.0,
-      3330.0,
-      3530.0,
-      3600.0,
-      3630.0,
-      3650.0,
-      3420.0,
-      3460.0,
-      3220.0,
-      3050.0,
-      3140.0,
-      3060.0,
-      3130.0,
-      2940.0,
-      2840.0,
-      3000.0,
-      3100.0,
-      3220.0,
-      3180.0,
-      3270.0
-     ]
     }
    ],
-   "n_held": 2,
+   "n_held": 1,
    "rules": {
     "min_score": 30,
     "market_filter": "none",
@@ -13243,8 +13128,8 @@
       "ROE -11.3% (profitabilitas rendah)"
      ],
      "risks": [
-      "Dividend yield 9.4%",
-      "PBV 1.09x di bawah median sektor"
+      "Dividend yield 8.8%",
+      "PBV 1.18x di bawah median sektor"
      ],
      "news": null,
      "foreign_5d": 48458664500.0,
@@ -13914,7 +13799,18 @@
      "risks": [
       "DER 0.29x (utang rendah)"
      ],
-     "news": null,
+     "news": [
+      {
+       "date": "2026-12-02",
+       "title": "FORU Beri Pinjaman Rp 555 Miliar ke Anak Usaha dari Hasil Rights Issue",
+       "source": "investor.id",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZzU5czBrU21Ba1FCY19sdzdhc256MFdoMHRtLUtlVDFoLXRSX1M1Qy02NWZDNm1mYUo3NmFkcTNTMFdGRkJaUVlreDVld0stajZhaHFuUkh5Mld1YjNqREtPYU5aTTRIS3RQNlJRMXFIM0UwdUZrYWdxQVBIRTNpSVFKWTNOQWYxT0FLQ3ByWUFtM2RRb2JxR3hSWmpjQ1ZtLUM1YTdOZw?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      }
+     ],
      "foreign_5d": -4306220800.0,
      "foreign_20d": 1788606200.0,
      "foreign_20d_pct": 0.005486,
@@ -14201,7 +14097,7 @@
      ],
      "risks": [
       "Laba tumbuh +51% YoY",
-      "PBV 0.80x di bawah median sektor"
+      "PBV 0.87x di bawah median sektor"
      ],
      "news": null,
      "foreign_5d": -12350139000.0,
@@ -14290,10 +14186,10 @@
      "score": -55.5,
      "signal": "SELL",
      "confidence": 0.555,
-     "atr_pct": 0.142046,
+     "atr_pct": 0.1319,
      "reasons": [
       "Harga di bawah SMA200 (downtrend primer)",
-      "Momentum 12 bulan -61%",
+      "Momentum 12 bulan -70%",
       "SMA200 menurun"
      ],
      "risks": [
@@ -14320,11 +14216,10 @@
      "action": "Kurangi 50% posisi",
      "sell_portion": 0.5,
      "sell_zone_low": 990.0,
-     "sell_zone_high": 1060.0,
+     "sell_zone_high": 1055.0,
      "breakdown_level": 970.0,
      "when_sell": "Kurangi saat pantulan ke area jual. Sisa posisi: cut loss bila close di bawah level breakdown. Jangan buka posisi beli baru selama sinyal SELL.",
      "spark": [
-      5325.0,
       5175.0,
       5050.0,
       5100.0,
@@ -14382,6 +14277,7 @@
       1000.0,
       995.0,
       1000.0,
+      990.0,
       990.0,
       990.0
      ]
@@ -14695,7 +14591,7 @@
       "ROE 1.0% (profitabilitas rendah)"
      ],
      "risks": [
-      "PBV 0.41x di bawah median sektor",
+      "PBV 0.47x di bawah median sektor",
       "DER 0.07x (utang rendah)"
      ],
      "news": null,
@@ -14889,7 +14785,7 @@
       "ROE -2.6% (profitabilitas rendah)"
      ],
      "risks": [
-      "PBV 0.44x di bawah median sektor",
+      "PBV 0.42x di bawah median sektor",
       "DER 0.00x (utang rendah)"
      ],
      "news": null,
@@ -15180,8 +15076,8 @@
       "SMA200 menurun"
      ],
      "risks": [
-      "DER 0.25x (utang rendah)",
-      "Laba tumbuh +9200% YoY"
+      "DER 0.26x (utang rendah)",
+      "Laba tumbuh +896% YoY"
      ],
      "news": null,
      "foreign_5d": -95896528100.0,
@@ -15278,7 +15174,7 @@
      ],
      "risks": [
       "ROE 21.2% (profitabilitas tinggi)",
-      "Dividend yield 6.5%"
+      "Dividend yield 6.7%"
      ],
      "news": null,
      "foreign_5d": -109026735000.0,
@@ -15484,18 +15380,7 @@
      "risks": [
       "Momentum 12 bulan +34%"
      ],
-     "news": [
-      {
-       "date": "2026-12-02",
-       "title": "Merdeka Gold (EMAS) Kantongi Restu Pemegang Saham untuk Private Placement 1,47 Miliar Saham",
-       "source": "SWA.co.id",
-       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONWFUcXR1ZjZWcWpvSGV3QWtFdDBFYnZnWll0SUp6N3YxcVV4d180X0tVTlh4RjdZckZ3ZnhOWkYyTURJRXkxVlE2YUMzWlV6WFZYYnFKbGhBYUEyTjBpN2ZmbXFyTWc1YnVqd3VaVmpXem90YXZQSk1acDQ2dU9uME1ONDNfOUNxbWIyMUFoOHZJQnF0V29SaFdxSlM2V0RSQk9zSkRmSmxmT0tUTW53dFdleG0yYzUtVmc?oc=5",
-       "categories": [
-        "Private placement (dilusi)"
-       ],
-       "severity": "sedang"
-      }
-     ],
+     "news": null,
      "foreign_5d": -34230492000.0,
      "foreign_20d": 4128418000.0,
      "foreign_20d_pct": 0.003277,
@@ -15568,6 +15453,103 @@
       4810.0,
       4780.0,
       5100.0
+     ]
+    },
+    {
+     "ticker": "ARCI.JK",
+     "code": "ARCI",
+     "name": "PT Archi Indonesia Tbk",
+     "sector": "Basic Materials",
+     "horizon": "long",
+     "price": 900.0,
+     "chg_1d": 0.040462,
+     "mcap": 22711500000000.0,
+     "score": -32.8,
+     "signal": "SELL",
+     "confidence": 0.295,
+     "atr_pct": 0.057777,
+     "reasons": [
+      "Harga di bawah SMA200 (downtrend primer)",
+      "Momentum 12 bulan -29%",
+      "SMA200 menurun"
+     ],
+     "risks": [
+      "ROE 36.1% (profitabilitas tinggi)",
+      "Dividend yield 4.7%"
+     ],
+     "news": null,
+     "foreign_5d": -18149755500.0,
+     "foreign_20d": -76222867500.0,
+     "foreign_20d_pct": -0.099497,
+     "foreign_days": 20,
+     "foreign_last": "2026-11-20",
+     "action": "Kurangi 50% posisi",
+     "sell_portion": 0.5,
+     "sell_zone_low": 900.0,
+     "sell_zone_high": 925.0,
+     "breakdown_level": 765.0,
+     "when_sell": "Kurangi saat pantulan ke area jual. Sisa posisi: cut loss bila close di bawah level breakdown. Jangan buka posisi beli baru selama sinyal SELL.",
+     "spark": [
+      1315.0,
+      1310.0,
+      1335.0,
+      1330.0,
+      1340.0,
+      1380.0,
+      1345.0,
+      1305.0,
+      1350.0,
+      1305.0,
+      1300.0,
+      1250.0,
+      1225.0,
+      1230.0,
+      1210.0,
+      1240.0,
+      1285.0,
+      1270.0,
+      1265.0,
+      1240.0,
+      1315.0,
+      1245.0,
+      1245.0,
+      1230.0,
+      1205.0,
+      1025.0,
+      955.0,
+      1005.0,
+      1000.0,
+      1040.0,
+      1045.0,
+      1025.0,
+      975.0,
+      990.0,
+      930.0,
+      865.0,
+      875.0,
+      815.0,
+      870.0,
+      975.0,
+      935.0,
+      960.0,
+      1025.0,
+      995.0,
+      940.0,
+      955.0,
+      890.0,
+      870.0,
+      815.0,
+      795.0,
+      785.0,
+      815.0,
+      815.0,
+      780.0,
+      800.0,
+      850.0,
+      870.0,
+      880.0,
+      865.0,
+      900.0
      ]
     },
     {
@@ -15877,7 +15859,7 @@
      "reasons": [
       "Harga di bawah SMA200 (downtrend primer)",
       "Momentum 12 bulan -31%",
-      "PER 15.2x mahal / laba negatif"
+      "PER 16.2x mahal / laba negatif"
      ],
      "risks": [
       "ROE 30.5% (profitabilitas tinggi)",
@@ -15973,10 +15955,10 @@
    "chg_1d": -0.036437,
    "mcap": 726151682025000.0,
    "avg_value_20d": 1113923678635.4102,
-   "pe": 12.215321,
-   "pb": 2.557222,
+   "pe": 12.318841,
+   "pb": 2.578894,
    "roe": 0.21199,
-   "div_yield": 0.0654,
+   "div_yield": 0.0674,
    "news": null,
    "foreign_5d": -109026735000.0,
    "foreign_20d": 1687538205500.0,
@@ -16005,10 +15987,10 @@
    "chg_1d": -0.009677,
    "mcap": 460633273572090.0,
    "avg_value_20d": 718748576650.0,
-   "pe": 7.298578,
-   "pb": 1.369524,
+   "pe": 7.274881,
+   "pb": 1.365077,
    "roe": 0.18742,
-   "div_yield": 0.1362,
+   "div_yield": 0.1348,
    "news": null,
    "foreign_5d": -147558572000.0,
    "foreign_20d": -662064508000.0,
@@ -16024,7 +16006,7 @@
     "signal": "BUY"
    },
    "long": {
-    "score": -9.2,
+    "score": -4.8,
     "signal": "HOLD"
    }
   },
@@ -16037,10 +16019,10 @@
    "chg_1d": -0.044369,
    "mcap": 374601416000000.0,
    "avg_value_20d": 82704304900.0,
-   "pe": 112.03931,
+   "pe": 137.59213,
    "pb": null,
    "roe": 0.20714,
-   "div_yield": 0.0018,
+   "div_yield": 0.0014,
    "news": null,
    "foreign_5d": -95606559000.0,
    "foreign_20d": -304154269500.0,
@@ -16052,7 +16034,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": 29.0,
+    "score": 28.6,
     "signal": "HOLD"
    },
    "long": {
@@ -16069,10 +16051,10 @@
    "chg_1d": -0.009901,
    "mcap": 369599999984000.0,
    "avg_value_20d": 573325597250.0,
-   "pe": 5.80693,
-   "pb": 1.266488,
+   "pe": 5.821484,
+   "pb": 1.269662,
    "roe": 0.21758,
-   "div_yield": 0.1357,
+   "div_yield": 0.1344,
    "news": null,
    "foreign_5d": -141697032000.0,
    "foreign_20d": -1499681858000.0,
@@ -16101,10 +16083,10 @@
    "chg_1d": 0.0,
    "mcap": 322500016125000.0,
    "avg_value_20d": 7901868625.0,
-   "pe": 25.674295,
+   "pe": 26.709549,
    "pb": null,
    "roe": 0.326,
-   "div_yield": 0.0278,
+   "div_yield": 0.0276,
    "news": null,
    "foreign_5d": -2408970000.0,
    "foreign_20d": -9742290000.0,
@@ -16116,7 +16098,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": -32.4,
+    "score": -32.9,
     "signal": "SELL"
    },
    "long": {
@@ -16133,7 +16115,7 @@
    "chg_1d": 0.044693,
    "mcap": 271218134033440.0,
    "avg_value_20d": 150439531950.0,
-   "pe": 10.414309,
+   "pe": 12.096122,
    "pb": null,
    "roe": 0.23271,
    "div_yield": 0.0,
@@ -16148,7 +16130,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": -41.6,
+    "score": -42.1,
     "signal": "SELL"
    },
    "long": {
@@ -16165,10 +16147,10 @@
    "chg_1d": -0.034632,
    "mcap": 225695808755500.0,
    "avg_value_20d": 272151215250.0,
-   "pe": 7.607239,
-   "pb": 0.945923,
+   "pe": 7.47319,
+   "pb": 0.929255,
    "roe": 0.11631,
-   "div_yield": 0.0703,
+   "div_yield": 0.0675,
    "news": null,
    "foreign_5d": 123684030000.0,
    "foreign_20d": 1057277440000.0,
@@ -16197,10 +16179,10 @@
    "chg_1d": 0.004831,
    "mcap": 206049410528000.0,
    "avg_value_20d": 363943525550.0,
-   "pe": 12.319196,
-   "pb": 1.618372,
+   "pe": 12.748222,
+   "pb": 1.674733,
    "roe": 0.16298,
-   "div_yield": 0.111,
+   "div_yield": 0.1078,
    "news": null,
    "foreign_5d": -408851727000.0,
    "foreign_20d": -1741029083500.0,
@@ -16212,7 +16194,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -49.6,
+    "score": -50.1,
     "signal": "SELL"
    },
    "long": {
@@ -16229,10 +16211,10 @@
    "chg_1d": -0.008219,
    "mcap": 133666110025320.0,
    "avg_value_20d": 152219591100.0,
-   "pe": 6.347518,
-   "pb": 0.785427,
+   "pe": 6.41844,
+   "pb": 0.794202,
    "roe": 0.1216,
-   "div_yield": 0.0976,
+   "div_yield": 0.0957,
    "news": null,
    "foreign_5d": -34061648000.0,
    "foreign_20d": -288049201000.0,
@@ -16261,10 +16243,10 @@
    "chg_1d": 0.032609,
    "mcap": 123278951756100.0,
    "avg_value_20d": 157540504050.0,
-   "pe": 343.47824,
+   "pe": 413.0435,
    "pb": null,
    "roe": 0.03797,
-   "div_yield": 0.0051,
+   "div_yield": 0.0044,
    "news": null,
    "foreign_5d": -126987351000.0,
    "foreign_20d": -399824228000.0,
@@ -16276,7 +16258,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": -17.5,
+    "score": -18.0,
     "signal": "HOLD"
    },
    "long": {
@@ -16293,16 +16275,26 @@
    "chg_1d": 0.02521,
    "mcap": 117509228800000.0,
    "avg_value_20d": 59368104525.0,
-   "pe": 20.746164,
+   "pe": 21.269176,
    "pb": null,
    "roe": 0.18789,
    "div_yield": 0.0,
    "news": [
     {
-     "date": "2026-12-03",
-     "title": "Bos OJK Buka Suara Soal Kasus 3 Tersangka Penggoreng Saham DSSA",
-     "source": "",
-     "link": "https://www.cnbcindonesia.com/market/20261203135430-17-790858/bos-ojk-buka-suara-soal-kasus-3-tersangka-penggoreng-saham-dssa",
+     "date": "2026-12-04",
+     "title": "OJK Pantau Penyidikan Dugaan Manipulasi Saham DSSA",
+     "source": "Limapagi",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MaG5aSWpXbXJQOEN3ZjNBXzFxY3llVFpQTkUxc1JRQU9GT0NGTms4Q1Y0LXVKd3dneG1VaGZkWFFnWDFPWThSbng0cTFHd01falkyRjhhX1lsNWFTX1ZpXzAwRmxpVXB0aW9zYnlfT2RWSERhR2c?oc=5",
+     "categories": [
+      "Kasus hukum"
+     ],
+     "severity": "tinggi"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "OJK Kawal Penyidikan Dugaan Manipulasi Saham DSSA",
+     "source": "infotoday.id",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lLWdURXhIX204SzJocjVpa2FVUmlENkZYM1RKSlB6U2xFak13S0p0WTd1X0xvVlVHaWRaVFdRWXRXWEhNUlM3OGRHMjZFUGtUSTcwWUFQUkNkVFlQX0dpajlyNU5rZ3c4bnRIcGJYTHpXRG50WFE?oc=5",
      "categories": [
       "Kasus hukum"
      ],
@@ -16310,9 +16302,9 @@
     },
     {
      "date": "2026-12-03",
-     "title": "Bareskrim Tetapkan Tiga Tersangka Manipulasi Saham DSSA",
-     "source": "infotoday.id",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YcS1YSDNuQjRIb3NycGRSRE5LSnVuWkhfTkRZaU55LU5CMUkxTG5GVEtRbnpaVTNxN0hMRkcwSE8zRmxoSEhUZEtDMkdMV0pRM0VBZ2JMOThkU2Q5U1poemtHeC13WnQtbmgwbk5xWTFkNnF6?oc=5",
+     "title": "Bos OJK Buka Suara Soal Kasus 3 Tersangka Penggoreng Saham DSSA",
+     "source": "",
+     "link": "https://www.cnbcindonesia.com/market/20261203135430-17-790858/bos-ojk-buka-suara-soal-kasus-3-tersangka-penggoreng-saham-dssa",
      "categories": [
       "Kasus hukum"
      ],
@@ -16330,19 +16322,9 @@
     },
     {
      "date": "2026-12-03",
-     "title": "Tindaklanjuti Laporan OJK, Polri Tetapkan 3 Tersangka Kasus Saham DSSA",
-     "source": "Emitennews.com",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTld0RmhUTDB5d1c1V3o4NUY4bnVlalo4cGxONGFKelFzV3llNGFVQnhaMEZtYlpDMWU5MXRtSWNGOUR4dGVsYXltRlhGcUNCbjViTFRvRF9tcGF3VG5KQ1FlVTlhaGxjMDZBa2lrR2Z2Wl9NMGU3d3pldklMbUFSOERrRG1VcFMxMzZIYzdUUkhYNjNpaTNId3Fnai1GaEdkZTZZ?oc=5",
-     "categories": [
-      "Kasus hukum"
-     ],
-     "severity": "tinggi"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "OJK Ungkap Perkembangan Penyidikan Manipulasi Saham DSSA",
-     "source": "Demokratis.co.id",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94ZHJBdXBZU19kQmFtT2d0OHpRUmpvUnE0SUxYYmtFcG54dzlKd004YWczY0pFSHVpMkFjTHRwRV9uZDRCbm82eHpkNXRyczRuUzlrNkYzbmdqbW9hX1pKRTcxREhUYXBsUlhuMEVn?oc=5",
+     "title": "Bareskrim Tetapkan Tiga Tersangka Manipulasi Saham DSSA",
+     "source": "infotoday.id",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YcS1YSDNuQjRIb3NycGRSRE5LSnVuWkhfTkRZaU55LU5CMUkxTG5GVEtRbnpaVTNxN0hMRkcwSE8zRmxoSEhUZEtDMkdMV0pRM0VBZ2JMOThkU2Q5U1poemtHeC13WnQtbmgwbk5xWTFkNnF6?oc=5",
      "categories": [
       "Kasus hukum"
      ],
@@ -16376,10 +16358,10 @@
    "chg_1d": 0.010101,
    "mcap": 93253378400000.0,
    "avg_value_20d": 62994878750.0,
-   "pe": 10.899773,
-   "pb": 0.83242,
+   "pe": 11.389522,
+   "pb": 0.869822,
    "roe": 0.0741,
-   "div_yield": 0.0362,
+   "div_yield": 0.0347,
    "news": null,
    "foreign_5d": -74793227500.0,
    "foreign_20d": -210868087500.0,
@@ -16408,8 +16390,8 @@
    "chg_1d": 0.003472,
    "mcap": 84257285300000.0,
    "avg_value_20d": 41345116250.0,
-   "pe": 10.070422,
-   "pb": 1.506987,
+   "pe": 10.176056,
+   "pb": 1.522794,
    "roe": 0.13506,
    "div_yield": 0.0368,
    "news": null,
@@ -16440,10 +16422,10 @@
    "chg_1d": -0.002336,
    "mcap": 83125069538000.0,
    "avg_value_20d": 142291886250.0,
-   "pe": 5.510092,
+   "pe": 5.62873,
    "pb": null,
    "roe": 0.23995,
-   "div_yield": 0.1012,
+   "div_yield": 0.0936,
    "news": null,
    "foreign_5d": -34393565000.0,
    "foreign_20d": -260084390000.0,
@@ -16455,7 +16437,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": -10.8,
+    "score": -11.3,
     "signal": "HOLD"
    },
    "long": {
@@ -16487,7 +16469,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": 21.4,
+    "score": 20.9,
     "signal": "HOLD"
    },
    "long": {
@@ -16504,10 +16486,10 @@
    "chg_1d": 0.003846,
    "mcap": 75169289862000.0,
    "avg_value_20d": 82007601150.0,
-   "pe": 6.130481,
+   "pe": 6.58459,
    "pb": null,
    "roe": 0.14188,
-   "div_yield": 0.1015,
+   "div_yield": 0.091,
    "news": null,
    "foreign_5d": -72382412000.0,
    "foreign_20d": -246695082000.0,
@@ -16540,18 +16522,7 @@
    "pb": null,
    "roe": -0.06502,
    "div_yield": 0.0,
-   "news": [
-    {
-     "date": "2026-12-02",
-     "title": "Merdeka Gold (EMAS) Kantongi Restu Pemegang Saham untuk Private Placement 1,47 Miliar Saham",
-     "source": "SWA.co.id",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONWFUcXR1ZjZWcWpvSGV3QWtFdDBFYnZnWll0SUp6N3YxcVV4d180X0tVTlh4RjdZckZ3ZnhOWkYyTURJRXkxVlE2YUMzWlV6WFZYYnFKbGhBYUEyTjBpN2ZmbXFyTWc1YnVqd3VaVmpXem90YXZQSk1acDQ2dU9uME1ONDNfOUNxbWIyMUFoOHZJQnF0V29SaFdxSlM2V0RSQk9zSkRmSmxmT0tUTW53dFdleG0yYzUtVmc?oc=5",
-     "categories": [
-      "Private placement (dilusi)"
-     ],
-     "severity": "sedang"
-    }
-   ],
+   "news": null,
    "foreign_5d": -34230492000.0,
    "foreign_20d": 4128418000.0,
    "foreign_20d_pct": 0.003277,
@@ -16579,10 +16550,10 @@
    "chg_1d": 0.020134,
    "mcap": 71247885713440.0,
    "avg_value_20d": 371662196225.0,
-   "pe": 29.072083,
+   "pe": 30.266825,
    "pb": null,
    "roe": 0.06345,
-   "div_yield": 0.0026,
+   "div_yield": 0.0022,
    "news": null,
    "foreign_5d": -160107477000.0,
    "foreign_20d": -422201926500.0,
@@ -16611,10 +16582,10 @@
    "chg_1d": 0.021898,
    "mcap": 67286141230000.0,
    "avg_value_20d": 168579408100.0,
-   "pe": 7.12743,
-   "pb": 1.599518,
+   "pe": 7.559395,
+   "pb": 1.696459,
    "roe": 0.28695,
-   "div_yield": 0.0801,
+   "div_yield": 0.0766,
    "news": null,
    "foreign_5d": -118369937000.0,
    "foreign_20d": -580802046000.0,
@@ -16626,7 +16597,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": -44.2,
+    "score": -44.6,
     "signal": "SELL"
    },
    "long": {
@@ -16643,10 +16614,10 @@
    "chg_1d": 0.0,
    "mcap": 64755645437500.0,
    "avg_value_20d": 54831175375.0,
-   "pe": 5.864198,
-   "pb": 0.783373,
+   "pe": 6.069959,
+   "pb": 0.81086,
    "roe": 0.13095,
-   "div_yield": 0.0413,
+   "div_yield": 0.0393,
    "news": null,
    "foreign_5d": 66441590000.0,
    "foreign_20d": 56245495000.0,
@@ -16678,7 +16649,7 @@
    "pe": 17.795513,
    "pb": 14.902591,
    "roe": 1.01963,
-   "div_yield": 0.1412,
+   "div_yield": 0.1369,
    "news": null,
    "foreign_5d": -18265282500.0,
    "foreign_20d": -6924743500.0,
@@ -16707,8 +16678,8 @@
    "chg_1d": -0.023529,
    "mcap": 60389147297360.0,
    "avg_value_20d": 10957692800.0,
-   "pe": 26.215183,
-   "pb": 2.08024,
+   "pe": 25.903097,
+   "pb": 2.055476,
    "roe": 0.08189,
    "div_yield": 0.0015,
    "news": null,
@@ -16739,9 +16710,9 @@
    "chg_1d": 0.027211,
    "mcap": 56071644202268.0,
    "avg_value_20d": 391951563020.0,
-   "pe": 23.688969,
+   "pe": 27.305605,
    "pb": null,
-   "roe": 0.05421,
+   "roe": 0.08073,
    "div_yield": 0.0,
    "news": null,
    "foreign_5d": -95896528100.0,
@@ -16771,10 +16742,10 @@
    "chg_1d": -0.037975,
    "mcap": 52061380508460.0,
    "avg_value_20d": 82992452575.0,
-   "pe": 6.90534,
-   "pb": 1.03441,
+   "pe": 6.471389,
+   "pb": 0.992042,
    "roe": 0.15801,
-   "div_yield": 0.028,
+   "div_yield": 0.0277,
    "news": [
     {
      "date": "2026-12-02",
@@ -16811,7 +16782,7 @@
     "signal": "STRONG SELL"
    },
    "long": {
-    "score": -25.6,
+    "score": -18.9,
     "signal": "HOLD"
    }
   },
@@ -16824,10 +16795,10 @@
    "chg_1d": 0.004926,
    "mcap": 49924886892840.0,
    "avg_value_20d": 89766090275.0,
-   "pe": 45.919704,
+   "pe": 53.529255,
    "pb": null,
    "roe": 0.12639,
-   "div_yield": 0.007,
+   "div_yield": 0.0061,
    "news": null,
    "foreign_5d": -18807044000.0,
    "foreign_20d": 116993613000.0,
@@ -16856,10 +16827,10 @@
    "chg_1d": 0.005051,
    "mcap": 49682091130600.0,
    "avg_value_20d": 37150632220.0,
-   "pe": 42.328045,
+   "pe": 42.52137,
    "pb": null,
    "roe": 0.06756,
-   "div_yield": 0.0221,
+   "div_yield": 0.021,
    "news": null,
    "foreign_5d": -9326091600.0,
    "foreign_20d": -1141416200.0,
@@ -16888,10 +16859,10 @@
    "chg_1d": 0.0,
    "mcap": 49672032772500.0,
    "avg_value_20d": 40044058175.0,
-   "pe": 6.876773,
+   "pe": 7.493524,
    "pb": null,
    "roe": 0.2307,
-   "div_yield": 0.0456,
+   "div_yield": 0.0417,
    "news": null,
    "foreign_5d": -28908005000.0,
    "foreign_20d": -84832151500.0,
@@ -16903,7 +16874,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": -72.4,
+    "score": -72.9,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -16920,10 +16891,10 @@
    "chg_1d": -0.00202,
    "mcap": 47798537664540.0,
    "avg_value_20d": 5998956050.0,
-   "pe": 9.953815,
-   "pb": 0.831031,
+   "pe": 10.417765,
+   "pb": 0.869765,
    "roe": 0.08605,
-   "div_yield": 0.0297,
+   "div_yield": 0.0287,
    "news": null,
    "foreign_5d": -3850960000.0,
    "foreign_20d": -35124058000.0,
@@ -16951,7 +16922,7 @@
    "price": 990.0,
    "chg_1d": 0.0,
    "mcap": 47296450808640.0,
-   "avg_value_20d": 5449703575.0,
+   "avg_value_20d": 5408963750.0,
    "pe": 46.003716,
    "pb": 2.598971,
    "roe": 0.06203,
@@ -16995,10 +16966,10 @@
    "chg_1d": -0.013605,
    "mcap": 46763675887650.0,
    "avg_value_20d": 81238943825.0,
-   "pe": 6.21996,
-   "pb": 1.130295,
+   "pe": 6.832532,
+   "pb": 1.241612,
    "roe": 0.18091,
-   "div_yield": 0.079,
+   "div_yield": 0.0755,
    "news": null,
    "foreign_5d": -36322920500.0,
    "foreign_20d": -181430249500.0,
@@ -17027,10 +16998,10 @@
    "chg_1d": -0.006803,
    "mcap": 46061978000000.0,
    "avg_value_20d": 28853145000.0,
-   "pe": 3.996173,
-   "pb": 0.951499,
+   "pe": 4.108741,
+   "pb": 0.978302,
    "roe": 0.24398,
-   "div_yield": 0.0605,
+   "div_yield": 0.058,
    "news": null,
    "foreign_5d": -5564141000.0,
    "foreign_20d": -87803568500.0,
@@ -17042,7 +17013,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -68.6,
+    "score": -69.1,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -17059,7 +17030,7 @@
    "chg_1d": 0.019108,
    "mcap": 45370892908160.0,
    "avg_value_20d": 349148801310.0,
-   "pe": 64.965195,
+   "pe": 74.24594,
    "pb": null,
    "roe": 0.03515,
    "div_yield": 0.0,
@@ -17091,7 +17062,7 @@
    "chg_1d": -0.005102,
    "mcap": 43843371000000.0,
    "avg_value_20d": 108427162920.0,
-   "pe": 25.174826,
+   "pe": 27.272726,
    "pb": null,
    "roe": 0.30101,
    "div_yield": 0.0,
@@ -17123,10 +17094,10 @@
    "chg_1d": -0.004717,
    "mcap": 43808349293500.0,
    "avg_value_20d": 48412228050.0,
-   "pe": 12.331839,
-   "pb": 2.36273,
+   "pe": 12.449847,
+   "pb": 2.38534,
    "roe": 0.19355,
-   "div_yield": 0.0538,
+   "div_yield": 0.0528,
    "news": null,
    "foreign_5d": -24583096000.0,
    "foreign_20d": -63258280500.0,
@@ -17138,7 +17109,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": -5.1,
+    "score": -5.6,
     "signal": "HOLD"
    },
    "long": {
@@ -17155,7 +17126,7 @@
    "chg_1d": -0.01,
    "mcap": 42766186280400.0,
    "avg_value_20d": 68668513390.0,
-   "pe": 27.654322,
+   "pe": 32.592594,
    "pb": null,
    "roe": 0.13987,
    "div_yield": 0.0,
@@ -17170,7 +17141,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": 13.9,
+    "score": 13.4,
     "signal": "HOLD"
    },
    "long": {
@@ -17187,10 +17158,10 @@
    "chg_1d": 0.009174,
    "mcap": 41069793243600.0,
    "avg_value_20d": 5870821700.0,
-   "pe": 6.574338,
-   "pb": 0.698981,
+   "pe": 6.801039,
+   "pb": 0.723084,
    "roe": 0.10725,
-   "div_yield": 0.0992,
+   "div_yield": 0.0989,
    "news": null,
    "foreign_5d": -2163355500.0,
    "foreign_20d": -21881579500.0,
@@ -17219,10 +17190,10 @@
    "chg_1d": -0.013333,
    "mcap": 40631180000000.0,
    "avg_value_20d": 6187391350.0,
-   "pe": 47.964115,
-   "pb": 11.342124,
+   "pe": 51.104973,
+   "pb": 12.076506,
    "roe": 0.23944,
-   "div_yield": 0.0071,
+   "div_yield": 0.0067,
    "news": null,
    "foreign_5d": -1899222000.0,
    "foreign_20d": 14703576000.0,
@@ -17251,10 +17222,10 @@
    "chg_1d": -0.013089,
    "mcap": 39734987693180.0,
    "avg_value_20d": 53525254000.0,
-   "pe": 12.167627,
+   "pe": 13.491752,
    "pb": null,
    "roe": 0.06067,
-   "div_yield": 0.0229,
+   "div_yield": 0.0204,
    "news": null,
    "foreign_5d": -67242784000.0,
    "foreign_20d": -195851389000.0,
@@ -17266,11 +17237,11 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": 19.1,
+    "score": 18.6,
     "signal": "HOLD"
    },
    "long": {
-    "score": -21.9,
+    "score": -28.5,
     "signal": "HOLD"
    }
   },
@@ -17283,10 +17254,10 @@
    "chg_1d": -0.00625,
    "mcap": 38543998031640.0,
    "avg_value_20d": 51648720075.0,
-   "pe": 7.997308,
+   "pe": 8.23024,
    "pb": null,
    "roe": 0.11188,
-   "div_yield": 0.0826,
+   "div_yield": 0.0785,
    "news": null,
    "foreign_5d": -2612500500.0,
    "foreign_20d": -14162742000.0,
@@ -17315,10 +17286,10 @@
    "chg_1d": -0.025105,
    "mcap": 38207340000000.0,
    "avg_value_20d": 43711150250.0,
-   "pe": 5.054945,
-   "pb": 1.036904,
+   "pe": 5.120879,
+   "pb": 1.050429,
    "roe": 0.21837,
-   "div_yield": 0.0779,
+   "div_yield": 0.0753,
    "news": null,
    "foreign_5d": -35083567000.0,
    "foreign_20d": 30533797000.0,
@@ -17347,10 +17318,10 @@
    "chg_1d": -0.005587,
    "mcap": 37339285687090.0,
    "avg_value_20d": 14374900875.0,
-   "pe": 13.578152,
+   "pe": 13.73245,
    "pb": null,
    "roe": 0.07884,
-   "div_yield": 0.0568,
+   "div_yield": 0.0552,
    "news": null,
    "foreign_5d": 667073000.0,
    "foreign_20d": 15556606500.0,
@@ -17362,7 +17333,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -49.0,
+    "score": -49.5,
     "signal": "SELL"
    },
    "long": {
@@ -17379,10 +17350,10 @@
    "chg_1d": 0.0,
    "mcap": 37216646274300.0,
    "avg_value_20d": 29920656950.0,
-   "pe": 9.685958,
-   "pb": 1.448905,
+   "pe": 9.565636,
+   "pb": 1.430906,
    "roe": 0.1513,
-   "div_yield": 0.025,
+   "div_yield": 0.0252,
    "news": null,
    "foreign_5d": 12180914000.0,
    "foreign_20d": 53562354000.0,
@@ -17411,10 +17382,10 @@
    "chg_1d": 0.015873,
    "mcap": 36866109600000.0,
    "avg_value_20d": 63431514300.0,
-   "pe": 5.736434,
-   "pb": 1.25702,
+   "pe": 6.104657,
+   "pb": 1.358941,
    "roe": 0.24898,
-   "div_yield": 0.0388,
+   "div_yield": 0.0364,
    "news": null,
    "foreign_5d": -3975712000.0,
    "foreign_20d": -204365141000.0,
@@ -17443,10 +17414,10 @@
    "chg_1d": 0.023256,
    "mcap": 34912605200000.0,
    "avg_value_20d": 11192424750.0,
-   "pe": 15.209125,
-   "pb": 4.727302,
+   "pe": 16.242754,
+   "pb": 5.048575,
    "roe": 0.30537,
-   "div_yield": 0.0484,
+   "div_yield": 0.0465,
    "news": null,
    "foreign_5d": 8695499000.0,
    "foreign_20d": 5065426000.0,
@@ -17475,10 +17446,10 @@
    "chg_1d": 0.0,
    "mcap": 34344894200000.0,
    "avg_value_20d": 13126316370.715332,
-   "pe": 7.490883,
-   "pb": 2.888969,
+   "pe": 7.60072,
+   "pb": 2.931329,
    "roe": 0.39415,
-   "div_yield": 0.1285,
+   "div_yield": 0.1277,
    "news": null,
    "foreign_5d": -4850606000.0,
    "foreign_20d": -46752869500.0,
@@ -17490,7 +17461,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -63.5,
+    "score": -64.0,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -17507,10 +17478,10 @@
    "chg_1d": -0.011905,
    "mcap": 34056868807725.0,
    "avg_value_20d": 24457945375.0,
-   "pe": 3.416537,
+   "pe": 3.36252,
    "pb": null,
    "roe": 0.0839,
-   "div_yield": 0.0118,
+   "div_yield": 0.0119,
    "news": null,
    "foreign_5d": 16330570000.0,
    "foreign_20d": 61507665000.0,
@@ -17539,8 +17510,8 @@
    "chg_1d": -0.006623,
    "mcap": 33538049587500.0,
    "avg_value_20d": 10271651125.0,
-   "pe": 9.985735,
-   "pb": 1.796513,
+   "pe": 9.569378,
+   "pb": 1.749851,
    "roe": 0.19018,
    "div_yield": 0.0397,
    "news": null,
@@ -17571,10 +17542,10 @@
    "chg_1d": 0.023529,
    "mcap": 33479131200000.0,
    "avg_value_20d": 15235087625.0,
-   "pe": 6.095225,
-   "pb": 0.462307,
+   "pe": 6.733746,
+   "pb": 0.510739,
    "roe": 0.07791,
-   "div_yield": 0.0507,
+   "div_yield": 0.0471,
    "news": null,
    "foreign_5d": 4191940000.0,
    "foreign_20d": -11013360000.0,
@@ -17586,11 +17557,11 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": 39.9,
+    "score": 39.4,
     "signal": "BUY"
    },
    "long": {
-    "score": 54.5,
+    "score": 52.2,
     "signal": "BUY"
    }
   },
@@ -17604,9 +17575,9 @@
    "mcap": 33396747597585.0,
    "avg_value_20d": 46974746900.0,
    "pe": null,
-   "pb": 1.094771,
+   "pb": 1.181709,
    "roe": -0.11328,
-   "div_yield": 0.0941,
+   "div_yield": 0.0878,
    "news": null,
    "foreign_5d": 48458664500.0,
    "foreign_20d": 131609795500.0,
@@ -17635,10 +17606,10 @@
    "chg_1d": -0.023166,
    "mcap": 31797332533780.0,
    "avg_value_20d": 67485097925.0,
-   "pe": 5.305557,
+   "pe": 5.478799,
    "pb": null,
-   "roe": 0.15089,
-   "div_yield": 0.0544,
+   "roe": 0.17541,
+   "div_yield": 0.0498,
    "news": null,
    "foreign_5d": 43432996000.0,
    "foreign_20d": 106319227500.0,
@@ -17650,11 +17621,11 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": -22.4,
+    "score": -22.9,
     "signal": "HOLD"
    },
    "long": {
-    "score": 17.1,
+    "score": 14.9,
     "signal": "HOLD"
    }
   },
@@ -17667,10 +17638,10 @@
    "chg_1d": 0.0,
    "mcap": 28248125000000.0,
    "avg_value_20d": 31194760875.0,
-   "pe": 7.188843,
+   "pe": 7.246797,
    "pb": null,
    "roe": 0.1195,
-   "div_yield": 0.0702,
+   "div_yield": 0.0692,
    "news": null,
    "foreign_5d": -41074625000.0,
    "foreign_20d": -337661540000.0,
@@ -17734,7 +17705,7 @@
    "pe": 8.249103,
    "pb": 1.993335,
    "roe": 0.22207,
-   "div_yield": 0.0803,
+   "div_yield": 0.0797,
    "news": null,
    "foreign_5d": 4207806500.0,
    "foreign_20d": -70263767500.0,
@@ -17746,7 +17717,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -43.4,
+    "score": -43.9,
     "signal": "SELL"
    },
    "long": {
@@ -17763,7 +17734,7 @@
    "chg_1d": -0.007968,
    "mcap": 25114264500000.0,
    "avg_value_20d": 114733500650.0,
-   "pe": 38.474632,
+   "pe": 42.390194,
    "pb": null,
    "roe": 0.11533,
    "div_yield": 0.0,
@@ -17795,10 +17766,10 @@
    "chg_1d": 0.028302,
    "mcap": 24354153794580.0,
    "avg_value_20d": 150112569950.0,
-   "pe": 4.382716,
-   "pb": 1.766768,
+   "pe": 5.046296,
+   "pb": 2.034272,
    "roe": 0.49345,
-   "div_yield": 0.03,
+   "div_yield": 0.0277,
    "news": null,
    "foreign_5d": -61839044000.0,
    "foreign_20d": -279856568000.0,
@@ -17814,8 +17785,8 @@
     "signal": "STRONG SELL"
    },
    "long": {
-    "score": 31.4,
-    "signal": "BUY"
+    "score": 29.4,
+    "signal": "HOLD"
    }
   },
   {
@@ -17827,10 +17798,10 @@
    "chg_1d": 0.040462,
    "mcap": 22711500000000.0,
    "avg_value_20d": 35892925950.0,
-   "pe": 8.065329,
+   "pe": 9.073495,
    "pb": null,
    "roe": 0.36055,
-   "div_yield": 0.0519,
+   "div_yield": 0.0468,
    "news": null,
    "foreign_5d": -18149755500.0,
    "foreign_20d": -76222867500.0,
@@ -17846,8 +17817,8 @@
     "signal": "STRONG SELL"
    },
    "long": {
-    "score": -21.7,
-    "signal": "HOLD"
+    "score": -32.8,
+    "signal": "SELL"
    }
   },
   {
@@ -17859,8 +17830,8 @@
    "chg_1d": -0.010582,
    "mcap": 22102690795394.0,
    "avg_value_20d": 12575567720.0,
-   "pe": 5.441176,
-   "pb": 0.730952,
+   "pe": 5.5,
+   "pb": 0.738854,
    "roe": 0.14213,
    "div_yield": 0.0365,
    "news": null,
@@ -17874,7 +17845,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -45.7,
+    "score": -46.2,
     "signal": "SELL"
    },
    "long": {
@@ -17891,8 +17862,8 @@
    "chg_1d": 0.012048,
    "mcap": 21615762413700.0,
    "avg_value_20d": 8726214500.0,
-   "pe": 8.235263,
-   "pb": 0.892111,
+   "pe": 8.36809,
+   "pb": 0.9065,
    "roe": 0.11088,
    "div_yield": 0.0752,
    "news": null,
@@ -17955,10 +17926,10 @@
    "chg_1d": 0.011976,
    "mcap": 20940301792800.0,
    "avg_value_20d": 13026142210.731201,
-   "pe": 10.220318,
-   "pb": 1.965631,
+   "pe": 10.342717,
+   "pb": 1.989171,
    "roe": 0.1952,
-   "div_yield": 0.0727,
+   "div_yield": 0.0719,
    "news": null,
    "foreign_5d": 1520456800.0,
    "foreign_20d": -46590804400.0,
@@ -17990,7 +17961,7 @@
    "pe": 11.390819,
    "pb": 2.502828,
    "roe": 0.22619,
-   "div_yield": 0.115,
+   "div_yield": 0.1144,
    "news": null,
    "foreign_5d": -1893702000.0,
    "foreign_20d": -93504303000.0,
@@ -18019,8 +17990,8 @@
    "chg_1d": -0.013393,
    "mcap": 20399769760500.0,
    "avg_value_20d": 10601596050.0,
-   "pe": 52.039383,
-   "pb": 9.28812,
+   "pe": 51.80497,
+   "pb": 9.246282,
    "roe": 0.19304,
    "div_yield": 0.0029,
    "news": null,
@@ -18051,10 +18022,10 @@
    "chg_1d": -0.016835,
    "mcap": 20304922990000.0,
    "avg_value_20d": 9332395050.0,
-   "pe": 14.400698,
-   "pb": 2.677137,
+   "pe": 14.158262,
+   "pb": 2.632067,
    "roe": 0.18358,
-   "div_yield": 0.0298,
+   "div_yield": 0.029,
    "news": null,
    "foreign_5d": 612846500.0,
    "foreign_20d": -96398600000.0,
@@ -18066,11 +18037,11 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": -7.6,
+    "score": -8.1,
     "signal": "HOLD"
    },
    "long": {
-    "score": -27.0,
+    "score": -23.0,
     "signal": "HOLD"
    }
   },
@@ -18083,10 +18054,10 @@
    "chg_1d": 0.01145,
    "mcap": 19233358680000.0,
    "avg_value_20d": 21640327850.0,
-   "pe": 5.431007,
-   "pb": 0.495295,
+   "pe": 5.36383,
+   "pb": 0.508733,
    "roe": 0.07894,
-   "div_yield": 0.0625,
+   "div_yield": 0.0596,
    "news": null,
    "foreign_5d": -16284560000.0,
    "foreign_20d": -24484564000.0,
@@ -18098,7 +18069,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -21.7,
+    "score": -22.1,
     "signal": "HOLD"
    },
    "long": {
@@ -18116,7 +18087,7 @@
    "mcap": 18565000000000.0,
    "avg_value_20d": 62919267630.0,
    "pe": null,
-   "pb": 12.660351,
+   "pb": 13.247254,
    "roe": 0.00357,
    "div_yield": 0.0,
    "news": null,
@@ -18147,10 +18118,10 @@
    "chg_1d": -0.002611,
    "mcap": 18380773580150.0,
    "avg_value_20d": 17011114750.0,
-   "pe": 7.906177,
-   "pb": 0.74877,
+   "pe": 7.968759,
+   "pb": 0.754697,
    "roe": 0.09861,
-   "div_yield": 0.0604,
+   "div_yield": 0.0593,
    "news": null,
    "foreign_5d": -434865000.0,
    "foreign_20d": -15168440000.0,
@@ -18179,10 +18150,10 @@
    "chg_1d": 0.006897,
    "mcap": 17936523833036.0,
    "avg_value_20d": 20370254360.0,
-   "pe": 164.10257,
-   "pb": 0.41404,
+   "pe": 187.17949,
+   "pb": 0.472264,
    "roe": 0.01034,
-   "div_yield": 0.0385,
+   "div_yield": 0.0345,
    "news": null,
    "foreign_5d": -21695251000.0,
    "foreign_20d": -41196120200.0,
@@ -18211,10 +18182,10 @@
    "chg_1d": 0.0,
    "mcap": 17529960000000.0,
    "avg_value_20d": 12382392450.0,
-   "pe": 8.94936,
+   "pe": 8.805842,
    "pb": 1.729914,
    "roe": 0.2155,
-   "div_yield": 0.0066,
+   "div_yield": 0.0065,
    "news": null,
    "foreign_5d": -1309012000.0,
    "foreign_20d": 4438167000.0,
@@ -18226,7 +18197,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": 38.0,
+    "score": 37.5,
     "signal": "BUY"
    },
    "long": {
@@ -18243,10 +18214,10 @@
    "chg_1d": -0.004717,
    "mcap": 17513000000000.0,
    "avg_value_20d": 5601706800.0,
-   "pe": 6.619737,
-   "pb": 1.074707,
+   "pe": 6.715467,
+   "pb": 1.106162,
    "roe": 0.17667,
-   "div_yield": 0.0096,
+   "div_yield": 0.0094,
    "news": null,
    "foreign_5d": -1378101500.0,
    "foreign_20d": -21461958500.0,
@@ -18258,7 +18229,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -77.7,
+    "score": -78.2,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -18275,10 +18246,10 @@
    "chg_1d": 0.0,
    "mcap": 17434051992000.0,
    "avg_value_20d": 6703322750.0,
-   "pe": 2.423019,
+   "pe": 2.489708,
    "pb": null,
    "roe": 0.13147,
-   "div_yield": 0.0055,
+   "div_yield": 0.0054,
    "news": null,
    "foreign_5d": -12450770000.0,
    "foreign_20d": -19152935000.0,
@@ -18307,10 +18278,10 @@
    "chg_1d": -0.023569,
    "mcap": 17003534041450.0,
    "avg_value_20d": 52740637275.0,
-   "pe": 3.461883,
-   "pb": 0.778633,
+   "pe": 3.510301,
+   "pb": 0.789523,
    "roe": 0.25112,
-   "div_yield": 0.1608,
+   "div_yield": 0.1549,
    "news": null,
    "foreign_5d": -55204519500.0,
    "foreign_20d": -201529742000.0,
@@ -18339,10 +18310,10 @@
    "chg_1d": -0.006135,
    "mcap": 15603711177600.0,
    "avg_value_20d": 12581620140.0,
-   "pe": 7.368421,
-   "pb": 0.639827,
+   "pe": 7.751196,
+   "pb": 0.673065,
    "roe": 0.09013,
-   "div_yield": 0.0433,
+   "div_yield": 0.0399,
    "news": null,
    "foreign_5d": 13697955400.0,
    "foreign_20d": 33730571000.0,
@@ -18371,8 +18342,8 @@
    "chg_1d": -0.014778,
    "mcap": 13894099969000.0,
    "avg_value_20d": 22272380625.0,
-   "pe": 3.601973,
-   "pb": 0.393396,
+   "pe": 3.529702,
+   "pb": 0.370028,
    "roe": 0.11066,
    "div_yield": 0.0,
    "news": null,
@@ -18386,7 +18357,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": 15.7,
+    "score": 15.3,
     "signal": "HOLD"
    },
    "long": {
@@ -18468,7 +18439,7 @@
    "mcap": 12415990400000.0,
    "avg_value_20d": 7509233300.0,
    "pe": null,
-   "pb": 5.431134,
+   "pb": 5.46885,
    "roe": -0.06919,
    "div_yield": 0.0,
    "news": null,
@@ -18499,7 +18470,7 @@
    "chg_1d": 0.002558,
    "mcap": 11784500000000.0,
    "avg_value_20d": 66257912125.0,
-   "pe": 11.162255,
+   "pe": 11.27733,
    "pb": null,
    "roe": null,
    "div_yield": 0.0,
@@ -18514,7 +18485,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -44.7,
+    "score": -45.0,
     "signal": "SELL"
    },
    "long": {
@@ -18531,10 +18502,10 @@
    "chg_1d": 0.013158,
    "mcap": 11580325387400.0,
    "avg_value_20d": 8828747248.621521,
-   "pe": 6.92147,
-   "pb": 1.027351,
+   "pe": 6.703813,
+   "pb": 0.995044,
    "roe": 0.1549,
-   "div_yield": 0.0881,
+   "div_yield": 0.0921,
    "news": null,
    "foreign_5d": -1997903500.0,
    "foreign_20d": -80251500.0,
@@ -18546,12 +18517,12 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": -23.7,
+    "score": -24.2,
     "signal": "HOLD"
    },
    "long": {
-    "score": 54.9,
-    "signal": "BUY"
+    "score": 61.5,
+    "signal": "STRONG BUY"
    }
   },
   {
@@ -18564,7 +18535,7 @@
    "mcap": 11451547075137.0,
    "avg_value_20d": 6770036835.0,
    "pe": null,
-   "pb": 0.443351,
+   "pb": 0.420615,
    "roe": -0.02607,
    "div_yield": 0.0,
    "news": null,
@@ -18595,8 +18566,8 @@
    "chg_1d": 0.012121,
    "mcap": 11403457549314.0,
    "avg_value_20d": 66618628540.0,
-   "pe": 22.25201,
-   "pb": 3.172025,
+   "pe": 22.386059,
+   "pb": 3.191133,
    "roe": 0.08349,
    "div_yield": 0.0,
    "news": null,
@@ -18628,10 +18599,21 @@
    "mcap": 11395042244460.0,
    "avg_value_20d": 10011962895.0,
    "pe": null,
-   "pb": 1.803217,
+   "pb": 1.948638,
    "roe": -0.44469,
    "div_yield": 0.0,
-   "news": null,
+   "news": [
+    {
+     "date": "2026-12-02",
+     "title": "FORU Beri Pinjaman Rp 555 Miliar ke Anak Usaha dari Hasil Rights Issue",
+     "source": "investor.id",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZzU5czBrU21Ba1FCY19sdzdhc256MFdoMHRtLUtlVDFoLXRSX1M1Qy02NWZDNm1mYUo3NmFkcTNTMFdGRkJaUVlreDVld0stajZhaHFuUkh5Mld1YjNqREtPYU5aTTRIS3RQNlJRMXFIM0UwdUZrYWdxQVBIRTNpSVFKWTNOQWYxT0FLQ3ByWUFtM2RRb2JxR3hSWmpjQ1ZtLUM1YTdOZw?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    }
+   ],
    "foreign_5d": -4306220800.0,
    "foreign_20d": 1788606200.0,
    "foreign_20d_pct": 0.005486,
@@ -18659,10 +18641,10 @@
    "chg_1d": 0.007463,
    "mcap": 10985607245880.0,
    "avg_value_20d": 157831499210.0,
-   "pe": 2.088496,
-   "pb": 1.116383,
+   "pe": 2.389381,
+   "pb": 1.277218,
    "roe": 0.70732,
-   "div_yield": 0.0064,
+   "div_yield": 0.0056,
    "news": null,
    "foreign_5d": -21327459200.0,
    "foreign_20d": 77017853400.0,
@@ -18691,10 +18673,10 @@
    "chg_1d": 0.015,
    "mcap": 10742760000000.0,
    "avg_value_20d": 29677476230.0,
-   "pe": 2.884973,
+   "pe": 3.018812,
    "pb": null,
    "roe": 0.51382,
-   "div_yield": 0.0789,
+   "div_yield": 0.075,
    "news": null,
    "foreign_5d": -11041686000.0,
    "foreign_20d": -6023925400.0,
@@ -18706,7 +18688,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -58.3,
+    "score": -58.8,
     "signal": "SELL"
    },
    "long": {
@@ -18723,10 +18705,10 @@
    "chg_1d": 0.0,
    "mcap": 10605043965575.0,
    "avg_value_20d": 11248152700.0,
-   "pe": 4.531808,
-   "pb": 0.712303,
+   "pe": 4.446033,
+   "pb": 0.698821,
    "roe": 0.16711,
-   "div_yield": 0.0527,
+   "div_yield": 0.0534,
    "news": null,
    "foreign_5d": 20088787500.0,
    "foreign_20d": 19913520500.0,
@@ -18738,7 +18720,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": 17.3,
+    "score": 17.0,
     "signal": "HOLD"
    },
    "long": {
@@ -18755,8 +18737,8 @@
    "chg_1d": -0.016026,
    "mcap": 10363614036615.0,
    "avg_value_20d": 15477142475.0,
-   "pe": 17.166666,
-   "pb": 0.236629,
+   "pe": 17.055555,
+   "pb": 0.235097,
    "roe": 0.01023,
    "div_yield": 0.0182,
    "news": null,
@@ -18770,7 +18752,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -1.4,
+    "score": -1.9,
     "signal": "HOLD"
    },
    "long": {
@@ -18787,10 +18769,10 @@
    "chg_1d": -0.004098,
    "mcap": 10271810475000.0,
    "avg_value_20d": 97794150085.0,
-   "pe": 12.394196,
+   "pe": 14.691656,
    "pb": null,
    "roe": 0.21242,
-   "div_yield": 0.0189,
+   "div_yield": 0.0164,
    "news": null,
    "foreign_5d": -9541969400.0,
    "foreign_20d": -85198399800.0,
@@ -18822,7 +18804,7 @@
    "pe": 9.73222,
    "pb": 3.039159,
    "roe": 0.30795,
-   "div_yield": 0.0592,
+   "div_yield": 0.0599,
    "news": null,
    "foreign_5d": 1727473200.0,
    "foreign_20d": -19431422400.0,
@@ -18851,8 +18833,8 @@
    "chg_1d": 0.006452,
    "mcap": 9600651310224.0,
    "avg_value_20d": 112333938180.0,
-   "pe": 292.9293,
-   "pb": 3.263854,
+   "pe": 315.15152,
+   "pb": 3.511457,
    "roe": 0.01729,
    "div_yield": 0.0,
    "news": null,
@@ -18883,8 +18865,8 @@
    "chg_1d": 0.016529,
    "mcap": 9585949304370.0,
    "avg_value_20d": 29487327150.0,
-   "pe": 42.857143,
-   "pb": 3.639554,
+   "pe": 45.054947,
+   "pb": 3.826197,
    "roe": 0.08073,
    "div_yield": 0.0,
    "news": null,
@@ -18898,7 +18880,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -39.7,
+    "score": -40.2,
     "signal": "SELL"
    },
    "long": {
@@ -18915,10 +18897,10 @@
    "chg_1d": 0.006849,
    "mcap": 9344011382160.0,
    "avg_value_20d": 5328806900.0,
-   "pe": 8.090024,
-   "pb": 1.27134,
+   "pe": 8.941606,
+   "pb": 1.405166,
    "roe": 0.1404,
-   "div_yield": 0.1545,
+   "div_yield": 0.1397,
    "news": null,
    "foreign_5d": -2186286000.0,
    "foreign_20d": -27827837100.0,
@@ -18930,7 +18912,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": -12.5,
+    "score": -13.0,
     "signal": "HOLD"
    },
    "long": {
@@ -18947,7 +18929,7 @@
    "chg_1d": 0.0,
    "mcap": 9259898500000.0,
    "avg_value_20d": 8102569300.0,
-   "pe": 7.154384,
+   "pe": 7.369554,
    "pb": null,
    "roe": 0.08968,
    "div_yield": 0.0,
@@ -18962,7 +18944,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -42.1,
+    "score": -42.6,
     "signal": "SELL"
    },
    "long": {
@@ -18979,10 +18961,10 @@
    "chg_1d": 0.0,
    "mcap": 9130297121000.0,
    "avg_value_20d": 29789724765.0,
-   "pe": 7.265992,
+   "pe": 7.550933,
    "pb": null,
    "roe": 0.17152,
-   "div_yield": 0.103,
+   "div_yield": 0.0981,
    "news": null,
    "foreign_5d": -20658422700.0,
    "foreign_20d": 12162850300.0,
@@ -18994,7 +18976,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": 3.7,
+    "score": 3.2,
     "signal": "HOLD"
    },
    "long": {
@@ -19043,10 +19025,10 @@
    "chg_1d": 0.008955,
    "mcap": 8805224480000.0,
    "avg_value_20d": 39494049900.0,
-   "pe": 17.461618,
+   "pe": 19.80546,
    "pb": null,
    "roe": 0.04053,
-   "div_yield": 0.007,
+   "div_yield": 0.0061,
    "news": null,
    "foreign_5d": 689049000.0,
    "foreign_20d": 14786006000.0,
@@ -19075,10 +19057,10 @@
    "chg_1d": 0.0,
    "mcap": 8656262505000.0,
    "avg_value_20d": 5092572600.0,
-   "pe": 6.553197,
-   "pb": 0.80196,
+   "pe": 6.707245,
+   "pb": 0.823732,
    "roe": 0.12294,
-   "div_yield": 0.0755,
+   "div_yield": 0.0407,
    "news": null,
    "foreign_5d": -3512116500.0,
    "foreign_20d": -31547740000.0,
@@ -19094,7 +19076,7 @@
     "signal": "STRONG BUY"
    },
    "long": {
-    "score": 25.9,
+    "score": 23.7,
     "signal": "HOLD"
    }
   },
@@ -19107,10 +19089,10 @@
    "chg_1d": -0.008584,
    "mcap": 8563491207810.0,
    "avg_value_20d": 20697845325.0,
-   "pe": 3.76378,
-   "pb": 0.358367,
+   "pe": 3.637795,
+   "pb": 0.346372,
    "roe": 0.09352,
-   "div_yield": 0.0753,
+   "div_yield": 0.0773,
    "news": null,
    "foreign_5d": 1146306000.0,
    "foreign_20d": 21274867100.0,
@@ -19122,7 +19104,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -96.5,
+    "score": -96.9,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -19139,10 +19121,10 @@
    "chg_1d": -0.009615,
    "mcap": 8214250000000.0,
    "avg_value_20d": 20346369725.0,
-   "pe": 5.263158,
-   "pb": 0.791012,
+   "pe": 5.421053,
+   "pb": 0.814742,
    "roe": 0.16479,
-   "div_yield": 0.0495,
+   "div_yield": 0.0481,
    "news": null,
    "foreign_5d": -757866500.0,
    "foreign_20d": -49003347900.0,
@@ -19154,7 +19136,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -20.0,
+    "score": -20.5,
     "signal": "HOLD"
    },
    "long": {
@@ -19171,8 +19153,8 @@
    "chg_1d": 0.011152,
    "mcap": 8160000000000.0,
    "avg_value_20d": 10513508625.0,
-   "pe": 57.57124,
-   "pb": 39.645416,
+   "pe": 56.333363,
+   "pb": 38.78976,
    "roe": 0.31954,
    "div_yield": 0.0,
    "news": null,
@@ -19235,8 +19217,8 @@
    "chg_1d": -0.008621,
    "mcap": 7890591830000.0,
    "avg_value_20d": 7850172750.0,
-   "pe": 19.833775,
-   "pb": 0.796298,
+   "pe": 21.722706,
+   "pb": 0.872136,
    "roe": 0.04196,
    "div_yield": 0.0,
    "news": null,
@@ -19268,7 +19250,7 @@
    "mcap": 7361022583680.0,
    "avg_value_20d": 12665401750.0,
    "pe": null,
-   "pb": 3.593341,
+   "pb": 3.516887,
    "roe": -0.13017,
    "div_yield": 0.0,
    "news": null,
@@ -19282,7 +19264,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": 2.3,
+    "score": 1.8,
     "signal": "HOLD"
    },
    "long": {
@@ -19314,7 +19296,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": -45.5,
+    "score": -46.0,
     "signal": "SELL"
    },
    "long": {
@@ -19331,10 +19313,10 @@
    "chg_1d": 0.014815,
    "mcap": 6309209488000.0,
    "avg_value_20d": 9957583875.0,
-   "pe": 4.35198,
-   "pb": 1.439787,
+   "pe": 4.847327,
+   "pb": 1.603665,
    "roe": 0.3847,
-   "div_yield": 0.0317,
+   "div_yield": 0.0296,
    "news": null,
    "foreign_5d": -6472281000.0,
    "foreign_20d": -581408000.0,
@@ -19350,7 +19332,7 @@
     "signal": "STRONG SELL"
    },
    "long": {
-    "score": -3.7,
+    "score": -5.7,
     "signal": "HOLD"
    }
   },
@@ -19363,10 +19345,10 @@
    "chg_1d": -0.016484,
    "mcap": 6129099512600.0,
    "avg_value_20d": 6052456800.0,
-   "pe": 7.712305,
-   "pb": 0.926483,
+   "pe": 7.755632,
+   "pb": 0.931688,
    "roe": 0.12173,
-   "div_yield": 0.0894,
+   "div_yield": 0.0879,
    "news": null,
    "foreign_5d": 1939384000.0,
    "foreign_20d": 9451750800.0,
@@ -19395,10 +19377,10 @@
    "chg_1d": 0.009217,
    "mcap": 5945967822000.0,
    "avg_value_20d": 26943635950.0,
-   "pe": 10.822152,
+   "pe": 12.092098,
    "pb": null,
    "roe": 0.55656,
-   "div_yield": 0.023,
+   "div_yield": 0.0207,
    "news": null,
    "foreign_5d": -3530173500.0,
    "foreign_20d": -21790482000.0,
@@ -19427,7 +19409,7 @@
    "chg_1d": 0.034091,
    "mcap": 5797627919447.0,
    "avg_value_20d": 45316012020.0,
-   "pe": 245.45453,
+   "pe": 267.64706,
    "pb": null,
    "roe": 0.01893,
    "div_yield": 0.0,
@@ -19474,7 +19456,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": -40.1,
+    "score": -40.5,
     "signal": "SELL"
    },
    "long": {
@@ -19581,7 +19563,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": -33.0,
+    "score": -33.5,
     "signal": "SELL"
    },
    "long": {
@@ -20782,8 +20764,8 @@
      "items": 100
     },
     "https://www.kabarbursa.com/feed/insight-emiten.xml": {
-     "status": "ConnectTimeout",
-     "items": 0
+     "status": "OK",
+     "items": 50
     },
     "https://www.antaranews.com/rss/ekonomi-bursa.xml": {
      "status": "OK",
@@ -20799,25 +20781,35 @@
     }
    },
    "google": {
-    "ok": 109,
-    "fail": 1,
-    "items": 8430,
+    "ok": 107,
+    "fail": 3,
+    "items": 8158,
     "errors": {
-     "HTTP 429": 1
+     "HTTP 429": 3
     }
    },
    "skipped_budget": 0,
-   "recent_items": 1465,
+   "recent_items": 1401,
    "stocks_flagged": 5,
-   "seconds": 105
+   "seconds": 107
   },
   "items": {
    "DSSA": [
     {
-     "date": "2026-12-03",
-     "title": "Bos OJK Buka Suara Soal Kasus 3 Tersangka Penggoreng Saham DSSA",
-     "source": "",
-     "link": "https://www.cnbcindonesia.com/market/20261203135430-17-790858/bos-ojk-buka-suara-soal-kasus-3-tersangka-penggoreng-saham-dssa",
+     "date": "2026-12-04",
+     "title": "OJK Pantau Penyidikan Dugaan Manipulasi Saham DSSA",
+     "source": "Limapagi",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MaG5aSWpXbXJQOEN3ZjNBXzFxY3llVFpQTkUxc1JRQU9GT0NGTms4Q1Y0LXVKd3dneG1VaGZkWFFnWDFPWThSbng0cTFHd01falkyRjhhX1lsNWFTX1ZpXzAwRmxpVXB0aW9zYnlfT2RWSERhR2c?oc=5",
+     "categories": [
+      "Kasus hukum"
+     ],
+     "severity": "tinggi"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "OJK Kawal Penyidikan Dugaan Manipulasi Saham DSSA",
+     "source": "infotoday.id",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lLWdURXhIX204SzJocjVpa2FVUmlENkZYM1RKSlB6U2xFak13S0p0WTd1X0xvVlVHaWRaVFdRWXRXWEhNUlM3OGRHMjZFUGtUSTcwWUFQUkNkVFlQX0dpajlyNU5rZ3c4bnRIcGJYTHpXRG50WFE?oc=5",
      "categories": [
       "Kasus hukum"
      ],
@@ -20825,9 +20817,9 @@
     },
     {
      "date": "2026-12-03",
-     "title": "Bareskrim Tetapkan Tiga Tersangka Manipulasi Saham DSSA",
-     "source": "infotoday.id",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YcS1YSDNuQjRIb3NycGRSRE5LSnVuWkhfTkRZaU55LU5CMUkxTG5GVEtRbnpaVTNxN0hMRkcwSE8zRmxoSEhUZEtDMkdMV0pRM0VBZ2JMOThkU2Q5U1poemtHeC13WnQtbmgwbk5xWTFkNnF6?oc=5",
+     "title": "Bos OJK Buka Suara Soal Kasus 3 Tersangka Penggoreng Saham DSSA",
+     "source": "",
+     "link": "https://www.cnbcindonesia.com/market/20261203135430-17-790858/bos-ojk-buka-suara-soal-kasus-3-tersangka-penggoreng-saham-dssa",
      "categories": [
       "Kasus hukum"
      ],
@@ -20845,35 +20837,13 @@
     },
     {
      "date": "2026-12-03",
-     "title": "Tindaklanjuti Laporan OJK, Polri Tetapkan 3 Tersangka Kasus Saham DSSA",
-     "source": "Emitennews.com",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTld0RmhUTDB5d1c1V3o4NUY4bnVlalo4cGxONGFKelFzV3llNGFVQnhaMEZtYlpDMWU5MXRtSWNGOUR4dGVsYXltRlhGcUNCbjViTFRvRF9tcGF3VG5KQ1FlVTlhaGxjMDZBa2lrR2Z2Wl9NMGU3d3pldklMbUFSOERrRG1VcFMxMzZIYzdUUkhYNjNpaTNId3Fnai1GaEdkZTZZ?oc=5",
+     "title": "Bareskrim Tetapkan Tiga Tersangka Manipulasi Saham DSSA",
+     "source": "infotoday.id",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YcS1YSDNuQjRIb3NycGRSRE5LSnVuWkhfTkRZaU55LU5CMUkxTG5GVEtRbnpaVTNxN0hMRkcwSE8zRmxoSEhUZEtDMkdMV0pRM0VBZ2JMOThkU2Q5U1poemtHeC13WnQtbmgwbk5xWTFkNnF6?oc=5",
      "categories": [
       "Kasus hukum"
      ],
      "severity": "tinggi"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "OJK Ungkap Perkembangan Penyidikan Manipulasi Saham DSSA",
-     "source": "Demokratis.co.id",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94ZHJBdXBZU19kQmFtT2d0OHpRUmpvUnE0SUxYYmtFcG54dzlKd004YWczY0pFSHVpMkFjTHRwRV9uZDRCbm82eHpkNXRyczRuUzlrNkYzbmdqbW9hX1pKRTcxREhUYXBsUlhuMEVn?oc=5",
-     "categories": [
-      "Kasus hukum"
-     ],
-     "severity": "tinggi"
-    }
-   ],
-   "EMAS": [
-    {
-     "date": "2026-12-02",
-     "title": "Merdeka Gold (EMAS) Kantongi Restu Pemegang Saham untuk Private Placement 1,47 Miliar Saham",
-     "source": "SWA.co.id",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONWFUcXR1ZjZWcWpvSGV3QWtFdDBFYnZnWll0SUp6N3YxcVV4d180X0tVTlh4RjdZckZ3ZnhOWkYyTURJRXkxVlE2YUMzWlV6WFZYYnFKbGhBYUEyTjBpN2ZmbXFyTWc1YnVqd3VaVmpXem90YXZQSk1acDQ2dU9uME1ONDNfOUNxbWIyMUFoOHZJQnF0V29SaFdxSlM2V0RSQk9zSkRmSmxmT0tUTW53dFdleG0yYzUtVmc?oc=5",
-     "categories": [
-      "Private placement (dilusi)"
-     ],
-     "severity": "sedang"
     }
    ],
    "BRIS": [
@@ -20908,6 +20878,18 @@
       "Suspensi / delisting"
      ],
      "severity": "tinggi"
+    }
+   ],
+   "FORU": [
+    {
+     "date": "2026-12-02",
+     "title": "FORU Beri Pinjaman Rp 555 Miliar ke Anak Usaha dari Hasil Rights Issue",
+     "source": "investor.id",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZzU5czBrU21Ba1FCY19sdzdhc256MFdoMHRtLUtlVDFoLXRSX1M1Qy02NWZDNm1mYUo3NmFkcTNTMFdGRkJaUVlreDVld0stajZhaHFuUkh5Mld1YjNqREtPYU5aTTRIS3RQNlJRMXFIM0UwdUZrYWdxQVBIRTNpSVFKWTNOQWYxT0FLQ3ByWUFtM2RRb2JxR3hSWmpjQ1ZtLUM1YTdOZw?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
     }
    ],
    "CYBR": [
