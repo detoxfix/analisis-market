@@ -1191,11 +1191,11 @@
   "name": "PT Astra Otoparts Tbk",
   "sector": "Consumer Cyclical",
   "industry": "Auto Parts",
-  "pe": 6.019802,
-  "pb": 0.880265,
+  "pe": 5.80198,
+  "pb": 0.848413,
   "roe": 0.1476,
   "der": 0.03133,
-  "div_yield_raw": 7.65,
+  "div_yield_raw": 8.08,
   "eps_ttm": 505.0,
   "bvps": 3453.505,
   "fin_currency": "IDR",
@@ -1203,7 +1203,7 @@
   "eps_growth": 0.03,
   "rev_growth": 0.181,
   "shares": 4819733000.0,
-  "ts": "2026-11-19T19:08:39"
+  "ts": "2026-12-04T11:38:10"
  },
  "DSNG.JK": {
   "name": "PT Dharma Satya Nusantara Tbk",
