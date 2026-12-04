@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05 02:19",
+ "generated_at": "2026-12-05 04:35",
  "as_of": "2026-12-04",
  "demo": false,
  "data_status": {
@@ -5661,9 +5661,9 @@
      "news": [
       {
        "date": "2026-12-04",
-       "title": "Ada 3 Tersangka di Kasus Goreng Saham DSSA, OJK Pantau Perkembangan",
-       "source": "IDN Times",
-       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMklZRTBHWFBmdmdGeGFOLWZ3VDdGb2JtYXB6Wjc0Zm15UzZQS3pETGxQSmVpeWtpMGFMdnpwVFdFeTJwN25ucGhZSnlhQ1lhM2VyUzM3YW5qYTFnWW1FbU14YjNRZUI0XzVSYnF4S0cxX1k1MUVPOU96aGw0ZVZqWHNqbkc5Q1VqOFBaRWdpaWUzUmxtUHpQZ0ZCWkFqR2NkQ0stSlRCZmswVk1zQWM2bHhJeDFLdFktSGlhTHRlaE0yZ9IBxwFBVV95cUxOM0JuMGZEX2FMV3FQU1VuRk5TOFZYOVM0SXd5SElvYXRfbEZqbXAwQmVVQWxlLXktaWl1cGtwb1VoNmxPOTZHSjJ2cXRTei1wRTRuTGFCTUhwNV9wbm1iUUowUWVRTmtSM1o1ZXZPc2ZnSmNDdlF5YUstZjNqaG95bkRqZldQcHU2eGQtZ1NRbTJIdkxkM3VhNmtBUE5hSGx1eTQ0emE4QW1ZSVNRTDQwMkV5X0dPMWNwWDE4U0Vtak5YcFlKaXJB?oc=5",
+       "title": "OJK Pantau Penyidikan Dugaan Manipulasi Saham DSSA",
+       "source": "Limapagi",
+       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MaG5aSWpXbXJQOEN3ZjNBXzFxY3llVFpQTkUxc1JRQU9GT0NGTms4Q1Y0LXVKd3dneG1VaGZkWFFnWDFPWThSbng0cTFHd01falkyRjhhX1lsNWFTX1ZpXzAwRmxpVXB0aW9zYnlfT2RWSERhR2c?oc=5",
        "categories": [
         "Kasus hukum"
        ],
@@ -5674,16 +5674,6 @@
        "title": "OJK Kawal Penyidikan Dugaan Manipulasi Saham DSSA",
        "source": "cwibc.co.id",
        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LU0pGcWFVVThyUDFPNzlRb0piZFRZemVBbkR2dlVhemVFTklPV0VSWGt5X1BLYWotVFlRdmEtdFNnV3c4TUZER1VfeHVpT2o2WTd0ckhtb1JkUE1vdGV6UFpYNV9naWxqQW45azhLMA?oc=5",
-       "categories": [
-        "Kasus hukum"
-       ],
-       "severity": "tinggi"
-      },
-      {
-       "date": "2026-12-04",
-       "title": "OJK Pantau Penyidikan Dugaan Manipulasi Saham DSSA",
-       "source": "Limapagi",
-       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MaG5aSWpXbXJQOEN3ZjNBXzFxY3llVFpQTkUxc1JRQU9GT0NGTms4Q1Y0LXVKd3dneG1VaGZkWFFnWDFPWThSbng0cTFHd01falkyRjhhX1lsNWFTX1ZpXzAwRmxpVXB0aW9zYnlfT2RWSERhR2c?oc=5",
        "categories": [
         "Kasus hukum"
        ],
@@ -5704,6 +5694,16 @@
        "title": "Bos OJK Buka Suara Soal Kasus 3 Tersangka Penggoreng Saham DSSA",
        "source": "",
        "link": "https://www.cnbcindonesia.com/market/20261203135430-17-790858/bos-ojk-buka-suara-soal-kasus-3-tersangka-penggoreng-saham-dssa",
+       "categories": [
+        "Kasus hukum"
+       ],
+       "severity": "tinggi"
+      },
+      {
+       "date": "2026-12-03",
+       "title": "Polisi Tetapkan Tiga Tersangka Manipulasi Saham DSSA",
+       "source": "Peradaban.id",
+       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mbjNfQ3ZfR3JPSEpiRjhzdVlvNFllZXhkNkFmeG4wRHZWdnpCNmdWbzFTSnFNanlLTllwMjQzbmdxVlMxWlJkc3hic3ZOODUxLW5iN0JOT1ZUNTRTaTRFMkltYzBtMVpXbDlR?oc=5",
        "categories": [
         "Kasus hukum"
        ],
@@ -5897,7 +5897,18 @@
       "ADX 53: tren turun kuat"
      ],
      "risks": [],
-     "news": null,
+     "news": [
+      {
+       "date": "2026-12-03",
+       "title": "BEI Suspensi Saham MORA Usai Anjlok 91,78 Persen",
+       "source": "Demokratis.co.id",
+       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fYnlJYm1IXzJLNDhsQUk5Q2pzYzhnV1NOTXBKZERCWWtwdWFCSFdsbXBod19XLU5qc2RTWEZqTGUxSXlrdkU1ajRyNktyRHVlX0phM2Q1TGxYZTZDblVia0ZXY0N3QQ?oc=5",
+       "categories": [
+        "Suspensi / delisting"
+       ],
+       "severity": "tinggi"
+      }
+     ],
      "foreign_5d": -329256500.0,
      "foreign_20d": -4379847000.0,
      "foreign_20d_pct": -0.047538,
@@ -9028,7 +9039,38 @@
      "risks": [
       "ADX 29: tren naik kuat"
      ],
-     "news": null,
+     "news": [
+      {
+       "date": "2026-12-02",
+       "title": "Merdeka Gold (EMAS) Kantongi Restu Pemegang Saham untuk Private Placement 1,47 Miliar Saham",
+       "source": "SWA.co.id",
+       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONWFUcXR1ZjZWcWpvSGV3QWtFdDBFYnZnWll0SUp6N3YxcVV4d180X0tVTlh4RjdZckZ3ZnhOWkYyTURJRXkxVlE2YUMzWlV6WFZYYnFKbGhBYUEyTjBpN2ZmbXFyTWc1YnVqd3VaVmpXem90YXZQSk1acDQ2dU9uME1ONDNfOUNxbWIyMUFoOHZJQnF0V29SaFdxSlM2V0RSQk9zSkRmSmxmT0tUTW53dFdleG0yYzUtVmc?oc=5",
+       "categories": [
+        "Private placement (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-11-30",
+       "title": "Merdeka Gold (EMAS) Raih Restu Private Placement 1,47 Miliar Saham, Ini Prospeknya",
+       "source": "TradingView",
+       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc2U1dHBuM3NNdlpuLUJtNmRHZGp5VGh6SzVNNDdQekNRclRBaTl4VWVrWlNBT2RFR3RDS2lxUnJ6TnlJQW5fdklGUThXS18zSEI3XzdkVW9jbm5rQWF1OFQ4XzItZXQ5ZVRBVmhQWTZMZkFia3BTWmdtME4zMlU1eg?oc=5",
+       "categories": [
+        "Private placement (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-11-29",
+       "title": "Merdeka Gold (EMAS) Kantongi Restu Private Placement 1,47 Miliar Saham",
+       "source": "TradingView",
+       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OWkpxb2Q5T2lOMGJBSzRfbWtFMDVlYjNWZ2NCNDlaMEN3ZkIybFZtTklLdlRSdmIzQldadEV5OHpNT01MYWJ4eG9uR0RINVVZZWNTMFNrUE91T2RqMGZ2U090SHltQQ?oc=5",
+       "categories": [
+        "Private placement (dilusi)"
+       ],
+       "severity": "sedang"
+      }
+     ],
      "foreign_5d": -34230492000.0,
      "foreign_20d": 4128418000.0,
      "foreign_20d_pct": 0.003277,
@@ -14854,7 +14896,18 @@
       "DER 0.94x (utang rendah)",
       "Laba tumbuh +2% YoY"
      ],
-     "news": null,
+     "news": [
+      {
+       "date": "2026-12-03",
+       "title": "BEI Suspensi Saham MORA Usai Anjlok 91,78 Persen",
+       "source": "Demokratis.co.id",
+       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fYnlJYm1IXzJLNDhsQUk5Q2pzYzhnV1NOTXBKZERCWWtwdWFCSFdsbXBod19XLU5qc2RTWEZqTGUxSXlrdkU1ajRyNktyRHVlX0phM2Q1TGxYZTZDblVia0ZXY0N3QQ?oc=5",
+       "categories": [
+        "Suspensi / delisting"
+       ],
+       "severity": "tinggi"
+      }
+     ],
      "foreign_5d": -329256500.0,
      "foreign_20d": -4379847000.0,
      "foreign_20d_pct": -0.047538,
@@ -15822,7 +15875,38 @@
      "risks": [
       "Momentum 12 bulan +46%"
      ],
-     "news": null,
+     "news": [
+      {
+       "date": "2026-12-02",
+       "title": "Merdeka Gold (EMAS) Kantongi Restu Pemegang Saham untuk Private Placement 1,47 Miliar Saham",
+       "source": "SWA.co.id",
+       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONWFUcXR1ZjZWcWpvSGV3QWtFdDBFYnZnWll0SUp6N3YxcVV4d180X0tVTlh4RjdZckZ3ZnhOWkYyTURJRXkxVlE2YUMzWlV6WFZYYnFKbGhBYUEyTjBpN2ZmbXFyTWc1YnVqd3VaVmpXem90YXZQSk1acDQ2dU9uME1ONDNfOUNxbWIyMUFoOHZJQnF0V29SaFdxSlM2V0RSQk9zSkRmSmxmT0tUTW53dFdleG0yYzUtVmc?oc=5",
+       "categories": [
+        "Private placement (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-11-30",
+       "title": "Merdeka Gold (EMAS) Raih Restu Private Placement 1,47 Miliar Saham, Ini Prospeknya",
+       "source": "TradingView",
+       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc2U1dHBuM3NNdlpuLUJtNmRHZGp5VGh6SzVNNDdQekNRclRBaTl4VWVrWlNBT2RFR3RDS2lxUnJ6TnlJQW5fdklGUThXS18zSEI3XzdkVW9jbm5rQWF1OFQ4XzItZXQ5ZVRBVmhQWTZMZkFia3BTWmdtME4zMlU1eg?oc=5",
+       "categories": [
+        "Private placement (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-11-29",
+       "title": "Merdeka Gold (EMAS) Kantongi Restu Private Placement 1,47 Miliar Saham",
+       "source": "TradingView",
+       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OWkpxb2Q5T2lOMGJBSzRfbWtFMDVlYjNWZ2NCNDlaMEN3ZkIybFZtTklLdlRSdmIzQldadEV5OHpNT01MYWJ4eG9uR0RINVVZZWNTMFNrUE91T2RqMGZ2U090SHltQQ?oc=5",
+       "categories": [
+        "Private placement (dilusi)"
+       ],
+       "severity": "sedang"
+      }
+     ],
      "foreign_5d": -34230492000.0,
      "foreign_20d": 4128418000.0,
      "foreign_20d_pct": 0.003277,
@@ -16724,9 +16808,9 @@
    "news": [
     {
      "date": "2026-12-04",
-     "title": "Ada 3 Tersangka di Kasus Goreng Saham DSSA, OJK Pantau Perkembangan",
-     "source": "IDN Times",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMklZRTBHWFBmdmdGeGFOLWZ3VDdGb2JtYXB6Wjc0Zm15UzZQS3pETGxQSmVpeWtpMGFMdnpwVFdFeTJwN25ucGhZSnlhQ1lhM2VyUzM3YW5qYTFnWW1FbU14YjNRZUI0XzVSYnF4S0cxX1k1MUVPOU96aGw0ZVZqWHNqbkc5Q1VqOFBaRWdpaWUzUmxtUHpQZ0ZCWkFqR2NkQ0stSlRCZmswVk1zQWM2bHhJeDFLdFktSGlhTHRlaE0yZ9IBxwFBVV95cUxOM0JuMGZEX2FMV3FQU1VuRk5TOFZYOVM0SXd5SElvYXRfbEZqbXAwQmVVQWxlLXktaWl1cGtwb1VoNmxPOTZHSjJ2cXRTei1wRTRuTGFCTUhwNV9wbm1iUUowUWVRTmtSM1o1ZXZPc2ZnSmNDdlF5YUstZjNqaG95bkRqZldQcHU2eGQtZ1NRbTJIdkxkM3VhNmtBUE5hSGx1eTQ0emE4QW1ZSVNRTDQwMkV5X0dPMWNwWDE4U0Vtak5YcFlKaXJB?oc=5",
+     "title": "OJK Pantau Penyidikan Dugaan Manipulasi Saham DSSA",
+     "source": "Limapagi",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MaG5aSWpXbXJQOEN3ZjNBXzFxY3llVFpQTkUxc1JRQU9GT0NGTms4Q1Y0LXVKd3dneG1VaGZkWFFnWDFPWThSbng0cTFHd01falkyRjhhX1lsNWFTX1ZpXzAwRmxpVXB0aW9zYnlfT2RWSERhR2c?oc=5",
      "categories": [
       "Kasus hukum"
      ],
@@ -16737,16 +16821,6 @@
      "title": "OJK Kawal Penyidikan Dugaan Manipulasi Saham DSSA",
      "source": "cwibc.co.id",
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LU0pGcWFVVThyUDFPNzlRb0piZFRZemVBbkR2dlVhemVFTklPV0VSWGt5X1BLYWotVFlRdmEtdFNnV3c4TUZER1VfeHVpT2o2WTd0ckhtb1JkUE1vdGV6UFpYNV9naWxqQW45azhLMA?oc=5",
-     "categories": [
-      "Kasus hukum"
-     ],
-     "severity": "tinggi"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "OJK Pantau Penyidikan Dugaan Manipulasi Saham DSSA",
-     "source": "Limapagi",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MaG5aSWpXbXJQOEN3ZjNBXzFxY3llVFpQTkUxc1JRQU9GT0NGTms4Q1Y0LXVKd3dneG1VaGZkWFFnWDFPWThSbng0cTFHd01falkyRjhhX1lsNWFTX1ZpXzAwRmxpVXB0aW9zYnlfT2RWSERhR2c?oc=5",
      "categories": [
       "Kasus hukum"
      ],
@@ -16767,6 +16841,16 @@
      "title": "Bos OJK Buka Suara Soal Kasus 3 Tersangka Penggoreng Saham DSSA",
      "source": "",
      "link": "https://www.cnbcindonesia.com/market/20261203135430-17-790858/bos-ojk-buka-suara-soal-kasus-3-tersangka-penggoreng-saham-dssa",
+     "categories": [
+      "Kasus hukum"
+     ],
+     "severity": "tinggi"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "Polisi Tetapkan Tiga Tersangka Manipulasi Saham DSSA",
+     "source": "Peradaban.id",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mbjNfQ3ZfR3JPSEpiRjhzdVlvNFllZXhkNkFmeG4wRHZWdnpCNmdWbzFTSnFNanlLTllwMjQzbmdxVlMxWlJkc3hic3ZOODUxLW5iN0JOT1ZUNTRTaTRFMkltYzBtMVpXbDlR?oc=5",
      "categories": [
       "Kasus hukum"
      ],
@@ -16895,7 +16979,7 @@
    "price": 655.0,
    "chg_1d": 0.007692,
    "mcap": 76188340369500.0,
-   "avg_value_20d": 5777119779.321335,
+   "avg_value_20d": 5777146483.717051,
    "pe": 8.783784,
    "pb": 2.675767,
    "roe": 0.31578,
@@ -16964,7 +17048,38 @@
    "pb": null,
    "roe": -0.06502,
    "div_yield": 0.0,
-   "news": null,
+   "news": [
+    {
+     "date": "2026-12-02",
+     "title": "Merdeka Gold (EMAS) Kantongi Restu Pemegang Saham untuk Private Placement 1,47 Miliar Saham",
+     "source": "SWA.co.id",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONWFUcXR1ZjZWcWpvSGV3QWtFdDBFYnZnWll0SUp6N3YxcVV4d180X0tVTlh4RjdZckZ3ZnhOWkYyTURJRXkxVlE2YUMzWlV6WFZYYnFKbGhBYUEyTjBpN2ZmbXFyTWc1YnVqd3VaVmpXem90YXZQSk1acDQ2dU9uME1ONDNfOUNxbWIyMUFoOHZJQnF0V29SaFdxSlM2V0RSQk9zSkRmSmxmT0tUTW53dFdleG0yYzUtVmc?oc=5",
+     "categories": [
+      "Private placement (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "Merdeka Gold (EMAS) Raih Restu Private Placement 1,47 Miliar Saham, Ini Prospeknya",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc2U1dHBuM3NNdlpuLUJtNmRHZGp5VGh6SzVNNDdQekNRclRBaTl4VWVrWlNBT2RFR3RDS2lxUnJ6TnlJQW5fdklGUThXS18zSEI3XzdkVW9jbm5rQWF1OFQ4XzItZXQ5ZVRBVmhQWTZMZkFia3BTWmdtME4zMlU1eg?oc=5",
+     "categories": [
+      "Private placement (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-11-29",
+     "title": "Merdeka Gold (EMAS) Kantongi Restu Private Placement 1,47 Miliar Saham",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OWkpxb2Q5T2lOMGJBSzRfbWtFMDVlYjNWZ2NCNDlaMEN3ZkIybFZtTklLdlRSdmIzQldadEV5OHpNT01MYWJ4eG9uR0RINVVZZWNTMFNrUE91T2RqMGZ2U090SHltQQ?oc=5",
+     "categories": [
+      "Private placement (dilusi)"
+     ],
+     "severity": "sedang"
+    }
+   ],
    "foreign_5d": -34230492000.0,
    "foreign_20d": 4128418000.0,
    "foreign_20d_pct": 0.003277,
@@ -16991,7 +17106,7 @@
    "price": 740.0,
    "chg_1d": -0.026316,
    "mcap": 69372941352560.0,
-   "avg_value_20d": 383425448668.91705,
+   "avg_value_20d": 375643196128.16315,
    "pe": 30.266825,
    "pb": null,
    "roe": 0.06345,
@@ -17151,7 +17266,7 @@
    "price": 146.0,
    "chg_1d": -0.033113,
    "mcap": 54214967241928.0,
-   "avg_value_20d": 404593584587.2024,
+   "avg_value_20d": 392443958502.8915,
    "pe": 27.305605,
    "pb": null,
    "roe": 0.08073,
@@ -17369,7 +17484,18 @@
    "pb": 2.598971,
    "roe": 0.06203,
    "div_yield": 0.0,
-   "news": null,
+   "news": [
+    {
+     "date": "2026-12-03",
+     "title": "BEI Suspensi Saham MORA Usai Anjlok 91,78 Persen",
+     "source": "Demokratis.co.id",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fYnlJYm1IXzJLNDhsQUk5Q2pzYzhnV1NOTXBKZERCWWtwdWFCSFdsbXBod19XLU5qc2RTWEZqTGUxSXlrdkU1ajRyNktyRHVlX0phM2Q1TGxYZTZDblVia0ZXY0N3QQ?oc=5",
+     "categories": [
+      "Suspensi / delisting"
+     ],
+     "severity": "tinggi"
+    }
+   ],
    "foreign_5d": -329256500.0,
    "foreign_20d": -4379847000.0,
    "foreign_20d_pct": -0.047538,
@@ -17460,7 +17586,7 @@
    "price": 1060.0,
    "chg_1d": 0.004739,
    "mcap": 44015971802000.0,
-   "avg_value_20d": 45805387722.02049,
+   "avg_value_20d": 45805395660.76607,
    "pe": 12.449847,
    "pb": 2.38534,
    "roe": 0.19355,
@@ -17684,7 +17810,7 @@
    "price": 3670.0,
    "chg_1d": -0.026525,
    "mcap": 38681009239780.0,
-   "avg_value_20d": 52654678184.68692,
+   "avg_value_20d": 52654681821.075035,
    "pe": 13.491752,
    "pb": null,
    "roe": 0.06067,
@@ -18324,7 +18450,7 @@
    "price": 254.0,
    "chg_1d": -0.015504,
    "mcap": 21224158070776.0,
-   "avg_value_20d": 15455075402.298025,
+   "avg_value_20d": 15455467383.745667,
    "pe": 10.153846,
    "pb": 0.657065,
    "roe": 0.06545,
@@ -18484,7 +18610,7 @@
    "price": 2650.0,
    "chg_1d": 0.0,
    "mcap": 19233358680000.0,
-   "avg_value_20d": 22463355808.49213,
+   "avg_value_20d": 22250449669.02677,
    "pe": 5.36383,
    "pb": 0.508733,
    "roe": 0.07894,
@@ -18708,7 +18834,7 @@
    "price": 1440.0,
    "chg_1d": -0.006897,
    "mcap": 16886268289440.0,
-   "avg_value_20d": 52129283205.672775,
+   "avg_value_20d": 52129187114.2714,
    "pe": 3.510301,
    "pb": 0.789523,
    "roe": 0.25112,
@@ -18772,7 +18898,7 @@
    "price": 2930.0,
    "chg_1d": -0.023333,
    "mcap": 14121817690000.0,
-   "avg_value_20d": 5068597163.148878,
+   "avg_value_20d": 5069340437.172673,
    "pe": 5.80198,
    "pb": 0.848413,
    "roe": 0.1476,
@@ -18837,7 +18963,7 @@
    "chg_1d": 0.0,
    "mcap": 13004005000000.0,
    "avg_value_20d": 5312275010.158737,
-   "pe": 5.50382,
+   "pe": 5.639461,
    "pb": null,
    "roe": 0.47845,
    "div_yield": 0.2052,
@@ -18996,7 +19122,7 @@
    "price": 330.0,
    "chg_1d": -0.011976,
    "mcap": 11266889195430.0,
-   "avg_value_20d": 65766840551.2006,
+   "avg_value_20d": 66411966830.24243,
    "pe": 22.386059,
    "pb": 3.191133,
    "roe": 0.08349,
@@ -19060,7 +19186,7 @@
    "price": 64.0,
    "chg_1d": -0.044776,
    "mcap": 10884816472320.0,
-   "avg_value_20d": 9846352216.458546,
+   "avg_value_20d": 9846428730.544392,
    "pe": null,
    "pb": 1.948638,
    "roe": -0.44469,
@@ -19156,7 +19282,7 @@
    "price": 400.0,
    "chg_1d": -0.014778,
    "mcap": 10584000000000.0,
-   "avg_value_20d": 29261707799.2493,
+   "avg_value_20d": 29255135082.867867,
    "pe": 3.018812,
    "pb": null,
    "roe": 0.51382,
@@ -19252,7 +19378,7 @@
    "price": 318.0,
    "chg_1d": 0.019231,
    "mcap": 9785279220036.0,
-   "avg_value_20d": 114073997149.21744,
+   "avg_value_20d": 110612631947.27954,
    "pe": 315.15152,
    "pb": 3.511457,
    "roe": 0.01729,
@@ -19316,7 +19442,7 @@
    "price": 147.0,
    "chg_1d": 0.0,
    "mcap": 9344011382160.0,
-   "avg_value_20d": 5251937887.411745,
+   "avg_value_20d": 5252089494.777067,
    "pe": 8.941606,
    "pb": 1.405166,
    "roe": 0.1404,
@@ -19412,7 +19538,7 @@
    "price": 418.0,
    "chg_1d": -0.023364,
    "mcap": 8849630909416.0,
-   "avg_value_20d": 6680170769.797844,
+   "avg_value_20d": 6185216015.222013,
    "pe": 4.416925,
    "pb": 0.198216,
    "roe": 0.04552,
@@ -19637,10 +19763,10 @@
    "chg_1d": -0.012739,
    "mcap": 6781250000000.0,
    "avg_value_20d": 5377458240.106943,
-   "pe": 15.039062,
-   "pb": 3.17883,
+   "pe": 15.136719,
+   "pb": 3.199472,
    "roe": 0.22711,
-   "div_yield": 0.0199,
+   "div_yield": 0.0191,
    "news": null,
    "foreign_5d": -3595990600.0,
    "foreign_20d": -17237889400.0,
@@ -19656,7 +19782,7 @@
     "signal": "SELL"
    },
    "long": {
-    "score": -12.0,
+    "score": -16.0,
     "signal": "HOLD"
    }
   },
@@ -19668,7 +19794,7 @@
    "price": 1340.0,
    "chg_1d": -0.021898,
    "mcap": 6171051616000.0,
-   "avg_value_20d": 10160892640.633842,
+   "avg_value_20d": 10155204678.542702,
    "pe": 4.847327,
    "pb": 1.603665,
    "roe": 0.3847,
@@ -19829,8 +19955,8 @@
    "chg_1d": -0.017751,
    "mcap": 5315664166638.0,
    "avg_value_20d": 6642508566.337276,
-   "pe": 3.043323,
-   "pb": 0.169369,
+   "pe": 2.971715,
+   "pb": 0.165384,
    "roe": 0.05297,
    "div_yield": 0.0,
    "news": null,
@@ -21075,8 +21201,8 @@
      "items": 100
     },
     "https://www.kabarbursa.com/feed/insight-emiten.xml": {
-     "status": "OK",
-     "items": 50
+     "status": "ConnectTimeout",
+     "items": 0
     },
     "https://www.antaranews.com/rss/ekonomi-bursa.xml": {
      "status": "OK",
@@ -21094,20 +21220,20 @@
    "google": {
     "ok": 107,
     "fail": 0,
-    "items": 7886
+    "items": 10605
    },
    "skipped_budget": 0,
-   "recent_items": 1429,
-   "stocks_flagged": 2,
-   "seconds": 88
+   "recent_items": 1441,
+   "stocks_flagged": 4,
+   "seconds": 111
   },
   "items": {
    "DSSA": [
     {
      "date": "2026-12-04",
-     "title": "Ada 3 Tersangka di Kasus Goreng Saham DSSA, OJK Pantau Perkembangan",
-     "source": "IDN Times",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMklZRTBHWFBmdmdGeGFOLWZ3VDdGb2JtYXB6Wjc0Zm15UzZQS3pETGxQSmVpeWtpMGFMdnpwVFdFeTJwN25ucGhZSnlhQ1lhM2VyUzM3YW5qYTFnWW1FbU14YjNRZUI0XzVSYnF4S0cxX1k1MUVPOU96aGw0ZVZqWHNqbkc5Q1VqOFBaRWdpaWUzUmxtUHpQZ0ZCWkFqR2NkQ0stSlRCZmswVk1zQWM2bHhJeDFLdFktSGlhTHRlaE0yZ9IBxwFBVV95cUxOM0JuMGZEX2FMV3FQU1VuRk5TOFZYOVM0SXd5SElvYXRfbEZqbXAwQmVVQWxlLXktaWl1cGtwb1VoNmxPOTZHSjJ2cXRTei1wRTRuTGFCTUhwNV9wbm1iUUowUWVRTmtSM1o1ZXZPc2ZnSmNDdlF5YUstZjNqaG95bkRqZldQcHU2eGQtZ1NRbTJIdkxkM3VhNmtBUE5hSGx1eTQ0emE4QW1ZSVNRTDQwMkV5X0dPMWNwWDE4U0Vtak5YcFlKaXJB?oc=5",
+     "title": "OJK Pantau Penyidikan Dugaan Manipulasi Saham DSSA",
+     "source": "Limapagi",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MaG5aSWpXbXJQOEN3ZjNBXzFxY3llVFpQTkUxc1JRQU9GT0NGTms4Q1Y0LXVKd3dneG1VaGZkWFFnWDFPWThSbng0cTFHd01falkyRjhhX1lsNWFTX1ZpXzAwRmxpVXB0aW9zYnlfT2RWSERhR2c?oc=5",
      "categories": [
       "Kasus hukum"
      ],
@@ -21118,16 +21244,6 @@
      "title": "OJK Kawal Penyidikan Dugaan Manipulasi Saham DSSA",
      "source": "cwibc.co.id",
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LU0pGcWFVVThyUDFPNzlRb0piZFRZemVBbkR2dlVhemVFTklPV0VSWGt5X1BLYWotVFlRdmEtdFNnV3c4TUZER1VfeHVpT2o2WTd0ckhtb1JkUE1vdGV6UFpYNV9naWxqQW45azhLMA?oc=5",
-     "categories": [
-      "Kasus hukum"
-     ],
-     "severity": "tinggi"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "OJK Pantau Penyidikan Dugaan Manipulasi Saham DSSA",
-     "source": "Limapagi",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MaG5aSWpXbXJQOEN3ZjNBXzFxY3llVFpQTkUxc1JRQU9GT0NGTms4Q1Y0LXVKd3dneG1VaGZkWFFnWDFPWThSbng0cTFHd01falkyRjhhX1lsNWFTX1ZpXzAwRmxpVXB0aW9zYnlfT2RWSERhR2c?oc=5",
      "categories": [
       "Kasus hukum"
      ],
@@ -21152,6 +21268,48 @@
       "Kasus hukum"
      ],
      "severity": "tinggi"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "Polisi Tetapkan Tiga Tersangka Manipulasi Saham DSSA",
+     "source": "Peradaban.id",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mbjNfQ3ZfR3JPSEpiRjhzdVlvNFllZXhkNkFmeG4wRHZWdnpCNmdWbzFTSnFNanlLTllwMjQzbmdxVlMxWlJkc3hic3ZOODUxLW5iN0JOT1ZUNTRTaTRFMkltYzBtMVpXbDlR?oc=5",
+     "categories": [
+      "Kasus hukum"
+     ],
+     "severity": "tinggi"
+    }
+   ],
+   "EMAS": [
+    {
+     "date": "2026-12-02",
+     "title": "Merdeka Gold (EMAS) Kantongi Restu Pemegang Saham untuk Private Placement 1,47 Miliar Saham",
+     "source": "SWA.co.id",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONWFUcXR1ZjZWcWpvSGV3QWtFdDBFYnZnWll0SUp6N3YxcVV4d180X0tVTlh4RjdZckZ3ZnhOWkYyTURJRXkxVlE2YUMzWlV6WFZYYnFKbGhBYUEyTjBpN2ZmbXFyTWc1YnVqd3VaVmpXem90YXZQSk1acDQ2dU9uME1ONDNfOUNxbWIyMUFoOHZJQnF0V29SaFdxSlM2V0RSQk9zSkRmSmxmT0tUTW53dFdleG0yYzUtVmc?oc=5",
+     "categories": [
+      "Private placement (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-11-30",
+     "title": "Merdeka Gold (EMAS) Raih Restu Private Placement 1,47 Miliar Saham, Ini Prospeknya",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc2U1dHBuM3NNdlpuLUJtNmRHZGp5VGh6SzVNNDdQekNRclRBaTl4VWVrWlNBT2RFR3RDS2lxUnJ6TnlJQW5fdklGUThXS18zSEI3XzdkVW9jbm5rQWF1OFQ4XzItZXQ5ZVRBVmhQWTZMZkFia3BTWmdtME4zMlU1eg?oc=5",
+     "categories": [
+      "Private placement (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-11-29",
+     "title": "Merdeka Gold (EMAS) Kantongi Restu Private Placement 1,47 Miliar Saham",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OWkpxb2Q5T2lOMGJBSzRfbWtFMDVlYjNWZ2NCNDlaMEN3ZkIybFZtTklLdlRSdmIzQldadEV5OHpNT01MYWJ4eG9uR0RINVVZZWNTMFNrUE91T2RqMGZ2U090SHltQQ?oc=5",
+     "categories": [
+      "Private placement (dilusi)"
+     ],
+     "severity": "sedang"
     }
    ],
    "BRIS": [
@@ -21174,6 +21332,18 @@
       "Right issue (dilusi)"
      ],
      "severity": "sedang"
+    }
+   ],
+   "MORA": [
+    {
+     "date": "2026-12-03",
+     "title": "BEI Suspensi Saham MORA Usai Anjlok 91,78 Persen",
+     "source": "Demokratis.co.id",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fYnlJYm1IXzJLNDhsQUk5Q2pzYzhnV1NOTXBKZERCWWtwdWFCSFdsbXBod19XLU5qc2RTWEZqTGUxSXlrdkU1ajRyNktyRHVlX0phM2Q1TGxYZTZDblVia0ZXY0N3QQ?oc=5",
+     "categories": [
+      "Suspensi / delisting"
+     ],
+     "severity": "tinggi"
     }
    ]
   }
