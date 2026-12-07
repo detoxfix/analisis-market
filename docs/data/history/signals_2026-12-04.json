@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05 04:35",
+ "generated_at": "2026-12-07 11:25",
  "as_of": "2026-12-04",
  "demo": false,
  "data_status": {
@@ -9,8 +9,8 @@
   "stale": false,
   "text": null,
   "hourly": {
-   "filled": 787,
-   "date": "2026-12-04"
+   "filled": 0,
+   "date": null
   }
  },
  "params": {
@@ -838,9 +838,9 @@
      "price": 17775.0,
      "chg_1d": 0.021552,
      "mcap": 34200664200000.0,
-     "score": 85.0,
+     "score": 100.0,
      "signal": "STRONG BUY",
-     "confidence": 0.85,
+     "confidence": 1.0,
      "atr_pct": 0.034398,
      "reasons": [
       "Harga di atas EMA20 (tren pendek naik)",
@@ -876,8 +876,8 @@
      "when_buy": "Pasang antrean beli di 17.475 (koreksi ke area support), berlaku 3 hari bursa. Tidak terisi = batal, jangan dikejar.",
      "when_sell": "Jual 50% di TP1 lalu naikkan cut loss ke harga beli; sisanya di TP2. Cut loss bila harga menyentuh SL. Time-stop: jual sisa posisi setelah 15 hari bursa.",
      "held": null,
-     "weight_bucket": 0.191376,
-     "weight_total": 0.038275,
+     "weight_bucket": 0.217793,
+     "weight_total": 0.043559,
      "lots": 2,
      "position_value": 3495000.0,
      "max_loss_value": 310000.0,
@@ -992,8 +992,8 @@
      "when_buy": "Pasang antrean beli di 7.350 (koreksi ke area support), berlaku 3 hari bursa. Tidak terisi = batal, jangan dikejar.",
      "when_sell": "Jual 50% di TP1 lalu naikkan cut loss ke harga beli; sisanya di TP2. Cut loss bila harga menyentuh SL. Time-stop: jual sisa posisi setelah 15 hari bursa.",
      "held": null,
-     "weight_bucket": 0.219332,
-     "weight_total": 0.043866,
+     "weight_bucket": 0.212167,
+     "weight_total": 0.042433,
      "lots": 5,
      "position_value": 3675000.0,
      "max_loss_value": 250000.0,
@@ -1108,11 +1108,11 @@
      "when_buy": "Pasang antrean beli di 4.860 (koreksi ke area support), berlaku 3 hari bursa. Tidak terisi = batal, jangan dikejar.",
      "when_sell": "Jual 50% di TP1 lalu naikkan cut loss ke harga beli; sisanya di TP2. Cut loss bila harga menyentuh SL. Time-stop: jual sisa posisi setelah 15 hari bursa.",
      "held": null,
-     "weight_bucket": 0.196849,
-     "weight_total": 0.03937,
-     "lots": 8,
-     "position_value": 3888000.0,
-     "max_loss_value": 296000.0,
+     "weight_bucket": 0.190419,
+     "weight_total": 0.038084,
+     "lots": 7,
+     "position_value": 3402000.0,
+     "max_loss_value": 259000.0,
      "lots_limited_by_risk": false,
      "spark": [
       4470.0,
@@ -1224,11 +1224,11 @@
      "when_buy": "Pasang antrean beli di 1.640 (koreksi ke area support), berlaku 3 hari bursa. Tidak terisi = batal, jangan dikejar.",
      "when_sell": "Jual 50% di TP1 lalu naikkan cut loss ke harga beli; sisanya di TP2. Cut loss bila harga menyentuh SL. Time-stop: jual sisa posisi setelah 15 hari bursa.",
      "held": null,
-     "weight_bucket": 0.219974,
-     "weight_total": 0.043995,
-     "lots": 26,
-     "position_value": 4264000.0,
-     "max_loss_value": 286000.0,
+     "weight_bucket": 0.212788,
+     "weight_total": 0.042558,
+     "lots": 25,
+     "position_value": 4100000.0,
+     "max_loss_value": 275000.0,
      "lots_limited_by_risk": false,
      "spark": [
       1740.0,
@@ -1340,11 +1340,11 @@
      "when_buy": "Pasang antrean beli di 3.110 (koreksi ke area support), berlaku 3 hari bursa. Tidak terisi = batal, jangan dikejar.",
      "when_sell": "Jual 50% di TP1 lalu naikkan cut loss ke harga beli; sisanya di TP2. Cut loss bila harga menyentuh SL. Time-stop: jual sisa posisi setelah 15 hari bursa.",
      "held": null,
-     "weight_bucket": 0.172468,
-     "weight_total": 0.034494,
-     "lots": 11,
-     "position_value": 3421000.0,
-     "max_loss_value": 297000.0,
+     "weight_bucket": 0.166834,
+     "weight_total": 0.033367,
+     "lots": 10,
+     "position_value": 3110000.0,
+     "max_loss_value": 270000.0,
      "lots_limited_by_risk": false,
      "spark": [
       3080.0,
@@ -3278,103 +3278,6 @@
      ]
     },
     {
-     "ticker": "TKIM.JK",
-     "code": "TKIM",
-     "name": "PT Pabrik Kertas Tjiwi Kimia Tbk",
-     "sector": "Basic Materials",
-     "horizon": "short",
-     "price": 5450.0,
-     "chg_1d": -0.026786,
-     "mcap": 16967068456500.0,
-     "score": -44.5,
-     "signal": "SELL",
-     "confidence": 0.445,
-     "atr_pct": 0.047335,
-     "reasons": [
-      "Harga di bawah EMA20 (tren pendek turun)",
-      "EMA9 di bawah EMA20 (dead cross pendek)",
-      "Volume 1.5x rata-rata pada hari turun (distribusi)"
-     ],
-     "risks": [
-      "IHSG di atas EMA20 (pasar mendukung)",
-      "Histogram MACD positif & menguat"
-     ],
-     "news": null,
-     "foreign_5d": -12450770000.0,
-     "foreign_20d": -19152935000.0,
-     "foreign_20d_pct": -0.113423,
-     "foreign_days": 20,
-     "foreign_last": "2026-11-20",
-     "action": "Kurangi 50% posisi",
-     "sell_portion": 0.5,
-     "sell_zone_low": 5450.0,
-     "sell_zone_high": 5575.0,
-     "breakdown_level": 5375.0,
-     "when_sell": "Kurangi saat pantulan ke area jual. Sisa posisi: cut loss bila close di bawah level breakdown. Jangan buka posisi beli baru selama sinyal SELL.",
-     "spark": [
-      7900.0,
-      7800.0,
-      7625.0,
-      7575.0,
-      7525.0,
-      7500.0,
-      7250.0,
-      7450.0,
-      7200.0,
-      7125.0,
-      7125.0,
-      7200.0,
-      7175.0,
-      6925.0,
-      7050.0,
-      7200.0,
-      7400.0,
-      7275.0,
-      7300.0,
-      7425.0,
-      7525.0,
-      7300.0,
-      7125.0,
-      7075.0,
-      6050.0,
-      5950.0,
-      6450.0,
-      6525.0,
-      6450.0,
-      6575.0,
-      6500.0,
-      6675.0,
-      6525.0,
-      6150.0,
-      6225.0,
-      6225.0,
-      5850.0,
-      5875.0,
-      6150.0,
-      6200.0,
-      6125.0,
-      6150.0,
-      6200.0,
-      6275.0,
-      6350.0,
-      6250.0,
-      6050.0,
-      5950.0,
-      5675.0,
-      5575.0,
-      5525.0,
-      5525.0,
-      5500.0,
-      5450.0,
-      5675.0,
-      5550.0,
-      5675.0,
-      5600.0,
-      5600.0,
-      5450.0
-     ]
-    },
-    {
      "ticker": "HRTA.JK",
      "code": "HRTA",
      "name": "PT Hartadinata Abadi Tbk",
@@ -3390,7 +3293,7 @@
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
-      "Volume 1.8x rata-rata pada hari turun (distribusi)"
+      "Volume 2.5x rata-rata pada hari turun (distribusi)"
      ],
      "risks": [
       "IHSG di atas EMA20 (pasar mendukung)",
@@ -3758,6 +3661,103 @@
       466.0,
       462.0,
       462.0
+     ]
+    },
+    {
+     "ticker": "ARCI.JK",
+     "code": "ARCI",
+     "name": "PT Archi Indonesia Tbk",
+     "sector": "Basic Materials",
+     "horizon": "short",
+     "price": 865.0,
+     "chg_1d": -0.038889,
+     "mcap": 21828275000000.0,
+     "score": -35.5,
+     "signal": "SELL",
+     "confidence": 0.355,
+     "atr_pct": 0.061602,
+     "reasons": [
+      "Harga di bawah EMA20 (tren pendek turun)",
+      "EMA9 di bawah EMA20 (dead cross pendek)",
+      "Volume 1.5x rata-rata pada hari turun (distribusi)"
+     ],
+     "risks": [
+      "IHSG di atas EMA20 (pasar mendukung)",
+      "Histogram MACD positif & menguat"
+     ],
+     "news": null,
+     "foreign_5d": -18149755500.0,
+     "foreign_20d": -76222867500.0,
+     "foreign_20d_pct": -0.099497,
+     "foreign_days": 20,
+     "foreign_last": "2026-11-20",
+     "action": "Kurangi 50% posisi",
+     "sell_portion": 0.5,
+     "sell_zone_low": 865.0,
+     "sell_zone_high": 890.0,
+     "breakdown_level": 765.0,
+     "when_sell": "Kurangi saat pantulan ke area jual. Sisa posisi: cut loss bila close di bawah level breakdown. Jangan buka posisi beli baru selama sinyal SELL.",
+     "spark": [
+      1310.0,
+      1335.0,
+      1330.0,
+      1340.0,
+      1380.0,
+      1345.0,
+      1305.0,
+      1350.0,
+      1305.0,
+      1300.0,
+      1250.0,
+      1225.0,
+      1230.0,
+      1210.0,
+      1240.0,
+      1285.0,
+      1270.0,
+      1265.0,
+      1240.0,
+      1315.0,
+      1245.0,
+      1245.0,
+      1230.0,
+      1205.0,
+      1025.0,
+      955.0,
+      1005.0,
+      1000.0,
+      1040.0,
+      1045.0,
+      1025.0,
+      975.0,
+      990.0,
+      930.0,
+      865.0,
+      875.0,
+      815.0,
+      870.0,
+      975.0,
+      935.0,
+      960.0,
+      1025.0,
+      995.0,
+      940.0,
+      955.0,
+      890.0,
+      870.0,
+      815.0,
+      795.0,
+      785.0,
+      815.0,
+      815.0,
+      780.0,
+      800.0,
+      850.0,
+      870.0,
+      880.0,
+      865.0,
+      900.0,
+      865.0
      ]
     }
    ]
@@ -5701,9 +5701,9 @@
       },
       {
        "date": "2026-12-03",
-       "title": "Polisi Tetapkan Tiga Tersangka Manipulasi Saham DSSA",
-       "source": "Peradaban.id",
-       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mbjNfQ3ZfR3JPSEpiRjhzdVlvNFllZXhkNkFmeG4wRHZWdnpCNmdWbzFTSnFNanlLTllwMjQzbmdxVlMxWlJkc3hic3ZOODUxLW5iN0JOT1ZUNTRTaTRFMkltYzBtMVpXbDlR?oc=5",
+       "title": "OJK Harap Kasus Saham DSSA Tak Berhenti di Tiga Tersangka",
+       "source": "detikFinance",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOEdTZWRmamM4VkxZeVZ6TXBQRUxJZUx2X3RqY3FLRVRNQVdCMnZ3SWRRdFltdGg1S2JPUTNvRHZGQXpIRVVPMVFOQkROMVp0X01zZFlvcnlwdWZaMG13NXUzMUVjSmUxQWU2R0lBeWVOdEhhdU9KdzV3cDZ3UFdOUkhJRmhGSWxYdXlRdzNlQ1NtUi1uY3Z2d21VdWt4ZW1GNEJINGQ2ODhwUFF3NXfSAbMBQVVfeXFMT2lpclBvaEFZcUxaZDRDT3ZPMTBOdl9IVlVXUl9vdW05TVBmazRmWDZieVNpak1jamZrZTM4LWhyajVZNTQxOVp3MWxLT3U3SEM4cUw0NGIzaklqcnZEZkNjSFNHbUtPRFlBS0JuenVqbGM0UXRLdFkzRllUUTk5dnR0aUxpTEcxNG5pcTJXT0RHd2d3aGQ5QkJ6ejNSX01nVzlLWGcyVGF0NXQ2bUVEekVlSnc?oc=5",
        "categories": [
         "Kasus hukum"
        ],
@@ -5890,7 +5890,7 @@
      "score": -85.0,
      "signal": "STRONG SELL",
      "confidence": 0.85,
-     "atr_pct": 0.1319,
+     "atr_pct": 0.122479,
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -5917,11 +5917,10 @@
      "action": "Jual seluruh posisi",
      "sell_portion": 1.0,
      "sell_zone_low": 990.0,
-     "sell_zone_high": 1055.0,
+     "sell_zone_high": 1050.0,
      "breakdown_level": 970.0,
      "when_sell": "Jual saat pantulan (rebound) ke area jual pada T+1/T+2; jangan menunggu. Jangan buka posisi beli baru selama sinyal SELL.",
      "spark": [
-      5175.0,
       5050.0,
       5100.0,
       5100.0,
@@ -5978,6 +5977,7 @@
       1000.0,
       995.0,
       1000.0,
+      990.0,
       990.0,
       990.0,
       990.0
@@ -7903,7 +7903,28 @@
       "Momentum 3 bulan -41.1%"
      ],
      "risks": [],
-     "news": null,
+     "news": [
+      {
+       "date": "2026-12-06",
+       "title": "Jadwal Molor, Emiten Isam (PACK) Mau Rights Issue Rp8,19T Dilusi Jumbo",
+       "source": "Emitennews.com",
+       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM0NJMVY4Y1lLdnRCTzg0c2RXbF9NM1k5eUZxaXVBSTdYTkpfMk8wdUpLYnVmbGFnaTRqbFB6R3pfSEUweXRrRHFyU0ZoaHB4RXZFclBQS09DQXFWbHdwazRDWGY4YjVERXFCU1VuMTFNOU5QS203UThEaW1pSFZzdkFvQXlGZ2RaVjlkR0E4NFF5c3hqWnAzUW9n?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-05",
+       "title": "Rights Issue Rp8,19 Triliun PACK Disorot OJK, RUPSLB Ditunda Lagi",
+       "source": "Ibukotakini",
+       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUmVZOUFJY0VpUWp0aWh1UV8wR1FxZVhmZmJfMlpkUlhEOUFYLXFoU19LckFiTlltaTAyYnduOU9XeURsWl9URUpSLTJEeWNjaURiNE1JRmJqcXVfeHJ6YWNYZzZnQmdybGFmbVdva3RKRGctYnIzVUxPbEpTME1veTZ1NjN4ZE02UHk3MXg0SC01bFhib01TMDNB0gGYAUFVX3lxTE1jSXlHZ05yQXFxLTA2WmEzWTZiZnVVanpJRzlocHhyU1BtVnh4ZHB4R3ZIQjNIc3VYMkF0eHN0UFZ3Yk9lSGdaQW13cDEtbVoxZnZNZFB6b2pqNU02c0xGZ3JSYVZjU3NrbHUzT3Fsc2tsVGRoeGtRWjBEU0lBa1dBckl5eVlKNlZNOXJxSFdsYWRlS213clY2?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      }
+     ],
      "foreign_5d": -29731854200.0,
      "foreign_20d": -60175614000.0,
      "foreign_20d_pct": -0.031349,
@@ -9054,17 +9075,7 @@
        "date": "2026-11-30",
        "title": "Merdeka Gold (EMAS) Raih Restu Private Placement 1,47 Miliar Saham, Ini Prospeknya",
        "source": "TradingView",
-       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc2U1dHBuM3NNdlpuLUJtNmRHZGp5VGh6SzVNNDdQekNRclRBaTl4VWVrWlNBT2RFR3RDS2lxUnJ6TnlJQW5fdklGUThXS18zSEI3XzdkVW9jbm5rQWF1OFQ4XzItZXQ5ZVRBVmhQWTZMZkFia3BTWmdtME4zMlU1eg?oc=5",
-       "categories": [
-        "Private placement (dilusi)"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-11-29",
-       "title": "Merdeka Gold (EMAS) Kantongi Restu Private Placement 1,47 Miliar Saham",
-       "source": "TradingView",
-       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OWkpxb2Q5T2lOMGJBSzRfbWtFMDVlYjNWZ2NCNDlaMEN3ZkIybFZtTklLdlRSdmIzQldadEV5OHpNT01MYWJ4eG9uR0RINVVZZWNTMFNrUE91T2RqMGZ2U090SHltQQ?oc=5",
+       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WOG93djQzZWtVa2lZMFNydDYzdWw1RDVmNE45TUJ2TnNiOG5pMTd1ekxpczEwSGVuallBVC1ES0lzdjRDajY0YlBfSnBmWkhCM2VTRExxZWlvNGE3ZkZGY0d0b3ItZw?oc=5",
        "categories": [
         "Private placement (dilusi)"
        ],
@@ -14886,10 +14897,10 @@
      "score": -55.5,
      "signal": "SELL",
      "confidence": 0.555,
-     "atr_pct": 0.1319,
+     "atr_pct": 0.122479,
      "reasons": [
       "Harga di bawah SMA200 (downtrend primer)",
-      "Momentum 12 bulan -70%",
+      "Momentum 12 bulan -72%",
       "SMA200 menurun"
      ],
      "risks": [
@@ -14916,11 +14927,10 @@
      "action": "Kurangi 50% posisi",
      "sell_portion": 0.5,
      "sell_zone_low": 990.0,
-     "sell_zone_high": 1055.0,
+     "sell_zone_high": 1050.0,
      "breakdown_level": 970.0,
      "when_sell": "Kurangi saat pantulan ke area jual. Sisa posisi: cut loss bila close di bawah level breakdown. Jangan buka posisi beli baru selama sinyal SELL.",
      "spark": [
-      5175.0,
       5050.0,
       5100.0,
       5100.0,
@@ -14977,6 +14987,7 @@
       1000.0,
       995.0,
       1000.0,
+      990.0,
       990.0,
       990.0,
       990.0
@@ -15890,17 +15901,7 @@
        "date": "2026-11-30",
        "title": "Merdeka Gold (EMAS) Raih Restu Private Placement 1,47 Miliar Saham, Ini Prospeknya",
        "source": "TradingView",
-       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc2U1dHBuM3NNdlpuLUJtNmRHZGp5VGh6SzVNNDdQekNRclRBaTl4VWVrWlNBT2RFR3RDS2lxUnJ6TnlJQW5fdklGUThXS18zSEI3XzdkVW9jbm5rQWF1OFQ4XzItZXQ5ZVRBVmhQWTZMZkFia3BTWmdtME4zMlU1eg?oc=5",
-       "categories": [
-        "Private placement (dilusi)"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-11-29",
-       "title": "Merdeka Gold (EMAS) Kantongi Restu Private Placement 1,47 Miliar Saham",
-       "source": "TradingView",
-       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OWkpxb2Q5T2lOMGJBSzRfbWtFMDVlYjNWZ2NCNDlaMEN3ZkIybFZtTklLdlRSdmIzQldadEV5OHpNT01MYWJ4eG9uR0RINVVZZWNTMFNrUE91T2RqMGZ2U090SHltQQ?oc=5",
+       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WOG93djQzZWtVa2lZMFNydDYzdWw1RDVmNE45TUJ2TnNiOG5pMTd1ekxpczEwSGVuallBVC1ES0lzdjRDajY0YlBfSnBmWkhCM2VTRExxZWlvNGE3ZkZGY0d0b3ItZw?oc=5",
        "categories": [
         "Private placement (dilusi)"
        ],
@@ -16480,7 +16481,7 @@
    "price": 6100.0,
    "chg_1d": 0.02521,
    "mcap": 744458026950000.0,
-   "avg_value_20d": 1114425658114.974,
+   "avg_value_20d": 1117592826852.0703,
    "pe": 12.318841,
    "pb": 2.578894,
    "roe": 0.21199,
@@ -16512,7 +16513,7 @@
    "price": 3100.0,
    "chg_1d": 0.009772,
    "mcap": 465134575919700.0,
-   "avg_value_20d": 708657757913.5776,
+   "avg_value_20d": 709015496400.0,
    "pe": 7.274881,
    "pb": 1.365077,
    "roe": 0.18742,
@@ -16544,7 +16545,7 @@
    "price": 2880.0,
    "chg_1d": 0.028571,
    "mcap": 385304313600000.0,
-   "avg_value_20d": 85014777157.71754,
+   "avg_value_20d": 84357741100.0,
    "pe": 137.59213,
    "pb": null,
    "roe": 0.20714,
@@ -16576,7 +16577,7 @@
    "price": 4000.0,
    "chg_1d": 0.0,
    "mcap": 369599999984000.0,
-   "avg_value_20d": 562370010820.7285,
+   "avg_value_20d": 562847271750.0,
    "pe": 5.821484,
    "pb": 1.269662,
    "roe": 0.21758,
@@ -16608,7 +16609,7 @@
    "price": 9350.0,
    "chg_1d": -0.033592,
    "mcap": 311666682250000.0,
-   "avg_value_20d": 7996462358.91662,
+   "avg_value_20d": 8065771250.0,
    "pe": 26.709549,
    "pb": null,
    "roe": 0.326,
@@ -16640,7 +16641,7 @@
    "price": 3630.0,
    "chg_1d": -0.029412,
    "mcap": 263241130091280.0,
-   "avg_value_20d": 152523270388.69226,
+   "avg_value_20d": 152755347450.0,
    "pe": 12.096122,
    "pb": null,
    "roe": 0.23271,
@@ -16672,7 +16673,7 @@
    "price": 5700.0,
    "chg_1d": 0.022422,
    "mcap": 230756252898000.0,
-   "avg_value_20d": 271163728553.14517,
+   "avg_value_20d": 271466267750.0,
    "pe": 7.47319,
    "pb": 0.929255,
    "roe": 0.11631,
@@ -16704,7 +16705,7 @@
    "price": 2120.0,
    "chg_1d": 0.019231,
    "mcap": 210011899192000.0,
-   "avg_value_20d": 360171905210.5482,
+   "avg_value_20d": 360176849850.0,
    "pe": 12.748222,
    "pb": 1.674733,
    "roe": 0.16298,
@@ -16736,7 +16737,7 @@
    "price": 3640.0,
    "chg_1d": 0.005525,
    "mcap": 134404596821040.0,
-   "avg_value_20d": 150415425842.25995,
+   "avg_value_20d": 150373190700.0,
    "pe": 6.41844,
    "pb": 0.794202,
    "roe": 0.1216,
@@ -16768,7 +16769,7 @@
    "price": 1400.0,
    "chg_1d": -0.017544,
    "mcap": 121116163128800.0,
-   "avg_value_20d": 155016753034.50485,
+   "avg_value_20d": 154397691325.0,
    "pe": 413.0435,
    "pb": null,
    "roe": 0.03797,
@@ -16800,7 +16801,7 @@
    "price": 600.0,
    "chg_1d": -0.016393,
    "mcap": 115582848000000.0,
-   "avg_value_20d": 57762836340.24701,
+   "avg_value_20d": 57549351525.0,
    "pe": 21.269176,
    "pb": null,
    "roe": 0.18789,
@@ -16848,9 +16849,9 @@
     },
     {
      "date": "2026-12-03",
-     "title": "Polisi Tetapkan Tiga Tersangka Manipulasi Saham DSSA",
-     "source": "Peradaban.id",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mbjNfQ3ZfR3JPSEpiRjhzdVlvNFllZXhkNkFmeG4wRHZWdnpCNmdWbzFTSnFNanlLTllwMjQzbmdxVlMxWlJkc3hic3ZOODUxLW5iN0JOT1ZUNTRTaTRFMkltYzBtMVpXbDlR?oc=5",
+     "title": "OJK Harap Kasus Saham DSSA Tak Berhenti di Tiga Tersangka",
+     "source": "detikFinance",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOEdTZWRmamM4VkxZeVZ6TXBQRUxJZUx2X3RqY3FLRVRNQVdCMnZ3SWRRdFltdGg1S2JPUTNvRHZGQXpIRVVPMVFOQkROMVp0X01zZFlvcnlwdWZaMG13NXUzMUVjSmUxQWU2R0lBeWVOdEhhdU9KdzV3cDZ3UFdOUkhJRmhGSWxYdXlRdzNlQ1NtUi1uY3Z2d21VdWt4ZW1GNEJINGQ2ODhwUFF3NXfSAbMBQVVfeXFMT2lpclBvaEFZcUxaZDRDT3ZPMTBOdl9IVlVXUl9vdW05TVBmazRmWDZieVNpak1jamZrZTM4LWhyajVZNTQxOVp3MWxLT3U3SEM4cUw0NGIzaklqcnZEZkNjSFNHbUtPRFlBS0JuenVqbGM0UXRLdFkzRllUUTk5dnR0aUxpTEcxNG5pcTJXT0RHd2d3aGQ5QkJ6ejNSX01nVzlLWGcyVGF0NXQ2bUVEekVlSnc?oc=5",
      "categories": [
       "Kasus hukum"
      ],
@@ -16883,7 +16884,7 @@
    "price": 24575.0,
    "chg_1d": -0.017,
    "mcap": 91668070967200.0,
-   "avg_value_20d": 65746040532.44157,
+   "avg_value_20d": 65247658000.0,
    "pe": 11.389522,
    "pb": 0.869822,
    "roe": 0.0741,
@@ -16915,7 +16916,7 @@
    "price": 7225.0,
    "chg_1d": 0.0,
    "mcap": 84257285300000.0,
-   "avg_value_20d": 37381275338.10906,
+   "avg_value_20d": 37622808625.0,
    "pe": 10.176056,
    "pb": 1.522794,
    "roe": 0.13506,
@@ -16947,7 +16948,7 @@
    "price": 9950.0,
    "chg_1d": -0.067916,
    "mcap": 77479573012000.0,
-   "avg_value_20d": 138842431394.7968,
+   "avg_value_20d": 140400907250.0,
    "pe": 5.62873,
    "pb": null,
    "roe": 0.23995,
@@ -16979,7 +16980,7 @@
    "price": 655.0,
    "chg_1d": 0.007692,
    "mcap": 76188340369500.0,
-   "avg_value_20d": 5777146483.717051,
+   "avg_value_20d": 5809582575.0,
    "pe": 8.783784,
    "pb": 2.675767,
    "roe": 0.31578,
@@ -17011,7 +17012,7 @@
    "price": 2600.0,
    "chg_1d": -0.003831,
    "mcap": 74881284920000.0,
-   "avg_value_20d": 80731088066.80135,
+   "avg_value_20d": 81052207650.0,
    "pe": 6.58459,
    "pb": null,
    "roe": 0.14188,
@@ -17043,7 +17044,7 @@
    "price": 4780.0,
    "chg_1d": -0.062745,
    "mcap": 70415929766800.0,
-   "avg_value_20d": 48671658342.79207,
+   "avg_value_20d": 48800190425.0,
    "pe": null,
    "pb": null,
    "roe": -0.06502,
@@ -17063,17 +17064,7 @@
      "date": "2026-11-30",
      "title": "Merdeka Gold (EMAS) Raih Restu Private Placement 1,47 Miliar Saham, Ini Prospeknya",
      "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc2U1dHBuM3NNdlpuLUJtNmRHZGp5VGh6SzVNNDdQekNRclRBaTl4VWVrWlNBT2RFR3RDS2lxUnJ6TnlJQW5fdklGUThXS18zSEI3XzdkVW9jbm5rQWF1OFQ4XzItZXQ5ZVRBVmhQWTZMZkFia3BTWmdtME4zMlU1eg?oc=5",
-     "categories": [
-      "Private placement (dilusi)"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-11-29",
-     "title": "Merdeka Gold (EMAS) Kantongi Restu Private Placement 1,47 Miliar Saham",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OWkpxb2Q5T2lOMGJBSzRfbWtFMDVlYjNWZ2NCNDlaMEN3ZkIybFZtTklLdlRSdmIzQldadEV5OHpNT01MYWJ4eG9uR0RINVVZZWNTMFNrUE91T2RqMGZ2U090SHltQQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WOG93djQzZWtVa2lZMFNydDYzdWw1RDVmNE45TUJ2TnNiOG5pMTd1ekxpczEwSGVuallBVC1ES0lzdjRDajY0YlBfSnBmWkhCM2VTRExxZWlvNGE3ZkZGY0d0b3ItZw?oc=5",
      "categories": [
       "Private placement (dilusi)"
      ],
@@ -17106,7 +17097,7 @@
    "price": 740.0,
    "chg_1d": -0.026316,
    "mcap": 69372941352560.0,
-   "avg_value_20d": 375643196128.16315,
+   "avg_value_20d": 376178621425.0,
    "pe": 30.266825,
    "pb": null,
    "roe": 0.06345,
@@ -17138,7 +17129,7 @@
    "price": 2770.0,
    "chg_1d": -0.010714,
    "mcap": 66565218288250.0,
-   "avg_value_20d": 164059772514.71176,
+   "avg_value_20d": 164568769900.0,
    "pe": 7.559395,
    "pb": 1.696459,
    "roe": 0.28695,
@@ -17170,7 +17161,7 @@
    "price": 7425.0,
    "chg_1d": 0.00678,
    "mcap": 65194666762500.0,
-   "avg_value_20d": 53474903226.818275,
+   "avg_value_20d": 53527031875.0,
    "pe": 6.069959,
    "pb": 0.81086,
    "roe": 0.13095,
@@ -17202,7 +17193,7 @@
    "price": 1665.0,
    "chg_1d": 0.009091,
    "mcap": 63519750000000.0,
-   "avg_value_20d": 33407837168.406963,
+   "avg_value_20d": 33397098725.0,
    "pe": 17.795513,
    "pb": 14.902591,
    "roe": 1.01963,
@@ -17234,7 +17225,7 @@
    "price": 3180.0,
    "chg_1d": -0.042169,
    "mcap": 57842616989640.0,
-   "avg_value_20d": 11302851591.18059,
+   "avg_value_20d": 11313428800.0,
    "pe": 25.903097,
    "pb": 2.055476,
    "roe": 0.08189,
@@ -17266,7 +17257,7 @@
    "price": 146.0,
    "chg_1d": -0.033113,
    "mcap": 54214967241928.0,
-   "avg_value_20d": 392443958502.8915,
+   "avg_value_20d": 390788356625.0,
    "pe": 27.305605,
    "pb": null,
    "roe": 0.08073,
@@ -17298,7 +17289,7 @@
    "price": 1130.0,
    "chg_1d": -0.008772,
    "mcap": 51604701732070.0,
-   "avg_value_20d": 76543563956.98152,
+   "avg_value_20d": 76859258375.0,
    "pe": 6.471389,
    "pb": 0.992042,
    "roe": 0.15801,
@@ -17351,7 +17342,7 @@
    "price": 2010.0,
    "chg_1d": -0.014706,
    "mcap": 49190697379710.0,
-   "avg_value_20d": 87789602232.57553,
+   "avg_value_20d": 88142015725.0,
    "pe": 53.529255,
    "pb": null,
    "roe": 0.12639,
@@ -17383,7 +17374,7 @@
    "price": 1200.0,
    "chg_1d": -0.012346,
    "mcap": 49058797800000.0,
-   "avg_value_20d": 40095716625.51445,
+   "avg_value_20d": 40011058575.0,
    "pe": 7.493524,
    "pb": null,
    "roe": 0.2307,
@@ -17415,7 +17406,7 @@
    "price": 390.0,
    "chg_1d": -0.020101,
    "mcap": 48683456133000.0,
-   "avg_value_20d": 37054141698.97346,
+   "avg_value_20d": 37068742120.0,
    "pe": 42.52137,
    "pb": null,
    "roe": 0.06756,
@@ -17447,7 +17438,7 @@
    "price": 4930.0,
    "chg_1d": -0.002024,
    "mcap": 47701779491130.0,
-   "avg_value_20d": 6020405265.492935,
+   "avg_value_20d": 5784792450.0,
    "pe": 10.417765,
    "pb": 0.869765,
    "roe": 0.08605,
@@ -17479,7 +17470,7 @@
    "price": 990.0,
    "chg_1d": 0.0,
    "mcap": 47296450808640.0,
-   "avg_value_20d": 5408963750.0,
+   "avg_value_20d": 5400597975.0,
    "pe": 46.003716,
    "pb": 2.598971,
    "roe": 0.06203,
@@ -17522,7 +17513,7 @@
    "price": 1430.0,
    "chg_1d": -0.013793,
    "mcap": 46118659668510.0,
-   "avg_value_20d": 81241254590.76695,
+   "avg_value_20d": 81140573725.0,
    "pe": 6.832532,
    "pb": 1.241612,
    "roe": 0.18091,
@@ -17554,7 +17545,7 @@
    "price": 710.0,
    "chg_1d": -0.027397,
    "mcap": 44800006000000.0,
-   "avg_value_20d": 28908230705.82066,
+   "avg_value_20d": 28882409250.0,
    "pe": 4.108741,
    "pb": 0.978302,
    "roe": 0.24398,
@@ -17586,7 +17577,7 @@
    "price": 1060.0,
    "chg_1d": 0.004739,
    "mcap": 44015971802000.0,
-   "avg_value_20d": 45805395660.76607,
+   "avg_value_20d": 45846818975.0,
    "pe": 12.449847,
    "pb": 2.38534,
    "roe": 0.19355,
@@ -17618,7 +17609,7 @@
    "price": 308.0,
    "chg_1d": -0.0375,
    "mcap": 43669484424104.0,
-   "avg_value_20d": 358705820236.20123,
+   "avg_value_20d": 357739955430.0,
    "pe": 74.24594,
    "pb": null,
    "roe": 0.03515,
@@ -17650,7 +17641,7 @@
    "price": 382.0,
    "chg_1d": -0.020513,
    "mcap": 42944019800000.0,
-   "avg_value_20d": 108007045272.09944,
+   "avg_value_20d": 107588452070.0,
    "pe": 27.272726,
    "pb": null,
    "roe": 0.30101,
@@ -17682,12 +17673,33 @@
    "price": 394.0,
    "chg_1d": -0.005051,
    "mcap": 42550195440600.0,
-   "avg_value_20d": 68688642872.38192,
+   "avg_value_20d": 69422953750.0,
    "pe": 32.592594,
    "pb": null,
    "roe": 0.13987,
    "div_yield": 0.0,
-   "news": null,
+   "news": [
+    {
+     "date": "2026-12-07",
+     "title": "MBMA Siapkan Private Placement 10 Persen Saham Baru",
+     "source": "Demokratis.co.id",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYS0zZW5KMzhPME1jNkY5bG5sWVV2VjJGVFJ3SGlZZlQ2U0hvUms5a1RwMHlKVkoxTDQ1RjNkYWJMUW1hSzBKelVTZkhUZGhDMVNmTjAzRnBQbWR0cHRVY2tvYzJ0a2xHLURnMUk2ZmxrWmNFRHE5cTFuOGZIanNMM2Fn?oc=5",
+     "categories": [
+      "Private placement (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "MBMA Gelar PMTHMETD II, 25 Persen Dananya untuk Modal Kerja",
+     "source": "Emitennews.com",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdjJDcUNUa29GOFVSd3NtRHVyckM2RGpvY3dQWGwtZFNHUXZsZmZMWGZ4VVdwcHdaOTMzWklsTGs2N21NSmFsOWNEaHVTSlFNMkNhUFljYkFCMExVZ29ndDJUc1VCM3IwVTNBWWxJVmFIN1JMdDE2cmZORkduV1o4eTA0bjAzSnRKd3RnQ1RINzVOTThZUzBCag?oc=5",
+     "categories": [
+      "Private placement (dilusi)"
+     ],
+     "severity": "sedang"
+    }
+   ],
    "foreign_5d": 46209365000.0,
    "foreign_20d": 104164943400.0,
    "foreign_20d_pct": 0.099819,
@@ -17714,7 +17726,7 @@
    "price": 1660.0,
    "chg_1d": 0.006061,
    "mcap": 41318701081440.0,
-   "avg_value_20d": 5798743838.745158,
+   "avg_value_20d": 5778291350.0,
    "pe": 6.801039,
    "pb": 0.723084,
    "roe": 0.10725,
@@ -17746,7 +17758,7 @@
    "price": 710.0,
    "chg_1d": -0.040541,
    "mcap": 38983970000000.0,
-   "avg_value_20d": 5363130097.481878,
+   "avg_value_20d": 5342263850.0,
    "pe": 51.104973,
    "pb": 12.076506,
    "roe": 0.23944,
@@ -17778,7 +17790,7 @@
    "price": 1605.0,
    "chg_1d": 0.009434,
    "mcap": 38907620654580.0,
-   "avg_value_20d": 50768787436.030106,
+   "avg_value_20d": 50716051500.0,
    "pe": 8.23024,
    "pb": null,
    "roe": 0.11188,
@@ -17810,7 +17822,7 @@
    "price": 3670.0,
    "chg_1d": -0.026525,
    "mcap": 38681009239780.0,
-   "avg_value_20d": 52654681821.075035,
+   "avg_value_20d": 52901051800.0,
    "pe": 13.491752,
    "pb": null,
    "roe": 0.06067,
@@ -17842,7 +17854,7 @@
    "price": 2310.0,
    "chg_1d": -0.008584,
    "mcap": 37879380000000.0,
-   "avg_value_20d": 42571606768.74128,
+   "avg_value_20d": 42674215800.0,
    "pe": 5.120879,
    "pb": 1.050429,
    "roe": 0.21837,
@@ -17874,7 +17886,7 @@
    "price": 875.0,
    "chg_1d": -0.016854,
    "mcap": 36709971883375.0,
-   "avg_value_20d": 14509395623.206018,
+   "avg_value_20d": 14504448575.0,
    "pe": 13.73245,
    "pb": null,
    "roe": 0.07884,
@@ -17906,7 +17918,7 @@
    "price": 3160.0,
    "chg_1d": -0.0125,
    "mcap": 36405283230000.0,
-   "avg_value_20d": 60924462190.945274,
+   "avg_value_20d": 61100302100.0,
    "pe": 6.104657,
    "pb": 1.358941,
    "roe": 0.24898,
@@ -17938,7 +17950,7 @@
    "price": 775.0,
    "chg_1d": -0.025157,
    "mcap": 36280378443500.0,
-   "avg_value_20d": 29251084609.42196,
+   "avg_value_20d": 29318452425.0,
    "pe": 9.565636,
    "pb": 1.430906,
    "roe": 0.1513,
@@ -17970,7 +17982,7 @@
    "price": 1730.0,
    "chg_1d": 0.0,
    "mcap": 34344894200000.0,
-   "avg_value_20d": 12925960709.207256,
+   "avg_value_20d": 12945360994.047852,
    "pe": 7.60072,
    "pb": 2.931329,
    "roe": 0.39415,
@@ -18002,7 +18014,7 @@
    "price": 17775.0,
    "chg_1d": 0.021552,
    "mcap": 34200664200000.0,
-   "avg_value_20d": 15202414738.781586,
+   "avg_value_20d": 15535196000.0,
    "pe": 6.733746,
    "pb": 0.510739,
    "roe": 0.07791,
@@ -18014,7 +18026,7 @@
    "foreign_days": 20,
    "foreign_last": "2026-11-20",
    "short": {
-    "score": 85.0,
+    "score": 100.0,
     "signal": "STRONG BUY"
    },
    "medium": {
@@ -18034,7 +18046,7 @@
    "price": 6250.0,
    "chg_1d": 0.004016,
    "mcap": 34193643381250.0,
-   "avg_value_20d": 23283038484.838383,
+   "avg_value_20d": 23353229875.0,
    "pe": 3.36252,
    "pb": null,
    "roe": 0.0839,
@@ -18066,7 +18078,7 @@
    "price": 4300.0,
    "chg_1d": -0.022727,
    "mcap": 34119136900000.0,
-   "avg_value_20d": 11276024759.631794,
+   "avg_value_20d": 11328703750.0,
    "pe": 16.242754,
    "pb": 5.048575,
    "roe": 0.30537,
@@ -18098,7 +18110,7 @@
    "price": 1830.0,
    "chg_1d": -0.002725,
    "mcap": 33305748285330.0,
-   "avg_value_20d": 45747931663.47529,
+   "avg_value_20d": 45675558475.0,
    "pe": null,
    "pb": 1.181709,
    "roe": -0.11328,
@@ -18130,7 +18142,7 @@
    "price": 1480.0,
    "chg_1d": -0.013333,
    "mcap": 33090875593000.0,
-   "avg_value_20d": 10364507797.639965,
+   "avg_value_20d": 10297842325.0,
    "pe": 9.569378,
    "pb": 1.749851,
    "roe": 0.19018,
@@ -18162,7 +18174,7 @@
    "price": 1280.0,
    "chg_1d": 0.011858,
    "mcap": 32174376002560.0,
-   "avg_value_20d": 65974755132.493065,
+   "avg_value_20d": 65938815925.0,
    "pe": 5.478799,
    "pb": null,
    "roe": 0.17541,
@@ -18194,7 +18206,7 @@
    "price": 24950.0,
    "chg_1d": -0.002,
    "mcap": 28191628750000.0,
-   "avg_value_20d": 30515877316.980907,
+   "avg_value_20d": 30516589125.0,
    "pe": 7.246797,
    "pb": null,
    "roe": 0.1195,
@@ -18226,7 +18238,7 @@
    "price": 690.0,
    "chg_1d": -0.021277,
    "mcap": 27494302781250.0,
-   "avg_value_20d": 97949880692.19608,
+   "avg_value_20d": 96891930300.0,
    "pe": null,
    "pb": null,
    "roe": 0.1317,
@@ -18258,7 +18270,7 @@
    "price": 1280.0,
    "chg_1d": 0.011858,
    "mcap": 25694047488000.0,
-   "avg_value_20d": 24221215593.55578,
+   "avg_value_20d": 24329044500.0,
    "pe": 8.249103,
    "pb": 1.993335,
    "roe": 0.22207,
@@ -18290,7 +18302,7 @@
    "price": 2460.0,
    "chg_1d": -0.012048,
    "mcap": 24811683000000.0,
-   "avg_value_20d": 112962967814.69336,
+   "avg_value_20d": 112846777850.0,
    "pe": 42.390194,
    "pb": null,
    "roe": 0.11533,
@@ -18322,7 +18334,7 @@
    "price": 3240.0,
    "chg_1d": -0.009174,
    "mcap": 24130721190960.0,
-   "avg_value_20d": 151679271530.20178,
+   "avg_value_20d": 150327519500.0,
    "pe": 5.046296,
    "pb": 2.034272,
    "roe": 0.49345,
@@ -18354,7 +18366,7 @@
    "price": 865.0,
    "chg_1d": -0.038889,
    "mcap": 21828275000000.0,
-   "avg_value_20d": 36672235433.432526,
+   "avg_value_20d": 37638991050.0,
    "pe": 9.073495,
    "pb": null,
    "roe": 0.36055,
@@ -18366,8 +18378,8 @@
    "foreign_days": 20,
    "foreign_last": "2026-11-20",
    "short": {
-    "score": -20.5,
-    "signal": "HOLD"
+    "score": -35.5,
+    "signal": "SELL"
    },
    "medium": {
     "score": -60.0,
@@ -18386,7 +18398,7 @@
    "price": 368.0,
    "chg_1d": -0.016043,
    "mcap": 21748102173008.0,
-   "avg_value_20d": 12337050170.984745,
+   "avg_value_20d": 12310477640.0,
    "pe": 5.5,
    "pb": 0.738854,
    "roe": 0.14213,
@@ -18418,7 +18430,7 @@
    "price": 6275.0,
    "chg_1d": -0.003968,
    "mcap": 21529985578725.0,
-   "avg_value_20d": 8458671690.461016,
+   "avg_value_20d": 8484126500.0,
    "pe": 8.36809,
    "pb": 0.9065,
    "roe": 0.11088,
@@ -18450,7 +18462,7 @@
    "price": 254.0,
    "chg_1d": -0.015504,
    "mcap": 21224158070776.0,
-   "avg_value_20d": 15455467383.745667,
+   "avg_value_20d": 15456919260.0,
    "pe": 10.153846,
    "pb": 0.657065,
    "roe": 0.06545,
@@ -18482,7 +18494,7 @@
    "price": 336.0,
    "chg_1d": -0.005917,
    "mcap": 20816394681600.0,
-   "avg_value_20d": 12745432249.281141,
+   "avg_value_20d": 12793397176.510162,
    "pe": 10.342717,
    "pb": 1.989171,
    "roe": 0.1952,
@@ -18514,7 +18526,7 @@
    "price": 2000.0,
    "chg_1d": 0.0,
    "mcap": 20796350400000.0,
-   "avg_value_20d": 11887451540.553032,
+   "avg_value_20d": 11905634656.541748,
    "pe": 11.390819,
    "pb": 2.502828,
    "roe": 0.22619,
@@ -18546,7 +18558,7 @@
    "price": 2200.0,
    "chg_1d": -0.004525,
    "mcap": 20307463110000.0,
-   "avg_value_20d": 10794594228.7911,
+   "avg_value_20d": 10846516650.0,
    "pe": 51.80497,
    "pb": 9.246282,
    "roe": 0.19304,
@@ -18578,7 +18590,7 @@
    "price": 1440.0,
    "chg_1d": -0.013699,
    "mcap": 20026773360000.0,
-   "avg_value_20d": 8743146815.182741,
+   "avg_value_20d": 8733604950.0,
    "pe": 14.158262,
    "pb": 2.632067,
    "roe": 0.18358,
@@ -18610,7 +18622,7 @@
    "price": 2650.0,
    "chg_1d": 0.0,
    "mcap": 19233358680000.0,
-   "avg_value_20d": 22250449669.02677,
+   "avg_value_20d": 22172981950.0,
    "pe": 5.36383,
    "pb": 0.508733,
    "roe": 0.07894,
@@ -18642,7 +18654,7 @@
    "price": 9700.0,
    "chg_1d": 0.015707,
    "mcap": 18669476830100.0,
-   "avg_value_20d": 17103040407.973064,
+   "avg_value_20d": 17018376500.0,
    "pe": 7.968759,
    "pb": 0.754697,
    "roe": 0.09861,
@@ -18674,7 +18686,7 @@
    "price": 306.0,
    "chg_1d": -0.031646,
    "mcap": 17977500000000.0,
-   "avg_value_20d": 62612804494.77163,
+   "avg_value_20d": 62540870160.0,
    "pe": null,
    "pb": 13.247254,
    "roe": 0.00357,
@@ -18706,7 +18718,7 @@
    "price": 625.0,
    "chg_1d": 0.01626,
    "mcap": 17815000000000.0,
-   "avg_value_20d": 12460519141.342262,
+   "avg_value_20d": 12410146825.0,
    "pe": 8.805842,
    "pb": 1.729914,
    "roe": 0.2155,
@@ -18738,7 +18750,7 @@
    "price": 286.0,
    "chg_1d": -0.020548,
    "mcap": 17567965124138.0,
-   "avg_value_20d": 20692357551.987373,
+   "avg_value_20d": 20646966810.0,
    "pe": 187.17949,
    "pb": 0.472264,
    "roe": 0.01034,
@@ -18770,7 +18782,7 @@
    "price": 1045.0,
    "chg_1d": -0.009479,
    "mcap": 17347000000000.0,
-   "avg_value_20d": 5651395006.29872,
+   "avg_value_20d": 5720100375.0,
    "pe": 6.715467,
    "pb": 1.106162,
    "roe": 0.17667,
@@ -18802,7 +18814,7 @@
    "price": 5450.0,
    "chg_1d": -0.026786,
    "mcap": 16967068456500.0,
-   "avg_value_20d": 6825096050.106218,
+   "avg_value_20d": 6790942000.0,
    "pe": 2.489708,
    "pb": null,
    "roe": 0.13147,
@@ -18814,8 +18826,8 @@
    "foreign_days": 20,
    "foreign_last": "2026-11-20",
    "short": {
-    "score": -44.5,
-    "signal": "SELL"
+    "score": -29.5,
+    "signal": "HOLD"
    },
    "medium": {
     "score": -85.0,
@@ -18834,7 +18846,7 @@
    "price": 1440.0,
    "chg_1d": -0.006897,
    "mcap": 16886268289440.0,
-   "avg_value_20d": 52129187114.2714,
+   "avg_value_20d": 52237939675.0,
    "pe": 3.510301,
    "pb": 0.789523,
    "roe": 0.25112,
@@ -18866,7 +18878,7 @@
    "price": 318.0,
    "chg_1d": -0.018519,
    "mcap": 15314753563200.0,
-   "avg_value_20d": 12375067776.496342,
+   "avg_value_20d": 12425644470.0,
    "pe": 7.751196,
    "pb": 0.673065,
    "roe": 0.09013,
@@ -18898,7 +18910,7 @@
    "price": 2930.0,
    "chg_1d": -0.023333,
    "mcap": 14121817690000.0,
-   "avg_value_20d": 5069340437.172673,
+   "avg_value_20d": 5041006350.0,
    "pe": 5.80198,
    "pb": 0.848413,
    "roe": 0.1476,
@@ -18930,7 +18942,7 @@
    "price": 1000.0,
    "chg_1d": 0.0,
    "mcap": 13894099969000.0,
-   "avg_value_20d": 21379282935.506054,
+   "avg_value_20d": 21329229625.0,
    "pe": 3.529702,
    "pb": 0.370028,
    "roe": 0.11066,
@@ -18962,7 +18974,7 @@
    "price": 4970.0,
    "chg_1d": 0.0,
    "mcap": 13004005000000.0,
-   "avg_value_20d": 5312275010.158737,
+   "avg_value_20d": 5299491250.0,
    "pe": 5.639461,
    "pb": null,
    "roe": 0.47845,
@@ -18994,7 +19006,7 @@
    "price": 5875.0,
    "chg_1d": -0.028926,
    "mcap": 12276288257500.0,
-   "avg_value_20d": 5202836143.050635,
+   "avg_value_20d": 5207476375.0,
    "pe": null,
    "pb": null,
    "roe": -0.2513,
@@ -19026,7 +19038,7 @@
    "price": 710.0,
    "chg_1d": -0.02069,
    "mcap": 12159107840000.0,
-   "avg_value_20d": 7105490701.378662,
+   "avg_value_20d": 7129571350.0,
    "pe": null,
    "pb": 5.46885,
    "roe": -0.06919,
@@ -19058,7 +19070,7 @@
    "price": 9800.0,
    "chg_1d": 0.0,
    "mcap": 11784500000000.0,
-   "avg_value_20d": 64650268353.32121,
+   "avg_value_20d": 64643700875.0,
    "pe": 11.27733,
    "pb": null,
    "roe": null,
@@ -19090,7 +19102,7 @@
    "price": 765.0,
    "chg_1d": -0.006494,
    "mcap": 11505128469300.0,
-   "avg_value_20d": 8357391783.356842,
+   "avg_value_20d": 8341230808.002625,
    "pe": 6.703813,
    "pb": 0.995044,
    "roe": 0.1549,
@@ -19122,12 +19134,33 @@
    "price": 330.0,
    "chg_1d": -0.011976,
    "mcap": 11266889195430.0,
-   "avg_value_20d": 66411966830.24243,
+   "avg_value_20d": 65858396860.0,
    "pe": 22.386059,
    "pb": 3.191133,
    "roe": 0.08349,
    "div_yield": 0.0,
-   "news": null,
+   "news": [
+    {
+     "date": "2026-12-06",
+     "title": "Jadwal Molor, Emiten Isam (PACK) Mau Rights Issue Rp8,19T Dilusi Jumbo",
+     "source": "Emitennews.com",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM0NJMVY4Y1lLdnRCTzg0c2RXbF9NM1k5eUZxaXVBSTdYTkpfMk8wdUpLYnVmbGFnaTRqbFB6R3pfSEUweXRrRHFyU0ZoaHB4RXZFclBQS09DQXFWbHdwazRDWGY4YjVERXFCU1VuMTFNOU5QS203UThEaW1pSFZzdkFvQXlGZ2RaVjlkR0E4NFF5c3hqWnAzUW9n?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "Rights Issue Rp8,19 Triliun PACK Disorot OJK, RUPSLB Ditunda Lagi",
+     "source": "Ibukotakini",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUmVZOUFJY0VpUWp0aWh1UV8wR1FxZVhmZmJfMlpkUlhEOUFYLXFoU19LckFiTlltaTAyYnduOU9XeURsWl9URUpSLTJEeWNjaURiNE1JRmJqcXVfeHJ6YWNYZzZnQmdybGFmbVdva3RKRGctYnIzVUxPbEpTME1veTZ1NjN4ZE02UHk3MXg0SC01bFhib01TMDNB0gGYAUFVX3lxTE1jSXlHZ05yQXFxLTA2WmEzWTZiZnVVanpJRzlocHhyU1BtVnh4ZHB4R3ZIQjNIc3VYMkF0eHN0UFZ3Yk9lSGdaQW13cDEtbVoxZnZNZFB6b2pqNU02c0xGZ3JSYVZjU3NrbHUzT3Fsc2tsVGRoeGtRWjBEU0lBa1dBckl5eVlKNlZNOXJxSFdsYWRlS213clY2?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    }
+   ],
    "foreign_5d": -29731854200.0,
    "foreign_20d": -60175614000.0,
    "foreign_20d_pct": -0.031349,
@@ -19154,7 +19187,7 @@
    "price": 109.0,
    "chg_1d": -0.018018,
    "mcap": 11245212893603.0,
-   "avg_value_20d": 6833747884.152264,
+   "avg_value_20d": 6829873185.0,
    "pe": null,
    "pb": 0.420615,
    "roe": -0.02607,
@@ -19186,7 +19219,7 @@
    "price": 64.0,
    "chg_1d": -0.044776,
    "mcap": 10884816472320.0,
-   "avg_value_20d": 9846428730.544392,
+   "avg_value_20d": 9851743675.0,
    "pe": null,
    "pb": 1.948638,
    "roe": -0.44469,
@@ -19218,7 +19251,7 @@
    "price": 264.0,
    "chg_1d": -0.022222,
    "mcap": 10741482640416.0,
-   "avg_value_20d": 156974524695.38754,
+   "avg_value_20d": 156751514410.0,
    "pe": 2.389381,
    "pb": 1.277218,
    "roe": 0.70732,
@@ -19250,7 +19283,7 @@
    "price": 1560.0,
    "chg_1d": 0.003215,
    "mcap": 10639143785400.0,
-   "avg_value_20d": 10516317134.362307,
+   "avg_value_20d": 10645092275.0,
    "pe": 4.446033,
    "pb": 0.698821,
    "roe": 0.16711,
@@ -19282,7 +19315,7 @@
    "price": 400.0,
    "chg_1d": -0.014778,
    "mcap": 10584000000000.0,
-   "avg_value_20d": 29255135082.867867,
+   "avg_value_20d": 29406683120.0,
    "pe": 3.018812,
    "pb": null,
    "roe": 0.51382,
@@ -19314,7 +19347,7 @@
    "price": 1540.0,
    "chg_1d": 0.003257,
    "mcap": 10397371737060.0,
-   "avg_value_20d": 15571326662.487146,
+   "avg_value_20d": 15703348125.0,
    "pe": 17.055555,
    "pb": 0.235097,
    "roe": 0.01023,
@@ -19346,7 +19379,7 @@
    "price": 488.0,
    "chg_1d": 0.004115,
    "mcap": 10314081300000.0,
-   "avg_value_20d": 98691659789.62428,
+   "avg_value_20d": 99164917005.0,
    "pe": 14.691656,
    "pb": null,
    "roe": 0.21242,
@@ -19378,7 +19411,7 @@
    "price": 318.0,
    "chg_1d": 0.019231,
    "mcap": 9785279220036.0,
-   "avg_value_20d": 110612631947.27954,
+   "avg_value_20d": 111235542590.0,
    "pe": 315.15152,
    "pb": 3.511457,
    "roe": 0.01729,
@@ -19410,7 +19443,7 @@
    "price": 615.0,
    "chg_1d": 0.0,
    "mcap": 9585949304370.0,
-   "avg_value_20d": 28404217574.572033,
+   "avg_value_20d": 29599871700.0,
    "pe": 45.054947,
    "pb": 3.826197,
    "roe": 0.08073,
@@ -19442,7 +19475,7 @@
    "price": 147.0,
    "chg_1d": 0.0,
    "mcap": 9344011382160.0,
-   "avg_value_20d": 5252089494.777067,
+   "avg_value_20d": 5245000320.0,
    "pe": 8.941606,
    "pb": 1.405166,
    "roe": 0.1404,
@@ -19474,7 +19507,7 @@
    "price": 675.0,
    "chg_1d": -0.014599,
    "mcap": 9124717500000.0,
-   "avg_value_20d": 7776322595.335894,
+   "avg_value_20d": 7752574975.0,
    "pe": 7.369554,
    "pb": null,
    "roe": 0.08968,
@@ -19506,7 +19539,7 @@
    "price": 525.0,
    "chg_1d": -0.009434,
    "mcap": 9044162242500.0,
-   "avg_value_20d": 28974204753.87193,
+   "avg_value_20d": 28939596980.0,
    "pe": 7.550933,
    "pb": null,
    "roe": 0.17152,
@@ -19538,7 +19571,7 @@
    "price": 418.0,
    "chg_1d": -0.023364,
    "mcap": 8849630909416.0,
-   "avg_value_20d": 6185216015.222013,
+   "avg_value_20d": 6327077960.0,
    "pe": 4.416925,
    "pb": 0.198216,
    "roe": 0.04552,
@@ -19570,7 +19603,7 @@
    "price": 1650.0,
    "chg_1d": -0.023669,
    "mcap": 8596816800000.0,
-   "avg_value_20d": 39744506980.66068,
+   "avg_value_20d": 39809645550.0,
    "pe": 19.80546,
    "pb": null,
    "roe": 0.04053,
@@ -19602,7 +19635,7 @@
    "price": 462.0,
    "chg_1d": 0.0,
    "mcap": 8563491207810.0,
-   "avg_value_20d": 21086764894.631996,
+   "avg_value_20d": 21258890925.0,
    "pe": 3.637795,
    "pb": 0.346372,
    "roe": 0.09352,
@@ -19634,7 +19667,7 @@
    "price": 505.0,
    "chg_1d": -0.019417,
    "mcap": 8054750000000.0,
-   "avg_value_20d": 20120630179.09557,
+   "avg_value_20d": 20164280145.0,
    "pe": 5.421053,
    "pb": 0.814742,
    "roe": 0.16479,
@@ -19666,7 +19699,7 @@
    "price": 6700.0,
    "chg_1d": -0.014706,
    "mcap": 8040000000000.0,
-   "avg_value_20d": 10121144030.717558,
+   "avg_value_20d": 10303237125.0,
    "pe": 56.333363,
    "pb": 38.78976,
    "roe": 0.31954,
@@ -19698,7 +19731,7 @@
    "price": 164.0,
    "chg_1d": -0.006061,
    "mcap": 7904490220400.0,
-   "avg_value_20d": 10181955106.858932,
+   "avg_value_20d": 10129143305.0,
    "pe": 4.504504,
    "pb": 1.088577,
    "roe": 0.25895,
@@ -19730,7 +19763,7 @@
    "price": 545.0,
    "chg_1d": -0.052174,
    "mcap": 7478908778000.0,
-   "avg_value_20d": 7874048730.264273,
+   "avg_value_20d": 7851727950.0,
    "pe": 21.722706,
    "pb": 0.872136,
    "roe": 0.04196,
@@ -19762,7 +19795,7 @@
    "price": 310.0,
    "chg_1d": -0.012739,
    "mcap": 6781250000000.0,
-   "avg_value_20d": 5377458240.106943,
+   "avg_value_20d": 5377506540.0,
    "pe": 15.136719,
    "pb": 3.199472,
    "roe": 0.22711,
@@ -19794,7 +19827,7 @@
    "price": 1340.0,
    "chg_1d": -0.021898,
    "mcap": 6171051616000.0,
-   "avg_value_20d": 10155204678.542702,
+   "avg_value_20d": 10589018675.0,
    "pe": 4.847327,
    "pb": 1.603665,
    "roe": 0.3847,
@@ -19826,7 +19859,7 @@
    "price": 360.0,
    "chg_1d": 0.005587,
    "mcap": 6163340292000.0,
-   "avg_value_20d": 5874616450.80385,
+   "avg_value_20d": 5891616180.0,
    "pe": 7.755632,
    "pb": 0.931688,
    "roe": 0.12173,
@@ -19858,7 +19891,7 @@
    "price": 2260.0,
    "chg_1d": 0.031963,
    "mcap": 6136021588000.0,
-   "avg_value_20d": 26585370166.039726,
+   "avg_value_20d": 26350535150.0,
    "pe": 12.092098,
    "pb": null,
    "roe": 0.55656,
@@ -19890,7 +19923,7 @@
    "price": 89.0,
    "chg_1d": -0.021978,
    "mcap": 5670207525613.0,
-   "avg_value_20d": 44861684609.87042,
+   "avg_value_20d": 45001869035.0,
    "pe": 267.64706,
    "pb": null,
    "roe": 0.01893,
@@ -19922,7 +19955,7 @@
    "price": 1180.0,
    "chg_1d": 0.048889,
    "mcap": 5552194339200.0,
-   "avg_value_20d": 9166447915.797527,
+   "avg_value_20d": 9259538425.0,
    "pe": 20.900627,
    "pb": 0.882205,
    "roe": 0.0606,
@@ -19954,7 +19987,7 @@
    "price": 166.0,
    "chg_1d": -0.017751,
    "mcap": 5315664166638.0,
-   "avg_value_20d": 6642508566.337276,
+   "avg_value_20d": 6598804675.0,
    "pe": 2.971715,
    "pb": 0.165384,
    "roe": 0.05297,
@@ -19986,9 +20019,9 @@
    "price": 348.0,
    "chg_1d": -0.038674,
    "mcap": 5117647075200.0,
-   "avg_value_20d": 20612623368.70683,
+   "avg_value_20d": 20616670270.0,
    "pe": null,
-   "pb": 3.609147,
+   "pb": 3.293593,
    "roe": -0.03378,
    "div_yield": 0.0,
    "news": null,
@@ -21201,8 +21234,8 @@
      "items": 100
     },
     "https://www.kabarbursa.com/feed/insight-emiten.xml": {
-     "status": "ConnectTimeout",
-     "items": 0
+     "status": "OK",
+     "items": 50
     },
     "https://www.antaranews.com/rss/ekonomi-bursa.xml": {
      "status": "OK",
@@ -21218,14 +21251,17 @@
     }
    },
    "google": {
-    "ok": 107,
-    "fail": 0,
-    "items": 10605
+    "ok": 106,
+    "fail": 1,
+    "items": 10505,
+    "errors": {
+     "HTTP 429": 1
+    }
    },
    "skipped_budget": 0,
-   "recent_items": 1441,
-   "stocks_flagged": 4,
-   "seconds": 111
+   "recent_items": 1144,
+   "stocks_flagged": 6,
+   "seconds": 93
   },
   "items": {
    "DSSA": [
@@ -21271,9 +21307,9 @@
     },
     {
      "date": "2026-12-03",
-     "title": "Polisi Tetapkan Tiga Tersangka Manipulasi Saham DSSA",
-     "source": "Peradaban.id",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mbjNfQ3ZfR3JPSEpiRjhzdVlvNFllZXhkNkFmeG4wRHZWdnpCNmdWbzFTSnFNanlLTllwMjQzbmdxVlMxWlJkc3hic3ZOODUxLW5iN0JOT1ZUNTRTaTRFMkltYzBtMVpXbDlR?oc=5",
+     "title": "OJK Harap Kasus Saham DSSA Tak Berhenti di Tiga Tersangka",
+     "source": "detikFinance",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOEdTZWRmamM4VkxZeVZ6TXBQRUxJZUx2X3RqY3FLRVRNQVdCMnZ3SWRRdFltdGg1S2JPUTNvRHZGQXpIRVVPMVFOQkROMVp0X01zZFlvcnlwdWZaMG13NXUzMUVjSmUxQWU2R0lBeWVOdEhhdU9KdzV3cDZ3UFdOUkhJRmhGSWxYdXlRdzNlQ1NtUi1uY3Z2d21VdWt4ZW1GNEJINGQ2ODhwUFF3NXfSAbMBQVVfeXFMT2lpclBvaEFZcUxaZDRDT3ZPMTBOdl9IVlVXUl9vdW05TVBmazRmWDZieVNpak1jamZrZTM4LWhyajVZNTQxOVp3MWxLT3U3SEM4cUw0NGIzaklqcnZEZkNjSFNHbUtPRFlBS0JuenVqbGM0UXRLdFkzRllUUTk5dnR0aUxpTEcxNG5pcTJXT0RHd2d3aGQ5QkJ6ejNSX01nVzlLWGcyVGF0NXQ2bUVEekVlSnc?oc=5",
      "categories": [
       "Kasus hukum"
      ],
@@ -21295,17 +21331,7 @@
      "date": "2026-11-30",
      "title": "Merdeka Gold (EMAS) Raih Restu Private Placement 1,47 Miliar Saham, Ini Prospeknya",
      "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc2U1dHBuM3NNdlpuLUJtNmRHZGp5VGh6SzVNNDdQekNRclRBaTl4VWVrWlNBT2RFR3RDS2lxUnJ6TnlJQW5fdklGUThXS18zSEI3XzdkVW9jbm5rQWF1OFQ4XzItZXQ5ZVRBVmhQWTZMZkFia3BTWmdtME4zMlU1eg?oc=5",
-     "categories": [
-      "Private placement (dilusi)"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-11-29",
-     "title": "Merdeka Gold (EMAS) Kantongi Restu Private Placement 1,47 Miliar Saham",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OWkpxb2Q5T2lOMGJBSzRfbWtFMDVlYjNWZ2NCNDlaMEN3ZkIybFZtTklLdlRSdmIzQldadEV5OHpNT01MYWJ4eG9uR0RINVVZZWNTMFNrUE91T2RqMGZ2U090SHltQQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WOG93djQzZWtVa2lZMFNydDYzdWw1RDVmNE45TUJ2TnNiOG5pMTd1ekxpczEwSGVuallBVC1ES0lzdjRDajY0YlBfSnBmWkhCM2VTRExxZWlvNGE3ZkZGY0d0b3ItZw?oc=5",
      "categories": [
       "Private placement (dilusi)"
      ],
@@ -21345,6 +21371,50 @@
      ],
      "severity": "tinggi"
     }
+   ],
+   "MBMA": [
+    {
+     "date": "2026-12-07",
+     "title": "MBMA Siapkan Private Placement 10 Persen Saham Baru",
+     "source": "Demokratis.co.id",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYS0zZW5KMzhPME1jNkY5bG5sWVV2VjJGVFJ3SGlZZlQ2U0hvUms5a1RwMHlKVkoxTDQ1RjNkYWJMUW1hSzBKelVTZkhUZGhDMVNmTjAzRnBQbWR0cHRVY2tvYzJ0a2xHLURnMUk2ZmxrWmNFRHE5cTFuOGZIanNMM2Fn?oc=5",
+     "categories": [
+      "Private placement (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "MBMA Gelar PMTHMETD II, 25 Persen Dananya untuk Modal Kerja",
+     "source": "Emitennews.com",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdjJDcUNUa29GOFVSd3NtRHVyckM2RGpvY3dQWGwtZFNHUXZsZmZMWGZ4VVdwcHdaOTMzWklsTGs2N21NSmFsOWNEaHVTSlFNMkNhUFljYkFCMExVZ29ndDJUc1VCM3IwVTNBWWxJVmFIN1JMdDE2cmZORkduV1o4eTA0bjAzSnRKd3RnQ1RINzVOTThZUzBCag?oc=5",
+     "categories": [
+      "Private placement (dilusi)"
+     ],
+     "severity": "sedang"
+    }
+   ],
+   "PACK": [
+    {
+     "date": "2026-12-06",
+     "title": "Jadwal Molor, Emiten Isam (PACK) Mau Rights Issue Rp8,19T Dilusi Jumbo",
+     "source": "Emitennews.com",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM0NJMVY4Y1lLdnRCTzg0c2RXbF9NM1k5eUZxaXVBSTdYTkpfMk8wdUpLYnVmbGFnaTRqbFB6R3pfSEUweXRrRHFyU0ZoaHB4RXZFclBQS09DQXFWbHdwazRDWGY4YjVERXFCU1VuMTFNOU5QS203UThEaW1pSFZzdkFvQXlGZ2RaVjlkR0E4NFF5c3hqWnAzUW9n?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-05",
+     "title": "Rights Issue Rp8,19 Triliun PACK Disorot OJK, RUPSLB Ditunda Lagi",
+     "source": "Ibukotakini",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUmVZOUFJY0VpUWp0aWh1UV8wR1FxZVhmZmJfMlpkUlhEOUFYLXFoU19LckFiTlltaTAyYnduOU9XeURsWl9URUpSLTJEeWNjaURiNE1JRmJqcXVfeHJ6YWNYZzZnQmdybGFmbVdva3RKRGctYnIzVUxPbEpTME1veTZ1NjN4ZE02UHk3MXg0SC01bFhib01TMDNB0gGYAUFVX3lxTE1jSXlHZ05yQXFxLTA2WmEzWTZiZnVVanpJRzlocHhyU1BtVnh4ZHB4R3ZIQjNIc3VYMkF0eHN0UFZ3Yk9lSGdaQW13cDEtbVoxZnZNZFB6b2pqNU02c0xGZ3JSYVZjU3NrbHUzT3Fsc2tsVGRoeGtRWjBEU0lBa1dBckl5eVlKNlZNOXJxSFdsYWRlS213clY2?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    }
    ]
   }
  },
@@ -21370,23 +21440,23 @@
     "n_current": 0,
     "scope": "semua versi",
     "expected": {
-     "avg_ret": 0.007949,
-     "win_rate": 0.362385,
-     "std_ret": 0.212764,
+     "avg_ret": 0.008215,
+     "win_rate": 0.361751,
+     "std_ret": 0.212949,
      "basis": "out-of-sample"
     },
     "all": {
      "n": 7,
      "avg_ret": -0.111251,
      "win_rate": 0.0,
-     "z_mean": -1.482265,
-     "z_win": -1.994596,
-     "p_mean": 0.069135,
-     "p_win": 0.023044,
-     "p_binom": 0.042846,
+     "z_mean": -1.484288,
+     "z_win": -1.991861,
+     "p_mean": 0.068866,
+     "p_win": 0.023193,
+     "p_binom": 0.043145,
      "loss_streak": 7,
      "loss_streak_now": 7,
-     "p_streak": 0.042846,
+     "p_streak": 0.043145,
      "level": "WASPADA"
     },
     "early": true,
@@ -21399,23 +21469,23 @@
     "n_current": 2,
     "scope": "semua versi",
     "expected": {
-     "avg_ret": -0.000614,
-     "win_rate": 0.401689,
-     "std_ret": 0.124576,
+     "avg_ret": -0.000539,
+     "win_rate": 0.404077,
+     "std_ret": 0.124268,
      "basis": "out-of-sample"
     },
     "all": {
      "n": 10,
      "avg_ret": -0.054443,
      "win_rate": 0.1,
-     "z_mean": -1.36642,
-     "z_win": -1.946037,
-     "p_mean": 0.085904,
-     "p_win": 0.025825,
-     "p_binom": 0.045345,
+     "z_mean": -1.371718,
+     "z_win": -1.959549,
+     "p_mean": 0.085076,
+     "p_win": 0.025024,
+     "p_binom": 0.043946,
      "loss_streak": 8,
      "loss_streak_now": 1,
-     "p_streak": 0.029614,
+     "p_streak": 0.028758,
      "level": "WASPADA"
     },
     "level": "WASPADA",
@@ -21510,7 +21580,7 @@
   "seconds": 84
  },
  "backtest": {
-  "generated_at": "2026-11-30T11:24:20",
+  "generated_at": "2026-12-07T11:25:05",
   "config_hash": "e8456a9352",
   "assumptions": {
    "point_in_time": true,
@@ -21523,28 +21593,28 @@
   },
   "results": {
    "short": {
-    "n": 975,
-    "win_rate": 0.378462,
-    "avg_ret": -0.004856,
-    "std_ret": 0.120919,
-    "median_ret": -0.041817,
-    "profit_factor": 0.907122,
-    "avg_days": 10.297436,
+    "n": 980,
+    "win_rate": 0.380612,
+    "avg_ret": -0.004771,
+    "std_ret": 0.120671,
+    "median_ret": -0.040947,
+    "profit_factor": 0.908437,
+    "avg_days": 10.321429,
     "worst": -0.38664,
     "best": 0.316221,
-    "fill_rate": 0.665075,
+    "fill_rate": 0.663957,
     "arb_blocked": 6,
-    "not_current": 330,
+    "not_current": 335,
     "outcomes": {
      "SL": 433,
-     "TIME": 359,
+     "TIME": 364,
      "TP2": 106,
      "TP1+TIME": 52,
      "TP1+BE": 25
     },
     "period": [
      "2024-10-15",
-     "2026-11-13"
+     "2026-11-30"
     ],
     "in_sample": {
      "n": 146,
@@ -21558,7 +21628,7 @@
      "best": 0.260432,
      "fill_rate": 0.688679,
      "arb_blocked": 1,
-     "not_current": 38,
+     "not_current": 40,
      "outcomes": {
       "SL": 74,
       "TIME": 60,
@@ -21568,21 +21638,21 @@
      }
     },
     "out_sample": {
-     "n": 829,
-     "win_rate": 0.401689,
-     "avg_ret": -0.000614,
-     "std_ret": 0.124576,
-     "median_ret": -0.036422,
-     "profit_factor": 0.988106,
-     "avg_days": 10.208685,
+     "n": 834,
+     "win_rate": 0.404077,
+     "avg_ret": -0.000539,
+     "std_ret": 0.124268,
+     "median_ret": -0.036105,
+     "profit_factor": 0.98952,
+     "avg_days": 10.23741,
      "worst": -0.38664,
      "best": 0.316221,
-     "fill_rate": 0.661085,
+     "fill_rate": 0.65981,
      "arb_blocked": 5,
-     "not_current": 292,
+     "not_current": 295,
      "outcomes": {
       "SL": 359,
-      "TIME": 299,
+      "TIME": 304,
       "TP2": 100,
       "TP1+TIME": 48,
       "TP1+BE": 23
@@ -21622,7 +21692,7 @@
       "best": 0.296576,
       "fill_rate": 0.663657,
       "arb_blocked": 2,
-      "not_current": 200,
+      "not_current": 204,
       "outcomes": {
        "TIME": 247,
        "SL": 213,
@@ -21632,21 +21702,21 @@
       }
      },
      "2026": {
-      "n": 310,
-      "win_rate": 0.319355,
-      "avg_ret": -0.029629,
-      "std_ret": 0.115945,
-      "median_ret": -0.080058,
-      "profit_factor": 0.549972,
-      "avg_days": 9.203226,
+      "n": 315,
+      "win_rate": 0.326984,
+      "avg_ret": -0.028969,
+      "std_ret": 0.115314,
+      "median_ret": -0.078408,
+      "profit_factor": 0.55464,
+      "avg_days": 9.295238,
       "worst": -0.38664,
       "best": 0.316221,
-      "fill_rate": 0.655391,
+      "fill_rate": 0.652174,
       "arb_blocked": 4,
-      "not_current": 113,
+      "not_current": 114,
       "outcomes": {
        "SL": 176,
-       "TIME": 85,
+       "TIME": 90,
        "TP2": 24,
        "TP1+TIME": 15,
        "TP1+BE": 10
@@ -21654,21 +21724,21 @@
      }
     },
     "strong_only": {
-     "n": 975,
-     "win_rate": 0.378462,
-     "avg_ret": -0.004856,
-     "std_ret": 0.120919,
-     "median_ret": -0.041817,
-     "profit_factor": 0.907122,
-     "avg_days": 10.297436,
+     "n": 980,
+     "win_rate": 0.380612,
+     "avg_ret": -0.004771,
+     "std_ret": 0.120671,
+     "median_ret": -0.040947,
+     "profit_factor": 0.908437,
+     "avg_days": 10.321429,
      "worst": -0.38664,
      "best": 0.316221,
-     "fill_rate": 0.665075,
+     "fill_rate": 0.663957,
      "arb_blocked": 6,
-     "not_current": 330,
+     "not_current": 335,
      "outcomes": {
       "SL": 433,
-      "TIME": 359,
+      "TIME": 364,
       "TP2": 106,
       "TP1+TIME": 52,
       "TP1+BE": 25
@@ -21676,198 +21746,194 @@
     }
    },
    "medium": {
-    "n": 737,
-    "win_rate": 0.373134,
-    "avg_ret": 0.003283,
-    "std_ret": 0.196523,
-    "median_ret": -0.063639,
-    "profit_factor": 1.04404,
-    "avg_days": 26.922659,
+    "n": 724,
+    "win_rate": 0.378453,
+    "avg_ret": 0.004412,
+    "std_ret": 0.197263,
+    "median_ret": -0.06394,
+    "profit_factor": 1.059427,
+    "avg_days": 26.823204,
     "worst": -0.451755,
     "best": 0.599564,
-    "fill_rate": 0.681146,
-    "arb_blocked": 6,
-    "not_current": 271,
+    "fill_rate": 0.678538,
+    "arb_blocked": 5,
+    "not_current": 265,
     "outcomes": {
-     "SL": 338,
-     "TIME": 279,
-     "TP2": 70,
-     "TP1+TIME": 37,
-     "TP1+BE": 13
+     "SL": 334,
+     "TIME": 271,
+     "TP2": 69,
+     "TP1+TIME": 39,
+     "TP1+BE": 11
     },
     "period": [
-     "2024-03-01",
+     "2024-03-08",
      "2026-09-21"
     ],
     "in_sample": {
-     "n": 301,
-     "win_rate": 0.388704,
-     "avg_ret": -0.003474,
-     "std_ret": 0.170394,
-     "median_ret": -0.055959,
-     "profit_factor": 0.948598,
-     "avg_days": 29.368771,
+     "n": 290,
+     "win_rate": 0.403448,
+     "avg_ret": -0.00128,
+     "std_ret": 0.171325,
+     "median_ret": -0.057651,
+     "profit_factor": 0.980823,
+     "avg_days": 29.068966,
      "worst": -0.3902,
      "best": 0.506155,
-     "fill_rate": 0.725301,
+     "fill_rate": 0.723192,
      "arb_blocked": 1,
-     "not_current": 90,
+     "not_current": 89,
      "outcomes": {
-      "TIME": 138,
-      "SL": 128,
-      "TP2": 19,
-      "TP1+TIME": 14,
-      "TP1+BE": 2
+      "TIME": 130,
+      "SL": 125,
+      "TP2": 18,
+      "TP1+TIME": 16,
+      "TP1+BE": 1
      }
     },
     "out_sample": {
-     "n": 436,
-     "win_rate": 0.362385,
-     "avg_ret": 0.007949,
-     "std_ret": 0.212764,
+     "n": 434,
+     "win_rate": 0.361751,
+     "avg_ret": 0.008215,
+     "std_ret": 0.212949,
      "median_ret": -0.077548,
-     "profit_factor": 1.10015,
-     "avg_days": 25.233945,
+     "profit_factor": 1.103655,
+     "avg_days": 25.322581,
      "worst": -0.451755,
      "best": 0.599564,
-     "fill_rate": 0.653673,
-     "arb_blocked": 5,
-     "not_current": 181,
+     "fill_rate": 0.651652,
+     "arb_blocked": 4,
+     "not_current": 176,
      "outcomes": {
-      "SL": 210,
+      "SL": 209,
       "TIME": 141,
       "TP2": 51,
       "TP1+TIME": 23,
-      "TP1+BE": 11
+      "TP1+BE": 10
      }
     },
     "by_year": {
      "2024": {
-      "n": 276,
-      "win_rate": 0.376812,
-      "avg_ret": -0.01054,
-      "std_ret": 0.164083,
-      "median_ret": -0.064573,
-      "profit_factor": 0.847662,
-      "avg_days": 29.221014,
+      "n": 265,
+      "win_rate": 0.392453,
+      "avg_ret": -0.008637,
+      "std_ret": 0.164711,
+      "median_ret": -0.064242,
+      "profit_factor": 0.873602,
+      "avg_days": 28.864151,
       "worst": -0.3902,
       "best": 0.5052,
-      "fill_rate": 0.754098,
+      "fill_rate": 0.752841,
       "arb_blocked": 1,
-      "not_current": 79,
+      "not_current": 77,
       "outcomes": {
-       "TIME": 125,
-       "SL": 122,
-       "TP2": 17,
-       "TP1+TIME": 11,
+       "SL": 119,
+       "TIME": 117,
+       "TP2": 16,
+       "TP1+TIME": 12,
        "TP1+BE": 1
       }
      },
      "2025": {
-      "n": 325,
-      "win_rate": 0.436923,
-      "avg_ret": 0.044024,
-      "std_ret": 0.22766,
-      "median_ret": -0.027157,
-      "profit_factor": 1.644799,
-      "avg_days": 26.507692,
+      "n": 326,
+      "win_rate": 0.435583,
+      "avg_ret": 0.04366,
+      "std_ret": 0.227627,
+      "median_ret": -0.027796,
+      "profit_factor": 1.637729,
+      "avg_days": 26.558282,
       "worst": -0.451755,
       "best": 0.599564,
-      "fill_rate": 0.626204,
+      "fill_rate": 0.626923,
       "arb_blocked": 1,
-      "not_current": 135,
+      "not_current": 136,
       "outcomes": {
-       "SL": 130,
+       "SL": 131,
        "TIME": 117,
        "TP2": 47,
-       "TP1+TIME": 25,
-       "TP1+BE": 6
+       "TP1+TIME": 26,
+       "TP1+BE": 5
       }
      },
      "2026": {
-      "n": 136,
-      "win_rate": 0.213235,
-      "avg_ret": -0.06602,
-      "std_ret": 0.148661,
-      "median_ret": -0.118219,
-      "profit_factor": 0.342812,
-      "avg_days": 23.25,
+      "n": 133,
+      "win_rate": 0.210526,
+      "avg_ret": -0.06579,
+      "std_ret": 0.148966,
+      "median_ret": -0.115725,
+      "profit_factor": 0.343421,
+      "avg_days": 23.406015,
       "worst": -0.296937,
       "best": 0.533533,
-      "fill_rate": 0.690355,
-      "arb_blocked": 4,
-      "not_current": 57,
+      "fill_rate": 0.682051,
+      "arb_blocked": 3,
+      "not_current": 52,
       "outcomes": {
-       "SL": 86,
+       "SL": 84,
        "TIME": 37,
        "TP2": 6,
-       "TP1+BE": 6,
+       "TP1+BE": 5,
        "TP1+TIME": 1
       }
      }
     },
     "strong_only": {
-     "n": 737,
-     "win_rate": 0.373134,
-     "avg_ret": 0.003283,
-     "std_ret": 0.196523,
-     "median_ret": -0.063639,
-     "profit_factor": 1.04404,
-     "avg_days": 26.922659,
+     "n": 724,
+     "win_rate": 0.378453,
+     "avg_ret": 0.004412,
+     "std_ret": 0.197263,
+     "median_ret": -0.06394,
+     "profit_factor": 1.059427,
+     "avg_days": 26.823204,
      "worst": -0.451755,
      "best": 0.599564,
-     "fill_rate": 0.681146,
-     "arb_blocked": 6,
-     "not_current": 271,
+     "fill_rate": 0.678538,
+     "arb_blocked": 5,
+     "not_current": 265,
      "outcomes": {
-      "SL": 338,
-      "TIME": 279,
-      "TP2": 70,
-      "TP1+TIME": 37,
-      "TP1+BE": 13
+      "SL": 334,
+      "TIME": 271,
+      "TP2": 69,
+      "TP1+TIME": 39,
+      "TP1+BE": 11
      }
     }
    }
   },
   "portfolio": {
-   "start": "2024-03-01",
-   "end": "2026-11-27",
+   "start": "2024-03-08",
+   "end": "2026-12-04",
    "capital": 100000000.0,
    "buckets": {
     "short": {
-     "start": "2024-03-01",
-     "end": "2026-11-27",
-     "total_return": -0.030933,
-     "cagr": -0.0114,
+     "start": "2024-03-08",
+     "end": "2026-12-04",
+     "total_return": -0.019789,
+     "cagr": -0.007267,
      "max_drawdown": -0.323474,
      "dd_peak": "2024-12-09",
      "dd_trough": "2025-10-22",
      "dd_recovered": "2026-01-21",
-     "volatility": 0.189114,
-     "sharpe": 0.030879,
-     "calmar": -0.035242,
+     "volatility": 0.190327,
+     "sharpe": 0.05518,
+     "calmar": -0.022464,
      "best_month": 0.176385,
      "worst_month": -0.091559,
-     "pct_months_up": 0.3125,
+     "pct_months_up": 0.333333,
      "by_year": {
       "2024": -0.05423,
       "2025": 0.008464,
-      "2026": 0.016033
+      "2026": 0.027717
      },
-     "avg_exposure": 0.412883,
-     "trades": 140,
+     "avg_exposure": 0.43393,
+     "trades": 145,
      "skipped_full": 835,
      "skipped_cash": 0,
-     "win_rate": 0.4,
-     "avg_trade": 0.001707,
+     "win_rate": 0.413793,
+     "avg_trade": 0.002073,
      "max_positions": 5,
      "slot": 0.2,
      "allocation": 0.2,
      "equity": [
-      [
-       "2024-03-01",
-       100.0
-      ],
       [
        "2024-03-08",
        100.0
@@ -22362,1630 +22428,1630 @@
       ],
       [
        "2026-07-31",
-       88.46
+       88.48
       ],
       [
        "2026-08-07",
-       88.99
+       89.02
       ],
       [
        "2026-08-14",
-       89.28
+       89.3
       ],
       [
        "2026-08-21",
-       90.74
+       90.76
       ],
       [
        "2026-08-28",
-       94.91
+       94.93
       ],
       [
        "2026-09-04",
-       100.0
+       100.02
       ],
       [
        "2026-09-11",
-       97.3
+       97.32
       ],
       [
        "2026-09-18",
-       96.49
+       96.51
       ],
       [
        "2026-09-25",
-       97.07
+       97.09
       ],
       [
        "2026-10-02",
-       96.91
+       96.93
       ],
       [
        "2026-10-09",
-       96.91
+       96.93
       ],
       [
        "2026-10-16",
-       96.91
+       96.93
       ],
       [
        "2026-10-23",
-       96.91
+       96.93
       ],
       [
        "2026-10-30",
-       96.91
+       96.93
       ],
       [
        "2026-11-06",
-       96.91
+       96.93
       ],
       [
        "2026-11-13",
-       96.91
+       96.93
       ],
       [
        "2026-11-20",
-       96.91
+       95.63
       ],
       [
        "2026-11-27",
-       96.91
+       99.71
+      ],
+      [
+       "2026-12-04",
+       98.02
       ]
      ]
     },
     "medium": {
-     "start": "2024-03-01",
-     "end": "2026-11-27",
-     "total_return": 0.104962,
-     "cagr": 0.037091,
-     "max_drawdown": -0.224183,
-     "dd_peak": "2024-03-01",
+     "start": "2024-03-08",
+     "end": "2026-12-04",
+     "total_return": 0.212366,
+     "cagr": 0.072795,
+     "max_drawdown": -0.235696,
+     "dd_peak": "2024-04-16",
      "dd_trough": "2025-04-24",
-     "dd_recovered": "2025-10-02",
-     "volatility": 0.181923,
-     "sharpe": 0.303786,
-     "calmar": 0.165449,
-     "best_month": 0.131302,
-     "worst_month": -0.117721,
-     "pct_months_up": 0.4375,
+     "dd_recovered": "2025-10-03",
+     "volatility": 0.177674,
+     "sharpe": 0.509133,
+     "calmar": 0.308851,
+     "best_month": 0.125169,
+     "worst_month": -0.105188,
+     "pct_months_up": 0.424242,
      "by_year": {
-      "2024": -0.095705,
-      "2025": 0.264767,
-      "2026": -0.03389
+      "2024": -0.012468,
+      "2025": 0.263972,
+      "2026": -0.028719
      },
-     "avg_exposure": 0.561826,
-     "trades": 127,
-     "skipped_full": 610,
+     "avg_exposure": 0.548694,
+     "trades": 128,
+     "skipped_full": 596,
      "skipped_cash": 0,
-     "win_rate": 0.354331,
-     "avg_trade": 0.008299,
+     "win_rate": 0.367188,
+     "avg_trade": 0.014638,
      "max_positions": 8,
      "slot": 0.125,
      "allocation": 0.3,
      "equity": [
       [
-       "2024-03-01",
+       "2024-03-08",
        100.0
       ],
       [
-       "2024-03-08",
-       96.08
-      ],
-      [
        "2024-03-15",
-       95.93
+       100.19
       ],
       [
        "2024-03-22",
-       97.02
+       105.38
       ],
       [
        "2024-03-29",
-       97.0
+       104.99
       ],
       [
        "2024-04-05",
-       96.41
+       108.78
       ],
       [
        "2024-04-19",
-       91.4
+       109.2
       ],
       [
        "2024-04-26",
-       91.69
+       105.97
       ],
       [
        "2024-05-03",
-       92.05
+       106.24
       ],
       [
        "2024-05-10",
-       91.34
+       106.01
       ],
       [
        "2024-05-17",
-       92.08
+       108.16
       ],
       [
        "2024-05-24",
-       93.13
+       110.05
       ],
       [
        "2024-05-31",
-       92.55
+       102.6
       ],
       [
        "2024-06-07",
-       91.04
+       99.63
       ],
       [
        "2024-06-14",
-       88.9
+       97.91
       ],
       [
        "2024-06-21",
-       90.31
+       97.54
       ],
       [
        "2024-06-28",
-       90.35
+       98.62
       ],
       [
        "2024-07-05",
-       92.08
+       99.89
       ],
       [
        "2024-07-12",
-       90.43
+       97.26
       ],
       [
        "2024-07-19",
-       89.83
+       96.04
       ],
       [
        "2024-07-26",
-       90.05
+       94.97
       ],
       [
        "2024-08-02",
-       89.75
+       95.28
       ],
       [
        "2024-08-09",
-       89.69
+       94.74
       ],
       [
        "2024-08-16",
-       89.18
+       98.13
       ],
       [
        "2024-08-23",
-       89.44
+       100.97
       ],
       [
        "2024-08-30",
-       91.89
+       103.12
       ],
       [
        "2024-09-06",
-       91.82
+       105.61
       ],
       [
        "2024-09-13",
-       91.53
+       104.67
       ],
       [
        "2024-09-20",
-       91.01
+       102.74
       ],
       [
        "2024-09-27",
-       87.7
+       100.99
       ],
       [
        "2024-10-04",
-       87.67
+       101.37
       ],
       [
        "2024-10-11",
-       89.22
+       102.8
       ],
       [
        "2024-10-18",
-       91.75
+       103.99
       ],
       [
        "2024-10-25",
-       93.68
+       104.39
       ],
       [
        "2024-11-01",
-       93.82
+       104.26
       ],
       [
        "2024-11-08",
-       94.3
+       104.13
       ],
       [
        "2024-11-15",
-       94.48
+       104.39
       ],
       [
        "2024-11-22",
-       94.36
+       104.45
       ],
       [
        "2024-11-29",
-       94.41
+       104.07
       ],
       [
        "2024-12-06",
-       96.56
+       104.07
       ],
       [
        "2024-12-13",
-       97.03
+       104.42
       ],
       [
        "2024-12-20",
-       88.96
+       95.26
       ],
       [
        "2024-12-27",
-       90.41
+       98.46
       ],
       [
        "2025-01-03",
-       90.18
+       97.99
       ],
       [
        "2025-01-10",
-       89.27
+       97.69
       ],
       [
        "2025-01-17",
-       88.44
+       96.31
       ],
       [
        "2025-01-24",
-       87.57
+       95.56
       ],
       [
        "2025-01-31",
-       88.67
+       95.01
       ],
       [
        "2025-02-07",
-       80.43
+       87.49
       ],
       [
        "2025-02-14",
-       79.02
+       86.05
       ],
       [
        "2025-02-21",
-       78.88
+       85.9
       ],
       [
        "2025-02-28",
-       78.23
+       85.19
       ],
       [
        "2025-03-07",
-       79.67
+       86.76
       ],
       [
        "2025-03-14",
-       78.88
+       85.9
       ],
       [
        "2025-03-21",
-       79.02
+       86.05
       ],
       [
        "2025-03-28",
-       78.86
+       85.88
       ],
       [
        "2025-04-11",
-       78.86
+       85.88
       ],
       [
        "2025-04-18",
-       78.86
+       85.88
       ],
       [
        "2025-04-25",
-       80.21
+       87.29
       ],
       [
        "2025-05-02",
-       86.35
+       94.2
       ],
       [
        "2025-05-09",
-       87.03
+       94.96
       ],
       [
        "2025-05-16",
-       89.51
+       97.82
       ],
       [
        "2025-05-23",
-       91.4
+       100.21
       ],
       [
        "2025-05-30",
-       89.29
+       97.61
       ],
       [
        "2025-06-06",
-       89.84
+       98.29
       ],
       [
        "2025-06-13",
-       91.95
+       100.66
       ],
       [
        "2025-06-20",
-       89.83
+       98.28
       ],
       [
        "2025-06-27",
-       87.57
+       95.83
       ],
       [
        "2025-07-04",
-       87.32
+       95.6
       ],
       [
        "2025-07-11",
-       87.41
+       95.69
       ],
       [
        "2025-07-18",
-       87.5
+       95.78
       ],
       [
        "2025-07-25",
-       89.62
+       98.09
       ],
       [
        "2025-08-01",
-       88.63
+       97.03
       ],
       [
        "2025-08-08",
-       89.74
+       98.29
       ],
       [
        "2025-08-15",
-       89.98
+       98.54
       ],
       [
        "2025-08-22",
-       91.48
+       100.17
       ],
       [
        "2025-08-29",
-       93.32
+       102.24
       ],
       [
        "2025-09-05",
-       94.37
+       103.48
       ],
       [
        "2025-09-12",
-       93.68
+       102.67
       ],
       [
        "2025-09-19",
-       98.48
+       108.12
       ],
       [
        "2025-09-26",
-       99.77
+       109.66
       ],
       [
        "2025-10-03",
-       102.87
+       113.12
       ],
       [
        "2025-10-10",
-       106.73
+       117.41
       ],
       [
        "2025-10-17",
-       101.44
+       111.54
       ],
       [
        "2025-10-24",
-       98.6
+       108.39
       ],
       [
        "2025-10-31",
-       95.33
+       104.89
       ],
       [
        "2025-11-07",
-       96.82
+       106.43
       ],
       [
        "2025-11-14",
-       96.73
+       106.26
       ],
       [
        "2025-11-21",
-       102.45
+       112.14
       ],
       [
        "2025-11-28",
-       107.85
+       118.02
       ],
       [
        "2025-12-05",
-       114.47
+       125.15
       ],
       [
        "2025-12-12",
-       112.73
+       123.15
       ],
       [
        "2025-12-19",
-       115.15
+       125.82
       ],
       [
        "2025-12-26",
-       111.33
+       121.57
       ],
       [
        "2026-01-02",
-       115.24
+       125.8
       ],
       [
        "2026-01-09",
-       111.66
+       121.94
       ],
       [
        "2026-01-16",
-       112.42
+       122.78
       ],
       [
        "2026-01-23",
-       115.66
+       126.64
       ],
       [
        "2026-01-30",
-       104.85
+       114.86
       ],
       [
        "2026-02-06",
-       107.08
+       117.27
       ],
       [
        "2026-02-13",
-       107.04
+       117.22
       ],
       [
        "2026-02-20",
-       108.48
+       118.88
       ],
       [
        "2026-02-27",
-       108.48
+       118.88
       ],
       [
        "2026-03-06",
-       108.48
+       118.88
       ],
       [
        "2026-03-13",
-       108.48
+       118.88
       ],
       [
        "2026-03-20",
-       108.48
+       118.88
       ],
       [
        "2026-03-27",
-       108.48
+       118.88
       ],
       [
        "2026-04-03",
-       108.48
+       118.88
       ],
       [
        "2026-04-10",
-       108.48
+       118.88
       ],
       [
        "2026-04-17",
-       108.48
+       118.88
       ],
       [
        "2026-04-24",
-       108.48
+       118.88
       ],
       [
        "2026-05-01",
-       108.48
+       118.88
       ],
       [
        "2026-05-08",
-       108.48
+       118.88
       ],
       [
        "2026-05-15",
-       108.48
+       118.88
       ],
       [
        "2026-05-22",
-       108.48
+       118.88
       ],
       [
        "2026-05-29",
-       108.48
+       118.88
       ],
       [
        "2026-06-05",
-       108.48
+       118.88
       ],
       [
        "2026-06-12",
-       108.48
+       118.88
       ],
       [
        "2026-06-19",
-       108.48
+       118.88
       ],
       [
        "2026-06-26",
-       108.48
+       118.88
       ],
       [
        "2026-07-03",
-       108.48
+       118.88
       ],
       [
        "2026-07-10",
-       108.48
+       118.88
       ],
       [
        "2026-07-17",
-       108.48
+       118.88
       ],
       [
        "2026-07-24",
-       106.79
+       117.03
       ],
       [
        "2026-07-31",
-       112.34
+       123.02
       ],
       [
        "2026-08-07",
-       116.4
+       127.32
       ],
       [
        "2026-08-14",
-       114.11
+       124.89
       ],
       [
        "2026-08-21",
-       117.06
+       128.08
       ],
       [
        "2026-08-28",
-       119.33
+       130.67
       ],
       [
        "2026-09-04",
-       126.07
+       138.03
       ],
       [
        "2026-09-11",
-       122.71
+       134.39
       ],
       [
        "2026-09-18",
-       119.34
+       130.79
       ],
       [
        "2026-09-25",
-       112.99
+       123.98
       ],
       [
        "2026-10-02",
-       110.5
+       121.24
       ],
       [
        "2026-10-09",
-       110.5
+       121.24
       ],
       [
        "2026-10-16",
-       110.5
+       121.24
       ],
       [
        "2026-10-23",
-       110.5
+       121.24
       ],
       [
        "2026-10-30",
-       110.5
+       121.24
       ],
       [
        "2026-11-06",
-       110.5
+       121.24
       ],
       [
        "2026-11-13",
-       110.5
+       121.24
       ],
       [
        "2026-11-20",
-       110.5
+       121.24
       ],
       [
        "2026-11-27",
-       110.5
+       121.24
+      ],
+      [
+       "2026-12-04",
+       121.24
       ]
      ]
     }
    },
    "combined": {
-    "start": "2024-03-01",
-    "end": "2026-11-27",
-    "total_return": 0.025302,
-    "cagr": 0.009159,
-    "max_drawdown": -0.111948,
-    "dd_peak": "2024-12-10",
+    "start": "2024-03-08",
+    "end": "2026-12-04",
+    "total_return": 0.059752,
+    "cagr": 0.021402,
+    "max_drawdown": -0.118077,
+    "dd_peak": "2024-10-22",
     "dd_trough": "2025-04-24",
-    "dd_recovered": "2025-12-05",
-    "volatility": 0.073797,
-    "sharpe": 0.16819,
-    "calmar": 0.081817,
-    "best_month": 0.054695,
-    "worst_month": -0.038916,
-    "pct_months_up": 0.4375,
+    "dd_recovered": "2025-12-04",
+    "volatility": 0.075361,
+    "sharpe": 0.336273,
+    "calmar": 0.181253,
+    "best_month": 0.056245,
+    "worst_month": -0.040312,
+    "pct_months_up": 0.454545,
     "by_year": {
-     "2024": -0.039557,
-     "2025": 0.076454,
-     "2026": -0.008289
+     "2024": -0.014586,
+     "2025": 0.080987,
+     "2026": -0.005132
     },
-    "avg_exposure": 0.24111,
+    "avg_exposure": 0.250165,
     "equity": [
      [
-      "2024-03-01",
-      100.0
-     ],
-     [
       "2024-03-08",
-      98.82
+      100.0
      ],
      [
       "2024-03-15",
-      98.78
+      100.06
      ],
      [
       "2024-03-22",
-      99.11
+      101.61
      ],
      [
       "2024-03-29",
-      99.1
+      101.5
      ],
      [
       "2024-04-05",
-      98.92
+      102.63
      ],
      [
       "2024-04-19",
-      97.42
+      102.76
      ],
      [
       "2024-04-26",
-      97.51
+      101.79
      ],
      [
       "2024-05-03",
-      97.61
-     ],
-     [
-      "2024-05-10",
-      97.4
-     ],
-     [
-      "2024-05-17",
-      97.63
-     ],
-     [
-      "2024-05-24",
-      97.94
-     ],
-     [
-      "2024-05-31",
-      97.77
-     ],
-     [
-      "2024-06-07",
-      97.31
-     ],
-     [
-      "2024-06-14",
-      96.67
-     ],
-     [
-      "2024-06-21",
-      97.09
-     ],
-     [
-      "2024-06-28",
-      97.11
-     ],
-     [
-      "2024-07-05",
-      97.62
-     ],
-     [
-      "2024-07-12",
-      97.13
-     ],
-     [
-      "2024-07-19",
-      96.95
-     ],
-     [
-      "2024-07-26",
-      97.01
-     ],
-     [
-      "2024-08-02",
-      96.93
-     ],
-     [
-      "2024-08-09",
-      96.91
-     ],
-     [
-      "2024-08-16",
-      96.76
-     ],
-     [
-      "2024-08-23",
-      96.83
-     ],
-     [
-      "2024-08-30",
-      97.57
-     ],
-     [
-      "2024-09-06",
-      97.55
-     ],
-     [
-      "2024-09-13",
-      97.46
-     ],
-     [
-      "2024-09-20",
-      97.3
-     ],
-     [
-      "2024-09-27",
-      96.31
-     ],
-     [
-      "2024-10-04",
-      96.3
-     ],
-     [
-      "2024-10-11",
-      96.77
-     ],
-     [
-      "2024-10-18",
-      97.74
-     ],
-     [
-      "2024-10-25",
-      99.07
-     ],
-     [
-      "2024-11-01",
-      99.18
-     ],
-     [
-      "2024-11-08",
-      99.0
-     ],
-     [
-      "2024-11-15",
-      99.06
-     ],
-     [
-      "2024-11-22",
-      99.02
-     ],
-     [
-      "2024-11-29",
-      99.03
-     ],
-     [
-      "2024-12-06",
-      100.0
-     ],
-     [
-      "2024-12-13",
-      99.62
-     ],
-     [
-      "2024-12-20",
-      95.79
-     ],
-     [
-      "2024-12-27",
-      96.04
-     ],
-     [
-      "2025-01-03",
-      95.97
-     ],
-     [
-      "2025-01-10",
-      95.7
-     ],
-     [
-      "2025-01-17",
-      95.06
-     ],
-     [
-      "2025-01-24",
-      94.61
-     ],
-     [
-      "2025-01-31",
-      95.08
-     ],
-     [
-      "2025-02-07",
-      92.03
-     ],
-     [
-      "2025-02-14",
-      91.63
-     ],
-     [
-      "2025-02-21",
-      91.59
-     ],
-     [
-      "2025-02-28",
-      91.39
-     ],
-     [
-      "2025-03-07",
-      91.82
-     ],
-     [
-      "2025-03-14",
-      91.47
-     ],
-     [
-      "2025-03-21",
-      91.08
-     ],
-     [
-      "2025-03-28",
-      91.48
-     ],
-     [
-      "2025-04-11",
-      89.9
-     ],
-     [
-      "2025-04-18",
-      90.06
-     ],
-     [
-      "2025-04-25",
-      90.25
-     ],
-     [
-      "2025-05-02",
-      92.27
-     ],
-     [
-      "2025-05-09",
-      92.09
-     ],
-     [
-      "2025-05-16",
-      93.26
-     ],
-     [
-      "2025-05-23",
-      94.15
-     ],
-     [
-      "2025-05-30",
-      93.44
-     ],
-     [
-      "2025-06-06",
-      92.82
-     ],
-     [
-      "2025-06-13",
-      93.6
-     ],
-     [
-      "2025-06-20",
-      92.51
-     ],
-     [
-      "2025-06-27",
-      91.84
-     ],
-     [
-      "2025-07-04",
-      91.91
-     ],
-     [
-      "2025-07-11",
-      92.28
-     ],
-     [
-      "2025-07-18",
-      92.7
-     ],
-     [
-      "2025-07-25",
-      93.82
-     ],
-     [
-      "2025-08-01",
-      93.75
-     ],
-     [
-      "2025-08-08",
-      93.59
-     ],
-     [
-      "2025-08-15",
-      93.6
-     ],
-     [
-      "2025-08-22",
-      94.02
-     ],
-     [
-      "2025-08-29",
-      94.54
-     ],
-     [
-      "2025-09-05",
-      93.67
-     ],
-     [
-      "2025-09-12",
-      93.57
-     ],
-     [
-      "2025-09-19",
-      95.16
-     ],
-     [
-      "2025-09-26",
-      95.44
-     ],
-     [
-      "2025-10-03",
-      96.43
-     ],
-     [
-      "2025-10-10",
-      98.24
-     ],
-     [
-      "2025-10-17",
-      95.37
-     ],
-     [
-      "2025-10-24",
-      94.41
-     ],
-     [
-      "2025-10-31",
-      93.46
-     ],
-     [
-      "2025-11-07",
-      94.32
-     ],
-     [
-      "2025-11-14",
-      94.35
-     ],
-     [
-      "2025-11-21",
-      96.05
-     ],
-     [
-      "2025-11-28",
-      98.57
-     ],
-     [
-      "2025-12-05",
-      101.27
-     ],
-     [
-      "2025-12-12",
-      100.89
-     ],
-     [
-      "2025-12-19",
-      102.09
-     ],
-     [
-      "2025-12-26",
-      102.55
-     ],
-     [
-      "2026-01-02",
-      104.68
-     ],
-     [
-      "2026-01-09",
-      103.79
-     ],
-     [
-      "2026-01-16",
-      104.3
-     ],
-     [
-      "2026-01-23",
-      106.51
-     ],
-     [
-      "2026-01-30",
-      100.79
-     ],
-     [
-      "2026-02-06",
-      101.46
-     ],
-     [
-      "2026-02-13",
-      101.44
-     ],
-     [
-      "2026-02-20",
       101.87
      ],
      [
-      "2026-02-27",
-      101.98
+      "2024-05-10",
+      101.8
      ],
      [
-      "2026-03-06",
-      100.68
+      "2024-05-17",
+      102.45
      ],
      [
-      "2026-03-13",
-      100.2
+      "2024-05-24",
+      103.01
      ],
      [
-      "2026-03-20",
-      100.2
+      "2024-05-31",
+      100.78
      ],
      [
-      "2026-03-27",
-      100.2
+      "2024-06-07",
+      99.89
      ],
      [
-      "2026-04-03",
-      100.2
+      "2024-06-14",
+      99.37
      ],
      [
-      "2026-04-10",
-      100.2
+      "2024-06-21",
+      99.26
      ],
      [
-      "2026-04-17",
-      101.22
+      "2024-06-28",
+      99.59
      ],
      [
-      "2026-04-24",
+      "2024-07-05",
+      99.97
+     ],
+     [
+      "2024-07-12",
+      99.18
+     ],
+     [
+      "2024-07-19",
+      98.81
+     ],
+     [
+      "2024-07-26",
+      98.49
+     ],
+     [
+      "2024-08-02",
+      98.59
+     ],
+     [
+      "2024-08-09",
+      98.42
+     ],
+     [
+      "2024-08-16",
+      99.44
+     ],
+     [
+      "2024-08-23",
+      100.29
+     ],
+     [
+      "2024-08-30",
+      100.94
+     ],
+     [
+      "2024-09-06",
+      101.68
+     ],
+     [
+      "2024-09-13",
+      101.4
+     ],
+     [
+      "2024-09-20",
+      100.82
+     ],
+     [
+      "2024-09-27",
+      100.3
+     ],
+     [
+      "2024-10-04",
       100.41
      ],
      [
-      "2026-05-01",
-      100.0
+      "2024-10-11",
+      100.84
      ],
      [
-      "2026-05-08",
-      99.74
+      "2024-10-18",
+      101.42
      ],
      [
-      "2026-05-15",
-      99.68
+      "2024-10-25",
+      102.28
      ],
      [
-      "2026-05-22",
-      99.56
+      "2024-11-01",
+      102.31
      ],
      [
-      "2026-05-29",
-      99.56
+      "2024-11-08",
+      101.95
      ],
      [
-      "2026-06-05",
-      99.56
+      "2024-11-15",
+      102.03
      ],
      [
-      "2026-06-12",
-      99.56
+      "2024-11-22",
+      102.05
      ],
      [
-      "2026-06-19",
-      99.24
+      "2024-11-29",
+      101.93
      ],
      [
-      "2026-06-26",
-      98.44
+      "2024-12-06",
+      102.25
      ],
      [
-      "2026-07-03",
-      98.48
+      "2024-12-13",
+      101.84
      ],
      [
-      "2026-07-10",
-      98.82
+      "2024-12-20",
+      97.68
      ],
      [
-      "2026-07-17",
-      99.33
+      "2024-12-27",
+      98.45
      ],
      [
-      "2026-07-24",
-      99.03
+      "2025-01-03",
+      98.31
      ],
      [
-      "2026-07-31",
-      101.39
+      "2025-01-10",
+      98.22
      ],
      [
-      "2026-08-07",
-      102.72
+      "2025-01-17",
+      97.43
      ],
      [
-      "2026-08-14",
-      102.09
+      "2025-01-24",
+      97.01
      ],
      [
-      "2026-08-21",
-      103.26
+      "2025-01-31",
+      96.98
      ],
      [
-      "2026-08-28",
-      104.78
+      "2025-02-07",
+      94.15
      ],
      [
-      "2026-09-04",
-      107.82
+      "2025-02-14",
+      93.74
      ],
      [
-      "2026-09-11",
-      106.27
+      "2025-02-21",
+      93.69
      ],
      [
-      "2026-09-18",
+      "2025-02-28",
+      93.48
+     ],
+     [
+      "2025-03-07",
+      93.95
+     ],
+     [
+      "2025-03-14",
+      93.57
+     ],
+     [
+      "2025-03-21",
+      93.19
+     ],
+     [
+      "2025-03-28",
+      93.58
+     ],
+     [
+      "2025-04-11",
+      92.01
+     ],
+     [
+      "2025-04-18",
+      92.17
+     ],
+     [
+      "2025-04-25",
+      92.37
+     ],
+     [
+      "2025-05-02",
+      94.63
+     ],
+     [
+      "2025-05-09",
+      94.46
+     ],
+     [
+      "2025-05-16",
+      95.75
+     ],
+     [
+      "2025-05-23",
+      96.8
+     ],
+     [
+      "2025-05-30",
+      95.93
+     ],
+     [
+      "2025-06-06",
+      95.35
+     ],
+     [
+      "2025-06-13",
+      96.22
+     ],
+     [
+      "2025-06-20",
+      95.04
+     ],
+     [
+      "2025-06-27",
+      94.32
+     ],
+     [
+      "2025-07-04",
+      94.39
+     ],
+     [
+      "2025-07-11",
+      94.76
+     ],
+     [
+      "2025-07-18",
+      95.18
+     ],
+     [
+      "2025-07-25",
+      96.37
+     ],
+     [
+      "2025-08-01",
+      96.27
+     ],
+     [
+      "2025-08-08",
+      96.15
+     ],
+     [
+      "2025-08-15",
+      96.16
+     ],
+     [
+      "2025-08-22",
+      96.62
+     ],
+     [
+      "2025-08-29",
+      97.22
+     ],
+     [
+      "2025-09-05",
+      96.41
+     ],
+     [
+      "2025-09-12",
+      96.27
+     ],
+     [
+      "2025-09-19",
+      98.06
+     ],
+     [
+      "2025-09-26",
+      98.41
+     ],
+     [
+      "2025-10-03",
+      99.51
+     ],
+     [
+      "2025-10-10",
+      101.44
+     ],
+     [
+      "2025-10-17",
+      98.4
+     ],
+     [
+      "2025-10-24",
+      97.34
+     ],
+     [
+      "2025-10-31",
+      96.33
+     ],
+     [
+      "2025-11-07",
+      97.2
+     ],
+     [
+      "2025-11-14",
+      97.21
+     ],
+     [
+      "2025-11-21",
+      98.96
+     ],
+     [
+      "2025-11-28",
+      101.62
+     ],
+     [
+      "2025-12-05",
+      104.47
+     ],
+     [
+      "2025-12-12",
+      104.01
+     ],
+     [
+      "2025-12-19",
+      105.29
+     ],
+     [
+      "2025-12-26",
+      105.62
+     ],
+     [
+      "2026-01-02",
+      107.85
+     ],
+     [
+      "2026-01-09",
+      106.87
+     ],
+     [
+      "2026-01-16",
+      107.4
+     ],
+     [
+      "2026-01-23",
+      109.81
+     ],
+     [
+      "2026-01-30",
+      103.79
+     ],
+     [
+      "2026-02-06",
+      104.51
+     ],
+     [
+      "2026-02-13",
+      104.5
+     ],
+     [
+      "2026-02-20",
+      105.0
+     ],
+     [
+      "2026-02-27",
       105.1
      ],
      [
+      "2026-03-06",
+      103.8
+     ],
+     [
+      "2026-03-13",
+      103.32
+     ],
+     [
+      "2026-03-20",
+      103.32
+     ],
+     [
+      "2026-03-27",
+      103.32
+     ],
+     [
+      "2026-04-03",
+      103.32
+     ],
+     [
+      "2026-04-10",
+      103.32
+     ],
+     [
+      "2026-04-17",
+      104.34
+     ],
+     [
+      "2026-04-24",
+      103.53
+     ],
+     [
+      "2026-05-01",
+      103.12
+     ],
+     [
+      "2026-05-08",
+      102.86
+     ],
+     [
+      "2026-05-15",
+      102.8
+     ],
+     [
+      "2026-05-22",
+      102.68
+     ],
+     [
+      "2026-05-29",
+      102.68
+     ],
+     [
+      "2026-06-05",
+      102.68
+     ],
+     [
+      "2026-06-12",
+      102.68
+     ],
+     [
+      "2026-06-19",
+      102.36
+     ],
+     [
+      "2026-06-26",
+      101.56
+     ],
+     [
+      "2026-07-03",
+      101.6
+     ],
+     [
+      "2026-07-10",
+      101.94
+     ],
+     [
+      "2026-07-17",
+      102.45
+     ],
+     [
+      "2026-07-24",
+      102.1
+     ],
+     [
+      "2026-07-31",
+      104.6
+     ],
+     [
+      "2026-08-07",
+      106.0
+     ],
+     [
+      "2026-08-14",
+      105.33
+     ],
+     [
+      "2026-08-21",
+      106.58
+     ],
+     [
+      "2026-08-28",
+      108.19
+     ],
+     [
+      "2026-09-04",
+      111.41
+     ],
+     [
+      "2026-09-11",
+      109.78
+     ],
+     [
+      "2026-09-18",
+      108.54
+     ],
+     [
       "2026-09-25",
-      103.31
+      106.61
      ],
      [
       "2026-10-02",
-      102.53
+      105.76
      ],
      [
       "2026-10-09",
-      102.53
+      105.76
      ],
      [
       "2026-10-16",
-      102.53
+      105.76
      ],
      [
       "2026-10-23",
-      102.53
+      105.76
      ],
      [
       "2026-10-30",
-      102.53
+      105.76
      ],
      [
       "2026-11-06",
-      102.53
+      105.76
      ],
      [
       "2026-11-13",
-      102.53
+      105.76
      ],
      [
       "2026-11-20",
-      102.53
+      105.5
      ],
      [
       "2026-11-27",
-      102.53
+      106.31
+     ],
+     [
+      "2026-12-04",
+      105.98
      ]
     ],
     "drawdown": [
      [
-      "2024-03-01",
+      "2024-03-08",
       0.0
      ],
      [
-      "2024-03-08",
-      -1.18
-     ],
-     [
       "2024-03-15",
-      -1.22
+      -0.4
      ],
      [
       "2024-03-22",
-      -0.89
+      -0.14
      ],
      [
       "2024-03-29",
-      -0.9
+      -0.56
      ],
      [
       "2024-04-05",
-      -1.08
+      0.0
      ],
      [
       "2024-04-19",
-      -2.58
+      -0.35
      ],
      [
       "2024-04-26",
-      -2.49
+      -1.3
      ],
      [
       "2024-05-03",
-      -2.39
+      -1.22
      ],
      [
       "2024-05-10",
-      -2.6
+      -1.28
      ],
      [
       "2024-05-17",
-      -2.37
+      -0.66
      ],
      [
       "2024-05-24",
-      -2.06
+      -0.11
      ],
      [
       "2024-05-31",
-      -2.23
+      -2.27
      ],
      [
       "2024-06-07",
-      -2.69
+      -3.14
      ],
      [
       "2024-06-14",
-      -3.33
+      -3.64
      ],
      [
       "2024-06-21",
-      -2.91
+      -3.75
      ],
      [
       "2024-06-28",
-      -2.89
+      -3.43
      ],
      [
       "2024-07-05",
-      -2.38
+      -3.06
      ],
      [
       "2024-07-12",
-      -2.87
+      -3.83
      ],
      [
       "2024-07-19",
-      -3.05
+      -4.18
      ],
      [
       "2024-07-26",
-      -2.99
-     ],
-     [
-      "2024-08-02",
-      -3.07
-     ],
-     [
-      "2024-08-09",
-      -3.09
-     ],
-     [
-      "2024-08-16",
-      -3.24
-     ],
-     [
-      "2024-08-23",
-      -3.17
-     ],
-     [
-      "2024-08-30",
-      -2.43
-     ],
-     [
-      "2024-09-06",
-      -2.45
-     ],
-     [
-      "2024-09-13",
-      -2.54
-     ],
-     [
-      "2024-09-20",
-      -2.7
-     ],
-     [
-      "2024-09-27",
-      -3.69
-     ],
-     [
-      "2024-10-04",
-      -3.7
-     ],
-     [
-      "2024-10-11",
-      -3.23
-     ],
-     [
-      "2024-10-18",
-      -2.26
-     ],
-     [
-      "2024-10-25",
-      -0.98
-     ],
-     [
-      "2024-11-01",
-      -0.87
-     ],
-     [
-      "2024-11-08",
-      -1.05
-     ],
-     [
-      "2024-11-15",
-      -1.0
-     ],
-     [
-      "2024-11-22",
-      -1.03
-     ],
-     [
-      "2024-11-29",
-      -1.02
-     ],
-     [
-      "2024-12-06",
-      -0.06
-     ],
-     [
-      "2024-12-13",
-      -0.94
-     ],
-     [
-      "2024-12-20",
-      -4.75
-     ],
-     [
-      "2024-12-27",
-      -4.5
-     ],
-     [
-      "2025-01-03",
-      -4.57
-     ],
-     [
-      "2025-01-10",
-      -4.84
-     ],
-     [
-      "2025-01-17",
-      -5.47
-     ],
-     [
-      "2025-01-24",
-      -5.92
-     ],
-     [
-      "2025-01-31",
-      -5.46
-     ],
-     [
-      "2025-02-07",
-      -8.49
-     ],
-     [
-      "2025-02-14",
-      -8.88
-     ],
-     [
-      "2025-02-21",
-      -8.93
-     ],
-     [
-      "2025-02-28",
-      -9.13
-     ],
-     [
-      "2025-03-07",
-      -8.69
-     ],
-     [
-      "2025-03-14",
-      -9.05
-     ],
-     [
-      "2025-03-21",
-      -9.44
-     ],
-     [
-      "2025-03-28",
-      -9.04
-     ],
-     [
-      "2025-04-11",
-      -10.6
-     ],
-     [
-      "2025-04-18",
-      -10.45
-     ],
-     [
-      "2025-04-25",
-      -10.26
-     ],
-     [
-      "2025-05-02",
-      -8.25
-     ],
-     [
-      "2025-05-09",
-      -8.43
-     ],
-     [
-      "2025-05-16",
-      -7.27
-     ],
-     [
-      "2025-05-23",
-      -6.38
-     ],
-     [
-      "2025-05-30",
-      -7.09
-     ],
-     [
-      "2025-06-06",
-      -7.71
-     ],
-     [
-      "2025-06-13",
-      -6.92
-     ],
-     [
-      "2025-06-20",
-      -8.02
-     ],
-     [
-      "2025-06-27",
-      -8.68
-     ],
-     [
-      "2025-07-04",
-      -8.61
-     ],
-     [
-      "2025-07-11",
-      -8.24
-     ],
-     [
-      "2025-07-18",
-      -7.82
-     ],
-     [
-      "2025-07-25",
-      -6.71
-     ],
-     [
-      "2025-08-01",
-      -6.78
-     ],
-     [
-      "2025-08-08",
-      -6.94
-     ],
-     [
-      "2025-08-15",
-      -6.93
-     ],
-     [
-      "2025-08-22",
-      -6.51
-     ],
-     [
-      "2025-08-29",
-      -5.99
-     ],
-     [
-      "2025-09-05",
-      -6.85
-     ],
-     [
-      "2025-09-12",
-      -6.96
-     ],
-     [
-      "2025-09-19",
-      -5.37
-     ],
-     [
-      "2025-09-26",
-      -5.1
-     ],
-     [
-      "2025-10-03",
-      -4.11
-     ],
-     [
-      "2025-10-10",
-      -2.31
-     ],
-     [
-      "2025-10-17",
-      -5.17
-     ],
-     [
-      "2025-10-24",
-      -6.12
-     ],
-     [
-      "2025-10-31",
-      -7.06
-     ],
-     [
-      "2025-11-07",
-      -6.21
-     ],
-     [
-      "2025-11-14",
-      -6.18
-     ],
-     [
-      "2025-11-21",
       -4.49
      ],
      [
+      "2024-08-02",
+      -4.4
+     ],
+     [
+      "2024-08-09",
+      -4.56
+     ],
+     [
+      "2024-08-16",
+      -3.57
+     ],
+     [
+      "2024-08-23",
+      -2.75
+     ],
+     [
+      "2024-08-30",
+      -2.12
+     ],
+     [
+      "2024-09-06",
+      -1.4
+     ],
+     [
+      "2024-09-13",
+      -1.67
+     ],
+     [
+      "2024-09-20",
+      -2.24
+     ],
+     [
+      "2024-09-27",
+      -2.74
+     ],
+     [
+      "2024-10-04",
+      -2.63
+     ],
+     [
+      "2024-10-11",
+      -2.22
+     ],
+     [
+      "2024-10-18",
+      -1.66
+     ],
+     [
+      "2024-10-25",
+      -1.25
+     ],
+     [
+      "2024-11-01",
+      -1.23
+     ],
+     [
+      "2024-11-08",
+      -1.58
+     ],
+     [
+      "2024-11-15",
+      -1.5
+     ],
+     [
+      "2024-11-22",
+      -1.48
+     ],
+     [
+      "2024-11-29",
+      -1.6
+     ],
+     [
+      "2024-12-06",
+      -1.29
+     ],
+     [
+      "2024-12-13",
+      -1.69
+     ],
+     [
+      "2024-12-20",
+      -5.7
+     ],
+     [
+      "2024-12-27",
+      -4.95
+     ],
+     [
+      "2025-01-03",
+      -5.09
+     ],
+     [
+      "2025-01-10",
+      -5.18
+     ],
+     [
+      "2025-01-17",
+      -5.94
+     ],
+     [
+      "2025-01-24",
+      -6.35
+     ],
+     [
+      "2025-01-31",
+      -6.38
+     ],
+     [
+      "2025-02-07",
+      -9.11
+     ],
+     [
+      "2025-02-14",
+      -9.5
+     ],
+     [
+      "2025-02-21",
+      -9.55
+     ],
+     [
+      "2025-02-28",
+      -9.75
+     ],
+     [
+      "2025-03-07",
+      -9.3
+     ],
+     [
+      "2025-03-14",
+      -9.66
+     ],
+     [
+      "2025-03-21",
+      -10.04
+     ],
+     [
+      "2025-03-28",
+      -9.66
+     ],
+     [
+      "2025-04-11",
+      -11.17
+     ],
+     [
+      "2025-04-18",
+      -11.02
+     ],
+     [
+      "2025-04-25",
+      -10.82
+     ],
+     [
+      "2025-05-02",
+      -8.64
+     ],
+     [
+      "2025-05-09",
+      -8.81
+     ],
+     [
+      "2025-05-16",
+      -7.56
+     ],
+     [
+      "2025-05-23",
+      -6.55
+     ],
+     [
+      "2025-05-30",
+      -7.39
+     ],
+     [
+      "2025-06-06",
+      -7.95
+     ],
+     [
+      "2025-06-13",
+      -7.11
+     ],
+     [
+      "2025-06-20",
+      -8.25
+     ],
+     [
+      "2025-06-27",
+      -8.94
+     ],
+     [
+      "2025-07-04",
+      -8.87
+     ],
+     [
+      "2025-07-11",
+      -8.52
+     ],
+     [
+      "2025-07-18",
+      -8.11
+     ],
+     [
+      "2025-07-25",
+      -6.97
+     ],
+     [
+      "2025-08-01",
+      -7.06
+     ],
+     [
+      "2025-08-08",
+      -7.17
+     ],
+     [
+      "2025-08-15",
+      -7.16
+     ],
+     [
+      "2025-08-22",
+      -6.72
+     ],
+     [
+      "2025-08-29",
+      -6.14
+     ],
+     [
+      "2025-09-05",
+      -6.93
+     ],
+     [
+      "2025-09-12",
+      -7.06
+     ],
+     [
+      "2025-09-19",
+      -5.34
+     ],
+     [
+      "2025-09-26",
+      -5.0
+     ],
+     [
+      "2025-10-03",
+      -3.93
+     ],
+     [
+      "2025-10-10",
+      -2.07
+     ],
+     [
+      "2025-10-17",
+      -5.01
+     ],
+     [
+      "2025-10-24",
+      -6.02
+     ],
+     [
+      "2025-10-31",
+      -7.0
+     ],
+     [
+      "2025-11-07",
+      -6.16
+     ],
+     [
+      "2025-11-14",
+      -6.16
+     ],
+     [
+      "2025-11-21",
+      -4.47
+     ],
+     [
       "2025-11-28",
-      -1.99
+      -1.89
      ],
      [
       "2025-12-05",
@@ -23993,15 +24059,15 @@
      ],
      [
       "2025-12-12",
-      -1.46
+      -1.5
      ],
      [
       "2025-12-19",
-      -1.28
+      -1.37
      ],
      [
       "2025-12-26",
-      -0.84
+      -1.06
      ],
      [
       "2026-01-02",
@@ -24009,11 +24075,11 @@
      ],
      [
       "2026-01-09",
-      -1.2
+      -1.22
      ],
      [
       "2026-01-16",
-      -0.71
+      -0.73
      ],
      [
       "2026-01-23",
@@ -24021,59 +24087,59 @@
      ],
      [
       "2026-01-30",
-      -5.41
+      -5.54
      ],
      [
       "2026-02-06",
-      -4.78
+      -4.89
      ],
      [
       "2026-02-13",
-      -4.8
+      -4.9
      ],
      [
       "2026-02-20",
-      -4.39
+      -4.45
      ],
      [
       "2026-02-27",
-      -4.29
+      -4.35
      ],
      [
       "2026-03-06",
-      -5.51
+      -5.53
      ],
      [
       "2026-03-13",
-      -5.96
+      -5.97
      ],
      [
       "2026-03-20",
-      -5.96
+      -5.97
      ],
      [
       "2026-03-27",
-      -5.96
+      -5.97
      ],
      [
       "2026-04-03",
-      -5.96
+      -5.97
      ],
      [
       "2026-04-10",
-      -5.96
+      -5.97
      ],
      [
       "2026-04-17",
-      -5.0
+      -5.04
      ],
      [
       "2026-04-24",
-      -5.76
+      -5.78
      ],
      [
       "2026-05-01",
-      -6.15
+      -6.16
      ],
      [
       "2026-05-08",
@@ -24085,768 +24151,772 @@
      ],
      [
       "2026-05-22",
-      -6.56
+      -6.55
      ],
      [
       "2026-05-29",
-      -6.56
+      -6.55
      ],
      [
       "2026-06-05",
-      -6.56
+      -6.55
      ],
      [
       "2026-06-12",
-      -6.56
+      -6.55
      ],
      [
       "2026-06-19",
-      -6.86
+      -6.84
      ],
      [
       "2026-06-26",
-      -7.62
-     ],
-     [
-      "2026-07-03",
       -7.58
      ],
      [
+      "2026-07-03",
+      -7.54
+     ],
+     [
       "2026-07-10",
-      -7.26
+      -7.22
      ],
      [
       "2026-07-17",
-      -6.78
+      -6.76
      ],
      [
       "2026-07-24",
-      -7.06
+      -7.08
      ],
      [
       "2026-07-31",
-      -4.84
+      -4.8
      ],
      [
       "2026-08-07",
-      -3.6
+      -3.53
      ],
      [
       "2026-08-14",
-      -4.19
+      -4.14
      ],
      [
       "2026-08-21",
-      -3.09
+      -3.01
      ],
      [
       "2026-08-28",
-      -1.66
+      -1.54
      ],
      [
       "2026-09-04",
-      -0.57
+      -0.6
      ],
      [
       "2026-09-11",
-      -2.0
+      -2.06
      ],
      [
       "2026-09-18",
-      -3.08
+      -3.17
      ],
      [
       "2026-09-25",
-      -4.73
+      -4.88
      ],
      [
       "2026-10-02",
-      -5.45
+      -5.65
      ],
      [
       "2026-10-09",
-      -5.45
+      -5.65
      ],
      [
       "2026-10-16",
-      -5.45
+      -5.65
      ],
      [
       "2026-10-23",
-      -5.45
+      -5.65
      ],
      [
       "2026-10-30",
-      -5.45
+      -5.65
      ],
      [
       "2026-11-06",
-      -5.45
+      -5.65
      ],
      [
       "2026-11-13",
-      -5.45
+      -5.65
      ],
      [
       "2026-11-20",
-      -5.45
+      -5.88
      ],
      [
       "2026-11-27",
+      -5.15
+     ],
+     [
+      "2026-12-04",
       -5.45
      ]
     ]
    },
    "ihsg": {
-    "start": "2024-03-01",
-    "end": "2026-11-27",
-    "total_return": -0.269895,
-    "cagr": -0.108439,
+    "start": "2024-03-08",
+    "end": "2026-12-04",
+    "total_return": -0.267034,
+    "cagr": -0.107165,
     "max_drawdown": -0.463115,
     "dd_peak": "2026-01-20",
     "dd_trough": "2026-11-03",
     "dd_recovered": null,
-    "volatility": 0.225567,
-    "sharpe": -0.426438,
-    "calmar": -0.234151,
+    "volatility": 0.225748,
+    "sharpe": -0.419201,
+    "calmar": -0.231401,
     "best_month": 0.10507,
     "worst_month": -0.167034,
-    "pct_months_up": 0.53125,
+    "pct_months_up": 0.545455,
     "by_year": {
-     "2024": -0.031729,
+     "2024": -0.040911,
      "2025": 0.221335,
-     "2026": -0.382619
+     "2026": -0.374265
     },
     "equity": [
      [
-      "2024-03-01",
-      100.0
-     ],
-     [
       "2024-03-08",
-      100.96
+      100.0
      ],
      [
       "2024-03-15",
-      100.22
+      99.27
      ],
      [
       "2024-03-22",
-      100.52
+      99.57
      ],
      [
       "2024-03-29",
-      99.68
+      98.74
      ],
      [
       "2024-04-05",
-      99.66
+      98.71
      ],
      [
       "2024-04-19",
-      96.93
+      96.01
      ],
      [
       "2024-04-26",
-      96.23
-     ],
-     [
-      "2024-05-03",
-      97.58
-     ],
-     [
-      "2024-05-10",
-      96.95
-     ],
-     [
-      "2024-05-17",
-      100.07
-     ],
-     [
-      "2024-05-24",
-      98.78
-     ],
-     [
-      "2024-05-31",
-      95.33
-     ],
-     [
-      "2024-06-07",
-      94.34
-     ],
-     [
-      "2024-06-14",
-      92.11
-     ],
-     [
-      "2024-06-21",
-      94.09
-     ],
-     [
-      "2024-06-28",
-      96.6
-     ],
-     [
-      "2024-07-05",
-      99.2
-     ],
-     [
-      "2024-07-12",
-      100.21
-     ],
-     [
-      "2024-07-19",
-      99.76
-     ],
-     [
-      "2024-07-26",
-      99.68
-     ],
-     [
-      "2024-08-02",
-      99.95
-     ],
-     [
-      "2024-08-09",
-      99.25
-     ],
-     [
-      "2024-08-16",
-      101.64
-     ],
-     [
-      "2024-08-23",
-      103.18
-     ],
-     [
-      "2024-08-30",
-      104.91
-     ],
-     [
-      "2024-09-06",
-      105.61
-     ],
-     [
-      "2024-09-13",
-      106.84
-     ],
-     [
-      "2024-09-20",
-      105.9
-     ],
-     [
-      "2024-09-27",
-      105.27
-     ],
-     [
-      "2024-10-04",
-      102.52
-     ],
-     [
-      "2024-10-11",
-      102.85
-     ],
-     [
-      "2024-10-18",
-      106.13
-     ],
-     [
-      "2024-10-25",
-      105.23
-     ],
-     [
-      "2024-11-01",
-      102.64
-     ],
-     [
-      "2024-11-08",
-      99.66
-     ],
-     [
-      "2024-11-15",
-      97.94
-     ],
-     [
-      "2024-11-22",
-      98.41
-     ],
-     [
-      "2024-11-29",
-      97.3
-     ],
-     [
-      "2024-12-06",
-      100.97
-     ],
-     [
-      "2024-12-13",
-      100.18
-     ],
-     [
-      "2024-12-20",
-      95.51
-     ],
-     [
-      "2024-12-27",
-      96.23
-     ],
-     [
-      "2025-01-03",
-      97.98
-     ],
-     [
-      "2025-01-10",
-      96.95
-     ],
-     [
-      "2025-01-17",
-      97.85
-     ],
-     [
-      "2025-01-24",
-      98.01
-     ],
-     [
-      "2025-01-31",
-      97.23
-     ],
-     [
-      "2025-02-07",
-      92.21
-     ],
-     [
-      "2025-02-14",
-      90.79
-     ],
-     [
-      "2025-02-21",
-      93.04
-     ],
-     [
-      "2025-02-28",
-      85.76
-     ],
-     [
-      "2025-03-07",
-      90.76
-     ],
-     [
-      "2025-03-14",
-      89.11
-     ],
-     [
-      "2025-03-21",
-      85.59
-     ],
-     [
-      "2025-03-28",
-      89.04
-     ],
-     [
-      "2025-04-11",
-      85.64
-     ],
-     [
-      "2025-04-18",
-      88.05
-     ],
-     [
-      "2025-04-25",
-      91.34
-     ],
-     [
-      "2025-05-02",
-      93.21
-     ],
-     [
-      "2025-05-09",
-      93.45
-     ],
-     [
-      "2025-05-16",
-      97.19
-     ],
-     [
-      "2025-05-23",
-      98.66
-     ],
-     [
-      "2025-05-30",
-      98.14
-     ],
-     [
-      "2025-06-06",
-      97.29
-     ],
-     [
-      "2025-06-13",
-      98.01
-     ],
-     [
-      "2025-06-20",
-      94.46
-     ],
-     [
-      "2025-06-27",
-      94.33
-     ],
-     [
-      "2025-07-04",
-      93.89
-     ],
-     [
-      "2025-07-11",
-      96.38
-     ],
-     [
-      "2025-07-18",
-      100.0
-     ],
-     [
-      "2025-07-25",
-      103.17
-     ],
-     [
-      "2025-08-01",
-      103.09
-     ],
-     [
-      "2025-08-08",
-      103.03
-     ],
-     [
-      "2025-08-15",
-      108.02
-     ],
-     [
-      "2025-08-22",
-      107.48
-     ],
-     [
-      "2025-08-29",
-      107.09
-     ],
-     [
-      "2025-09-05",
-      107.6
-     ],
-     [
-      "2025-09-12",
-      107.41
-     ],
-     [
-      "2025-09-19",
-      110.11
-     ],
-     [
-      "2025-09-26",
-      110.77
-     ],
-     [
-      "2025-10-03",
-      111.03
-     ],
-     [
-      "2025-10-10",
-      112.94
-     ],
-     [
-      "2025-10-17",
-      108.26
-     ],
-     [
-      "2025-10-24",
-      113.13
-     ],
-     [
-      "2025-10-31",
-      111.65
-     ],
-     [
-      "2025-11-07",
-      114.81
-     ],
-     [
-      "2025-11-14",
-      114.48
-     ],
-     [
-      "2025-11-21",
-      115.08
-     ],
-     [
-      "2025-11-28",
-      116.37
-     ],
-     [
-      "2025-12-05",
-      118.06
-     ],
-     [
-      "2025-12-12",
-      118.44
-     ],
-     [
-      "2025-12-19",
-      117.75
-     ],
-     [
-      "2025-12-26",
-      116.77
-     ],
-     [
-      "2026-01-02",
-      119.64
-     ],
-     [
-      "2026-01-09",
-      122.22
-     ],
-     [
-      "2026-01-16",
-      124.12
-     ],
-     [
-      "2026-01-23",
-      122.42
-     ],
-     [
-      "2026-01-30",
-      113.92
-     ],
-     [
-      "2026-02-06",
-      108.53
-     ],
-     [
-      "2026-02-13",
-      112.31
-     ],
-     [
-      "2026-02-20",
-      113.13
-     ],
-     [
-      "2026-02-27",
-      112.63
-     ],
-     [
-      "2026-03-06",
-      103.74
-     ],
-     [
-      "2026-03-13",
-      97.61
-     ],
-     [
-      "2026-03-20",
-      97.2
-     ],
-     [
-      "2026-03-27",
-      97.06
-     ],
-     [
-      "2026-04-03",
-      96.1
-     ],
-     [
-      "2026-04-10",
-      102.0
-     ],
-     [
-      "2026-04-17",
-      104.41
-     ],
-     [
-      "2026-04-24",
-      97.51
-     ],
-     [
-      "2026-05-01",
-      95.14
-     ],
-     [
-      "2026-05-08",
       95.32
      ],
      [
+      "2024-05-03",
+      96.65
+     ],
+     [
+      "2024-05-10",
+      96.03
+     ],
+     [
+      "2024-05-17",
+      99.12
+     ],
+     [
+      "2024-05-24",
+      97.84
+     ],
+     [
+      "2024-05-31",
+      94.43
+     ],
+     [
+      "2024-06-07",
+      93.44
+     ],
+     [
+      "2024-06-14",
+      91.23
+     ],
+     [
+      "2024-06-21",
+      93.2
+     ],
+     [
+      "2024-06-28",
+      95.69
+     ],
+     [
+      "2024-07-05",
+      98.26
+     ],
+     [
+      "2024-07-12",
+      99.26
+     ],
+     [
+      "2024-07-19",
+      98.82
+     ],
+     [
+      "2024-07-26",
+      98.73
+     ],
+     [
+      "2024-08-02",
+      99.0
+     ],
+     [
+      "2024-08-09",
+      98.31
+     ],
+     [
+      "2024-08-16",
+      100.68
+     ],
+     [
+      "2024-08-23",
+      102.2
+     ],
+     [
+      "2024-08-30",
+      103.91
+     ],
+     [
+      "2024-09-06",
+      104.61
+     ],
+     [
+      "2024-09-13",
+      105.83
+     ],
+     [
+      "2024-09-20",
+      104.89
+     ],
+     [
+      "2024-09-27",
+      104.27
+     ],
+     [
+      "2024-10-04",
+      101.55
+     ],
+     [
+      "2024-10-11",
+      101.88
+     ],
+     [
+      "2024-10-18",
+      105.12
+     ],
+     [
+      "2024-10-25",
+      104.24
+     ],
+     [
+      "2024-11-01",
+      101.67
+     ],
+     [
+      "2024-11-08",
+      98.72
+     ],
+     [
+      "2024-11-15",
+      97.01
+     ],
+     [
+      "2024-11-22",
+      97.48
+     ],
+     [
+      "2024-11-29",
+      96.37
+     ],
+     [
+      "2024-12-06",
+      100.01
+     ],
+     [
+      "2024-12-13",
+      99.23
+     ],
+     [
+      "2024-12-20",
+      94.61
+     ],
+     [
+      "2024-12-27",
+      95.32
+     ],
+     [
+      "2025-01-03",
+      97.05
+     ],
+     [
+      "2025-01-10",
+      96.03
+     ],
+     [
+      "2025-01-17",
+      96.92
+     ],
+     [
+      "2025-01-24",
+      97.08
+     ],
+     [
+      "2025-01-31",
+      96.31
+     ],
+     [
+      "2025-02-07",
+      91.34
+     ],
+     [
+      "2025-02-14",
+      89.93
+     ],
+     [
+      "2025-02-21",
+      92.16
+     ],
+     [
+      "2025-02-28",
+      84.95
+     ],
+     [
+      "2025-03-07",
+      89.9
+     ],
+     [
+      "2025-03-14",
+      88.26
+     ],
+     [
+      "2025-03-21",
+      84.78
+     ],
+     [
+      "2025-03-28",
+      88.2
+     ],
+     [
+      "2025-04-11",
+      84.83
+     ],
+     [
+      "2025-04-18",
+      87.22
+     ],
+     [
+      "2025-04-25",
+      90.48
+     ],
+     [
+      "2025-05-02",
+      92.33
+     ],
+     [
+      "2025-05-09",
+      92.56
+     ],
+     [
+      "2025-05-16",
+      96.27
+     ],
+     [
+      "2025-05-23",
+      97.73
+     ],
+     [
+      "2025-05-30",
+      97.21
+     ],
+     [
+      "2025-06-06",
+      96.36
+     ],
+     [
+      "2025-06-13",
+      97.08
+     ],
+     [
+      "2025-06-20",
+      93.57
+     ],
+     [
+      "2025-06-27",
+      93.44
+     ],
+     [
+      "2025-07-04",
+      93.0
+     ],
+     [
+      "2025-07-11",
+      95.47
+     ],
+     [
+      "2025-07-18",
+      99.05
+     ],
+     [
+      "2025-07-25",
+      102.19
+     ],
+     [
+      "2025-08-01",
+      102.11
+     ],
+     [
+      "2025-08-08",
+      102.05
+     ],
+     [
+      "2025-08-15",
+      107.0
+     ],
+     [
+      "2025-08-22",
+      106.46
+     ],
+     [
+      "2025-08-29",
+      106.08
+     ],
+     [
+      "2025-09-05",
+      106.58
+     ],
+     [
+      "2025-09-12",
+      106.4
+     ],
+     [
+      "2025-09-19",
+      109.07
+     ],
+     [
+      "2025-09-26",
+      109.72
+     ],
+     [
+      "2025-10-03",
+      109.98
+     ],
+     [
+      "2025-10-10",
+      111.87
+     ],
+     [
+      "2025-10-17",
+      107.23
+     ],
+     [
+      "2025-10-24",
+      112.05
+     ],
+     [
+      "2025-10-31",
+      110.59
+     ],
+     [
+      "2025-11-07",
+      113.72
+     ],
+     [
+      "2025-11-14",
+      113.39
+     ],
+     [
+      "2025-11-21",
+      113.99
+     ],
+     [
+      "2025-11-28",
+      115.26
+     ],
+     [
+      "2025-12-05",
+      116.94
+     ],
+     [
+      "2025-12-12",
+      117.32
+     ],
+     [
+      "2025-12-19",
+      116.63
+     ],
+     [
+      "2025-12-26",
+      115.66
+     ],
+     [
+      "2026-01-02",
+      118.51
+     ],
+     [
+      "2026-01-09",
+      121.06
+     ],
+     [
+      "2026-01-16",
+      122.94
+     ],
+     [
+      "2026-01-23",
+      121.26
+     ],
+     [
+      "2026-01-30",
+      112.84
+     ],
+     [
+      "2026-02-06",
+      107.5
+     ],
+     [
+      "2026-02-13",
+      111.25
+     ],
+     [
+      "2026-02-20",
+      112.05
+     ],
+     [
+      "2026-02-27",
+      111.56
+     ],
+     [
+      "2026-03-06",
+      102.76
+     ],
+     [
+      "2026-03-13",
+      96.69
+     ],
+     [
+      "2026-03-20",
+      96.27
+     ],
+     [
+      "2026-03-27",
+      96.14
+     ],
+     [
+      "2026-04-03",
+      95.19
+     ],
+     [
+      "2026-04-10",
+      101.04
+     ],
+     [
+      "2026-04-17",
+      103.42
+     ],
+     [
+      "2026-04-24",
+      96.58
+     ],
+     [
+      "2026-05-01",
+      94.24
+     ],
+     [
+      "2026-05-08",
+      94.41
+     ],
+     [
       "2026-05-15",
-      91.95
+      91.08
      ],
      [
       "2026-05-22",
-      84.27
+      83.47
      ],
      [
       "2026-05-29",
-      83.8
+      83.01
      ],
      [
       "2026-06-05",
-      76.52
+      75.79
      ],
      [
       "2026-06-12",
-      82.16
+      81.38
      ],
      [
       "2026-06-19",
-      84.48
+      83.68
      ],
      [
       "2026-06-26",
-      80.64
+      79.87
      ],
      [
       "2026-07-03",
-      80.36
+      79.6
      ],
      [
       "2026-07-10",
-      81.02
+      80.26
      ],
      [
       "2026-07-17",
-      84.46
+      83.66
      ],
      [
       "2026-07-24",
-      84.74
+      83.94
      ],
      [
       "2026-07-31",
-      85.29
+      84.48
      ],
      [
       "2026-08-07",
-      87.66
+      86.83
      ],
      [
       "2026-08-14",
-      87.55
+      86.72
      ],
      [
       "2026-08-21",
-      89.25
+      88.4
      ],
      [
       "2026-08-28",
-      89.14
+      88.3
      ],
      [
       "2026-09-04",
-      90.76
+      89.9
      ],
      [
       "2026-09-11",
-      89.46
+      88.61
      ],
      [
       "2026-09-18",
-      88.09
+      87.26
      ],
      [
       "2026-09-25",
-      85.37
+      84.56
      ],
      [
       "2026-10-02",
-      82.56
+      81.78
      ],
      [
       "2026-10-09",
-      83.34
+      82.55
      ],
      [
       "2026-10-16",
-      70.91
+      70.24
      ],
      [
       "2026-10-23",
-      74.39
+      73.68
      ],
      [
       "2026-10-30",
-      69.16
+      68.51
      ],
      [
       "2026-11-06",
-      69.07
+      68.42
      ],
      [
       "2026-11-13",
-      73.09
+      72.4
      ],
      [
       "2026-11-20",
-      70.38
+      69.72
      ],
      [
       "2026-11-27",
-      73.01
+      72.32
+     ],
+     [
+      "2026-12-04",
+      73.3
      ]
     ]
    },
    "split": {
     "in_sample": {
-     "start": "2024-03-01",
+     "start": "2024-03-08",
      "end": "2025-04-30",
-     "total_return": -0.084798,
-     "cagr": -0.073325,
-     "max_drawdown": -0.111948,
-     "dd_peak": "2024-12-10",
+     "total_return": -0.062433,
+     "cagr": -0.054774,
+     "max_drawdown": -0.118077,
+     "dd_peak": "2024-10-22",
      "dd_trough": "2025-04-24",
      "dd_recovered": null,
-     "volatility": 0.060902,
-     "sharpe": -1.327343,
-     "calmar": -0.654996,
-     "best_month": 0.041499,
-     "worst_month": -0.038787,
+     "volatility": 0.060497,
+     "sharpe": -0.983016,
+     "calmar": -0.463885,
+     "best_month": 0.030283,
+     "worst_month": -0.036096,
      "pct_months_up": 0.384615,
      "by_year": {
-      "2024": -0.039557,
-      "2025": -0.047104
+      "2024": -0.014586,
+      "2025": -0.048555
      }
     },
     "out_sample": {
      "start": "2025-05-02",
-     "end": "2026-11-27",
-     "total_return": 0.111161,
-     "cagr": 0.069373,
-     "max_drawdown": -0.07722,
+     "end": "2026-12-04",
+     "total_return": 0.119904,
+     "cagr": 0.073787,
+     "max_drawdown": -0.076777,
      "dd_peak": "2026-01-27",
      "dd_trough": "2026-06-29",
      "dd_recovered": "2026-08-31",
-     "volatility": 0.081407,
-     "sharpe": 0.901728,
-     "calmar": 0.898372,
-     "best_month": 0.054695,
-     "worst_month": -0.038916,
-     "pct_months_up": 0.444444,
+     "volatility": 0.083753,
+     "sharpe": 0.929305,
+     "calmar": 0.961056,
+     "best_month": 0.056245,
+     "worst_month": -0.040312,
+     "pct_months_up": 0.473684,
      "by_year": {
-      "2025": 0.120449,
-      "2026": -0.008289
+      "2025": 0.125682,
+      "2026": -0.005132
      }
     },
     "ihsg_out_sample": {
      "start": "2025-05-02",
-     "end": "2026-11-27",
-     "total_return": -0.216745,
-     "cagr": -0.143972,
+     "end": "2026-12-04",
+     "total_return": -0.206147,
+     "cagr": -0.13509,
      "max_drawdown": -0.463115,
      "dd_peak": "2026-01-20",
      "dd_trough": "2026-11-03",
      "dd_recovered": null,
-     "volatility": 0.248698,
-     "sharpe": -0.527021,
-     "calmar": -0.310877,
+     "volatility": 0.247639,
+     "sharpe": -0.486224,
+     "calmar": -0.291699,
      "best_month": 0.10507,
      "worst_month": -0.167034,
-     "pct_months_up": 0.5,
+     "pct_months_up": 0.526316,
      "by_year": {
       "2025": 0.268674,
-      "2026": -0.382619
+      "2026": -0.374265
      }
     }
    }
@@ -25896,7 +25966,6 @@
   "Daftar emiten & jumlah saham: idx.co.id (publik)",
   "Harga OHLCV harian, jumlah saham & fundamental: Yahoo Finance via yfinance (open source, Apache-2.0)",
   "Arsip fundamental harian & laporan keuangan (kuartalan/tahunan) disimpan di repo: data/fundamentals_history",
-  "Hari bursa terakhir (2026-12-04) untuk 787 saham dihitung dari data per jam Yahoo karena data harian belum terbit",
   "Transaksi asing harian: idx.co.id (ringkasan perdagangan saham)",
   "Peringatan berita: Google News RSS & RSS portal berita (judul + kata kunci risiko)"
  ]
