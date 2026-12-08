@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08 06:56",
+ "generated_at": "2026-12-08 10:08",
  "as_of": "2026-12-07",
  "demo": false,
  "data_status": {
@@ -31,18 +31,12 @@
   }
  },
  "market": {
-  "bench": 5410.688965,
-  "bench_chg": -0.000452,
+  "bench": 5357.995117,
+  "bench_chg": -0.009739,
   "regime": "Sideways",
   "universe": 106,
   "scanned": 869,
   "series": [
-   [
-    "2026-06-03",
-    5941.07,
-    7015.46,
-    7934.73
-   ],
    [
     "2026-06-04",
     5839.79,
@@ -816,6 +810,12 @@
     5410.69,
     5456.45,
     6422.44
+   ],
+   [
+    "2026-12-07",
+    5358.0,
+    5440.65,
+    6408.71
    ]
   ],
   "above_sma50": false,
@@ -4633,7 +4633,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "SMA50 > SMA100 & SMA50 menanjak (uptrend menengah)",
-      "Outperform IHSG +25.0% (3 bulan)"
+      "Outperform IHSG +25.8% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -4743,7 +4743,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 29: tren naik kuat",
-      "Outperform IHSG +19.5% (3 bulan)"
+      "Outperform IHSG +20.3% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -4853,7 +4853,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 33: tren naik kuat",
-      "Outperform IHSG +18.6% (3 bulan)"
+      "Outperform IHSG +19.4% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -4963,7 +4963,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 33: tren naik kuat",
-      "Outperform IHSG +18.4% (3 bulan)"
+      "Outperform IHSG +19.2% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -5073,7 +5073,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 29: tren naik kuat",
-      "Outperform IHSG +18.3% (3 bulan)"
+      "Outperform IHSG +19.1% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -5183,7 +5183,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 22: tren naik kuat",
-      "Outperform IHSG +17.2% (3 bulan)"
+      "Outperform IHSG +18.0% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -5403,7 +5403,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 20: tren naik kuat",
-      "Outperform IHSG +10.2% (3 bulan)"
+      "Outperform IHSG +11.0% (3 bulan)"
      ],
      "risks": [
       "Momentum 3 bulan -7.0%"
@@ -5514,7 +5514,7 @@
      "atr_pct": 0.026724,
      "reasons": [
       "Harga di atas SMA50",
-      "Outperform IHSG +17.9% (3 bulan)",
+      "Outperform IHSG +18.7% (3 bulan)",
       "MACD di atas sinyal & di atas nol"
      ],
      "risks": [],
@@ -5625,7 +5625,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 22: tren naik kuat",
-      "Outperform IHSG +12.0% (3 bulan)"
+      "Outperform IHSG +12.8% (3 bulan)"
      ],
      "risks": [
       "Struktur MA menengah melemah",
@@ -5738,7 +5738,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 27: tren naik kuat",
-      "Outperform IHSG +11.3% (3 bulan)"
+      "Outperform IHSG +12.1% (3 bulan)"
      ],
      "risks": [
       "Struktur MA menengah melemah",
@@ -6055,9 +6055,9 @@
      "price": 458.0,
      "chg_1d": -0.008658,
      "mcap": 8489348426790.0,
-     "score": -97.5,
+     "score": -96.3,
      "signal": "STRONG SELL",
-     "confidence": 0.975,
+     "confidence": 0.963,
      "atr_pct": 0.037259,
      "reasons": [
       "Harga di bawah SMA50",
@@ -6162,9 +6162,9 @@
      "news": [
       {
        "date": "2026-12-04",
-       "title": "OJK Kawal Penyidikan Dugaan Manipulasi Saham DSSA",
-       "source": "cwibc.co.id",
-       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LU0pGcWFVVThyUDFPNzlRb0piZFRZemVBbkR2dlVhemVFTklPV0VSWGt5X1BLYWotVFlRdmEtdFNnV3c4TUZER1VfeHVpT2o2WTd0ckhtb1JkUE1vdGV6UFpYNV9naWxqQW45azhLMA?oc=5",
+       "title": "OJK Pantau Penyidikan Dugaan Manipulasi Saham DSSA",
+       "source": "Limapagi",
+       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MaG5aSWpXbXJQOEN3ZjNBXzFxY3llVFpQTkUxc1JRQU9GT0NGTms4Q1Y0LXVKd3dneG1VaGZkWFFnWDFPWThSbng0cTFHd01falkyRjhhX1lsNWFTX1ZpXzAwRmxpVXB0aW9zYnlfT2RWSERhR2c?oc=5",
        "categories": [
         "Kasus hukum"
        ],
@@ -6172,9 +6172,9 @@
       },
       {
        "date": "2026-12-04",
-       "title": "OJK Pantau Penyidikan Dugaan Manipulasi Saham DSSA",
-       "source": "Limapagi",
-       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MaG5aSWpXbXJQOEN3ZjNBXzFxY3llVFpQTkUxc1JRQU9GT0NGTms4Q1Y0LXVKd3dneG1VaGZkWFFnWDFPWThSbng0cTFHd01falkyRjhhX1lsNWFTX1ZpXzAwRmxpVXB0aW9zYnlfT2RWSERhR2c?oc=5",
+       "title": "OJK Kawal Penyidikan Dugaan Manipulasi Saham DSSA",
+       "source": "cwibc.co.id",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LU0pGcWFVVThyUDFPNzlRb0piZFRZemVBbkR2dlVhemVFTklPV0VSWGt5X1BLYWotVFlRdmEtdFNnV3c4TUZER1VfeHVpT2o2WTd0ckhtb1JkUE1vdGV6UFpYNV9naWxqQW45azhLMA?oc=5",
        "categories": [
         "Kasus hukum"
        ],
@@ -6202,9 +6202,9 @@
       },
       {
        "date": "2026-12-03",
-       "title": "Bareskrim Tetapkan Tiga Tersangka Manipulasi Saham DSSA",
-       "source": "infotoday.id",
-       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YcS1YSDNuQjRIb3NycGRSRE5LSnVuWkhfTkRZaU55LU5CMUkxTG5GVEtRbnpaVTNxN0hMRkcwSE8zRmxoSEhUZEtDMkdMV0pRM0VBZ2JMOThkU2Q5U1poemtHeC13WnQtbmgwbk5xWTFkNnF6?oc=5",
+       "title": "Bos OJK Buka Suara Soal Kasus 3 Tersangka Penggoreng Saham DSSA",
+       "source": "CNBC Indonesia",
+       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUFJEb0VBaGNDOHdIQ0ZUblpYdFBCVUoyVGl2ZF9UVEhrNU1PekdzNjdzVUYwZklxajZUbkxPWG5LTElzTldIbEx6UjdKaElzVWNhc0NQdXlBbEhfVXlwZWJPdjlIZ3Zpc01aUUdGMm03azAxbW11dTdWVm8zaHE1enhwdHgtRFpmbXVZS0t2S0xMbVd3a0l6b09Pb295dUQtQ2h6OFpROVdlMUwySmJyeXpSVENZc0JMTkpwWWFTZmQ3X1nSAcgBQVVfeXFMT0hESnNvZGVoRXZLOG9iVVVmc3hlVFVRaGJTREN5Y0hfMmktbnFfbW9sTXpFazdRbHpvMXlsTXppNXpiOV82YTFuRTNtcXM4eHN2dFhiRVotdkpJT3dVd1JhUVRQd3MzZkFqYS1jdnZza2F4WnVPWVFKY3FXZEZEZGVnd3p2cFFhU3N5VHl6clRXdl9tNVk3S1lHZ3JXcFN1SjFuRnZ6dTNrb1hyYnJrYUxpUjlIQ2lubXVDQlhMZnptaXlYT1RmQkQ?oc=5",
        "categories": [
         "Kasus hukum"
        ],
@@ -7360,9 +7360,9 @@
      "price": 1025.0,
      "chg_1d": -0.019139,
      "mcap": 17015000000000.0,
-     "score": -78.2,
+     "score": -77.0,
      "signal": "STRONG SELL",
-     "confidence": 0.782,
+     "confidence": 0.77,
      "atr_pct": 0.044376,
      "reasons": [
       "Harga di bawah SMA50",
@@ -8112,9 +8112,9 @@
      "price": 165.0,
      "chg_1d": -0.006024,
      "mcap": 5283642093345.0,
-     "score": -72.7,
+     "score": -71.5,
      "signal": "STRONG SELL",
-     "confidence": 0.727,
+     "confidence": 0.715,
      "atr_pct": 0.039098,
      "reasons": [
       "Harga di bawah SMA50",
@@ -8300,9 +8300,9 @@
      "price": 705.0,
      "chg_1d": -0.007042,
      "mcap": 44484513000000.0,
-     "score": -69.3,
+     "score": -68.0,
      "signal": "STRONG SELL",
-     "confidence": 0.693,
+     "confidence": 0.68,
      "atr_pct": 0.039708,
      "reasons": [
       "Harga di bawah SMA50",
@@ -8394,9 +8394,9 @@
      "price": 2300.0,
      "chg_1d": -0.004329,
      "mcap": 37715400000000.0,
-     "score": -69.0,
+     "score": -67.8,
      "signal": "STRONG SELL",
-     "confidence": 0.69,
+     "confidence": 0.678,
      "atr_pct": 0.03445,
      "reasons": [
       "Harga di bawah SMA50",
@@ -8488,9 +8488,9 @@
      "price": 9350.0,
      "chg_1d": -0.060302,
      "mcap": 72807437956000.0,
-     "score": -64.5,
+     "score": -63.3,
      "signal": "STRONG SELL",
-     "confidence": 0.645,
+     "confidence": 0.633,
      "atr_pct": 0.042721,
      "reasons": [
       "Harga di bawah SMA50",
@@ -8582,9 +8582,9 @@
      "price": 1745.0,
      "chg_1d": 0.008671,
      "mcap": 34642682300000.0,
-     "score": -63.4,
+     "score": -62.2,
      "signal": "STRONG SELL",
-     "confidence": 0.634,
+     "confidence": 0.622,
      "atr_pct": 0.029329,
      "reasons": [
       "Harga di bawah SMA50",
@@ -9159,100 +9159,6 @@
      ]
     },
     {
-     "ticker": "HRUM.JK",
-     "code": "HRUM",
-     "name": "PT Harum Energy Tbk",
-     "sector": "Basic Materials",
-     "horizon": "medium",
-     "price": 665.0,
-     "chg_1d": -0.014815,
-     "mcap": 8989536500000.0,
-     "score": -60.0,
-     "signal": "STRONG SELL",
-     "confidence": 0.6,
-     "atr_pct": 0.042281,
-     "reasons": [
-      "Harga di bawah SMA50",
-      "Struktur MA menengah melemah",
-      "Momentum 3 bulan -27.7%"
-     ],
-     "risks": [],
-     "news": null,
-     "foreign_5d": -4179284500.0,
-     "foreign_20d": -8217950000.0,
-     "foreign_20d_pct": -0.04589,
-     "foreign_days": 20,
-     "foreign_last": "2026-11-20",
-     "action": "Jual seluruh posisi",
-     "sell_portion": 1.0,
-     "sell_zone_low": 665.0,
-     "sell_zone_high": 675.0,
-     "breakdown_level": 635.0,
-     "when_sell": "Jual saat pantulan (rebound) ke area jual pada T+1/T+2; jangan menunggu. Jangan buka posisi beli baru selama sinyal SELL.",
-     "spark": [
-      900.0,
-      885.0,
-      895.0,
-      890.0,
-      895.0,
-      860.0,
-      885.0,
-      875.0,
-      875.0,
-      885.0,
-      870.0,
-      850.0,
-      825.0,
-      820.0,
-      835.0,
-      850.0,
-      845.0,
-      830.0,
-      850.0,
-      820.0,
-      835.0,
-      840.0,
-      805.0,
-      685.0,
-      650.0,
-      705.0,
-      730.0,
-      730.0,
-      730.0,
-      715.0,
-      695.0,
-      725.0,
-      680.0,
-      680.0,
-      700.0,
-      660.0,
-      650.0,
-      670.0,
-      660.0,
-      665.0,
-      685.0,
-      675.0,
-      690.0,
-      720.0,
-      675.0,
-      675.0,
-      660.0,
-      655.0,
-      660.0,
-      660.0,
-      655.0,
-      655.0,
-      665.0,
-      675.0,
-      690.0,
-      700.0,
-      685.0,
-      685.0,
-      675.0,
-      665.0
-     ]
-    },
-    {
      "ticker": "INDY.JK",
      "code": "INDY",
      "name": "PT. Indika Energy Tbk",
@@ -9347,6 +9253,100 @@
      ]
     },
     {
+     "ticker": "HRUM.JK",
+     "code": "HRUM",
+     "name": "PT Harum Energy Tbk",
+     "sector": "Basic Materials",
+     "horizon": "medium",
+     "price": 665.0,
+     "chg_1d": -0.014815,
+     "mcap": 8989536500000.0,
+     "score": -59.6,
+     "signal": "SELL",
+     "confidence": 0.596,
+     "atr_pct": 0.042281,
+     "reasons": [
+      "Harga di bawah SMA50",
+      "Struktur MA menengah melemah",
+      "Momentum 3 bulan -27.7%"
+     ],
+     "risks": [],
+     "news": null,
+     "foreign_5d": -4179284500.0,
+     "foreign_20d": -8217950000.0,
+     "foreign_20d_pct": -0.04589,
+     "foreign_days": 20,
+     "foreign_last": "2026-11-20",
+     "action": "Kurangi 50% posisi",
+     "sell_portion": 0.5,
+     "sell_zone_low": 665.0,
+     "sell_zone_high": 675.0,
+     "breakdown_level": 635.0,
+     "when_sell": "Kurangi saat pantulan ke area jual. Sisa posisi: cut loss bila close di bawah level breakdown. Jangan buka posisi beli baru selama sinyal SELL.",
+     "spark": [
+      900.0,
+      885.0,
+      895.0,
+      890.0,
+      895.0,
+      860.0,
+      885.0,
+      875.0,
+      875.0,
+      885.0,
+      870.0,
+      850.0,
+      825.0,
+      820.0,
+      835.0,
+      850.0,
+      845.0,
+      830.0,
+      850.0,
+      820.0,
+      835.0,
+      840.0,
+      805.0,
+      685.0,
+      650.0,
+      705.0,
+      730.0,
+      730.0,
+      730.0,
+      715.0,
+      695.0,
+      725.0,
+      680.0,
+      680.0,
+      700.0,
+      660.0,
+      650.0,
+      670.0,
+      660.0,
+      665.0,
+      685.0,
+      675.0,
+      690.0,
+      720.0,
+      675.0,
+      675.0,
+      660.0,
+      655.0,
+      660.0,
+      660.0,
+      655.0,
+      655.0,
+      665.0,
+      675.0,
+      690.0,
+      700.0,
+      685.0,
+      685.0,
+      675.0,
+      665.0
+     ]
+    },
+    {
      "ticker": "PGEO.JK",
      "code": "PGEO",
      "name": "PT Pertamina Geothermal Energy Tbk",
@@ -9355,9 +9355,9 @@
      "price": 865.0,
      "chg_1d": -0.011429,
      "mcap": 36290429347565.0,
-     "score": -58.2,
+     "score": -57.0,
      "signal": "SELL",
-     "confidence": 0.582,
+     "confidence": 0.57,
      "atr_pct": 0.037451,
      "reasons": [
       "Harga di bawah SMA50",
@@ -9365,7 +9365,7 @@
       "ADX 34: tren turun kuat"
      ],
      "risks": [
-      "Outperform IHSG +1.2% (3 bulan)"
+      "Outperform IHSG +2.0% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": 667073000.0,
@@ -9451,9 +9451,9 @@
      "price": 408.0,
      "chg_1d": 0.02,
      "mcap": 10795680000000.0,
-     "score": -57.8,
+     "score": -56.6,
      "signal": "SELL",
-     "confidence": 0.578,
+     "confidence": 0.566,
      "atr_pct": 0.043559,
      "reasons": [
       "Harga di bawah SMA50",
@@ -9545,9 +9545,9 @@
      "price": 2900.0,
      "chg_1d": -0.010239,
      "mcap": 13977225700000.0,
-     "score": -56.1,
+     "score": -54.9,
      "signal": "SELL",
-     "confidence": 0.561,
+     "confidence": 0.549,
      "atr_pct": 0.027305,
      "reasons": [
       "Harga di bawah SMA50",
@@ -9555,7 +9555,7 @@
       "MACD di bawah sinyal & di bawah nol"
      ],
      "risks": [
-      "Outperform IHSG +6.4% (3 bulan)"
+      "Outperform IHSG +7.3% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": -10519554000.0,
@@ -9641,9 +9641,9 @@
      "price": 1225.0,
      "chg_1d": 0.020833,
      "mcap": 50080856087500.0,
-     "score": -54.0,
+     "score": -52.8,
      "signal": "SELL",
-     "confidence": 0.54,
+     "confidence": 0.528,
      "atr_pct": 0.04369,
      "reasons": [
       "Harga di bawah SMA50",
@@ -9735,9 +9735,9 @@
      "price": 2080.0,
      "chg_1d": -0.018868,
      "mcap": 206049410528000.0,
-     "score": -53.2,
+     "score": -52.0,
      "signal": "SELL",
-     "confidence": 0.532,
+     "confidence": 0.52,
      "atr_pct": 0.037428,
      "reasons": [
       "Harga di bawah SMA50",
@@ -9829,9 +9829,9 @@
      "price": 3740.0,
      "chg_1d": 0.030303,
      "mcap": 271218134033440.0,
-     "score": -49.2,
+     "score": -48.0,
      "signal": "SELL",
-     "confidence": 0.492,
+     "confidence": 0.48,
      "atr_pct": 0.051112,
      "reasons": [
       "Harga di bawah SMA50",
@@ -9925,9 +9925,9 @@
      "price": 1015.0,
      "chg_1d": -0.042453,
      "mcap": 42147369225500.0,
-     "score": -48.9,
+     "score": -47.6,
      "signal": "SELL",
-     "confidence": 0.489,
+     "confidence": 0.476,
      "atr_pct": 0.044822,
      "reasons": [
       "Harga di bawah SMA50",
@@ -10008,100 +10008,6 @@
       1055.0,
       1060.0,
       1015.0
-     ]
-    },
-    {
-     "ticker": "AKRA.JK",
-     "code": "AKRA",
-     "name": "PT AKR Corporindo Tbk",
-     "sector": "Energy",
-     "horizon": "medium",
-     "price": 1240.0,
-     "chg_1d": -0.03125,
-     "mcap": 24891108504000.0,
-     "score": -46.0,
-     "signal": "SELL",
-     "confidence": 0.46,
-     "atr_pct": 0.038892,
-     "reasons": [
-      "Harga di bawah SMA50",
-      "Struktur MA menengah melemah",
-      "Momentum 3 bulan -17.9%"
-     ],
-     "risks": [],
-     "news": null,
-     "foreign_5d": 4207806500.0,
-     "foreign_20d": -70263767500.0,
-     "foreign_20d_pct": -0.118764,
-     "foreign_days": 20,
-     "foreign_last": "2026-11-20",
-     "action": "Kurangi 50% posisi",
-     "sell_portion": 0.5,
-     "sell_zone_low": 1240.0,
-     "sell_zone_high": 1260.0,
-     "breakdown_level": 1235.0,
-     "when_sell": "Kurangi saat pantulan ke area jual. Sisa posisi: cut loss bila close di bawah level breakdown. Jangan buka posisi beli baru selama sinyal SELL.",
-     "spark": [
-      1490.0,
-      1475.0,
-      1470.0,
-      1470.0,
-      1455.0,
-      1450.0,
-      1460.0,
-      1490.0,
-      1465.0,
-      1460.0,
-      1435.0,
-      1450.0,
-      1450.0,
-      1460.0,
-      1500.0,
-      1520.0,
-      1500.0,
-      1450.0,
-      1485.0,
-      1470.0,
-      1475.0,
-      1480.0,
-      1470.0,
-      1250.0,
-      1165.0,
-      1210.0,
-      1295.0,
-      1320.0,
-      1390.0,
-      1400.0,
-      1435.0,
-      1405.0,
-      1400.0,
-      1375.0,
-      1355.0,
-      1320.0,
-      1300.0,
-      1310.0,
-      1370.0,
-      1340.0,
-      1275.0,
-      1270.0,
-      1270.0,
-      1280.0,
-      1260.0,
-      1260.0,
-      1255.0,
-      1295.0,
-      1300.0,
-      1245.0,
-      1280.0,
-      1245.0,
-      1265.0,
-      1295.0,
-      1285.0,
-      1290.0,
-      1255.0,
-      1265.0,
-      1280.0,
-      1240.0
      ]
     },
     {
@@ -10323,7 +10229,7 @@
      "reasons": [
       "Harga di bawah SMA50",
       "Momentum 3 bulan -31.5%",
-      "Underperform IHSG -14.3% (3 bulan)"
+      "Underperform IHSG -13.4% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -10690,6 +10596,102 @@
      ]
     },
     {
+     "ticker": "AKRA.JK",
+     "code": "AKRA",
+     "name": "PT AKR Corporindo Tbk",
+     "sector": "Energy",
+     "horizon": "medium",
+     "price": 1240.0,
+     "chg_1d": -0.03125,
+     "mcap": 24891108504000.0,
+     "score": -44.8,
+     "signal": "SELL",
+     "confidence": 0.448,
+     "atr_pct": 0.038892,
+     "reasons": [
+      "Harga di bawah SMA50",
+      "Struktur MA menengah melemah",
+      "Momentum 3 bulan -17.9%"
+     ],
+     "risks": [
+      "Outperform IHSG +0.1% (3 bulan)"
+     ],
+     "news": null,
+     "foreign_5d": 4207806500.0,
+     "foreign_20d": -70263767500.0,
+     "foreign_20d_pct": -0.118764,
+     "foreign_days": 20,
+     "foreign_last": "2026-11-20",
+     "action": "Kurangi 50% posisi",
+     "sell_portion": 0.5,
+     "sell_zone_low": 1240.0,
+     "sell_zone_high": 1260.0,
+     "breakdown_level": 1235.0,
+     "when_sell": "Kurangi saat pantulan ke area jual. Sisa posisi: cut loss bila close di bawah level breakdown. Jangan buka posisi beli baru selama sinyal SELL.",
+     "spark": [
+      1490.0,
+      1475.0,
+      1470.0,
+      1470.0,
+      1455.0,
+      1450.0,
+      1460.0,
+      1490.0,
+      1465.0,
+      1460.0,
+      1435.0,
+      1450.0,
+      1450.0,
+      1460.0,
+      1500.0,
+      1520.0,
+      1500.0,
+      1450.0,
+      1485.0,
+      1470.0,
+      1475.0,
+      1480.0,
+      1470.0,
+      1250.0,
+      1165.0,
+      1210.0,
+      1295.0,
+      1320.0,
+      1390.0,
+      1400.0,
+      1435.0,
+      1405.0,
+      1400.0,
+      1375.0,
+      1355.0,
+      1320.0,
+      1300.0,
+      1310.0,
+      1370.0,
+      1340.0,
+      1275.0,
+      1270.0,
+      1270.0,
+      1280.0,
+      1260.0,
+      1260.0,
+      1255.0,
+      1295.0,
+      1300.0,
+      1245.0,
+      1280.0,
+      1245.0,
+      1265.0,
+      1295.0,
+      1285.0,
+      1290.0,
+      1255.0,
+      1265.0,
+      1280.0,
+      1240.0
+     ]
+    },
+    {
      "ticker": "TOWR.JK",
      "code": "TOWR",
      "name": "PT Sarana Menara Nusantara Tbk.",
@@ -10698,9 +10700,9 @@
      "price": 372.0,
      "chg_1d": 0.01087,
      "mcap": 21984494587932.0,
-     "score": -43.5,
+     "score": -42.3,
      "signal": "SELL",
-     "confidence": 0.435,
+     "confidence": 0.423,
      "atr_pct": 0.036356,
      "reasons": [
       "Harga di bawah SMA50",
@@ -10708,7 +10710,7 @@
       "Momentum 3 bulan -16.2%"
      ],
      "risks": [
-      "Outperform IHSG +1.0% (3 bulan)"
+      "Outperform IHSG +1.8% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": 694017000.0,
@@ -10794,9 +10796,9 @@
      "price": 1440.0,
      "chg_1d": 0.0,
      "mcap": 20026773360000.0,
-     "score": -43.1,
+     "score": -41.9,
      "signal": "SELL",
-     "confidence": 0.431,
+     "confidence": 0.419,
      "atr_pct": 0.033749,
      "reasons": [
       "Harga di bawah SMA50",
@@ -10891,9 +10893,9 @@
      "price": 308.0,
      "chg_1d": -0.006452,
      "mcap": 6737500000000.0,
-     "score": -42.1,
+     "score": -40.9,
      "signal": "SELL",
-     "confidence": 0.421,
+     "confidence": 0.409,
      "atr_pct": 0.045268,
      "reasons": [
       "Harga di bawah SMA50",
@@ -10976,102 +10978,6 @@
       314.0,
       310.0,
       308.0
-     ]
-    },
-    {
-     "ticker": "ESSA.JK",
-     "code": "ESSA",
-     "name": "PT ESSA Industries Indonesia Tbk.",
-     "sector": "Basic Materials",
-     "horizon": "medium",
-     "price": 515.0,
-     "chg_1d": -0.019048,
-     "mcap": 8871892485500.0,
-     "score": -35.4,
-     "signal": "SELL",
-     "confidence": 0.354,
-     "atr_pct": 0.042449,
-     "reasons": [
-      "Harga di bawah SMA50",
-      "Struktur MA menengah melemah",
-      "Momentum 3 bulan -20.8%"
-     ],
-     "risks": [
-      "MACD di atas sinyal & di atas nol"
-     ],
-     "news": null,
-     "foreign_5d": -20658422700.0,
-     "foreign_20d": 12162850300.0,
-     "foreign_20d_pct": 0.018034,
-     "foreign_days": 20,
-     "foreign_last": "2026-11-20",
-     "action": "Kurangi 50% posisi",
-     "sell_portion": 0.5,
-     "sell_zone_low": 515.0,
-     "sell_zone_high": 525.0,
-     "breakdown_level": 476.0,
-     "when_sell": "Kurangi saat pantulan ke area jual. Sisa posisi: cut loss bila close di bawah level breakdown. Jangan buka posisi beli baru selama sinyal SELL.",
-     "spark": [
-      620.0,
-      605.0,
-      610.0,
-      605.0,
-      600.0,
-      595.0,
-      610.0,
-      595.0,
-      580.0,
-      570.0,
-      580.0,
-      570.0,
-      570.0,
-      590.0,
-      585.0,
-      590.0,
-      585.0,
-      580.0,
-      585.0,
-      585.0,
-      580.0,
-      580.0,
-      560.0,
-      476.0,
-      470.0,
-      505.0,
-      520.0,
-      515.0,
-      515.0,
-      515.0,
-      535.0,
-      525.0,
-      505.0,
-      500.0,
-      530.0,
-      496.0,
-      494.0,
-      496.0,
-      488.0,
-      490.0,
-      486.0,
-      478.0,
-      488.0,
-      545.0,
-      535.0,
-      515.0,
-      498.0,
-      498.0,
-      496.0,
-      510.0,
-      505.0,
-      505.0,
-      510.0,
-      520.0,
-      515.0,
-      540.0,
-      530.0,
-      530.0,
-      525.0,
-      515.0
      ]
     },
     {
@@ -11366,6 +11272,102 @@
      ]
     },
     {
+     "ticker": "ESSA.JK",
+     "code": "ESSA",
+     "name": "PT ESSA Industries Indonesia Tbk.",
+     "sector": "Basic Materials",
+     "horizon": "medium",
+     "price": 515.0,
+     "chg_1d": -0.019048,
+     "mcap": 8871892485500.0,
+     "score": -34.1,
+     "signal": "SELL",
+     "confidence": 0.341,
+     "atr_pct": 0.042449,
+     "reasons": [
+      "Harga di bawah SMA50",
+      "Struktur MA menengah melemah",
+      "Momentum 3 bulan -20.8%"
+     ],
+     "risks": [
+      "MACD di atas sinyal & di atas nol"
+     ],
+     "news": null,
+     "foreign_5d": -20658422700.0,
+     "foreign_20d": 12162850300.0,
+     "foreign_20d_pct": 0.018034,
+     "foreign_days": 20,
+     "foreign_last": "2026-11-20",
+     "action": "Kurangi 50% posisi",
+     "sell_portion": 0.5,
+     "sell_zone_low": 515.0,
+     "sell_zone_high": 525.0,
+     "breakdown_level": 476.0,
+     "when_sell": "Kurangi saat pantulan ke area jual. Sisa posisi: cut loss bila close di bawah level breakdown. Jangan buka posisi beli baru selama sinyal SELL.",
+     "spark": [
+      620.0,
+      605.0,
+      610.0,
+      605.0,
+      600.0,
+      595.0,
+      610.0,
+      595.0,
+      580.0,
+      570.0,
+      580.0,
+      570.0,
+      570.0,
+      590.0,
+      585.0,
+      590.0,
+      585.0,
+      580.0,
+      585.0,
+      585.0,
+      580.0,
+      580.0,
+      560.0,
+      476.0,
+      470.0,
+      505.0,
+      520.0,
+      515.0,
+      515.0,
+      515.0,
+      535.0,
+      525.0,
+      505.0,
+      500.0,
+      530.0,
+      496.0,
+      494.0,
+      496.0,
+      488.0,
+      490.0,
+      486.0,
+      478.0,
+      488.0,
+      545.0,
+      535.0,
+      515.0,
+      498.0,
+      498.0,
+      496.0,
+      510.0,
+      505.0,
+      505.0,
+      510.0,
+      520.0,
+      515.0,
+      540.0,
+      530.0,
+      530.0,
+      525.0,
+      515.0
+     ]
+    },
+    {
      "ticker": "BBTN.JK",
      "code": "BBTN",
      "name": "PT Bank Tabungan Negara (Persero) Tbk",
@@ -11374,9 +11376,9 @@
      "price": 980.0,
      "chg_1d": -0.02,
      "mcap": 13616217969620.0,
-     "score": -33.2,
+     "score": -32.0,
      "signal": "SELL",
-     "confidence": 0.332,
+     "confidence": 0.32,
      "atr_pct": 0.035543,
      "reasons": [
       "Harga di bawah SMA50",
@@ -11459,102 +11461,6 @@
       1000.0,
       1000.0,
       980.0
-     ]
-    },
-    {
-     "ticker": "BYAN.JK",
-     "code": "BYAN",
-     "name": "PT Bayan Resources Tbk.",
-     "sector": "Energy",
-     "horizon": "medium",
-     "price": 9175.0,
-     "chg_1d": -0.018717,
-     "mcap": 305833348625000.0,
-     "score": -30.2,
-     "signal": "SELL",
-     "confidence": 0.302,
-     "atr_pct": 0.050947,
-     "reasons": [
-      "Harga di bawah SMA50",
-      "Struktur MA menengah melemah",
-      "Momentum 3 bulan -17.3%"
-     ],
-     "risks": [
-      "ADX 25: tren naik kuat"
-     ],
-     "news": null,
-     "foreign_5d": -2408970000.0,
-     "foreign_20d": -9742290000.0,
-     "foreign_20d_pct": -0.09786,
-     "foreign_days": 20,
-     "foreign_last": "2026-11-20",
-     "action": "Kurangi 50% posisi",
-     "sell_portion": 0.5,
-     "sell_zone_low": 9175.0,
-     "sell_zone_high": 9400.0,
-     "breakdown_level": 8200.0,
-     "when_sell": "Kurangi saat pantulan ke area jual. Sisa posisi: cut loss bila close di bawah level breakdown. Jangan buka posisi beli baru selama sinyal SELL.",
-     "spark": [
-      10200.0,
-      11350.0,
-      11525.0,
-      13825.0,
-      13125.0,
-      11850.0,
-      12300.0,
-      12375.0,
-      12100.0,
-      11950.0,
-      11925.0,
-      11800.0,
-      11650.0,
-      11750.0,
-      12250.0,
-      13450.0,
-      12550.0,
-      12275.0,
-      11775.0,
-      11300.0,
-      11250.0,
-      11300.0,
-      11100.0,
-      11150.0,
-      10375.0,
-      9975.0,
-      10275.0,
-      10600.0,
-      10750.0,
-      10375.0,
-      9950.0,
-      9925.0,
-      9550.0,
-      9150.0,
-      8975.0,
-      8600.0,
-      8475.0,
-      8575.0,
-      8625.0,
-      8675.0,
-      8950.0,
-      8725.0,
-      8625.0,
-      8675.0,
-      8500.0,
-      8650.0,
-      8400.0,
-      8325.0,
-      8250.0,
-      8675.0,
-      9950.0,
-      9625.0,
-      9300.0,
-      9650.0,
-      9675.0,
-      9800.0,
-      9675.0,
-      9675.0,
-      9350.0,
-      9175.0
      ]
     }
    ]
@@ -16999,7 +16905,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": 27.3,
+    "score": 28.5,
     "signal": "HOLD"
    },
    "long": {
@@ -17031,7 +16937,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": 46.5,
+    "score": 47.3,
     "signal": "BUY"
    },
    "long": {
@@ -17063,7 +16969,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": 27.2,
+    "score": 28.4,
     "signal": "HOLD"
    },
    "long": {
@@ -17095,8 +17001,8 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -30.2,
-    "signal": "SELL"
+    "score": -29.0,
+    "signal": "HOLD"
    },
    "long": {
     "score": -21.1,
@@ -17127,7 +17033,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": -49.2,
+    "score": -48.0,
     "signal": "SELL"
    },
    "long": {
@@ -17191,7 +17097,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -53.2,
+    "score": -52.0,
     "signal": "SELL"
    },
    "long": {
@@ -17279,9 +17185,9 @@
    "news": [
     {
      "date": "2026-12-04",
-     "title": "OJK Kawal Penyidikan Dugaan Manipulasi Saham DSSA",
-     "source": "cwibc.co.id",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LU0pGcWFVVThyUDFPNzlRb0piZFRZemVBbkR2dlVhemVFTklPV0VSWGt5X1BLYWotVFlRdmEtdFNnV3c4TUZER1VfeHVpT2o2WTd0ckhtb1JkUE1vdGV6UFpYNV9naWxqQW45azhLMA?oc=5",
+     "title": "OJK Pantau Penyidikan Dugaan Manipulasi Saham DSSA",
+     "source": "Limapagi",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MaG5aSWpXbXJQOEN3ZjNBXzFxY3llVFpQTkUxc1JRQU9GT0NGTms4Q1Y0LXVKd3dneG1VaGZkWFFnWDFPWThSbng0cTFHd01falkyRjhhX1lsNWFTX1ZpXzAwRmxpVXB0aW9zYnlfT2RWSERhR2c?oc=5",
      "categories": [
       "Kasus hukum"
      ],
@@ -17289,9 +17195,9 @@
     },
     {
      "date": "2026-12-04",
-     "title": "OJK Pantau Penyidikan Dugaan Manipulasi Saham DSSA",
-     "source": "Limapagi",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MaG5aSWpXbXJQOEN3ZjNBXzFxY3llVFpQTkUxc1JRQU9GT0NGTms4Q1Y0LXVKd3dneG1VaGZkWFFnWDFPWThSbng0cTFHd01falkyRjhhX1lsNWFTX1ZpXzAwRmxpVXB0aW9zYnlfT2RWSERhR2c?oc=5",
+     "title": "OJK Kawal Penyidikan Dugaan Manipulasi Saham DSSA",
+     "source": "cwibc.co.id",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LU0pGcWFVVThyUDFPNzlRb0piZFRZemVBbkR2dlVhemVFTklPV0VSWGt5X1BLYWotVFlRdmEtdFNnV3c4TUZER1VfeHVpT2o2WTd0ckhtb1JkUE1vdGV6UFpYNV9naWxqQW45azhLMA?oc=5",
      "categories": [
       "Kasus hukum"
      ],
@@ -17319,9 +17225,9 @@
     },
     {
      "date": "2026-12-03",
-     "title": "Bareskrim Tetapkan Tiga Tersangka Manipulasi Saham DSSA",
-     "source": "infotoday.id",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YcS1YSDNuQjRIb3NycGRSRE5LSnVuWkhfTkRZaU55LU5CMUkxTG5GVEtRbnpaVTNxN0hMRkcwSE8zRmxoSEhUZEtDMkdMV0pRM0VBZ2JMOThkU2Q5U1poemtHeC13WnQtbmgwbk5xWTFkNnF6?oc=5",
+     "title": "Bos OJK Buka Suara Soal Kasus 3 Tersangka Penggoreng Saham DSSA",
+     "source": "CNBC Indonesia",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUFJEb0VBaGNDOHdIQ0ZUblpYdFBCVUoyVGl2ZF9UVEhrNU1PekdzNjdzVUYwZklxajZUbkxPWG5LTElzTldIbEx6UjdKaElzVWNhc0NQdXlBbEhfVXlwZWJPdjlIZ3Zpc01aUUdGMm03azAxbW11dTdWVm8zaHE1enhwdHgtRFpmbXVZS0t2S0xMbVd3a0l6b09Pb295dUQtQ2h6OFpROVdlMUwySmJyeXpSVENZc0JMTkpwWWFTZmQ3X1nSAcgBQVVfeXFMT0hESnNvZGVoRXZLOG9iVVVmc3hlVFVRaGJTREN5Y0hfMmktbnFfbW9sTXpFazdRbHpvMXlsTXppNXpiOV82YTFuRTNtcXM4eHN2dFhiRVotdkpJT3dVd1JhUVRQd3MzZkFqYS1jdnZza2F4WnVPWVFKY3FXZEZEZGVnd3p2cFFhU3N5VHl6clRXdl9tNVk3S1lHZ3JXcFN1SjFuRnZ6dTNrb1hyYnJrYUxpUjlIQ2lubXVDQlhMZnptaXlYT1RmQkQ?oc=5",
      "categories": [
       "Kasus hukum"
      ],
@@ -17434,7 +17340,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": 31.7,
+    "score": 32.4,
     "signal": "BUY"
    },
    "long": {
@@ -17498,7 +17404,7 @@
     "signal": "STRONG SELL"
    },
    "medium": {
-    "score": -64.5,
+    "score": -63.3,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -17573,7 +17479,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": -24.8,
+    "score": -23.6,
     "signal": "HOLD"
    },
    "long": {
@@ -17818,7 +17724,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": -54.0,
+    "score": -52.8,
     "signal": "SELL"
    },
    "long": {
@@ -18021,7 +17927,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -69.3,
+    "score": -68.0,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -18044,6 +17950,16 @@
    "div_yield": 0.0,
    "news": [
     {
+     "date": "2026-12-08",
+     "title": "MBMA Siapkan Rencana Private Placement untuk Ekspansi",
+     "source": "KONTAN",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUHlOcEZJQmhJUUM2MUk1RkxoVXRnd3RmSC1PSTNIeGw4MEU2c1V1ekE1TGM5dWJIelhiWEVjZy1EdF9SOF83aGNtNDlURlJNR0lUQXVtZkRqWGY0VW1LeW5NbVFab3BVN3RGVU1wOERvZ0dweUlnRm5VUTJTdDg0RW5yQS13N1ZMMVZ1U3V0Z28?oc=5",
+     "categories": [
+      "Private placement (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
      "date": "2026-12-07",
      "title": "Merdeka Battery (MBMA) Siap Private Placement 10,79 Miliar Saham, Ini Dampaknya",
      "source": "kontan.co.id",
@@ -18055,9 +17971,9 @@
     },
     {
      "date": "2026-12-07",
-     "title": "MBMA Siapkan Private Placement 10 Persen Saham Baru",
+     "title": "MBMA Siapkan Private Placement untuk Perkuat Modal dan Ekspansi",
      "source": "Demokratis.co.id",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYS0zZW5KMzhPME1jNkY5bG5sWVV2VjJGVFJ3SGlZZlQ2U0hvUms5a1RwMHlKVkoxTDQ1RjNkYWJMUW1hSzBKelVTZkhUZGhDMVNmTjAzRnBQbWR0cHRVY2tvYzJ0a2xHLURnMUk2ZmxrWmNFRHE5cTFuOGZIanNMM2Fn?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxbDRzSEZRQ1N1SGJ5b0xhSHpFVjI1YXlrZ0dUaWZYSUxENUNUaWRrS1AyTWpEb3NCX3A3YWZLa0h0UVVxRWIwQWdhdGM0UV81bXZ0Ul9ETG84bWZUeUZpNzM2VVpHTXFEcWlXZ2dtVQ?oc=5",
      "categories": [
       "Private placement (dilusi)"
      ],
@@ -18065,9 +17981,9 @@
     },
     {
      "date": "2026-12-07",
-     "title": "MBMA Siapkan Private Placement untuk Perkuat Modal dan Ekspansi",
+     "title": "MBMA Siapkan Private Placement 10 Persen Saham Baru",
      "source": "Demokratis.co.id",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxbDRzSEZRQ1N1SGJ5b0xhSHpFVjI1YXlrZ0dUaWZYSUxENUNUaWRrS1AyTWpEb3NCX3A3YWZLa0h0UVVxRWIwQWdhdGM0UV81bXZ0Ul9ETG84bWZUeUZpNzM2VVpHTXFEcWlXZ2dtVQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYS0zZW5KMzhPME1jNkY5bG5sWVV2VjJGVFJ3SGlZZlQ2U0hvUms5a1RwMHlKVkoxTDQ1RjNkYWJMUW1hSzBKelVTZkhUZGhDMVNmTjAzRnBQbWR0cHRVY2tvYzJ0a2xHLURnMUk2ZmxrWmNFRHE5cTFuOGZIanNMM2Fn?oc=5",
      "categories": [
       "Private placement (dilusi)"
      ],
@@ -18094,7 +18010,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": 20.8,
+    "score": 22.0,
     "signal": "HOLD"
    },
    "long": {
@@ -18158,7 +18074,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -48.9,
+    "score": -47.6,
     "signal": "SELL"
    },
    "long": {
@@ -18286,7 +18202,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": -23.7,
+    "score": -22.5,
     "signal": "HOLD"
    },
    "long": {
@@ -18318,7 +18234,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -69.0,
+    "score": -67.8,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -18382,7 +18298,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -58.2,
+    "score": -57.0,
     "signal": "SELL"
    },
    "long": {
@@ -18478,7 +18394,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -63.4,
+    "score": -62.2,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -18574,7 +18490,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": 10.8,
+    "score": 12.0,
     "signal": "HOLD"
    },
    "long": {
@@ -18670,7 +18586,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": -24.7,
+    "score": -23.5,
     "signal": "HOLD"
    },
    "long": {
@@ -18766,7 +18682,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -46.0,
+    "score": -44.8,
     "signal": "SELL"
    },
    "long": {
@@ -18894,7 +18810,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -43.5,
+    "score": -42.3,
     "signal": "SELL"
    },
    "long": {
@@ -19086,7 +19002,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": -43.1,
+    "score": -41.9,
     "signal": "SELL"
    },
    "long": {
@@ -19118,7 +19034,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": -2.3,
+    "score": -1.1,
     "signal": "HOLD"
    },
    "long": {
@@ -19246,7 +19162,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -78.2,
+    "score": -77.0,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -19406,7 +19322,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -56.1,
+    "score": -54.9,
     "signal": "SELL"
    },
    "long": {
@@ -19438,7 +19354,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -33.2,
+    "score": -32.0,
     "signal": "SELL"
    },
    "long": {
@@ -19534,7 +19450,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": -23.7,
+    "score": -22.5,
     "signal": "HOLD"
    },
    "long": {
@@ -19715,7 +19631,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": -57.8,
+    "score": -56.6,
     "signal": "SELL"
    },
    "long": {
@@ -19811,7 +19727,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": 13.1,
+    "score": 14.3,
     "signal": "HOLD"
    },
    "long": {
@@ -19907,7 +19823,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -12.9,
+    "score": -11.7,
     "signal": "HOLD"
    },
    "long": {
@@ -19971,7 +19887,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": -29.1,
+    "score": -27.9,
     "signal": "HOLD"
    },
    "long": {
@@ -20003,8 +19919,8 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -60.0,
-    "signal": "STRONG SELL"
+    "score": -59.6,
+    "signal": "SELL"
    },
    "long": {
     "score": -17.2,
@@ -20035,7 +19951,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -35.4,
+    "score": -34.1,
     "signal": "SELL"
    },
    "long": {
@@ -20131,7 +20047,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -97.5,
+    "score": -96.3,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -20163,7 +20079,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": -0.8,
+    "score": 0.5,
     "signal": "HOLD"
    },
    "long": {
@@ -20291,7 +20207,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -42.1,
+    "score": -40.9,
     "signal": "SELL"
    },
    "long": {
@@ -20483,7 +20399,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -72.7,
+    "score": -71.5,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -21747,20 +21663,20 @@
    "google": {
     "ok": 106,
     "fail": 0,
-    "items": 10505
+    "items": 10507
    },
    "skipped_budget": 0,
-   "recent_items": 1093,
+   "recent_items": 1243,
    "stocks_flagged": 6,
-   "seconds": 95
+   "seconds": 100
   },
   "items": {
    "DSSA": [
     {
      "date": "2026-12-04",
-     "title": "OJK Kawal Penyidikan Dugaan Manipulasi Saham DSSA",
-     "source": "cwibc.co.id",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LU0pGcWFVVThyUDFPNzlRb0piZFRZemVBbkR2dlVhemVFTklPV0VSWGt5X1BLYWotVFlRdmEtdFNnV3c4TUZER1VfeHVpT2o2WTd0ckhtb1JkUE1vdGV6UFpYNV9naWxqQW45azhLMA?oc=5",
+     "title": "OJK Pantau Penyidikan Dugaan Manipulasi Saham DSSA",
+     "source": "Limapagi",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MaG5aSWpXbXJQOEN3ZjNBXzFxY3llVFpQTkUxc1JRQU9GT0NGTms4Q1Y0LXVKd3dneG1VaGZkWFFnWDFPWThSbng0cTFHd01falkyRjhhX1lsNWFTX1ZpXzAwRmxpVXB0aW9zYnlfT2RWSERhR2c?oc=5",
      "categories": [
       "Kasus hukum"
      ],
@@ -21768,9 +21684,9 @@
     },
     {
      "date": "2026-12-04",
-     "title": "OJK Pantau Penyidikan Dugaan Manipulasi Saham DSSA",
-     "source": "Limapagi",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MaG5aSWpXbXJQOEN3ZjNBXzFxY3llVFpQTkUxc1JRQU9GT0NGTms4Q1Y0LXVKd3dneG1VaGZkWFFnWDFPWThSbng0cTFHd01falkyRjhhX1lsNWFTX1ZpXzAwRmxpVXB0aW9zYnlfT2RWSERhR2c?oc=5",
+     "title": "OJK Kawal Penyidikan Dugaan Manipulasi Saham DSSA",
+     "source": "cwibc.co.id",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LU0pGcWFVVThyUDFPNzlRb0piZFRZemVBbkR2dlVhemVFTklPV0VSWGt5X1BLYWotVFlRdmEtdFNnV3c4TUZER1VfeHVpT2o2WTd0ckhtb1JkUE1vdGV6UFpYNV9naWxqQW45azhLMA?oc=5",
      "categories": [
       "Kasus hukum"
      ],
@@ -21798,9 +21714,9 @@
     },
     {
      "date": "2026-12-03",
-     "title": "Bareskrim Tetapkan Tiga Tersangka Manipulasi Saham DSSA",
-     "source": "infotoday.id",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YcS1YSDNuQjRIb3NycGRSRE5LSnVuWkhfTkRZaU55LU5CMUkxTG5GVEtRbnpaVTNxN0hMRkcwSE8zRmxoSEhUZEtDMkdMV0pRM0VBZ2JMOThkU2Q5U1poemtHeC13WnQtbmgwbk5xWTFkNnF6?oc=5",
+     "title": "Bos OJK Buka Suara Soal Kasus 3 Tersangka Penggoreng Saham DSSA",
+     "source": "CNBC Indonesia",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUFJEb0VBaGNDOHdIQ0ZUblpYdFBCVUoyVGl2ZF9UVEhrNU1PekdzNjdzVUYwZklxajZUbkxPWG5LTElzTldIbEx6UjdKaElzVWNhc0NQdXlBbEhfVXlwZWJPdjlIZ3Zpc01aUUdGMm03azAxbW11dTdWVm8zaHE1enhwdHgtRFpmbXVZS0t2S0xMbVd3a0l6b09Pb295dUQtQ2h6OFpROVdlMUwySmJyeXpSVENZc0JMTkpwWWFTZmQ3X1nSAcgBQVVfeXFMT0hESnNvZGVoRXZLOG9iVVVmc3hlVFVRaGJTREN5Y0hfMmktbnFfbW9sTXpFazdRbHpvMXlsTXppNXpiOV82YTFuRTNtcXM4eHN2dFhiRVotdkpJT3dVd1JhUVRQd3MzZkFqYS1jdnZza2F4WnVPWVFKY3FXZEZEZGVnd3p2cFFhU3N5VHl6clRXdl9tNVk3S1lHZ3JXcFN1SjFuRnZ6dTNrb1hyYnJrYUxpUjlIQ2lubXVDQlhMZnptaXlYT1RmQkQ?oc=5",
      "categories": [
       "Kasus hukum"
      ],
@@ -21855,6 +21771,16 @@
    ],
    "MBMA": [
     {
+     "date": "2026-12-08",
+     "title": "MBMA Siapkan Rencana Private Placement untuk Ekspansi",
+     "source": "KONTAN",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUHlOcEZJQmhJUUM2MUk1RkxoVXRnd3RmSC1PSTNIeGw4MEU2c1V1ekE1TGM5dWJIelhiWEVjZy1EdF9SOF83aGNtNDlURlJNR0lUQXVtZkRqWGY0VW1LeW5NbVFab3BVN3RGVU1wOERvZ0dweUlnRm5VUTJTdDg0RW5yQS13N1ZMMVZ1U3V0Z28?oc=5",
+     "categories": [
+      "Private placement (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
      "date": "2026-12-07",
      "title": "Merdeka Battery (MBMA) Siap Private Placement 10,79 Miliar Saham, Ini Dampaknya",
      "source": "kontan.co.id",
@@ -21866,9 +21792,9 @@
     },
     {
      "date": "2026-12-07",
-     "title": "MBMA Siapkan Private Placement 10 Persen Saham Baru",
+     "title": "MBMA Siapkan Private Placement untuk Perkuat Modal dan Ekspansi",
      "source": "Demokratis.co.id",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYS0zZW5KMzhPME1jNkY5bG5sWVV2VjJGVFJ3SGlZZlQ2U0hvUms5a1RwMHlKVkoxTDQ1RjNkYWJMUW1hSzBKelVTZkhUZGhDMVNmTjAzRnBQbWR0cHRVY2tvYzJ0a2xHLURnMUk2ZmxrWmNFRHE5cTFuOGZIanNMM2Fn?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxbDRzSEZRQ1N1SGJ5b0xhSHpFVjI1YXlrZ0dUaWZYSUxENUNUaWRrS1AyTWpEb3NCX3A3YWZLa0h0UVVxRWIwQWdhdGM0UV81bXZ0Ul9ETG84bWZUeUZpNzM2VVpHTXFEcWlXZ2dtVQ?oc=5",
      "categories": [
       "Private placement (dilusi)"
      ],
@@ -21876,9 +21802,9 @@
     },
     {
      "date": "2026-12-07",
-     "title": "MBMA Siapkan Private Placement untuk Perkuat Modal dan Ekspansi",
+     "title": "MBMA Siapkan Private Placement 10 Persen Saham Baru",
      "source": "Demokratis.co.id",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxbDRzSEZRQ1N1SGJ5b0xhSHpFVjI1YXlrZ0dUaWZYSUxENUNUaWRrS1AyTWpEb3NCX3A3YWZLa0h0UVVxRWIwQWdhdGM0UV81bXZ0Ul9ETG84bWZUeUZpNzM2VVpHTXFEcWlXZ2dtVQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYS0zZW5KMzhPME1jNkY5bG5sWVV2VjJGVFJ3SGlZZlQ2U0hvUms5a1RwMHlKVkoxTDQ1RjNkYWJMUW1hSzBKelVTZkhUZGhDMVNmTjAzRnBQbWR0cHRVY2tvYzJ0a2xHLURnMUk2ZmxrWmNFRHE5cTFuOGZIanNMM2Fn?oc=5",
      "categories": [
       "Private placement (dilusi)"
      ],
