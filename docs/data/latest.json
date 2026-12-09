@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09 07:16",
+ "generated_at": "2026-12-09 14:48",
  "as_of": "2026-12-08",
  "demo": false,
  "data_status": {
@@ -31,18 +31,12 @@
   }
  },
  "market": {
-  "bench": 5357.995117,
-  "bench_chg": -0.009739,
+  "bench": 5352.618164,
+  "bench_chg": -0.001004,
   "regime": "Sideways",
   "universe": 105,
-  "scanned": 869,
+  "scanned": 868,
   "series": [
-   [
-    "2026-06-04",
-    5839.79,
-    6983.44,
-    7926.18
-   ],
    [
     "2026-06-05",
     5594.77,
@@ -816,6 +810,12 @@
     5358.0,
     5440.65,
     6408.71
+   ],
+   [
+    "2026-12-08",
+    5352.62,
+    5425.27,
+    6395.79
    ]
   ],
   "above_sma50": false,
@@ -3297,18 +3297,7 @@
      "risks": [
       "IHSG di atas EMA20 (pasar mendukung)"
      ],
-     "news": [
-      {
-       "date": "2026-12-02",
-       "title": "Rights Issue BSI (BRIS) pada 2027 : Bidik Free Float 20,8%, Simak Kinerja & Porsi Kepemilikan Saham",
-       "source": "Data Indonesia.id",
-       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc2FDV0tpSVVoOTlwRmdLd05oOVlCZkZUMHBnbjZzLXlUWm02VFp0WkRYOVNWTEZPTGxGaXJQWnV6UUhxQ2pNS2NKQ0dDZ2dtUU44M3o3M0xiWVg2UHAyaWwwNDJPZTZFcmYxME4yVmg0azZDOHZaelRWTzNlci1tLVB4X0lXMkZodFJibGtqa0lQN0Q1amt2RzZDaHVqYXdYWFdwX0xvNXRQQUVOUUdxMzFRdm9wQ2s3NkdVUmtOOWVFTEsweV94bk00ZTU?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      }
-     ],
+     "news": null,
      "foreign_5d": 82485950000.0,
      "foreign_20d": 55995003000.0,
      "foreign_20d_pct": 0.022438,
@@ -4416,7 +4405,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "SMA50 > SMA100 & SMA50 menanjak (uptrend menengah)",
-      "Outperform IHSG +25.4% (3 bulan)"
+      "Outperform IHSG +25.5% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -4526,7 +4515,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 30: tren naik kuat",
-      "Outperform IHSG +23.3% (3 bulan)"
+      "Outperform IHSG +23.4% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -4636,7 +4625,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 33: tren naik kuat",
-      "Outperform IHSG +22.5% (3 bulan)"
+      "Outperform IHSG +22.6% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -4966,7 +4955,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "SMA50 > SMA100 & SMA50 menanjak (uptrend menengah)",
-      "Outperform IHSG +31.7% (3 bulan)"
+      "Outperform IHSG +31.8% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -5297,7 +5286,7 @@
      "atr_pct": 0.025994,
      "reasons": [
       "Harga di atas SMA50",
-      "Outperform IHSG +19.5% (3 bulan)",
+      "Outperform IHSG +19.6% (3 bulan)",
       "MACD di atas sinyal & di atas nol"
      ],
      "risks": [],
@@ -5408,7 +5397,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 29: tren naik kuat",
-      "Outperform IHSG +17.8% (3 bulan)"
+      "Outperform IHSG +17.9% (3 bulan)"
      ],
      "risks": [
       "Struktur MA menengah melemah"
@@ -5519,7 +5508,7 @@
      "atr_pct": 0.026913,
      "reasons": [
       "Harga di atas SMA50",
-      "Outperform IHSG +14.6% (3 bulan)",
+      "Outperform IHSG +14.7% (3 bulan)",
       "MACD di atas sinyal & di atas nol"
      ],
      "risks": [
@@ -5949,9 +5938,9 @@
      "price": 452.0,
      "chg_1d": -0.0131,
      "mcap": 8378134255260.0,
-     "score": -97.3,
+     "score": -97.2,
      "signal": "STRONG SELL",
-     "confidence": 0.973,
+     "confidence": 0.972,
      "atr_pct": 0.036638,
      "reasons": [
       "Harga di bawah SMA50",
@@ -7139,9 +7128,9 @@
      "price": 1025.0,
      "chg_1d": 0.0,
      "mcap": 17015000000000.0,
-     "score": -83.4,
+     "score": -83.3,
      "signal": "STRONG SELL",
-     "confidence": 0.834,
+     "confidence": 0.833,
      "atr_pct": 0.0426,
      "reasons": [
       "Harga di bawah SMA50",
@@ -7243,18 +7232,7 @@
       "Momentum 3 bulan -34.2%"
      ],
      "risks": [],
-     "news": [
-      {
-       "date": "2026-12-02",
-       "title": "Rights Issue BSI (BRIS) pada 2027 : Bidik Free Float 20,8%, Simak Kinerja & Porsi Kepemilikan Saham",
-       "source": "Data Indonesia.id",
-       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc2FDV0tpSVVoOTlwRmdLd05oOVlCZkZUMHBnbjZzLXlUWm02VFp0WkRYOVNWTEZPTGxGaXJQWnV6UUhxQ2pNS2NKQ0dDZ2dtUU44M3o3M0xiWVg2UHAyaWwwNDJPZTZFcmYxME4yVmg0azZDOHZaelRWTzNlci1tLVB4X0lXMkZodFJibGtqa0lQN0Q1amt2RzZDaHVqYXdYWFdwX0xvNXRQQUVOUUdxMzFRdm9wQ2s3NkdVUmtOOWVFTEsweV94bk00ZTU?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      }
-     ],
+     "news": null,
      "foreign_5d": 82485950000.0,
      "foreign_20d": 55995003000.0,
      "foreign_20d_pct": 0.022438,
@@ -7996,9 +7974,9 @@
      "price": 860.0,
      "chg_1d": -0.00578,
      "mcap": 36080658079660.0,
-     "score": -72.1,
+     "score": -72.0,
      "signal": "STRONG SELL",
-     "confidence": 0.721,
+     "confidence": 0.72,
      "atr_pct": 0.036224,
      "reasons": [
       "Harga di bawah SMA50",
@@ -8090,9 +8068,9 @@
      "price": 165.0,
      "chg_1d": 0.0,
      "mcap": 5283642093345.0,
-     "score": -71.9,
+     "score": -71.8,
      "signal": "STRONG SELL",
-     "confidence": 0.719,
+     "confidence": 0.718,
      "atr_pct": 0.037171,
      "reasons": [
       "Harga di bawah SMA50",
@@ -8278,9 +8256,9 @@
      "price": 700.0,
      "chg_1d": -0.007092,
      "mcap": 44169020000000.0,
-     "score": -69.6,
+     "score": -69.5,
      "signal": "STRONG SELL",
-     "confidence": 0.696,
+     "confidence": 0.695,
      "atr_pct": 0.039686,
      "reasons": [
       "Harga di bawah SMA50",
@@ -8372,9 +8350,9 @@
      "price": 2290.0,
      "chg_1d": -0.004348,
      "mcap": 37551420000000.0,
-     "score": -68.2,
+     "score": -68.1,
      "signal": "STRONG SELL",
-     "confidence": 0.682,
+     "confidence": 0.681,
      "atr_pct": 0.033065,
      "reasons": [
       "Harga di bawah SMA50",
@@ -8466,9 +8444,9 @@
      "price": 9425.0,
      "chg_1d": 0.008021,
      "mcap": 73391454838000.0,
-     "score": -64.2,
+     "score": -64.1,
      "signal": "STRONG SELL",
-     "confidence": 0.642,
+     "confidence": 0.641,
      "atr_pct": 0.041059,
      "reasons": [
       "Harga di bawah SMA50",
@@ -8560,9 +8538,9 @@
      "price": 2840.0,
      "chg_1d": -0.02069,
      "mcap": 13688041720000.0,
-     "score": -63.5,
+     "score": -63.4,
      "signal": "STRONG SELL",
-     "confidence": 0.635,
+     "confidence": 0.634,
      "atr_pct": 0.027902,
      "reasons": [
       "Harga di bawah SMA50",
@@ -8570,7 +8548,7 @@
       "MACD di bawah sinyal & di bawah nol"
      ],
      "risks": [
-      "Outperform IHSG +3.4% (3 bulan)"
+      "Outperform IHSG +3.5% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": -10519554000.0,
@@ -8656,9 +8634,9 @@
      "price": 1735.0,
      "chg_1d": -0.005731,
      "mcap": 34444156900000.0,
-     "score": -63.2,
+     "score": -63.1,
      "signal": "STRONG SELL",
-     "confidence": 0.632,
+     "confidence": 0.631,
      "atr_pct": 0.029038,
      "reasons": [
       "Harga di bawah SMA50",
@@ -8958,16 +8936,6 @@
         "Right issue (dilusi)"
        ],
        "severity": "sedang"
-      },
-      {
-       "date": "2026-12-05",
-       "title": "Rights Issue Rp8,19 Triliun PACK Disorot OJK, RUPSLB Ditunda Lagi",
-       "source": "Ibukotakini",
-       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUmVZOUFJY0VpUWp0aWh1UV8wR1FxZVhmZmJfMlpkUlhEOUFYLXFoU19LckFiTlltaTAyYnduOU9XeURsWl9URUpSLTJEeWNjaURiNE1JRmJqcXVfeHJ6YWNYZzZnQmdybGFmbVdva3RKRGctYnIzVUxPbEpTME1veTZ1NjN4ZE02UHk3MXg0SC01bFhib01TMDNB0gGYAUFVX3lxTE1jSXlHZ05yQXFxLTA2WmEzWTZiZnVVanpJRzlocHhyU1BtVnh4ZHB4R3ZIQjNIc3VYMkF0eHN0UFZ3Yk9lSGdaQW13cDEtbVoxZnZNZFB6b2pqNU02c0xGZ3JSYVZjU3NrbHUzT3Fsc2tsVGRoeGtRWjBEU0lBa1dBckl5eVlKNlZNOXJxSFdsYWRlS213clY2?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
       }
      ],
      "foreign_5d": -29731854200.0,
@@ -9241,9 +9209,9 @@
      "price": 985.0,
      "chg_1d": 0.005102,
      "mcap": 13685688469465.0,
-     "score": -59.7,
+     "score": -59.6,
      "signal": "SELL",
-     "confidence": 0.597,
+     "confidence": 0.596,
      "atr_pct": 0.034287,
      "reasons": [
       "Harga di bawah SMA50",
@@ -9251,7 +9219,7 @@
       "ADX 20: tren turun kuat"
      ],
      "risks": [
-      "Outperform IHSG +0.2% (3 bulan)"
+      "Outperform IHSG +0.3% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": -9489359000.0,
@@ -9337,9 +9305,9 @@
      "price": 1245.0,
      "chg_1d": 0.004032,
      "mcap": 24991475877000.0,
-     "score": -59.1,
+     "score": -58.9,
      "signal": "SELL",
-     "confidence": 0.591,
+     "confidence": 0.589,
      "atr_pct": 0.037977,
      "reasons": [
       "Harga di bawah SMA50",
@@ -9347,14 +9315,14 @@
       "ADX 21: tren turun kuat"
      ],
      "risks": [
-      "Outperform IHSG +0.6% (3 bulan)"
+      "Outperform IHSG +0.7% (3 bulan)"
      ],
      "news": [
       {
        "date": "2026-12-08",
-       "title": "Pelanggaran Pasar Modal, OJK Jatuhkan Sanksi ke RLCO Hingga Pemegang Saham AKRA",
-       "source": "Kompas.com",
-       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUDBHNjlfaEdSNTQwVTMyZmNGOTFSZjZWZUF1b0tOdDRPcWlsc0hUemZhZWxjcXIzd2lnQlNmaFlwS1J3LWhZRGlfNVRXcXB1b3k3OWFMMmdJbzE3S3pCWFY0MDBRNHNsSkpMenVNZExvQlEtNFhURXRYSHppamxDcUZGMU1BY0V5c3ZvMF9DelAzVUgxdERMRTg0a2NkV1Zkc0hPU2dyODFyeWJiMXJVVTNkNFI2Rmh6bkRKVlNEUndCcjdnMXNDT1YxOWNzcmx3VUpPZUxIcm9LSHdzUDFhUU5Yb1dvdG8?oc=5",
+       "title": "OJK Denda Arthakencana Rayatama Rp 325 Juta atas Transaksi Saham AKRA",
+       "source": "infotoday.id",
+       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80TXpjc1ZKeTlQUGxVcnlPVXo0bTkya0dLLS1tS3I3by1nQnpuWFlUV1RiMHNFUS1Ub3pFQVBqLTVMVDRhMGRjTUMzN2RXeXFvWTZDZnN2VEV4d1hWRVhFZ1M2Y2NUanN5LWtkQlBEWklSTWc1dEVV?oc=5",
        "categories": [
         "Sanksi / denda"
        ],
@@ -9362,9 +9330,9 @@
       },
       {
        "date": "2026-12-08",
-       "title": "OJK Denda Arthakencana Rayatama Rp 325 Juta atas Transaksi Saham AKRA",
-       "source": "infotoday.id",
-       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80TXpjc1ZKeTlQUGxVcnlPVXo0bTkya0dLLS1tS3I3by1nQnpuWFlUV1RiMHNFUS1Ub3pFQVBqLTVMVDRhMGRjTUMzN2RXeXFvWTZDZnN2VEV4d1hWRVhFZ1M2Y2NUanN5LWtkQlBEWklSTWc1dEVV?oc=5",
+       "title": "Pelanggaran Pasar Modal, OJK Jatuhkan Sanksi ke RLCO Hingga Pemegang Saham AKRA",
+       "source": "Kompas.com",
+       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUDBHNjlfaEdSNTQwVTMyZmNGOTFSZjZWZUF1b0tOdDRPcWlsc0hUemZhZWxjcXIzd2lnQlNmaFlwS1J3LWhZRGlfNVRXcXB1b3k3OWFMMmdJbzE3S3pCWFY0MDBRNHNsSkpMenVNZExvQlEtNFhURXRYSHppamxDcUZGMU1BY0V5c3ZvMF9DelAzVUgxdERMRTg0a2NkV1Zkc0hPU2dyODFyeWJiMXJVVTNkNFI2Rmh6bkRKVlNEUndCcjdnMXNDT1YxOWNzcmx3VUpPZUxIcm9LSHdzUDFhUU5Yb1dvdG8?oc=5",
        "categories": [
         "Sanksi / denda"
        ],
@@ -9454,9 +9422,9 @@
      "price": 670.0,
      "chg_1d": 0.007519,
      "mcap": 9057127000000.0,
-     "score": -57.7,
+     "score": -57.6,
      "signal": "SELL",
-     "confidence": 0.577,
+     "confidence": 0.576,
      "atr_pct": 0.040567,
      "reasons": [
       "Harga di bawah SMA50",
@@ -9548,9 +9516,9 @@
      "price": 1190.0,
      "chg_1d": -0.028571,
      "mcap": 48649974485000.0,
-     "score": -56.4,
+     "score": -56.3,
      "signal": "SELL",
-     "confidence": 0.564,
+     "confidence": 0.563,
      "atr_pct": 0.044763,
      "reasons": [
       "Harga di bawah SMA50",
@@ -9642,9 +9610,9 @@
      "price": 412.0,
      "chg_1d": 0.009804,
      "mcap": 10901520000000.0,
-     "score": -54.9,
+     "score": -54.8,
      "signal": "SELL",
-     "confidence": 0.549,
+     "confidence": 0.548,
      "atr_pct": 0.041442,
      "reasons": [
       "Harga di bawah SMA50",
@@ -9736,9 +9704,9 @@
      "price": 3570.0,
      "chg_1d": -0.01108,
      "mcap": 37627030786380.0,
-     "score": -54.0,
+     "score": -53.9,
      "signal": "SELL",
-     "confidence": 0.54,
+     "confidence": 0.539,
      "atr_pct": 0.052559,
      "reasons": [
       "Harga di bawah SMA50",
@@ -9832,9 +9800,9 @@
      "price": 1425.0,
      "chg_1d": -0.010417,
      "mcap": 19818161137500.0,
-     "score": -51.3,
+     "score": -51.2,
      "signal": "SELL",
-     "confidence": 0.513,
+     "confidence": 0.512,
      "atr_pct": 0.033172,
      "reasons": [
       "Harga di bawah SMA50",
@@ -10120,9 +10088,9 @@
      "price": 3690.0,
      "chg_1d": -0.013369,
      "mcap": 267592223150640.0,
-     "score": -49.8,
+     "score": -49.7,
      "signal": "SELL",
-     "confidence": 0.498,
+     "confidence": 0.497,
      "atr_pct": 0.051202,
      "reasons": [
       "Harga di bawah SMA50",
@@ -10216,9 +10184,9 @@
      "price": 1040.0,
      "chg_1d": 0.024631,
      "mcap": 43185481768000.0,
-     "score": -48.0,
+     "score": -47.9,
      "signal": "SELL",
-     "confidence": 0.48,
+     "confidence": 0.479,
      "atr_pct": 0.043024,
      "reasons": [
       "Harga di bawah SMA50",
@@ -10310,9 +10278,9 @@
      "price": 368.0,
      "chg_1d": -0.010753,
      "mcap": 21748102173008.0,
-     "score": -46.2,
+     "score": -46.1,
      "signal": "SELL",
-     "confidence": 0.462,
+     "confidence": 0.461,
      "atr_pct": 0.035679,
      "reasons": [
       "Harga di bawah SMA50",
@@ -10614,7 +10582,7 @@
      "reasons": [
       "Harga di bawah SMA50",
       "Momentum 3 bulan -31.6%",
-      "Underperform IHSG -14.6% (3 bulan)"
+      "Underperform IHSG -14.5% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -10989,9 +10957,9 @@
      "price": 515.0,
      "chg_1d": 0.0,
      "mcap": 8871892485500.0,
-     "score": -44.8,
+     "score": -44.7,
      "signal": "SELL",
-     "confidence": 0.448,
+     "confidence": 0.447,
      "atr_pct": 0.041497,
      "reasons": [
       "Harga di bawah SMA50",
@@ -10999,7 +10967,7 @@
       "Momentum 3 bulan -16.9%"
      ],
      "risks": [
-      "Outperform IHSG +0.1% (3 bulan)"
+      "Outperform IHSG +0.2% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": -20658422700.0,
@@ -11085,9 +11053,9 @@
      "price": 2110.0,
      "chg_1d": 0.014423,
      "mcap": 209021277026000.0,
-     "score": -42.2,
+     "score": -42.0,
      "signal": "SELL",
-     "confidence": 0.422,
+     "confidence": 0.42,
      "atr_pct": 0.035953,
      "reasons": [
       "Harga di bawah SMA50",
@@ -11181,9 +11149,9 @@
      "price": 310.0,
      "chg_1d": 0.006494,
      "mcap": 6781250000000.0,
-     "score": -40.4,
+     "score": -40.3,
      "signal": "SELL",
-     "confidence": 0.404,
+     "confidence": 0.403,
      "atr_pct": 0.043606,
      "reasons": [
       "Harga di bawah SMA50",
@@ -11471,9 +11439,9 @@
      "price": 2760.0,
      "chg_1d": -0.014286,
      "mcap": 66324910641000.0,
-     "score": -32.8,
+     "score": -32.7,
      "signal": "SELL",
-     "confidence": 0.328,
+     "confidence": 0.327,
      "atr_pct": 0.035359,
      "reasons": [
       "Harga di bawah SMA50",
@@ -11482,7 +11450,7 @@
      ],
      "risks": [
       "RSI 51 di rezim bullish",
-      "Outperform IHSG +1.5% (3 bulan)"
+      "Outperform IHSG +1.6% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": -118369937000.0,
@@ -13995,9 +13963,9 @@
      "news": [
       {
        "date": "2026-12-08",
-       "title": "Pelanggaran Pasar Modal, OJK Jatuhkan Sanksi ke RLCO Hingga Pemegang Saham AKRA",
-       "source": "Kompas.com",
-       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUDBHNjlfaEdSNTQwVTMyZmNGOTFSZjZWZUF1b0tOdDRPcWlsc0hUemZhZWxjcXIzd2lnQlNmaFlwS1J3LWhZRGlfNVRXcXB1b3k3OWFMMmdJbzE3S3pCWFY0MDBRNHNsSkpMenVNZExvQlEtNFhURXRYSHppamxDcUZGMU1BY0V5c3ZvMF9DelAzVUgxdERMRTg0a2NkV1Zkc0hPU2dyODFyeWJiMXJVVTNkNFI2Rmh6bkRKVlNEUndCcjdnMXNDT1YxOWNzcmx3VUpPZUxIcm9LSHdzUDFhUU5Yb1dvdG8?oc=5",
+       "title": "OJK Denda Arthakencana Rayatama Rp 325 Juta atas Transaksi Saham AKRA",
+       "source": "infotoday.id",
+       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80TXpjc1ZKeTlQUGxVcnlPVXo0bTkya0dLLS1tS3I3by1nQnpuWFlUV1RiMHNFUS1Ub3pFQVBqLTVMVDRhMGRjTUMzN2RXeXFvWTZDZnN2VEV4d1hWRVhFZ1M2Y2NUanN5LWtkQlBEWklSTWc1dEVV?oc=5",
        "categories": [
         "Sanksi / denda"
        ],
@@ -14005,9 +13973,9 @@
       },
       {
        "date": "2026-12-08",
-       "title": "OJK Denda Arthakencana Rayatama Rp 325 Juta atas Transaksi Saham AKRA",
-       "source": "infotoday.id",
-       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80TXpjc1ZKeTlQUGxVcnlPVXo0bTkya0dLLS1tS3I3by1nQnpuWFlUV1RiMHNFUS1Ub3pFQVBqLTVMVDRhMGRjTUMzN2RXeXFvWTZDZnN2VEV4d1hWRVhFZ1M2Y2NUanN5LWtkQlBEWklSTWc1dEVV?oc=5",
+       "title": "Pelanggaran Pasar Modal, OJK Jatuhkan Sanksi ke RLCO Hingga Pemegang Saham AKRA",
+       "source": "Kompas.com",
+       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUDBHNjlfaEdSNTQwVTMyZmNGOTFSZjZWZUF1b0tOdDRPcWlsc0hUemZhZWxjcXIzd2lnQlNmaFlwS1J3LWhZRGlfNVRXcXB1b3k3OWFMMmdJbzE3S3pCWFY0MDBRNHNsSkpMenVNZExvQlEtNFhURXRYSHppamxDcUZGMU1BY0V5c3ZvMF9DelAzVUgxdERMRTg0a2NkV1Zkc0hPU2dyODFyeWJiMXJVVTNkNFI2Rmh6bkRKVlNEUndCcjdnMXNDT1YxOWNzcmx3VUpPZUxIcm9LSHdzUDFhUU5Yb1dvdG8?oc=5",
        "categories": [
         "Sanksi / denda"
        ],
@@ -17038,7 +17006,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": 3.0,
+    "score": 3.1,
     "signal": "HOLD"
    },
    "long": {
@@ -17070,7 +17038,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": 33.1,
+    "score": 33.2,
     "signal": "BUY"
    },
    "long": {
@@ -17102,7 +17070,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": 17.2,
+    "score": 17.4,
     "signal": "HOLD"
    },
    "long": {
@@ -17134,7 +17102,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -13.9,
+    "score": -13.8,
     "signal": "HOLD"
    },
    "long": {
@@ -17166,7 +17134,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": -49.8,
+    "score": -49.7,
     "signal": "SELL"
    },
    "long": {
@@ -17230,7 +17198,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": -42.2,
+    "score": -42.0,
     "signal": "SELL"
    },
    "long": {
@@ -17537,7 +17505,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -64.2,
+    "score": -64.1,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -17612,7 +17580,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": -32.8,
+    "score": -32.7,
     "signal": "SELL"
    },
    "long": {
@@ -17793,18 +17761,7 @@
    "pb": 0.992042,
    "roe": 0.15801,
    "div_yield": 0.0277,
-   "news": [
-    {
-     "date": "2026-12-02",
-     "title": "Rights Issue BSI (BRIS) pada 2027 : Bidik Free Float 20,8%, Simak Kinerja & Porsi Kepemilikan Saham",
-     "source": "Data Indonesia.id",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc2FDV0tpSVVoOTlwRmdLd05oOVlCZkZUMHBnbjZzLXlUWm02VFp0WkRYOVNWTEZPTGxGaXJQWnV6UUhxQ2pNS2NKQ0dDZ2dtUU44M3o3M0xiWVg2UHAyaWwwNDJPZTZFcmYxME4yVmg0azZDOHZaelRWTzNlci1tLVB4X0lXMkZodFJibGtqa0lQN0Q1amt2RzZDaHVqYXdYWFdwX0xvNXRQQUVOUUdxMzFRdm9wQ2s3NkdVUmtOOWVFTEsweV94bk00ZTU?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    }
-   ],
+   "news": null,
    "foreign_5d": 82485950000.0,
    "foreign_20d": 55995003000.0,
    "foreign_20d_pct": 0.022438,
@@ -17879,7 +17836,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -56.4,
+    "score": -56.3,
     "signal": "SELL"
    },
    "long": {
@@ -18050,7 +18007,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -69.6,
+    "score": -69.5,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -18082,7 +18039,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -48.0,
+    "score": -47.9,
     "signal": "SELL"
    },
    "long": {
@@ -18197,7 +18154,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": 20.4,
+    "score": 20.5,
     "signal": "HOLD"
    },
    "long": {
@@ -18325,7 +18282,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -54.0,
+    "score": -53.9,
     "signal": "SELL"
    },
    "long": {
@@ -18357,7 +18314,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -68.2,
+    "score": -68.1,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -18453,7 +18410,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -72.1,
+    "score": -72.0,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -18549,7 +18506,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -63.2,
+    "score": -63.1,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -18709,7 +18666,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": -23.6,
+    "score": -23.5,
     "signal": "HOLD"
    },
    "long": {
@@ -18797,9 +18754,9 @@
    "news": [
     {
      "date": "2026-12-08",
-     "title": "Pelanggaran Pasar Modal, OJK Jatuhkan Sanksi ke RLCO Hingga Pemegang Saham AKRA",
-     "source": "Kompas.com",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUDBHNjlfaEdSNTQwVTMyZmNGOTFSZjZWZUF1b0tOdDRPcWlsc0hUemZhZWxjcXIzd2lnQlNmaFlwS1J3LWhZRGlfNVRXcXB1b3k3OWFMMmdJbzE3S3pCWFY0MDBRNHNsSkpMenVNZExvQlEtNFhURXRYSHppamxDcUZGMU1BY0V5c3ZvMF9DelAzVUgxdERMRTg0a2NkV1Zkc0hPU2dyODFyeWJiMXJVVTNkNFI2Rmh6bkRKVlNEUndCcjdnMXNDT1YxOWNzcmx3VUpPZUxIcm9LSHdzUDFhUU5Yb1dvdG8?oc=5",
+     "title": "OJK Denda Arthakencana Rayatama Rp 325 Juta atas Transaksi Saham AKRA",
+     "source": "infotoday.id",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80TXpjc1ZKeTlQUGxVcnlPVXo0bTkya0dLLS1tS3I3by1nQnpuWFlUV1RiMHNFUS1Ub3pFQVBqLTVMVDRhMGRjTUMzN2RXeXFvWTZDZnN2VEV4d1hWRVhFZ1M2Y2NUanN5LWtkQlBEWklSTWc1dEVV?oc=5",
      "categories": [
       "Sanksi / denda"
      ],
@@ -18807,9 +18764,9 @@
     },
     {
      "date": "2026-12-08",
-     "title": "OJK Denda Arthakencana Rayatama Rp 325 Juta atas Transaksi Saham AKRA",
-     "source": "infotoday.id",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80TXpjc1ZKeTlQUGxVcnlPVXo0bTkya0dLLS1tS3I3by1nQnpuWFlUV1RiMHNFUS1Ub3pFQVBqLTVMVDRhMGRjTUMzN2RXeXFvWTZDZnN2VEV4d1hWRVhFZ1M2Y2NUanN5LWtkQlBEWklSTWc1dEVV?oc=5",
+     "title": "Pelanggaran Pasar Modal, OJK Jatuhkan Sanksi ke RLCO Hingga Pemegang Saham AKRA",
+     "source": "Kompas.com",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUDBHNjlfaEdSNTQwVTMyZmNGOTFSZjZWZUF1b0tOdDRPcWlsc0hUemZhZWxjcXIzd2lnQlNmaFlwS1J3LWhZRGlfNVRXcXB1b3k3OWFMMmdJbzE3S3pCWFY0MDBRNHNsSkpMenVNZExvQlEtNFhURXRYSHppamxDcUZGMU1BY0V5c3ZvMF9DelAzVUgxdERMRTg0a2NkV1Zkc0hPU2dyODFyeWJiMXJVVTNkNFI2Rmh6bkRKVlNEUndCcjdnMXNDT1YxOWNzcmx3VUpPZUxIcm9LSHdzUDFhUU5Yb1dvdG8?oc=5",
      "categories": [
       "Sanksi / denda"
      ],
@@ -18826,7 +18783,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -59.1,
+    "score": -58.9,
     "signal": "SELL"
    },
    "long": {
@@ -18954,7 +18911,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -46.2,
+    "score": -46.1,
     "signal": "SELL"
    },
    "long": {
@@ -19146,7 +19103,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -51.3,
+    "score": -51.2,
     "signal": "SELL"
    },
    "long": {
@@ -19178,7 +19135,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": -10.3,
+    "score": -10.2,
     "signal": "HOLD"
    },
    "long": {
@@ -19306,7 +19263,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -83.4,
+    "score": -83.3,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -19466,7 +19423,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -63.5,
+    "score": -63.4,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -19498,7 +19455,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -59.7,
+    "score": -59.6,
     "signal": "SELL"
    },
    "long": {
@@ -19626,7 +19583,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": -22.8,
+    "score": -22.7,
     "signal": "HOLD"
    },
    "long": {
@@ -19721,16 +19678,6 @@
       "Right issue (dilusi)"
      ],
      "severity": "sedang"
-    },
-    {
-     "date": "2026-12-05",
-     "title": "Rights Issue Rp8,19 Triliun PACK Disorot OJK, RUPSLB Ditunda Lagi",
-     "source": "Ibukotakini",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUmVZOUFJY0VpUWp0aWh1UV8wR1FxZVhmZmJfMlpkUlhEOUFYLXFoU19LckFiTlltaTAyYnduOU9XeURsWl9URUpSLTJEeWNjaURiNE1JRmJqcXVfeHJ6YWNYZzZnQmdybGFmbVdva3RKRGctYnIzVUxPbEpTME1veTZ1NjN4ZE02UHk3MXg0SC01bFhib01TMDNB0gGYAUFVX3lxTE1jSXlHZ05yQXFxLTA2WmEzWTZiZnVVanpJRzlocHhyU1BtVnh4ZHB4R3ZIQjNIc3VYMkF0eHN0UFZ3Yk9lSGdaQW13cDEtbVoxZnZNZFB6b2pqNU02c0xGZ3JSYVZjU3NrbHUzT3Fsc2tsVGRoeGtRWjBEU0lBa1dBckl5eVlKNlZNOXJxSFdsYWRlS213clY2?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
     }
    ],
    "foreign_5d": -29731854200.0,
@@ -19807,7 +19754,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": -54.9,
+    "score": -54.8,
     "signal": "SELL"
    },
    "long": {
@@ -19871,7 +19818,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": 0.4,
+    "score": 0.5,
     "signal": "HOLD"
    },
    "long": {
@@ -19967,7 +19914,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -13.1,
+    "score": -13.0,
     "signal": "HOLD"
    },
    "long": {
@@ -20031,7 +19978,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -57.7,
+    "score": -57.6,
     "signal": "SELL"
    },
    "long": {
@@ -20063,7 +20010,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -44.8,
+    "score": -44.7,
     "signal": "SELL"
    },
    "long": {
@@ -20159,7 +20106,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -97.3,
+    "score": -97.2,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -20191,7 +20138,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": -24.5,
+    "score": -24.4,
     "signal": "HOLD"
    },
    "long": {
@@ -20319,7 +20266,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -40.4,
+    "score": -40.3,
     "signal": "SELL"
    },
    "long": {
@@ -20511,7 +20458,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -71.9,
+    "score": -71.8,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -21803,15 +21750,15 @@
    "google": {
     "ok": 103,
     "fail": 2,
-    "items": 10209,
+    "items": 10210,
     "errors": {
      "HTTP 429": 2
     }
    },
    "skipped_budget": 0,
-   "recent_items": 1075,
-   "stocks_flagged": 7,
-   "seconds": 92
+   "recent_items": 1126,
+   "stocks_flagged": 6,
+   "seconds": 89
   },
   "items": {
    "DSSA": [
@@ -21874,18 +21821,6 @@
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONWFUcXR1ZjZWcWpvSGV3QWtFdDBFYnZnWll0SUp6N3YxcVV4d180X0tVTlh4RjdZckZ3ZnhOWkYyTURJRXkxVlE2YUMzWlV6WFZYYnFKbGhBYUEyTjBpN2ZmbXFyTWc1YnVqd3VaVmpXem90YXZQSk1acDQ2dU9uME1ONDNfOUNxbWIyMUFoOHZJQnF0V29SaFdxSlM2V0RSQk9zSkRmSmxmT0tUTW53dFdleG0yYzUtVmc?oc=5",
      "categories": [
       "Private placement (dilusi)"
-     ],
-     "severity": "sedang"
-    }
-   ],
-   "BRIS": [
-    {
-     "date": "2026-12-02",
-     "title": "Rights Issue BSI (BRIS) pada 2027 : Bidik Free Float 20,8%, Simak Kinerja & Porsi Kepemilikan Saham",
-     "source": "Data Indonesia.id",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc2FDV0tpSVVoOTlwRmdLd05oOVlCZkZUMHBnbjZzLXlUWm02VFp0WkRYOVNWTEZPTGxGaXJQWnV6UUhxQ2pNS2NKQ0dDZ2dtUU44M3o3M0xiWVg2UHAyaWwwNDJPZTZFcmYxME4yVmg0azZDOHZaelRWTzNlci1tLVB4X0lXMkZodFJibGtqa0lQN0Q1amt2RzZDaHVqYXdYWFdwX0xvNXRQQUVOUUdxMzFRdm9wQ2s3NkdVUmtOOWVFTEsweV94bk00ZTU?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
      ],
      "severity": "sedang"
     }
@@ -21957,9 +21892,9 @@
    "AKRA": [
     {
      "date": "2026-12-08",
-     "title": "Pelanggaran Pasar Modal, OJK Jatuhkan Sanksi ke RLCO Hingga Pemegang Saham AKRA",
-     "source": "Kompas.com",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUDBHNjlfaEdSNTQwVTMyZmNGOTFSZjZWZUF1b0tOdDRPcWlsc0hUemZhZWxjcXIzd2lnQlNmaFlwS1J3LWhZRGlfNVRXcXB1b3k3OWFMMmdJbzE3S3pCWFY0MDBRNHNsSkpMenVNZExvQlEtNFhURXRYSHppamxDcUZGMU1BY0V5c3ZvMF9DelAzVUgxdERMRTg0a2NkV1Zkc0hPU2dyODFyeWJiMXJVVTNkNFI2Rmh6bkRKVlNEUndCcjdnMXNDT1YxOWNzcmx3VUpPZUxIcm9LSHdzUDFhUU5Yb1dvdG8?oc=5",
+     "title": "OJK Denda Arthakencana Rayatama Rp 325 Juta atas Transaksi Saham AKRA",
+     "source": "infotoday.id",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80TXpjc1ZKeTlQUGxVcnlPVXo0bTkya0dLLS1tS3I3by1nQnpuWFlUV1RiMHNFUS1Ub3pFQVBqLTVMVDRhMGRjTUMzN2RXeXFvWTZDZnN2VEV4d1hWRVhFZ1M2Y2NUanN5LWtkQlBEWklSTWc1dEVV?oc=5",
      "categories": [
       "Sanksi / denda"
      ],
@@ -21967,9 +21902,9 @@
     },
     {
      "date": "2026-12-08",
-     "title": "OJK Denda Arthakencana Rayatama Rp 325 Juta atas Transaksi Saham AKRA",
-     "source": "infotoday.id",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80TXpjc1ZKeTlQUGxVcnlPVXo0bTkya0dLLS1tS3I3by1nQnpuWFlUV1RiMHNFUS1Ub3pFQVBqLTVMVDRhMGRjTUMzN2RXeXFvWTZDZnN2VEV4d1hWRVhFZ1M2Y2NUanN5LWtkQlBEWklSTWc1dEVV?oc=5",
+     "title": "Pelanggaran Pasar Modal, OJK Jatuhkan Sanksi ke RLCO Hingga Pemegang Saham AKRA",
+     "source": "Kompas.com",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUDBHNjlfaEdSNTQwVTMyZmNGOTFSZjZWZUF1b0tOdDRPcWlsc0hUemZhZWxjcXIzd2lnQlNmaFlwS1J3LWhZRGlfNVRXcXB1b3k3OWFMMmdJbzE3S3pCWFY0MDBRNHNsSkpMenVNZExvQlEtNFhURXRYSHppamxDcUZGMU1BY0V5c3ZvMF9DelAzVUgxdERMRTg0a2NkV1Zkc0hPU2dyODFyeWJiMXJVVTNkNFI2Rmh6bkRKVlNEUndCcjdnMXNDT1YxOWNzcmx3VUpPZUxIcm9LSHdzUDFhUU5Yb1dvdG8?oc=5",
      "categories": [
       "Sanksi / denda"
      ],
@@ -21982,16 +21917,6 @@
      "title": "Jadwal Molor, Emiten Isam (PACK) Mau Rights Issue Rp8,19T Dilusi Jumbo",
      "source": "Emitennews.com",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM0NJMVY4Y1lLdnRCTzg0c2RXbF9NM1k5eUZxaXVBSTdYTkpfMk8wdUpLYnVmbGFnaTRqbFB6R3pfSEUweXRrRHFyU0ZoaHB4RXZFclBQS09DQXFWbHdwazRDWGY4YjVERXFCU1VuMTFNOU5QS203UThEaW1pSFZzdkFvQXlGZ2RaVjlkR0E4NFF5c3hqWnAzUW9n?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-05",
-     "title": "Rights Issue Rp8,19 Triliun PACK Disorot OJK, RUPSLB Ditunda Lagi",
-     "source": "Ibukotakini",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUmVZOUFJY0VpUWp0aWh1UV8wR1FxZVhmZmJfMlpkUlhEOUFYLXFoU19LckFiTlltaTAyYnduOU9XeURsWl9URUpSLTJEeWNjaURiNE1JRmJqcXVfeHJ6YWNYZzZnQmdybGFmbVdva3RKRGctYnIzVUxPbEpTME1veTZ1NjN4ZE02UHk3MXg0SC01bFhib01TMDNB0gGYAUFVX3lxTE1jSXlHZ05yQXFxLTA2WmEzWTZiZnVVanpJRzlocHhyU1BtVnh4ZHB4R3ZIQjNIc3VYMkF0eHN0UFZ3Yk9lSGdaQW13cDEtbVoxZnZNZFB6b2pqNU02c0xGZ3JSYVZjU3NrbHUzT3Fsc2tsVGRoeGtRWjBEU0lBa1dBckl5eVlKNlZNOXJxSFdsYWRlS213clY2?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
