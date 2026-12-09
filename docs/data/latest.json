@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09 05:00",
+ "generated_at": "2026-12-09 07:16",
  "as_of": "2026-12-08",
  "demo": false,
  "data_status": {
@@ -6053,7 +6053,58 @@
       "ADX 26: tren turun kuat"
      ],
      "risks": [],
-     "news": null,
+     "news": [
+      {
+       "date": "2026-12-04",
+       "title": "OJK Kawal Penyidikan Dugaan Manipulasi Saham DSSA",
+       "source": "cwibc.co.id",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LU0pGcWFVVThyUDFPNzlRb0piZFRZemVBbkR2dlVhemVFTklPV0VSWGt5X1BLYWotVFlRdmEtdFNnV3c4TUZER1VfeHVpT2o2WTd0ckhtb1JkUE1vdGV6UFpYNV9naWxqQW45azhLMA?oc=5",
+       "categories": [
+        "Kasus hukum"
+       ],
+       "severity": "tinggi"
+      },
+      {
+       "date": "2026-12-04",
+       "title": "OJK Pantau Penyidikan Dugaan Manipulasi Saham DSSA",
+       "source": "Limapagi",
+       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MaG5aSWpXbXJQOEN3ZjNBXzFxY3llVFpQTkUxc1JRQU9GT0NGTms4Q1Y0LXVKd3dneG1VaGZkWFFnWDFPWThSbng0cTFHd01falkyRjhhX1lsNWFTX1ZpXzAwRmxpVXB0aW9zYnlfT2RWSERhR2c?oc=5",
+       "categories": [
+        "Kasus hukum"
+       ],
+       "severity": "tinggi"
+      },
+      {
+       "date": "2026-12-04",
+       "title": "Polri Prioritaskan Penyidikan Dugaan Manipulasi Saham DSSA",
+       "source": "Demokratis.co.id",
+       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzWFVXR29SLTlySG5fU3VFSWlfT0F2amRaa3UybEVHcFdPWTlhcGtLdGhqdFAtRl9WeXpONWZzaXNYd3lEMjRaN3N0Z1lJR0p2UHF1V19HbFp2WHg4T0hGUmpRbVZFaVBSQVA0UXBmSW0?oc=5",
+       "categories": [
+        "Kasus hukum"
+       ],
+       "severity": "tinggi"
+      },
+      {
+       "date": "2026-12-03",
+       "title": "OJK Harap Kasus Saham DSSA Tak Berhenti di Tiga Tersangka",
+       "source": "detikFinance",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOEdTZWRmamM4VkxZeVZ6TXBQRUxJZUx2X3RqY3FLRVRNQVdCMnZ3SWRRdFltdGg1S2JPUTNvRHZGQXpIRVVPMVFOQkROMVp0X01zZFlvcnlwdWZaMG13NXUzMUVjSmUxQWU2R0lBeWVOdEhhdU9KdzV3cDZ3UFdOUkhJRmhGSWxYdXlRdzNlQ1NtUi1uY3Z2d21VdWt4ZW1GNEJINGQ2ODhwUFF3NXfSAbMBQVVfeXFMT2lpclBvaEFZcUxaZDRDT3ZPMTBOdl9IVlVXUl9vdW05TVBmazRmWDZieVNpak1jamZrZTM4LWhyajVZNTQxOVp3MWxLT3U3SEM4cUw0NGIzaklqcnZEZkNjSFNHbUtPRFlBS0JuenVqbGM0UXRLdFkzRllUUTk5dnR0aUxpTEcxNG5pcTJXT0RHd2d3aGQ5QkJ6ejNSX01nVzlLWGcyVGF0NXQ2bUVEekVlSnc?oc=5",
+       "categories": [
+        "Kasus hukum"
+       ],
+       "severity": "tinggi"
+      },
+      {
+       "date": "2026-12-03",
+       "title": "Bos OJK Buka Suara Soal Kasus 3 Tersangka Penggoreng Saham DSSA",
+       "source": "CNBC Indonesia",
+       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUFJEb0VBaGNDOHdIQ0ZUblpYdFBCVUoyVGl2ZF9UVEhrNU1PekdzNjdzVUYwZklxajZUbkxPWG5LTElzTldIbEx6UjdKaElzVWNhc0NQdXlBbEhfVXlwZWJPdjlIZ3Zpc01aUUdGMm03azAxbW11dTdWVm8zaHE1enhwdHgtRFpmbXVZS0t2S0xMbVd3a0l6b09Pb295dUQtQ2h6OFpROVdlMUwySmJyeXpSVENZc0JMTkpwWWFTZmQ3X1nSAcgBQVVfeXFMT0hESnNvZGVoRXZLOG9iVVVmc3hlVFVRaGJTREN5Y0hfMmktbnFfbW9sTXpFazdRbHpvMXlsTXppNXpiOV82YTFuRTNtcXM4eHN2dFhiRVotdkpJT3dVd1JhUVRQd3MzZkFqYS1jdnZza2F4WnVPWVFKY3FXZEZEZGVnd3p2cFFhU3N5VHl6clRXdl9tNVk3S1lHZ3JXcFN1SjFuRnZ6dTNrb1hyYnJrYUxpUjlIQ2lubXVDQlhMZnptaXlYT1RmQkQ?oc=5",
+       "categories": [
+        "Kasus hukum"
+       ],
+       "severity": "tinggi"
+      }
+     ],
      "foreign_5d": -18536601500.0,
      "foreign_20d": -116387622000.0,
      "foreign_20d_pct": -0.077373,
@@ -9298,7 +9349,28 @@
      "risks": [
       "Outperform IHSG +0.6% (3 bulan)"
      ],
-     "news": null,
+     "news": [
+      {
+       "date": "2026-12-08",
+       "title": "Pelanggaran Pasar Modal, OJK Jatuhkan Sanksi ke RLCO Hingga Pemegang Saham AKRA",
+       "source": "Kompas.com",
+       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUDBHNjlfaEdSNTQwVTMyZmNGOTFSZjZWZUF1b0tOdDRPcWlsc0hUemZhZWxjcXIzd2lnQlNmaFlwS1J3LWhZRGlfNVRXcXB1b3k3OWFMMmdJbzE3S3pCWFY0MDBRNHNsSkpMenVNZExvQlEtNFhURXRYSHppamxDcUZGMU1BY0V5c3ZvMF9DelAzVUgxdERMRTg0a2NkV1Zkc0hPU2dyODFyeWJiMXJVVTNkNFI2Rmh6bkRKVlNEUndCcjdnMXNDT1YxOWNzcmx3VUpPZUxIcm9LSHdzUDFhUU5Yb1dvdG8?oc=5",
+       "categories": [
+        "Sanksi / denda"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-08",
+       "title": "OJK Denda Arthakencana Rayatama Rp 325 Juta atas Transaksi Saham AKRA",
+       "source": "infotoday.id",
+       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80TXpjc1ZKeTlQUGxVcnlPVXo0bTkya0dLLS1tS3I3by1nQnpuWFlUV1RiMHNFUS1Ub3pFQVBqLTVMVDRhMGRjTUMzN2RXeXFvWTZDZnN2VEV4d1hWRVhFZ1M2Y2NUanN5LWtkQlBEWklSTWc1dEVV?oc=5",
+       "categories": [
+        "Sanksi / denda"
+       ],
+       "severity": "sedang"
+      }
+     ],
      "foreign_5d": 4207806500.0,
      "foreign_20d": -70263767500.0,
      "foreign_20d_pct": -0.118764,
@@ -13920,7 +13992,28 @@
      "risks": [
       "Harga di bawah SMA200 (downtrend primer)"
      ],
-     "news": null,
+     "news": [
+      {
+       "date": "2026-12-08",
+       "title": "Pelanggaran Pasar Modal, OJK Jatuhkan Sanksi ke RLCO Hingga Pemegang Saham AKRA",
+       "source": "Kompas.com",
+       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUDBHNjlfaEdSNTQwVTMyZmNGOTFSZjZWZUF1b0tOdDRPcWlsc0hUemZhZWxjcXIzd2lnQlNmaFlwS1J3LWhZRGlfNVRXcXB1b3k3OWFMMmdJbzE3S3pCWFY0MDBRNHNsSkpMenVNZExvQlEtNFhURXRYSHppamxDcUZGMU1BY0V5c3ZvMF9DelAzVUgxdERMRTg0a2NkV1Zkc0hPU2dyODFyeWJiMXJVVTNkNFI2Rmh6bkRKVlNEUndCcjdnMXNDT1YxOWNzcmx3VUpPZUxIcm9LSHdzUDFhUU5Yb1dvdG8?oc=5",
+       "categories": [
+        "Sanksi / denda"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-08",
+       "title": "OJK Denda Arthakencana Rayatama Rp 325 Juta atas Transaksi Saham AKRA",
+       "source": "infotoday.id",
+       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80TXpjc1ZKeTlQUGxVcnlPVXo0bTkya0dLLS1tS3I3by1nQnpuWFlUV1RiMHNFUS1Ub3pFQVBqLTVMVDRhMGRjTUMzN2RXeXFvWTZDZnN2VEV4d1hWRVhFZ1M2Y2NUanN5LWtkQlBEWklSTWc1dEVV?oc=5",
+       "categories": [
+        "Sanksi / denda"
+       ],
+       "severity": "sedang"
+      }
+     ],
      "foreign_5d": 4207806500.0,
      "foreign_20d": -70263767500.0,
      "foreign_20d_pct": -0.118764,
@@ -17222,7 +17315,58 @@
    "pb": null,
    "roe": 0.18789,
    "div_yield": 0.0,
-   "news": null,
+   "news": [
+    {
+     "date": "2026-12-04",
+     "title": "OJK Kawal Penyidikan Dugaan Manipulasi Saham DSSA",
+     "source": "cwibc.co.id",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LU0pGcWFVVThyUDFPNzlRb0piZFRZemVBbkR2dlVhemVFTklPV0VSWGt5X1BLYWotVFlRdmEtdFNnV3c4TUZER1VfeHVpT2o2WTd0ckhtb1JkUE1vdGV6UFpYNV9naWxqQW45azhLMA?oc=5",
+     "categories": [
+      "Kasus hukum"
+     ],
+     "severity": "tinggi"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "OJK Pantau Penyidikan Dugaan Manipulasi Saham DSSA",
+     "source": "Limapagi",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MaG5aSWpXbXJQOEN3ZjNBXzFxY3llVFpQTkUxc1JRQU9GT0NGTms4Q1Y0LXVKd3dneG1VaGZkWFFnWDFPWThSbng0cTFHd01falkyRjhhX1lsNWFTX1ZpXzAwRmxpVXB0aW9zYnlfT2RWSERhR2c?oc=5",
+     "categories": [
+      "Kasus hukum"
+     ],
+     "severity": "tinggi"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "Polri Prioritaskan Penyidikan Dugaan Manipulasi Saham DSSA",
+     "source": "Demokratis.co.id",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzWFVXR29SLTlySG5fU3VFSWlfT0F2amRaa3UybEVHcFdPWTlhcGtLdGhqdFAtRl9WeXpONWZzaXNYd3lEMjRaN3N0Z1lJR0p2UHF1V19HbFp2WHg4T0hGUmpRbVZFaVBSQVA0UXBmSW0?oc=5",
+     "categories": [
+      "Kasus hukum"
+     ],
+     "severity": "tinggi"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "OJK Harap Kasus Saham DSSA Tak Berhenti di Tiga Tersangka",
+     "source": "detikFinance",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOEdTZWRmamM4VkxZeVZ6TXBQRUxJZUx2X3RqY3FLRVRNQVdCMnZ3SWRRdFltdGg1S2JPUTNvRHZGQXpIRVVPMVFOQkROMVp0X01zZFlvcnlwdWZaMG13NXUzMUVjSmUxQWU2R0lBeWVOdEhhdU9KdzV3cDZ3UFdOUkhJRmhGSWxYdXlRdzNlQ1NtUi1uY3Z2d21VdWt4ZW1GNEJINGQ2ODhwUFF3NXfSAbMBQVVfeXFMT2lpclBvaEFZcUxaZDRDT3ZPMTBOdl9IVlVXUl9vdW05TVBmazRmWDZieVNpak1jamZrZTM4LWhyajVZNTQxOVp3MWxLT3U3SEM4cUw0NGIzaklqcnZEZkNjSFNHbUtPRFlBS0JuenVqbGM0UXRLdFkzRllUUTk5dnR0aUxpTEcxNG5pcTJXT0RHd2d3aGQ5QkJ6ejNSX01nVzlLWGcyVGF0NXQ2bUVEekVlSnc?oc=5",
+     "categories": [
+      "Kasus hukum"
+     ],
+     "severity": "tinggi"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "Bos OJK Buka Suara Soal Kasus 3 Tersangka Penggoreng Saham DSSA",
+     "source": "CNBC Indonesia",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUFJEb0VBaGNDOHdIQ0ZUblpYdFBCVUoyVGl2ZF9UVEhrNU1PekdzNjdzVUYwZklxajZUbkxPWG5LTElzTldIbEx6UjdKaElzVWNhc0NQdXlBbEhfVXlwZWJPdjlIZ3Zpc01aUUdGMm03azAxbW11dTdWVm8zaHE1enhwdHgtRFpmbXVZS0t2S0xMbVd3a0l6b09Pb295dUQtQ2h6OFpROVdlMUwySmJyeXpSVENZc0JMTkpwWWFTZmQ3X1nSAcgBQVVfeXFMT0hESnNvZGVoRXZLOG9iVVVmc3hlVFVRaGJTREN5Y0hfMmktbnFfbW9sTXpFazdRbHpvMXlsTXppNXpiOV82YTFuRTNtcXM4eHN2dFhiRVotdkpJT3dVd1JhUVRQd3MzZkFqYS1jdnZza2F4WnVPWVFKY3FXZEZEZGVnd3p2cFFhU3N5VHl6clRXdl9tNVk3S1lHZ3JXcFN1SjFuRnZ6dTNrb1hyYnJrYUxpUjlIQ2lubXVDQlhMZnptaXlYT1RmQkQ?oc=5",
+     "categories": [
+      "Kasus hukum"
+     ],
+     "severity": "tinggi"
+    }
+   ],
    "foreign_5d": -18536601500.0,
    "foreign_20d": -116387622000.0,
    "foreign_20d_pct": -0.077373,
@@ -18650,7 +18794,28 @@
    "pb": 1.993335,
    "roe": 0.22207,
    "div_yield": 0.0797,
-   "news": null,
+   "news": [
+    {
+     "date": "2026-12-08",
+     "title": "Pelanggaran Pasar Modal, OJK Jatuhkan Sanksi ke RLCO Hingga Pemegang Saham AKRA",
+     "source": "Kompas.com",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUDBHNjlfaEdSNTQwVTMyZmNGOTFSZjZWZUF1b0tOdDRPcWlsc0hUemZhZWxjcXIzd2lnQlNmaFlwS1J3LWhZRGlfNVRXcXB1b3k3OWFMMmdJbzE3S3pCWFY0MDBRNHNsSkpMenVNZExvQlEtNFhURXRYSHppamxDcUZGMU1BY0V5c3ZvMF9DelAzVUgxdERMRTg0a2NkV1Zkc0hPU2dyODFyeWJiMXJVVTNkNFI2Rmh6bkRKVlNEUndCcjdnMXNDT1YxOWNzcmx3VUpPZUxIcm9LSHdzUDFhUU5Yb1dvdG8?oc=5",
+     "categories": [
+      "Sanksi / denda"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-08",
+     "title": "OJK Denda Arthakencana Rayatama Rp 325 Juta atas Transaksi Saham AKRA",
+     "source": "infotoday.id",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80TXpjc1ZKeTlQUGxVcnlPVXo0bTkya0dLLS1tS3I3by1nQnpuWFlUV1RiMHNFUS1Ub3pFQVBqLTVMVDRhMGRjTUMzN2RXeXFvWTZDZnN2VEV4d1hWRVhFZ1M2Y2NUanN5LWtkQlBEWklSTWc1dEVV?oc=5",
+     "categories": [
+      "Sanksi / denda"
+     ],
+     "severity": "sedang"
+    }
+   ],
    "foreign_5d": 4207806500.0,
    "foreign_20d": -70263767500.0,
    "foreign_20d_pct": -0.118764,
@@ -21636,19 +21801,71 @@
     }
    },
    "google": {
-    "ok": 97,
-    "fail": 8,
-    "items": 9609,
+    "ok": 103,
+    "fail": 2,
+    "items": 10209,
     "errors": {
-     "HTTP 429": 8
+     "HTTP 429": 2
     }
    },
    "skipped_budget": 0,
-   "recent_items": 899,
-   "stocks_flagged": 5,
-   "seconds": 93
+   "recent_items": 1075,
+   "stocks_flagged": 7,
+   "seconds": 92
   },
   "items": {
+   "DSSA": [
+    {
+     "date": "2026-12-04",
+     "title": "OJK Kawal Penyidikan Dugaan Manipulasi Saham DSSA",
+     "source": "cwibc.co.id",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LU0pGcWFVVThyUDFPNzlRb0piZFRZemVBbkR2dlVhemVFTklPV0VSWGt5X1BLYWotVFlRdmEtdFNnV3c4TUZER1VfeHVpT2o2WTd0ckhtb1JkUE1vdGV6UFpYNV9naWxqQW45azhLMA?oc=5",
+     "categories": [
+      "Kasus hukum"
+     ],
+     "severity": "tinggi"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "OJK Pantau Penyidikan Dugaan Manipulasi Saham DSSA",
+     "source": "Limapagi",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MaG5aSWpXbXJQOEN3ZjNBXzFxY3llVFpQTkUxc1JRQU9GT0NGTms4Q1Y0LXVKd3dneG1VaGZkWFFnWDFPWThSbng0cTFHd01falkyRjhhX1lsNWFTX1ZpXzAwRmxpVXB0aW9zYnlfT2RWSERhR2c?oc=5",
+     "categories": [
+      "Kasus hukum"
+     ],
+     "severity": "tinggi"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "Polri Prioritaskan Penyidikan Dugaan Manipulasi Saham DSSA",
+     "source": "Demokratis.co.id",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzWFVXR29SLTlySG5fU3VFSWlfT0F2amRaa3UybEVHcFdPWTlhcGtLdGhqdFAtRl9WeXpONWZzaXNYd3lEMjRaN3N0Z1lJR0p2UHF1V19HbFp2WHg4T0hGUmpRbVZFaVBSQVA0UXBmSW0?oc=5",
+     "categories": [
+      "Kasus hukum"
+     ],
+     "severity": "tinggi"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "OJK Harap Kasus Saham DSSA Tak Berhenti di Tiga Tersangka",
+     "source": "detikFinance",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOEdTZWRmamM4VkxZeVZ6TXBQRUxJZUx2X3RqY3FLRVRNQVdCMnZ3SWRRdFltdGg1S2JPUTNvRHZGQXpIRVVPMVFOQkROMVp0X01zZFlvcnlwdWZaMG13NXUzMUVjSmUxQWU2R0lBeWVOdEhhdU9KdzV3cDZ3UFdOUkhJRmhGSWxYdXlRdzNlQ1NtUi1uY3Z2d21VdWt4ZW1GNEJINGQ2ODhwUFF3NXfSAbMBQVVfeXFMT2lpclBvaEFZcUxaZDRDT3ZPMTBOdl9IVlVXUl9vdW05TVBmazRmWDZieVNpak1jamZrZTM4LWhyajVZNTQxOVp3MWxLT3U3SEM4cUw0NGIzaklqcnZEZkNjSFNHbUtPRFlBS0JuenVqbGM0UXRLdFkzRllUUTk5dnR0aUxpTEcxNG5pcTJXT0RHd2d3aGQ5QkJ6ejNSX01nVzlLWGcyVGF0NXQ2bUVEekVlSnc?oc=5",
+     "categories": [
+      "Kasus hukum"
+     ],
+     "severity": "tinggi"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "Bos OJK Buka Suara Soal Kasus 3 Tersangka Penggoreng Saham DSSA",
+     "source": "CNBC Indonesia",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUFJEb0VBaGNDOHdIQ0ZUblpYdFBCVUoyVGl2ZF9UVEhrNU1PekdzNjdzVUYwZklxajZUbkxPWG5LTElzTldIbEx6UjdKaElzVWNhc0NQdXlBbEhfVXlwZWJPdjlIZ3Zpc01aUUdGMm03azAxbW11dTdWVm8zaHE1enhwdHgtRFpmbXVZS0t2S0xMbVd3a0l6b09Pb295dUQtQ2h6OFpROVdlMUwySmJyeXpSVENZc0JMTkpwWWFTZmQ3X1nSAcgBQVVfeXFMT0hESnNvZGVoRXZLOG9iVVVmc3hlVFVRaGJTREN5Y0hfMmktbnFfbW9sTXpFazdRbHpvMXlsTXppNXpiOV82YTFuRTNtcXM4eHN2dFhiRVotdkpJT3dVd1JhUVRQd3MzZkFqYS1jdnZza2F4WnVPWVFKY3FXZEZEZGVnd3p2cFFhU3N5VHl6clRXdl9tNVk3S1lHZ3JXcFN1SjFuRnZ6dTNrb1hyYnJrYUxpUjlIQ2lubXVDQlhMZnptaXlYT1RmQkQ?oc=5",
+     "categories": [
+      "Kasus hukum"
+     ],
+     "severity": "tinggi"
+    }
+   ],
    "EMAS": [
     {
      "date": "2026-12-02",
@@ -21733,6 +21950,28 @@
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdjJDcUNUa29GOFVSd3NtRHVyckM2RGpvY3dQWGwtZFNHUXZsZmZMWGZ4VVdwcHdaOTMzWklsTGs2N21NSmFsOWNEaHVTSlFNMkNhUFljYkFCMExVZ29ndDJUc1VCM3IwVTNBWWxJVmFIN1JMdDE2cmZORkduV1o4eTA0bjAzSnRKd3RnQ1RINzVOTThZUzBCag?oc=5",
      "categories": [
       "Private placement (dilusi)"
+     ],
+     "severity": "sedang"
+    }
+   ],
+   "AKRA": [
+    {
+     "date": "2026-12-08",
+     "title": "Pelanggaran Pasar Modal, OJK Jatuhkan Sanksi ke RLCO Hingga Pemegang Saham AKRA",
+     "source": "Kompas.com",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUDBHNjlfaEdSNTQwVTMyZmNGOTFSZjZWZUF1b0tOdDRPcWlsc0hUemZhZWxjcXIzd2lnQlNmaFlwS1J3LWhZRGlfNVRXcXB1b3k3OWFMMmdJbzE3S3pCWFY0MDBRNHNsSkpMenVNZExvQlEtNFhURXRYSHppamxDcUZGMU1BY0V5c3ZvMF9DelAzVUgxdERMRTg0a2NkV1Zkc0hPU2dyODFyeWJiMXJVVTNkNFI2Rmh6bkRKVlNEUndCcjdnMXNDT1YxOWNzcmx3VUpPZUxIcm9LSHdzUDFhUU5Yb1dvdG8?oc=5",
+     "categories": [
+      "Sanksi / denda"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-08",
+     "title": "OJK Denda Arthakencana Rayatama Rp 325 Juta atas Transaksi Saham AKRA",
+     "source": "infotoday.id",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80TXpjc1ZKeTlQUGxVcnlPVXo0bTkya0dLLS1tS3I3by1nQnpuWFlUV1RiMHNFUS1Ub3pFQVBqLTVMVDRhMGRjTUMzN2RXeXFvWTZDZnN2VEV4d1hWRVhFZ1M2Y2NUanN5LWtkQlBEWklSTWc1dEVV?oc=5",
+     "categories": [
+      "Sanksi / denda"
      ],
      "severity": "sedang"
     }
