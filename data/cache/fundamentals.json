@@ -1245,19 +1245,19 @@
   "name": "PT Baramulti Suksessarana Tbk",
   "sector": "Energy",
   "industry": "Thermal Coal",
-  "pe": 5.639461,
-  "pb": 51237.113,
+  "pe": 5.58293,
+  "pb": 50927.832,
   "roe": 0.47845,
   "der": null,
-  "div_yield_raw": 20.52,
-  "eps_ttm": 881.29,
+  "div_yield_raw": 20.77,
+  "eps_ttm": 884.84,
   "bvps": 0.097,
   "fin_currency": "USD",
   "v": 3,
   "eps_growth": 3.093,
   "rev_growth": -0.013,
   "shares": 2616500000.0,
-  "ts": "2026-12-04T21:38:00"
+  "ts": "2026-12-12T03:35:50"
  },
  "BBTN.JK": {
   "name": "PT Bank Tabungan Negara (Persero) Tbk",
@@ -1767,8 +1767,8 @@
   "name": "PT Panin Financial Tbk",
   "sector": "Financial Services",
   "industry": "Banks - Regional",
-  "pe": 2.971715,
-  "pb": 0.165384,
+  "pe": 2.882205,
+  "pb": 0.160403,
   "roe": 0.05297,
   "der": null,
   "div_yield_raw": 0.0,
@@ -1779,7 +1779,7 @@
   "eps_growth": 0.065,
   "rev_growth": 0.17,
   "shares": 32022073293.0,
-  "ts": "2026-12-04T21:38:01"
+  "ts": "2026-12-12T03:35:51"
  },
  "WIFI.JK": {
   "name": "PT Solusi Sinergi Digital Tbk",

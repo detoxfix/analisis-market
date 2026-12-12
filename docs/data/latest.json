@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11 19:11",
+ "generated_at": "2026-12-12 10:34",
  "as_of": "2026-12-11",
  "demo": false,
  "data_status": {
@@ -1670,10 +1670,20 @@
       {
        "date": "2026-12-08",
        "title": "MBMA Siapkan Rencana Private Placement untuk Ekspansi",
-       "source": "KONTAN",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUHlOcEZJQmhJUUM2MUk1RkxoVXRnd3RmSC1PSTNIeGw4MEU2c1V1ekE1TGM5dWJIelhiWEVjZy1EdF9SOF83aGNtNDlURlJNR0lUQXVtZkRqWGY0VW1LeW5NbVFab3BVN3RGVU1wOERvZ0dweUlnRm5VUTJTdDg0RW5yQS13N1ZMMVZ1U3V0Z28?oc=5",
+       "source": "TradingView",
+       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CMWtzWFFONVZJelNmLVdVRnN3ajVZTHRjVmlIeEVNbTItYk1FTzdRNTBmamstOWtEYU5FQmV4YnNuazJXcVEtby11NzFEeksxeGVMTHNsZkpaYWlVZkJXdWh1SDEydw?oc=5",
        "categories": [
         "Private placement (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-08",
+       "title": "ADRO dan DVLA Masuki Cum Date Dividen, MBMA Bahas Rights Issue",
+       "source": "Peradaban.id",
+       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oWWVWcnhVRFVmUk93S1JDZkhWdnk5a3YtYzhwSlp6YWY5R2I3bm1pOUszQTNURjRDXzQwVGxJVUhXd0VYMG9WT0RURGZhaHJZZElGSVNCYXB4Rk8tcUhHMkl3VE1zRW1RWko0?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
        ],
        "severity": "sedang"
       },
@@ -1702,16 +1712,6 @@
        "title": "MBMA Siapkan Private Placement untuk Perkuat Modal dan Ekspansi",
        "source": "Demokratis.co.id",
        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxbDRzSEZRQ1N1SGJ5b0xhSHpFVjI1YXlrZ0dUaWZYSUxENUNUaWRrS1AyTWpEb3NCX3A3YWZLa0h0UVVxRWIwQWdhdGM0UV81bXZ0Ul9ETG84bWZUeUZpNzM2VVpHTXFEcWlXZ2dtVQ?oc=5",
-       "categories": [
-        "Private placement (dilusi)"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-05",
-       "title": "MBMA Gelar PMTHMETD II, 25 Persen Dananya untuk Modal Kerja",
-       "source": "Emitennews.com",
-       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdjJDcUNUa29GOFVSd3NtRHVyckM2RGpvY3dQWGwtZFNHUXZsZmZMWGZ4VVdwcHdaOTMzWklsTGs2N21NSmFsOWNEaHVTSlFNMkNhUFljYkFCMExVZ29ndDJUc1VCM3IwVTNBWWxJVmFIN1JMdDE2cmZORkduV1o4eTA0bjAzSnRKd3RnQ1RINzVOTThZUzBCag?oc=5",
        "categories": [
         "Private placement (dilusi)"
        ],
@@ -5101,6 +5101,16 @@
      ],
      "news": [
       {
+       "date": "2026-12-10",
+       "title": "OJK Minta Klarifikasi Rencana Rights Issue PACK, RUPSLB Emiten Haji Isam Dijadwalkan Ulang pada 11 Desember - Hallobisnis.com",
+       "source": "Hallo Bisnis",
+       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOGpIVFk1Vk51QTVYdXNvNkhUcE9ILWVhOWVhUmxBQUdvRzNUeldOLVIzVmhqNDZoMWpXWFJYdDROSjRkUE1adXdvb25EcEZJeG11ZnpxNEk5WFFGZmk5TkN5X1R0Y0RrTk13aGY2MWhMLTVTVENxT3BRbEdoekFnVXJuUXlCWmJBOEc2YVIyb0dTZnE0Y3JkNzh3OWR0T1k5RVJWZVF3Q0dSYUl5cnR1MkIyQ3dzRWUyRzhHekxIY0pXOS1IVmVZNlhKOVoyTGJUZkM3Q0I5Ul9rdnZSMU5sbTV2c28tQdIB6wFBVV95cUxPNDBDWkFoLS1ZNzA3Qkp5LWsxdGpnYTE1QTlSY3FQTHg0aXJrWGR6MGpOT0NONWFjak4wdDZnRUFxMDQ3SGpwOTRkV3dVZzFob01vbGpENFYycFo5eWw1T3ltWmhDYjIyeUtJSTBHWVJTV29pdFBpUU1NQkE3UEw1aERFOTZGOF80VnRBMDZsNEQ5RG5tYTlUdUlnMTJWaDlIRWM2Q28xVmJkeWRQenZKWnprV1RJWHUzdWxzSmZRTm5TYU9zZlpiWTF1eWNjSTRfTndBY1hQcTlqb0ctWHJIZWNSQ3dHSzNTVnc4?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
        "date": "2026-12-06",
        "title": "Jadwal Molor, Emiten Isam (PACK) Mau Rights Issue Rp8,19T Dilusi Jumbo",
        "source": "Emitennews.com",
@@ -8217,7 +8227,7 @@
        "date": "2026-12-08",
        "title": "Pelanggaran Pasar Modal, OJK Jatuhkan Sanksi ke RLCO Hingga Pemegang Saham AKRA",
        "source": "Kompas.com",
-       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPanhHaDhQXzRHZlNpTVhfLW1PT3cybnMxX2tvVHFWSmplM0lnT1NlX19ZV19mSDdlMThTOVNmZHdINDFpc3BJd1BIbU94MGs2WVJoQ3ZlU2dCZVNCZlVRS0xUVUxJbWhTTXoyWE9KVUxXZksyYldzaDVBVmtZRTNJbGludGZtdkpvTEptN0h1MXRsWEVXV2lVMlFhQ0xtdDBVQmFXa19pZ1ZUTGNWcl9fUXpvbUYwMmpwRE4zUFVyWmd2bUFuTVEtMQ?oc=5",
+       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUDBHNjlfaEdSNTQwVTMyZmNGOTFSZjZWZUF1b0tOdDRPcWlsc0hUemZhZWxjcXIzd2lnQlNmaFlwS1J3LWhZRGlfNVRXcXB1b3k3OWFMMmdJbzE3S3pCWFY0MDBRNHNsSkpMenVNZExvQlEtNFhURXRYSHppamxDcUZGMU1BY0V5c3ZvMF9DelAzVUgxdERMRTg0a2NkV1Zkc0hPU2dyODFyeWJiMXJVVTNkNFI2Rmh6bkRKVlNEUndCcjdnMXNDT1YxOWNzcmx3VUpPZUxIcm9LSHdzUDFhUU5Yb1dvdG8?oc=5",
        "categories": [
         "Sanksi / denda"
        ],
@@ -12884,6 +12894,16 @@
      "risks": [],
      "news": [
       {
+       "date": "2026-12-10",
+       "title": "OJK Minta Klarifikasi Rencana Rights Issue PACK, RUPSLB Emiten Haji Isam Dijadwalkan Ulang pada 11 Desember - Hallobisnis.com",
+       "source": "Hallo Bisnis",
+       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOGpIVFk1Vk51QTVYdXNvNkhUcE9ILWVhOWVhUmxBQUdvRzNUeldOLVIzVmhqNDZoMWpXWFJYdDROSjRkUE1adXdvb25EcEZJeG11ZnpxNEk5WFFGZmk5TkN5X1R0Y0RrTk13aGY2MWhMLTVTVENxT3BRbEdoekFnVXJuUXlCWmJBOEc2YVIyb0dTZnE0Y3JkNzh3OWR0T1k5RVJWZVF3Q0dSYUl5cnR1MkIyQ3dzRWUyRzhHekxIY0pXOS1IVmVZNlhKOVoyTGJUZkM3Q0I5Ul9rdnZSMU5sbTV2c28tQdIB6wFBVV95cUxPNDBDWkFoLS1ZNzA3Qkp5LWsxdGpnYTE1QTlSY3FQTHg0aXJrWGR6MGpOT0NONWFjak4wdDZnRUFxMDQ3SGpwOTRkV3dVZzFob01vbGpENFYycFo5eWw1T3ltWmhDYjIyeUtJSTBHWVJTV29pdFBpUU1NQkE3UEw1aERFOTZGOF80VnRBMDZsNEQ5RG5tYTlUdUlnMTJWaDlIRWM2Q28xVmJkeWRQenZKWnprV1RJWHUzdWxzSmZRTm5TYU9zZlpiWTF1eWNjSTRfTndBY1hQcTlqb0ctWHJIZWNSQ3dHSzNTVnc4?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
        "date": "2026-12-06",
        "title": "Jadwal Molor, Emiten Isam (PACK) Mau Rights Issue Rp8,19T Dilusi Jumbo",
        "source": "Emitennews.com",
@@ -15083,7 +15103,7 @@
        "date": "2026-12-08",
        "title": "Pelanggaran Pasar Modal, OJK Jatuhkan Sanksi ke RLCO Hingga Pemegang Saham AKRA",
        "source": "Kompas.com",
-       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPanhHaDhQXzRHZlNpTVhfLW1PT3cybnMxX2tvVHFWSmplM0lnT1NlX19ZV19mSDdlMThTOVNmZHdINDFpc3BJd1BIbU94MGs2WVJoQ3ZlU2dCZVNCZlVRS0xUVUxJbWhTTXoyWE9KVUxXZksyYldzaDVBVmtZRTNJbGludGZtdkpvTEptN0h1MXRsWEVXV2lVMlFhQ0xtdDBVQmFXa19pZ1ZUTGNWcl9fUXpvbUYwMmpwRE4zUFVyWmd2bUFuTVEtMQ?oc=5",
+       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUDBHNjlfaEdSNTQwVTMyZmNGOTFSZjZWZUF1b0tOdDRPcWlsc0hUemZhZWxjcXIzd2lnQlNmaFlwS1J3LWhZRGlfNVRXcXB1b3k3OWFMMmdJbzE3S3pCWFY0MDBRNHNsSkpMenVNZExvQlEtNFhURXRYSHppamxDcUZGMU1BY0V5c3ZvMF9DelAzVUgxdERMRTg0a2NkV1Zkc0hPU2dyODFyeWJiMXJVVTNkNFI2Rmh6bkRKVlNEUndCcjdnMXNDT1YxOWNzcmx3VUpPZUxIcm9LSHdzUDFhUU5Yb1dvdG8?oc=5",
        "categories": [
         "Sanksi / denda"
        ],
@@ -20076,6 +20096,16 @@
      ],
      "news": [
       {
+       "date": "2026-12-10",
+       "title": "OJK Minta Klarifikasi Rencana Rights Issue PACK, RUPSLB Emiten Haji Isam Dijadwalkan Ulang pada 11 Desember - Hallobisnis.com",
+       "source": "Hallo Bisnis",
+       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOGpIVFk1Vk51QTVYdXNvNkhUcE9ILWVhOWVhUmxBQUdvRzNUeldOLVIzVmhqNDZoMWpXWFJYdDROSjRkUE1adXdvb25EcEZJeG11ZnpxNEk5WFFGZmk5TkN5X1R0Y0RrTk13aGY2MWhMLTVTVENxT3BRbEdoekFnVXJuUXlCWmJBOEc2YVIyb0dTZnE0Y3JkNzh3OWR0T1k5RVJWZVF3Q0dSYUl5cnR1MkIyQ3dzRWUyRzhHekxIY0pXOS1IVmVZNlhKOVoyTGJUZkM3Q0I5Ul9rdnZSMU5sbTV2c28tQdIB6wFBVV95cUxPNDBDWkFoLS1ZNzA3Qkp5LWsxdGpnYTE1QTlSY3FQTHg0aXJrWGR6MGpOT0NONWFjak4wdDZnRUFxMDQ3SGpwOTRkV3dVZzFob01vbGpENFYycFo5eWw1T3ltWmhDYjIyeUtJSTBHWVJTV29pdFBpUU1NQkE3UEw1aERFOTZGOF80VnRBMDZsNEQ5RG5tYTlUdUlnMTJWaDlIRWM2Q28xVmJkeWRQenZKWnprV1RJWHUzdWxzSmZRTm5TYU9zZlpiWTF1eWNjSTRfTndBY1hQcTlqb0ctWHJIZWNSQ3dHSzNTVnc4?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
        "date": "2026-12-06",
        "title": "Jadwal Molor, Emiten Isam (PACK) Mau Rights Issue Rp8,19T Dilusi Jumbo",
        "source": "Emitennews.com",
@@ -22681,10 +22711,20 @@
     {
      "date": "2026-12-08",
      "title": "MBMA Siapkan Rencana Private Placement untuk Ekspansi",
-     "source": "KONTAN",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUHlOcEZJQmhJUUM2MUk1RkxoVXRnd3RmSC1PSTNIeGw4MEU2c1V1ekE1TGM5dWJIelhiWEVjZy1EdF9SOF83aGNtNDlURlJNR0lUQXVtZkRqWGY0VW1LeW5NbVFab3BVN3RGVU1wOERvZ0dweUlnRm5VUTJTdDg0RW5yQS13N1ZMMVZ1U3V0Z28?oc=5",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CMWtzWFFONVZJelNmLVdVRnN3ajVZTHRjVmlIeEVNbTItYk1FTzdRNTBmamstOWtEYU5FQmV4YnNuazJXcVEtby11NzFEeksxeGVMTHNsZkpaYWlVZkJXdWh1SDEydw?oc=5",
      "categories": [
       "Private placement (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-08",
+     "title": "ADRO dan DVLA Masuki Cum Date Dividen, MBMA Bahas Rights Issue",
+     "source": "Peradaban.id",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oWWVWcnhVRFVmUk93S1JDZkhWdnk5a3YtYzhwSlp6YWY5R2I3bm1pOUszQTNURjRDXzQwVGxJVUhXd0VYMG9WT0RURGZhaHJZZElGSVNCYXB4Rk8tcUhHMkl3VE1zRW1RWko0?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
      ],
      "severity": "sedang"
     },
@@ -22713,16 +22753,6 @@
      "title": "MBMA Siapkan Private Placement untuk Perkuat Modal dan Ekspansi",
      "source": "Demokratis.co.id",
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxbDRzSEZRQ1N1SGJ5b0xhSHpFVjI1YXlrZ0dUaWZYSUxENUNUaWRrS1AyTWpEb3NCX3A3YWZLa0h0UVVxRWIwQWdhdGM0UV81bXZ0Ul9ETG84bWZUeUZpNzM2VVpHTXFEcWlXZ2dtVQ?oc=5",
-     "categories": [
-      "Private placement (dilusi)"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-05",
-     "title": "MBMA Gelar PMTHMETD II, 25 Persen Dananya untuk Modal Kerja",
-     "source": "Emitennews.com",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdjJDcUNUa29GOFVSd3NtRHVyckM2RGpvY3dQWGwtZFNHUXZsZmZMWGZ4VVdwcHdaOTMzWklsTGs2N21NSmFsOWNEaHVTSlFNMkNhUFljYkFCMExVZ29ndDJUc1VCM3IwVTNBWWxJVmFIN1JMdDE2cmZORkduV1o4eTA0bjAzSnRKd3RnQ1RINzVOTThZUzBCag?oc=5",
      "categories": [
       "Private placement (dilusi)"
      ],
@@ -23309,7 +23339,7 @@
      "date": "2026-12-08",
      "title": "Pelanggaran Pasar Modal, OJK Jatuhkan Sanksi ke RLCO Hingga Pemegang Saham AKRA",
      "source": "Kompas.com",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPanhHaDhQXzRHZlNpTVhfLW1PT3cybnMxX2tvVHFWSmplM0lnT1NlX19ZV19mSDdlMThTOVNmZHdINDFpc3BJd1BIbU94MGs2WVJoQ3ZlU2dCZVNCZlVRS0xUVUxJbWhTTXoyWE9KVUxXZksyYldzaDVBVmtZRTNJbGludGZtdkpvTEptN0h1MXRsWEVXV2lVMlFhQ0xtdDBVQmFXa19pZ1ZUTGNWcl9fUXpvbUYwMmpwRE4zUFVyWmd2bUFuTVEtMQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUDBHNjlfaEdSNTQwVTMyZmNGOTFSZjZWZUF1b0tOdDRPcWlsc0hUemZhZWxjcXIzd2lnQlNmaFlwS1J3LWhZRGlfNVRXcXB1b3k3OWFMMmdJbzE3S3pCWFY0MDBRNHNsSkpMenVNZExvQlEtNFhURXRYSHppamxDcUZGMU1BY0V5c3ZvMF9DelAzVUgxdERMRTg0a2NkV1Zkc0hPU2dyODFyeWJiMXJVVTNkNFI2Rmh6bkRKVlNEUndCcjdnMXNDT1YxOWNzcmx3VUpPZUxIcm9LSHdzUDFhUU5Yb1dvdG8?oc=5",
      "categories": [
       "Sanksi / denda"
      ],
@@ -24058,10 +24088,10 @@
    "chg_1d": 0.00611,
    "mcap": 12925510000000.0,
    "avg_value_20d": 5164255400.0,
-   "pe": 5.639461,
+   "pe": 5.58293,
    "pb": null,
    "roe": 0.47845,
-   "div_yield": 0.2052,
+   "div_yield": 0.2077,
    "news": null,
    "foreign_5d": -2816465000.0,
    "foreign_20d": -12063196500.0,
@@ -24159,6 +24189,16 @@
    "roe": 0.08349,
    "div_yield": 0.0,
    "news": [
+    {
+     "date": "2026-12-10",
+     "title": "OJK Minta Klarifikasi Rencana Rights Issue PACK, RUPSLB Emiten Haji Isam Dijadwalkan Ulang pada 11 Desember - Hallobisnis.com",
+     "source": "Hallo Bisnis",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOGpIVFk1Vk51QTVYdXNvNkhUcE9ILWVhOWVhUmxBQUdvRzNUeldOLVIzVmhqNDZoMWpXWFJYdDROSjRkUE1adXdvb25EcEZJeG11ZnpxNEk5WFFGZmk5TkN5X1R0Y0RrTk13aGY2MWhMLTVTVENxT3BRbEdoekFnVXJuUXlCWmJBOEc2YVIyb0dTZnE0Y3JkNzh3OWR0T1k5RVJWZVF3Q0dSYUl5cnR1MkIyQ3dzRWUyRzhHekxIY0pXOS1IVmVZNlhKOVoyTGJUZkM3Q0I5Ul9rdnZSMU5sbTV2c28tQdIB6wFBVV95cUxPNDBDWkFoLS1ZNzA3Qkp5LWsxdGpnYTE1QTlSY3FQTHg0aXJrWGR6MGpOT0NONWFjak4wdDZnRUFxMDQ3SGpwOTRkV3dVZzFob01vbGpENFYycFo5eWw1T3ltWmhDYjIyeUtJSTBHWVJTV29pdFBpUU1NQkE3UEw1aERFOTZGOF80VnRBMDZsNEQ5RG5tYTlUdUlnMTJWaDlIRWM2Q28xVmJkeWRQenZKWnprV1RJWHUzdWxzSmZRTm5TYU9zZlpiWTF1eWNjSTRfTndBY1hQcTlqb0ctWHJIZWNSQ3dHSzNTVnc4?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
     {
      "date": "2026-12-06",
      "title": "Jadwal Molor, Emiten Isam (PACK) Mau Rights Issue Rp8,19T Dilusi Jumbo",
@@ -24965,8 +25005,8 @@
    "chg_1d": -0.024242,
    "mcap": 5155553800173.0,
    "avg_value_20d": 5903754415.0,
-   "pe": 2.971715,
-   "pb": 0.165384,
+   "pe": 2.882205,
+   "pb": 0.160403,
    "roe": 0.05297,
    "div_yield": 0.0,
    "news": null,
@@ -26348,17 +26388,14 @@
     }
    },
    "google": {
-    "ok": 100,
-    "fail": 2,
-    "items": 9911,
-    "errors": {
-     "HTTP 429": 2
-    }
+    "ok": 102,
+    "fail": 0,
+    "items": 10111
    },
    "skipped_budget": 0,
-   "recent_items": 1140,
+   "recent_items": 1191,
    "stocks_flagged": 7,
-   "seconds": 85
+   "seconds": 92
   },
   "items": {
    "DSSA": [
@@ -26421,10 +26458,20 @@
     {
      "date": "2026-12-08",
      "title": "MBMA Siapkan Rencana Private Placement untuk Ekspansi",
-     "source": "KONTAN",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUHlOcEZJQmhJUUM2MUk1RkxoVXRnd3RmSC1PSTNIeGw4MEU2c1V1ekE1TGM5dWJIelhiWEVjZy1EdF9SOF83aGNtNDlURlJNR0lUQXVtZkRqWGY0VW1LeW5NbVFab3BVN3RGVU1wOERvZ0dweUlnRm5VUTJTdDg0RW5yQS13N1ZMMVZ1U3V0Z28?oc=5",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CMWtzWFFONVZJelNmLVdVRnN3ajVZTHRjVmlIeEVNbTItYk1FTzdRNTBmamstOWtEYU5FQmV4YnNuazJXcVEtby11NzFEeksxeGVMTHNsZkpaYWlVZkJXdWh1SDEydw?oc=5",
      "categories": [
       "Private placement (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-08",
+     "title": "ADRO dan DVLA Masuki Cum Date Dividen, MBMA Bahas Rights Issue",
+     "source": "Peradaban.id",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oWWVWcnhVRFVmUk93S1JDZkhWdnk5a3YtYzhwSlp6YWY5R2I3bm1pOUszQTNURjRDXzQwVGxJVUhXd0VYMG9WT0RURGZhaHJZZElGSVNCYXB4Rk8tcUhHMkl3VE1zRW1RWko0?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
      ],
      "severity": "sedang"
     },
@@ -26457,16 +26504,6 @@
       "Private placement (dilusi)"
      ],
      "severity": "sedang"
-    },
-    {
-     "date": "2026-12-05",
-     "title": "MBMA Gelar PMTHMETD II, 25 Persen Dananya untuk Modal Kerja",
-     "source": "Emitennews.com",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdjJDcUNUa29GOFVSd3NtRHVyckM2RGpvY3dQWGwtZFNHUXZsZmZMWGZ4VVdwcHdaOTMzWklsTGs2N21NSmFsOWNEaHVTSlFNMkNhUFljYkFCMExVZ29ndDJUc1VCM3IwVTNBWWxJVmFIN1JMdDE2cmZORkduV1o4eTA0bjAzSnRKd3RnQ1RINzVOTThZUzBCag?oc=5",
-     "categories": [
-      "Private placement (dilusi)"
-     ],
-     "severity": "sedang"
     }
    ],
    "AKRA": [
@@ -26474,7 +26511,7 @@
      "date": "2026-12-08",
      "title": "Pelanggaran Pasar Modal, OJK Jatuhkan Sanksi ke RLCO Hingga Pemegang Saham AKRA",
      "source": "Kompas.com",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPanhHaDhQXzRHZlNpTVhfLW1PT3cybnMxX2tvVHFWSmplM0lnT1NlX19ZV19mSDdlMThTOVNmZHdINDFpc3BJd1BIbU94MGs2WVJoQ3ZlU2dCZVNCZlVRS0xUVUxJbWhTTXoyWE9KVUxXZksyYldzaDVBVmtZRTNJbGludGZtdkpvTEptN0h1MXRsWEVXV2lVMlFhQ0xtdDBVQmFXa19pZ1ZUTGNWcl9fUXpvbUYwMmpwRE4zUFVyWmd2bUFuTVEtMQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUDBHNjlfaEdSNTQwVTMyZmNGOTFSZjZWZUF1b0tOdDRPcWlsc0hUemZhZWxjcXIzd2lnQlNmaFlwS1J3LWhZRGlfNVRXcXB1b3k3OWFMMmdJbzE3S3pCWFY0MDBRNHNsSkpMenVNZExvQlEtNFhURXRYSHppamxDcUZGMU1BY0V5c3ZvMF9DelAzVUgxdERMRTg0a2NkV1Zkc0hPU2dyODFyeWJiMXJVVTNkNFI2Rmh6bkRKVlNEUndCcjdnMXNDT1YxOWNzcmx3VUpPZUxIcm9LSHdzUDFhUU5Yb1dvdG8?oc=5",
      "categories": [
       "Sanksi / denda"
      ],
@@ -26494,6 +26531,16 @@
     }
    ],
    "PACK": [
+    {
+     "date": "2026-12-10",
+     "title": "OJK Minta Klarifikasi Rencana Rights Issue PACK, RUPSLB Emiten Haji Isam Dijadwalkan Ulang pada 11 Desember - Hallobisnis.com",
+     "source": "Hallo Bisnis",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOGpIVFk1Vk51QTVYdXNvNkhUcE9ILWVhOWVhUmxBQUdvRzNUeldOLVIzVmhqNDZoMWpXWFJYdDROSjRkUE1adXdvb25EcEZJeG11ZnpxNEk5WFFGZmk5TkN5X1R0Y0RrTk13aGY2MWhMLTVTVENxT3BRbEdoekFnVXJuUXlCWmJBOEc2YVIyb0dTZnE0Y3JkNzh3OWR0T1k5RVJWZVF3Q0dSYUl5cnR1MkIyQ3dzRWUyRzhHekxIY0pXOS1IVmVZNlhKOVoyTGJUZkM3Q0I5Ul9rdnZSMU5sbTV2c28tQdIB6wFBVV95cUxPNDBDWkFoLS1ZNzA3Qkp5LWsxdGpnYTE1QTlSY3FQTHg0aXJrWGR6MGpOT0NONWFjak4wdDZnRUFxMDQ3SGpwOTRkV3dVZzFob01vbGpENFYycFo5eWw1T3ltWmhDYjIyeUtJSTBHWVJTV29pdFBpUU1NQkE3UEw1aERFOTZGOF80VnRBMDZsNEQ5RG5tYTlUdUlnMTJWaDlIRWM2Q28xVmJkeWRQenZKWnprV1RJWHUzdWxzSmZRTm5TYU9zZlpiWTF1eWNjSTRfTndBY1hQcTlqb0ctWHJIZWNSQ3dHSzNTVnc4?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
     {
      "date": "2026-12-06",
      "title": "Jadwal Molor, Emiten Isam (PACK) Mau Rights Issue Rp8,19T Dilusi Jumbo",
