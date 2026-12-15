@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14 17:55",
+ "generated_at": "2026-12-15 14:51",
  "as_of": "2026-12-14",
  "demo": false,
  "data_status": {
@@ -1514,7 +1514,7 @@
      "score": 44.5,
      "signal": "BUY",
      "confidence": 0.445,
-     "atr_pct": 0.024936,
+     "atr_pct": 0.025007,
      "reasons": [
       "Harga di atas EMA20 (tren pendek naik)",
       "EMA9 di atas EMA20 (golden cross pendek)",
@@ -1637,10 +1637,10 @@
      ],
      "news": [
       {
-       "date": "2026-12-09",
-       "title": "Muncul Skenario Delisting HMSP, termasuk Harga Buyback",
+       "date": "2026-12-10",
+       "title": "BERITA POPULER: Skenario Delisting HMSP hingga Saham ADRO Terpukul Hebat",
        "source": "investor.id",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMGkycFotdkVvc1R3STU2N1p5RHczZVEwSkNsYktSaXcwclBsdUdiNEVfZFBDUHowMzVtN1FPTkM3THZOMk9kSnY3emNBOF9CZ1BrSzJCUVhybW41RzR6dUtHdFItOFA0dTB5N0ZKUFJXS2oxcEdVQkpBdXpJbWp3VzQyX1JUcjlLVDRONnhqYTg?oc=5",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbU43THpiZTZaaThlbS11V0VleFY4TXdYaHJQNS1TTGxNRmdCYU43bGY4TFBRSUlRQm9EeVBONkJfdGxsX2VWbEFBb2QzUjlub3lFZXdMRlEwRXprWXd5b0RPdjR5NDBZOVAyOUJXU1RrMTRRaVBTeHNfclZJd0QwWEpWZUsxcGl0QlVMa2s0YXV6MkdvNllQUUF5U0Z0TER4S1RwS3Nfb3k?oc=5",
        "categories": [
         "Suspensi / delisting"
        ],
@@ -1651,6 +1651,16 @@
        "title": "Trimegah Ungkap Skenario Delisting Saham HMSP dari BEI",
        "source": "Demokratis.co.id",
        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SdllKWm9xLWt2aThEN2dlOVJVUXFnMWwtam9ZUWVSQVpjTXBWTVItNkd2LW5pTVhOWDdNYnVUdGNRRHo2bVVJVi1rY2hKOVFNa1NkVXVXT1ByeWdYUkJZUUZmV28wQ0xVTjhuRXJVakY?oc=5",
+       "categories": [
+        "Suspensi / delisting"
+       ],
+       "severity": "tinggi"
+      },
+      {
+       "date": "2026-12-09",
+       "title": "Muncul Skenario Delisting HMSP, termasuk Harga Buyback",
+       "source": "investor.id",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMGkycFotdkVvc1R3STU2N1p5RHczZVEwSkNsYktSaXcwclBsdUdiNEVfZFBDUHowMzVtN1FPTkM3THZOMk9kSnY3emNBOF9CZ1BrSzJCUVhybW41RzR6dUtHdFItOFA0dTB5N0ZKUFJXS2oxcEdVQkpBdXpJbWp3VzQyX1JUcjlLVDRONnhqYTg?oc=5",
        "categories": [
         "Suspensi / delisting"
        ],
@@ -1883,9 +1893,9 @@
      "news": [
       {
        "date": "2026-12-08",
-       "title": "MBMA Siapkan Rencana Private Placement untuk Ekspansi",
-       "source": "TradingView",
-       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CMWtzWFFONVZJelNmLVdVRnN3ajVZTHRjVmlIeEVNbTItYk1FTzdRNTBmamstOWtEYU5FQmV4YnNuazJXcVEtby11NzFEeksxeGVMTHNsZkpaYWlVZkJXdWh1SDEydw?oc=5",
+       "title": "Gelar RUPSLB 8 Desember 2026, MBMA Masih Cari Investor Private Placement",
+       "source": "KONTAN",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ1FoTHVCZUpBZVg3dkhETU5nUzRaVWIwMk9NcW02YW96a3hKRG1kU1RwZ0RWOUpFbnBzcnhyNllzTjA1Unp5WGZ3d1NSTE5iNktfNnNRUkIySlBUSEFRWnJ6QUpwMEw2eHM4MnRNcG45d0NidXQyYkFIaFlyWHpvXzN5TzJxX3BTQ1E2Z0tmejVPbnE3Y2pBVWptQ1gxT1YxSnZ0eWNBSDE?oc=5",
        "categories": [
         "Private placement (dilusi)"
        ],
@@ -2584,18 +2594,7 @@
       "Histogram MACD negatif / melemah"
      ],
      "risks": [],
-     "news": [
-      {
-       "date": "2026-12-08",
-       "title": "Pelanggaran Pasar Modal, OJK Jatuhkan Sanksi ke RLCO Hingga Pemegang Saham AKRA",
-       "source": "Kompas.com",
-       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZWxnTFpTYzBud0pBa1I4d2VfaldCMC1Ed0l1M0VHalJ6bzRZb3dlU09xVTAtTFBPMHZ3U0JBQ21aZ2dvZUFMWldvSDdXSkduYnhvektMU2VRZk13X0pCaFlnS0RwNURJZlRUaW43WFljdkVzLUVuYnhmTTA3Ty1PQmd0Szh5X2pRWmpsTXZJYkstQndKQTAwTDQ2Y1NkV3JSZzVYWF85RGRudUJhdGpPV0t0NE5UX0JXbHpXbWtTTnBSeHgxTi0taDQ0aTBYdDVaNjk4UzlpblU2ckV3UWlfQ1k4T1lUdw?oc=5",
-       "categories": [
-        "Sanksi / denda"
-       ],
-       "severity": "sedang"
-      }
-     ],
+     "news": null,
      "foreign_5d": 4207806500.0,
      "foreign_20d": -70263767500.0,
      "foreign_20d_pct": -0.118764,
@@ -3817,7 +3816,18 @@
       "Histogram MACD negatif / melemah"
      ],
      "risks": [],
-     "news": null,
+     "news": [
+      {
+       "date": "2026-12-10",
+       "title": "BERITA POPULER: Skenario Delisting HMSP hingga Saham ADRO Terpukul Hebat",
+       "source": "investor.id",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbU43THpiZTZaaThlbS11V0VleFY4TXdYaHJQNS1TTGxNRmdCYU43bGY4TFBRSUlRQm9EeVBONkJfdGxsX2VWbEFBb2QzUjlub3lFZXdMRlEwRXprWXd5b0RPdjR5NDBZOVAyOUJXU1RrMTRRaVBTeHNfclZJd0QwWEpWZUsxcGl0QlVMa2s0YXV6MkdvNllQUUF5U0Z0TER4S1RwS3Nfb3k?oc=5",
+       "categories": [
+        "Suspensi / delisting"
+       ],
+       "severity": "tinggi"
+      }
+     ],
      "foreign_5d": -72382412000.0,
      "foreign_20d": -246695082000.0,
      "foreign_20d_pct": -0.150069,
@@ -5720,18 +5730,7 @@
      "risks": [
       "Histogram MACD positif & menguat"
      ],
-     "news": [
-      {
-       "date": "2026-12-09",
-       "title": "Mayoritas Dana Rights Issue VKTR Masuk ke Sewa Armada",
-       "source": "Emitennews.com",
-       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUmctdGo4US1TOUhpT042RDVtQ2FGdW1jOU0tR1EwS3RGZHIxNTBub2RFdTBRWS1KdU5ybEhzU1ZUZ291OTFsRlZMY2tGRmhyVU1rOEtMeXBRdHVPYkJIV3hiSEZNWHMtMmFpdFcxdzhvTnN4UGttMmtMQktpTEU2bXd5aTBBMk1W?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      }
-     ],
+     "news": null,
      "foreign_5d": 3497967800.0,
      "foreign_20d": -7571174400.0,
      "foreign_20d_pct": -0.004898,
@@ -9147,10 +9146,10 @@
      "risks": [],
      "news": [
       {
-       "date": "2026-12-09",
-       "title": "Muncul Skenario Delisting HMSP, termasuk Harga Buyback",
+       "date": "2026-12-10",
+       "title": "BERITA POPULER: Skenario Delisting HMSP hingga Saham ADRO Terpukul Hebat",
        "source": "investor.id",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMGkycFotdkVvc1R3STU2N1p5RHczZVEwSkNsYktSaXcwclBsdUdiNEVfZFBDUHowMzVtN1FPTkM3THZOMk9kSnY3emNBOF9CZ1BrSzJCUVhybW41RzR6dUtHdFItOFA0dTB5N0ZKUFJXS2oxcEdVQkpBdXpJbWp3VzQyX1JUcjlLVDRONnhqYTg?oc=5",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbU43THpiZTZaaThlbS11V0VleFY4TXdYaHJQNS1TTGxNRmdCYU43bGY4TFBRSUlRQm9EeVBONkJfdGxsX2VWbEFBb2QzUjlub3lFZXdMRlEwRXprWXd5b0RPdjR5NDBZOVAyOUJXU1RrMTRRaVBTeHNfclZJd0QwWEpWZUsxcGl0QlVMa2s0YXV6MkdvNllQUUF5U0Z0TER4S1RwS3Nfb3k?oc=5",
        "categories": [
         "Suspensi / delisting"
        ],
@@ -9161,6 +9160,16 @@
        "title": "Trimegah Ungkap Skenario Delisting Saham HMSP dari BEI",
        "source": "Demokratis.co.id",
        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SdllKWm9xLWt2aThEN2dlOVJVUXFnMWwtam9ZUWVSQVpjTXBWTVItNkd2LW5pTVhOWDdNYnVUdGNRRHo2bVVJVi1rY2hKOVFNa1NkVXVXT1ByeWdYUkJZUUZmV28wQ0xVTjhuRXJVakY?oc=5",
+       "categories": [
+        "Suspensi / delisting"
+       ],
+       "severity": "tinggi"
+      },
+      {
+       "date": "2026-12-09",
+       "title": "Muncul Skenario Delisting HMSP, termasuk Harga Buyback",
+       "source": "investor.id",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMGkycFotdkVvc1R3STU2N1p5RHczZVEwSkNsYktSaXcwclBsdUdiNEVfZFBDUHowMzVtN1FPTkM3THZOMk9kSnY3emNBOF9CZ1BrSzJCUVhybW41RzR6dUtHdFItOFA0dTB5N0ZKUFJXS2oxcEdVQkpBdXpJbWp3VzQyX1JUcjlLVDRONnhqYTg?oc=5",
        "categories": [
         "Suspensi / delisting"
        ],
@@ -10041,7 +10050,7 @@
      "score": 58.7,
      "signal": "BUY",
      "confidence": 0.587,
-     "atr_pct": 0.024936,
+     "atr_pct": 0.025007,
      "reasons": [
       "Harga di atas SMA50",
       "Outperform IHSG +22.7% (3 bulan)",
@@ -10057,14 +10066,14 @@
      "entry": 25150.0,
      "entry_low": 24625.0,
      "entry_high": 25275.0,
-     "tp1": 30650.0,
-     "tp2": 33950.0,
-     "sl": 22950.0,
-     "tp1_pct": 0.218688,
-     "tp2_pct": 0.349901,
-     "sl_pct": -0.087475,
-     "rr1": 2.346586,
-     "rr2": 3.780837,
+     "tp1": 30700.0,
+     "tp2": 34050.0,
+     "sl": 22925.0,
+     "tp1_pct": 0.220676,
+     "tp2_pct": 0.353877,
+     "sl_pct": -0.088469,
+     "rr1": 2.342861,
+     "rr2": 3.783193,
      "max_hold_days": 40,
      "entry_mode": "open",
      "limit_days": 5,
@@ -12675,18 +12684,7 @@
      "risks": [
       "Outperform IHSG +1.5% (3 bulan)"
      ],
-     "news": [
-      {
-       "date": "2026-12-08",
-       "title": "Pelanggaran Pasar Modal, OJK Jatuhkan Sanksi ke RLCO Hingga Pemegang Saham AKRA",
-       "source": "Kompas.com",
-       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZWxnTFpTYzBud0pBa1I4d2VfaldCMC1Ed0l1M0VHalJ6bzRZb3dlU09xVTAtTFBPMHZ3U0JBQ21aZ2dvZUFMWldvSDdXSkduYnhvektMU2VRZk13X0pCaFlnS0RwNURJZlRUaW43WFljdkVzLUVuYnhmTTA3Ty1PQmd0Szh5X2pRWmpsTXZJYkstQndKQTAwTDQ2Y1NkV3JSZzVYWF85RGRudUJhdGpPV0t0NE5UX0JXbHpXbWtTTnBSeHgxTi0taDQ0aTBYdDVaNjk4UzlpblU2ckV3UWlfQ1k4T1lUdw?oc=5",
-       "categories": [
-        "Sanksi / denda"
-       ],
-       "severity": "sedang"
-      }
-     ],
+     "news": null,
      "foreign_5d": 4207806500.0,
      "foreign_20d": -70263767500.0,
      "foreign_20d_pct": -0.118764,
@@ -13344,18 +13342,7 @@
       "Momentum 3 bulan -66.4%"
      ],
      "risks": [],
-     "news": [
-      {
-       "date": "2026-12-09",
-       "title": "Mayoritas Dana Rights Issue VKTR Masuk ke Sewa Armada",
-       "source": "Emitennews.com",
-       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUmctdGo4US1TOUhpT042RDVtQ2FGdW1jOU0tR1EwS3RGZHIxNTBub2RFdTBRWS1KdU5ybEhzU1ZUZ291OTFsRlZMY2tGRmhyVU1rOEtMeXBRdHVPYkJIV3hiSEZNWHMtMmFpdFcxdzhvTnN4UGttMmtMQktpTEU2bXd5aTBBMk1W?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      }
-     ],
+     "news": null,
      "foreign_5d": 3497967800.0,
      "foreign_20d": -7571174400.0,
      "foreign_20d_pct": -0.004898,
@@ -15061,7 +15048,18 @@
      "risks": [
       "Outperform IHSG +7.6% (3 bulan)"
      ],
-     "news": null,
+     "news": [
+      {
+       "date": "2026-12-10",
+       "title": "BERITA POPULER: Skenario Delisting HMSP hingga Saham ADRO Terpukul Hebat",
+       "source": "investor.id",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbU43THpiZTZaaThlbS11V0VleFY4TXdYaHJQNS1TTGxNRmdCYU43bGY4TFBRSUlRQm9EeVBONkJfdGxsX2VWbEFBb2QzUjlub3lFZXdMRlEwRXprWXd5b0RPdjR5NDBZOVAyOUJXU1RrMTRRaVBTeHNfclZJd0QwWEpWZUsxcGl0QlVMa2s0YXV6MkdvNllQUUF5U0Z0TER4S1RwS3Nfb3k?oc=5",
+       "categories": [
+        "Suspensi / delisting"
+       ],
+       "severity": "tinggi"
+      }
+     ],
      "foreign_5d": -72382412000.0,
      "foreign_20d": -246695082000.0,
      "foreign_20d_pct": -0.150069,
@@ -18587,7 +18585,18 @@
      "risks": [
       "Harga di bawah SMA200 (downtrend primer)"
      ],
-     "news": null,
+     "news": [
+      {
+       "date": "2026-12-10",
+       "title": "BERITA POPULER: Skenario Delisting HMSP hingga Saham ADRO Terpukul Hebat",
+       "source": "investor.id",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbU43THpiZTZaaThlbS11V0VleFY4TXdYaHJQNS1TTGxNRmdCYU43bGY4TFBRSUlRQm9EeVBONkJfdGxsX2VWbEFBb2QzUjlub3lFZXdMRlEwRXprWXd5b0RPdjR5NDBZOVAyOUJXU1RrMTRRaVBTeHNfclZJd0QwWEpWZUsxcGl0QlVMa2s0YXV6MkdvNllQUUF5U0Z0TER4S1RwS3Nfb3k?oc=5",
+       "categories": [
+        "Suspensi / delisting"
+       ],
+       "severity": "tinggi"
+      }
+     ],
      "foreign_5d": -72382412000.0,
      "foreign_20d": -246695082000.0,
      "foreign_20d_pct": -0.150069,
@@ -19631,18 +19640,7 @@
      "risks": [
       "DER 0.20x (utang rendah)"
      ],
-     "news": [
-      {
-       "date": "2026-12-09",
-       "title": "Mayoritas Dana Rights Issue VKTR Masuk ke Sewa Armada",
-       "source": "Emitennews.com",
-       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUmctdGo4US1TOUhpT042RDVtQ2FGdW1jOU0tR1EwS3RGZHIxNTBub2RFdTBRWS1KdU5ybEhzU1ZUZ291OTFsRlZMY2tGRmhyVU1rOEtMeXBRdHVPYkJIV3hiSEZNWHMtMmFpdFcxdzhvTnN4UGttMmtMQktpTEU2bXd5aTBBMk1W?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      }
-     ],
+     "news": null,
      "foreign_5d": 3497967800.0,
      "foreign_20d": -7571174400.0,
      "foreign_20d_pct": -0.004898,
@@ -22004,10 +22002,10 @@
    "div_yield": 0.0804,
    "news": [
     {
-     "date": "2026-12-09",
-     "title": "Muncul Skenario Delisting HMSP, termasuk Harga Buyback",
+     "date": "2026-12-10",
+     "title": "BERITA POPULER: Skenario Delisting HMSP hingga Saham ADRO Terpukul Hebat",
      "source": "investor.id",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMGkycFotdkVvc1R3STU2N1p5RHczZVEwSkNsYktSaXcwclBsdUdiNEVfZFBDUHowMzVtN1FPTkM3THZOMk9kSnY3emNBOF9CZ1BrSzJCUVhybW41RzR6dUtHdFItOFA0dTB5N0ZKUFJXS2oxcEdVQkpBdXpJbWp3VzQyX1JUcjlLVDRONnhqYTg?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbU43THpiZTZaaThlbS11V0VleFY4TXdYaHJQNS1TTGxNRmdCYU43bGY4TFBRSUlRQm9EeVBONkJfdGxsX2VWbEFBb2QzUjlub3lFZXdMRlEwRXprWXd5b0RPdjR5NDBZOVAyOUJXU1RrMTRRaVBTeHNfclZJd0QwWEpWZUsxcGl0QlVMa2s0YXV6MkdvNllQUUF5U0Z0TER4S1RwS3Nfb3k?oc=5",
      "categories": [
       "Suspensi / delisting"
      ],
@@ -22018,6 +22016,16 @@
      "title": "Trimegah Ungkap Skenario Delisting Saham HMSP dari BEI",
      "source": "Demokratis.co.id",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SdllKWm9xLWt2aThEN2dlOVJVUXFnMWwtam9ZUWVSQVpjTXBWTVItNkd2LW5pTVhOWDdNYnVUdGNRRHo2bVVJVi1rY2hKOVFNa1NkVXVXT1ByeWdYUkJZUUZmV28wQ0xVTjhuRXJVakY?oc=5",
+     "categories": [
+      "Suspensi / delisting"
+     ],
+     "severity": "tinggi"
+    },
+    {
+     "date": "2026-12-09",
+     "title": "Muncul Skenario Delisting HMSP, termasuk Harga Buyback",
+     "source": "investor.id",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMGkycFotdkVvc1R3STU2N1p5RHczZVEwSkNsYktSaXcwclBsdUdiNEVfZFBDUHowMzVtN1FPTkM3THZOMk9kSnY3emNBOF9CZ1BrSzJCUVhybW41RzR6dUtHdFItOFA0dTB5N0ZKUFJXS2oxcEdVQkpBdXpJbWp3VzQyX1JUcjlLVDRONnhqYTg?oc=5",
      "categories": [
       "Suspensi / delisting"
      ],
@@ -22087,7 +22095,18 @@
    "pb": null,
    "roe": 0.14188,
    "div_yield": 0.0981,
-   "news": null,
+   "news": [
+    {
+     "date": "2026-12-10",
+     "title": "BERITA POPULER: Skenario Delisting HMSP hingga Saham ADRO Terpukul Hebat",
+     "source": "investor.id",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbU43THpiZTZaaThlbS11V0VleFY4TXdYaHJQNS1TTGxNRmdCYU43bGY4TFBRSUlRQm9EeVBONkJfdGxsX2VWbEFBb2QzUjlub3lFZXdMRlEwRXprWXd5b0RPdjR5NDBZOVAyOUJXU1RrMTRRaVBTeHNfclZJd0QwWEpWZUsxcGl0QlVMa2s0YXV6MkdvNllQUUF5U0Z0TER4S1RwS3Nfb3k?oc=5",
+     "categories": [
+      "Suspensi / delisting"
+     ],
+     "severity": "tinggi"
+    }
+   ],
    "foreign_5d": -72382412000.0,
    "foreign_20d": -246695082000.0,
    "foreign_20d_pct": -0.150069,
@@ -22602,9 +22621,9 @@
    "news": [
     {
      "date": "2026-12-08",
-     "title": "MBMA Siapkan Rencana Private Placement untuk Ekspansi",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CMWtzWFFONVZJelNmLVdVRnN3ajVZTHRjVmlIeEVNbTItYk1FTzdRNTBmamstOWtEYU5FQmV4YnNuazJXcVEtby11NzFEeksxeGVMTHNsZkpaYWlVZkJXdWh1SDEydw?oc=5",
+     "title": "Gelar RUPSLB 8 Desember 2026, MBMA Masih Cari Investor Private Placement",
+     "source": "KONTAN",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ1FoTHVCZUpBZVg3dkhETU5nUzRaVWIwMk9NcW02YW96a3hKRG1kU1RwZ0RWOUpFbnBzcnhyNllzTjA1Unp5WGZ3d1NSTE5iNktfNnNRUkIySlBUSEFRWnJ6QUpwMEw2eHM4MnRNcG45d0NidXQyYkFIaFlyWHpvXzN5TzJxX3BTQ1E2Z0tmejVPbnE3Y2pBVWptQ1gxT1YxSnZ0eWNBSDE?oc=5",
      "categories": [
       "Private placement (dilusi)"
      ],
@@ -23186,18 +23205,7 @@
    "pb": 1.961819,
    "roe": 0.22207,
    "div_yield": 0.0806,
-   "news": [
-    {
-     "date": "2026-12-08",
-     "title": "Pelanggaran Pasar Modal, OJK Jatuhkan Sanksi ke RLCO Hingga Pemegang Saham AKRA",
-     "source": "Kompas.com",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZWxnTFpTYzBud0pBa1I4d2VfaldCMC1Ed0l1M0VHalJ6bzRZb3dlU09xVTAtTFBPMHZ3U0JBQ21aZ2dvZUFMWldvSDdXSkduYnhvektMU2VRZk13X0pCaFlnS0RwNURJZlRUaW43WFljdkVzLUVuYnhmTTA3Ty1PQmd0Szh5X2pRWmpsTXZJYkstQndKQTAwTDQ2Y1NkV3JSZzVYWF85RGRudUJhdGpPV0t0NE5UX0JXbHpXbWtTTnBSeHgxTi0taDQ0aTBYdDVaNjk4UzlpblU2ckV3UWlfQ1k4T1lUdw?oc=5",
-     "categories": [
-      "Sanksi / denda"
-     ],
-     "severity": "sedang"
-    }
-   ],
+   "news": null,
    "foreign_5d": 4207806500.0,
    "foreign_20d": -70263767500.0,
    "foreign_20d_pct": -0.118764,
@@ -23709,18 +23717,7 @@
    "pb": 11.738073,
    "roe": 0.00357,
    "div_yield": 0.0,
-   "news": [
-    {
-     "date": "2026-12-09",
-     "title": "Mayoritas Dana Rights Issue VKTR Masuk ke Sewa Armada",
-     "source": "Emitennews.com",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUmctdGo4US1TOUhpT042RDVtQ2FGdW1jOU0tR1EwS3RGZHIxNTBub2RFdTBRWS1KdU5ybEhzU1ZUZ291OTFsRlZMY2tGRmhyVU1rOEtMeXBRdHVPYkJIV3hiSEZNWHMtMmFpdFcxdzhvTnN4UGttMmtMQktpTEU2bXd5aTBBMk1W?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    }
-   ],
+   "news": null,
    "foreign_5d": 3497967800.0,
    "foreign_20d": -7571174400.0,
    "foreign_20d_pct": -0.004898,
@@ -26182,23 +26179,23 @@
    "google": {
     "ok": 100,
     "fail": 1,
-    "items": 9907,
+    "items": 9909,
     "errors": {
      "HTTP 429": 1
     }
    },
    "skipped_budget": 0,
-   "recent_items": 1010,
-   "stocks_flagged": 5,
-   "seconds": 85
+   "recent_items": 1043,
+   "stocks_flagged": 4,
+   "seconds": 88
   },
   "items": {
    "HMSP": [
     {
-     "date": "2026-12-09",
-     "title": "Muncul Skenario Delisting HMSP, termasuk Harga Buyback",
+     "date": "2026-12-10",
+     "title": "BERITA POPULER: Skenario Delisting HMSP hingga Saham ADRO Terpukul Hebat",
      "source": "investor.id",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMGkycFotdkVvc1R3STU2N1p5RHczZVEwSkNsYktSaXcwclBsdUdiNEVfZFBDUHowMzVtN1FPTkM3THZOMk9kSnY3emNBOF9CZ1BrSzJCUVhybW41RzR6dUtHdFItOFA0dTB5N0ZKUFJXS2oxcEdVQkpBdXpJbWp3VzQyX1JUcjlLVDRONnhqYTg?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbU43THpiZTZaaThlbS11V0VleFY4TXdYaHJQNS1TTGxNRmdCYU43bGY4TFBRSUlRQm9EeVBONkJfdGxsX2VWbEFBb2QzUjlub3lFZXdMRlEwRXprWXd5b0RPdjR5NDBZOVAyOUJXU1RrMTRRaVBTeHNfclZJd0QwWEpWZUsxcGl0QlVMa2s0YXV6MkdvNllQUUF5U0Z0TER4S1RwS3Nfb3k?oc=5",
      "categories": [
       "Suspensi / delisting"
      ],
@@ -26213,40 +26210,38 @@
       "Suspensi / delisting"
      ],
      "severity": "tinggi"
+    },
+    {
+     "date": "2026-12-09",
+     "title": "Muncul Skenario Delisting HMSP, termasuk Harga Buyback",
+     "source": "investor.id",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMGkycFotdkVvc1R3STU2N1p5RHczZVEwSkNsYktSaXcwclBsdUdiNEVfZFBDUHowMzVtN1FPTkM3THZOMk9kSnY3emNBOF9CZ1BrSzJCUVhybW41RzR6dUtHdFItOFA0dTB5N0ZKUFJXS2oxcEdVQkpBdXpJbWp3VzQyX1JUcjlLVDRONnhqYTg?oc=5",
+     "categories": [
+      "Suspensi / delisting"
+     ],
+     "severity": "tinggi"
+    }
+   ],
+   "ADRO": [
+    {
+     "date": "2026-12-10",
+     "title": "BERITA POPULER: Skenario Delisting HMSP hingga Saham ADRO Terpukul Hebat",
+     "source": "investor.id",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbU43THpiZTZaaThlbS11V0VleFY4TXdYaHJQNS1TTGxNRmdCYU43bGY4TFBRSUlRQm9EeVBONkJfdGxsX2VWbEFBb2QzUjlub3lFZXdMRlEwRXprWXd5b0RPdjR5NDBZOVAyOUJXU1RrMTRRaVBTeHNfclZJd0QwWEpWZUsxcGl0QlVMa2s0YXV6MkdvNllQUUF5U0Z0TER4S1RwS3Nfb3k?oc=5",
+     "categories": [
+      "Suspensi / delisting"
+     ],
+     "severity": "tinggi"
     }
    ],
    "MBMA": [
     {
      "date": "2026-12-08",
-     "title": "MBMA Siapkan Rencana Private Placement untuk Ekspansi",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CMWtzWFFONVZJelNmLVdVRnN3ajVZTHRjVmlIeEVNbTItYk1FTzdRNTBmamstOWtEYU5FQmV4YnNuazJXcVEtby11NzFEeksxeGVMTHNsZkpaYWlVZkJXdWh1SDEydw?oc=5",
+     "title": "Gelar RUPSLB 8 Desember 2026, MBMA Masih Cari Investor Private Placement",
+     "source": "KONTAN",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ1FoTHVCZUpBZVg3dkhETU5nUzRaVWIwMk9NcW02YW96a3hKRG1kU1RwZ0RWOUpFbnBzcnhyNllzTjA1Unp5WGZ3d1NSTE5iNktfNnNRUkIySlBUSEFRWnJ6QUpwMEw2eHM4MnRNcG45d0NidXQyYkFIaFlyWHpvXzN5TzJxX3BTQ1E2Z0tmejVPbnE3Y2pBVWptQ1gxT1YxSnZ0eWNBSDE?oc=5",
      "categories": [
       "Private placement (dilusi)"
-     ],
-     "severity": "sedang"
-    }
-   ],
-   "AKRA": [
-    {
-     "date": "2026-12-08",
-     "title": "Pelanggaran Pasar Modal, OJK Jatuhkan Sanksi ke RLCO Hingga Pemegang Saham AKRA",
-     "source": "Kompas.com",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZWxnTFpTYzBud0pBa1I4d2VfaldCMC1Ed0l1M0VHalJ6bzRZb3dlU09xVTAtTFBPMHZ3U0JBQ21aZ2dvZUFMWldvSDdXSkduYnhvektMU2VRZk13X0pCaFlnS0RwNURJZlRUaW43WFljdkVzLUVuYnhmTTA3Ty1PQmd0Szh5X2pRWmpsTXZJYkstQndKQTAwTDQ2Y1NkV3JSZzVYWF85RGRudUJhdGpPV0t0NE5UX0JXbHpXbWtTTnBSeHgxTi0taDQ0aTBYdDVaNjk4UzlpblU2ckV3UWlfQ1k4T1lUdw?oc=5",
-     "categories": [
-      "Sanksi / denda"
-     ],
-     "severity": "sedang"
-    }
-   ],
-   "VKTR": [
-    {
-     "date": "2026-12-09",
-     "title": "Mayoritas Dana Rights Issue VKTR Masuk ke Sewa Armada",
-     "source": "Emitennews.com",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUmctdGo4US1TOUhpT042RDVtQ2FGdW1jOU0tR1EwS3RGZHIxNTBub2RFdTBRWS1KdU5ybEhzU1ZUZ291OTFsRlZMY2tGRmhyVU1rOEtMeXBRdHVPYkJIV3hiSEZNWHMtMmFpdFcxdzhvTnN4UGttMmtMQktpTEU2bXd5aTBBMk1W?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
      ],
      "severity": "sedang"
     }
@@ -26296,9 +26291,9 @@
      "n": 7,
      "avg_ret": -0.111251,
      "win_rate": 0.0,
-     "z_mean": -1.476893,
-     "z_win": -1.985507,
-     "p_mean": 0.069852,
+     "z_mean": -1.476887,
+     "z_win": -1.985506,
+     "p_mean": 0.069853,
      "p_win": 0.023544,
      "p_binom": 0.043847,
      "loss_streak": 7,
@@ -26325,14 +26320,14 @@
      "n": 16,
      "avg_ret": -0.03405,
      "win_rate": 0.25,
-     "z_mean": -1.073234,
-     "z_win": -1.239306,
-     "p_mean": 0.141583,
-     "p_win": 0.107616,
-     "p_binom": 0.162739,
+     "z_mean": -1.073226,
+     "z_win": -1.239302,
+     "p_mean": 0.141585,
+     "p_win": 0.107617,
+     "p_binom": 0.16274,
      "loss_streak": 8,
      "loss_streak_now": 2,
-     "p_streak": 0.069023,
+     "p_streak": 0.069024,
      "level": "NORMAL"
     },
     "level": "NORMAL",
