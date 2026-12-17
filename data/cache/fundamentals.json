@@ -2358,11 +2358,11 @@
   "name": "PT Dayamitra Telekomunikasi Tbk.",
   "sector": "Communication Services",
   "industry": "Telecom Services",
-  "pe": 8.887257,
-  "pb": 0.602309,
+  "pe": 8.152773,
+  "pb": 0.552532,
   "roe": 0.06545,
   "der": 0.6997,
-  "div_yield_raw": 10.51,
+  "div_yield_raw": 10.78,
   "eps_ttm": 27.23,
   "bvps": 401.787,
   "fin_currency": "IDR",
@@ -2370,6 +2370,6 @@
   "eps_growth": -0.091,
   "rev_growth": 0.013,
   "shares": 80303054344.0,
-  "ts": "2026-12-10T01:02:53"
+  "ts": "2026-12-17T03:25:26"
  }
 }
