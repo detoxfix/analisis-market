@@ -253,3 +253,64 @@ def scan(ind: dict[str, pd.DataFrame], funds: dict, names: dict, cfg: dict) -> l
                     "atr_pct": float(last["ATR14"] / last["Close"])})
     out.sort(key=lambda x: (x["veto"] is not None, -x["score"]))
     return out[: int(rc.get("max_listed", 15))]
+
+
+# =============================================================== uji imbal hasil ke depan (tanpa aturan keluar)
+FWD_DAYS = (5, 10, 20)
+
+
+def forward_study(prep: dict, cfg: dict, variants: dict[str, dict], split: str) -> dict:
+    """Mengisolasi sinyalnya: rata-rata return dari pembukaan T+1 ke close T+k (k = 5/10/20), tanpa TP/SL.
+    Dibandingkan dengan semua hari yang memenuhi syarat universe (dipilih tiap 5 hari bursa).
+    Hanya hari sinyal pertama (tepi naik). Dipisah in-sample / out-of-sample dan menurut posisi IHSG vs SMA200."""
+    from .backtest import realism
+    pit, _ = realism(cfg)
+    cut = pd.Timestamp(split)
+    base_p = params(cfg)
+
+    def collect(maskfn):
+        rows = []
+        for t, it in prep.items():
+            if not pit and not it["current"]:
+                continue
+            okv = maskfn(t, it)
+            if pit and it["elig"] is not None:
+                okv = okv & it["elig"]
+            prev = np.r_[False, okv[:-1]]
+            ev = np.where(okv & ~prev)[0]
+            o, c = it["Open"], it["Close"]
+            mk = it["rb_f"]["mkt_sma200"].to_numpy()
+            for pos in ev:
+                if pos + 1 >= len(o) or not np.isfinite(o[pos + 1]):
+                    continue
+                r = {"date": it["dates"][pos], "mkt_up": bool(mk[pos] > 0.5) if np.isfinite(mk[pos]) else None}
+                for k in FWD_DAYS:
+                    j = pos + 1 + k - 1
+                    r[k] = c[j] / o[pos + 1] - 1 if j < len(c) and np.isfinite(c[j]) else np.nan
+                rows.append(r)
+        return pd.DataFrame(rows)
+
+    def summarize(df: pd.DataFrame) -> dict:
+        out = {}
+        for name, sub in (("semua", df), ("in_sample", df[df["date"] < cut]), ("out_sample", df[df["date"] >= cut]),
+                          ("ihsg_di_atas_sma200", df[df["mkt_up"] == True]),    # noqa: E712
+                          ("ihsg_di_bawah_sma200", df[df["mkt_up"] == False])):  # noqa: E712
+            row = {"n": int(len(sub))}
+            for k in FWD_DAYS:
+                x = sub[k].dropna()
+                row[f"d{k}"] = ({"mean": float(x.mean()), "median": float(x.median()), "hit": float((x > 0).mean())}
+                                if len(x) else None)
+            out[name] = row
+        return out
+
+    res = {"semua_hari_layak": summarize(collect(lambda t, it: np.isin(np.arange(len(it["Close"])) % 5, 0)))}
+    for name, over in variants.items():
+        p = {**base_p, **over}
+
+        def mf(t, it, p=p):
+            key = tuple((k, str(p.get(k))) for k in MASK_KEYS)
+            if key not in it["rb_mask"]:
+                it["rb_mask"][key] = (entry_mask(it["rb_f"], p).to_numpy(), rank_score(it["rb_f"], p).fillna(0).to_numpy())
+            return it["rb_mask"][key][0]
+        res[name] = summarize(collect(mf))
+    return res

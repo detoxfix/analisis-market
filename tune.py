@@ -391,6 +391,22 @@ def run_rebound(ind, cfg, n_uni, demo, t0):
         "oos_share_positive": (sum(1 for a in oos_avg if a > 0) / len(oos_avg)) if oos_avg else None,
         "oos_variants_counted": len(oos_avg)}
 
+    FW = {
+        "RSI<=35 + turun>=8% (tanpa konfirmasi)": {"rsi_max": 35, "stretch_atr": 1.0, "min_dd20": 0.08, "confirm": "none",
+                                                   "cap_vol_min": 0.0, "max_below_sma200": None},
+        "RSI<=30 + teregang>=2,5 ATR (tanpa konfirmasi)": {"rsi_max": 30, "stretch_atr": 2.5, "min_dd20": 0.08,
+                                                           "confirm": "none", "cap_vol_min": 0.0, "max_below_sma200": None},
+        "+ konfirmasi close > high kemarin": {"rsi_max": 35, "stretch_atr": 1.5, "min_dd20": 0.08, "confirm": "hi",
+                                             "cap_vol_min": 0.0, "max_below_sma200": None},
+        "+ konfirmasi + volume capitulation": {"rsi_max": 35, "stretch_atr": 1.5, "min_dd20": 0.08, "confirm": "hi",
+                                              "cap_vol_min": 1.3, "max_below_sma200": None},
+        "+ konfirmasi + harga <=15% di bawah SMA200": {"rsi_max": 35, "stretch_atr": 1.5, "min_dd20": 0.08,
+                                                       "confirm": "hi", "cap_vol_min": 0.0, "max_below_sma200": 0.15},
+        "+ konfirmasi + IHSG di atas SMA200": {"rsi_max": 35, "stretch_atr": 1.5, "min_dd20": 0.08, "confirm": "hi",
+                                              "cap_vol_min": 0.0, "max_below_sma200": None, "market_filter": "sma200"},
+    }
+    out["forward"] = RB.forward_study(prep, cfg, FW, split)
+
     best = next((x for x in s2 if x["obj"] > -math.inf), None)
     out["best"] = best
     if best:
