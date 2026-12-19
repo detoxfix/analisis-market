@@ -10,7 +10,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from src.portfolio import _water_fill, allocate  # noqa: E402
 from src.risk import make_plan  # noqa: E402
 from src.sim import simulate  # noqa: E402
-from src.utils import round_tick, tick_size  # noqa: E402
+from src.utils import ROOT, round_tick, tick_size  # noqa: E402
 
 FEES = {"buy": 0.0015, "sell": 0.0025}
 
@@ -269,6 +269,57 @@ def test_config_edit():
     y = yaml.safe_load(t2)
     assert y["horizons"]["medium"] == {"sl_atr": 4.0, "trend_filter": "sma200"}
     assert y["horizons"]["short"] == {"sl_atr": 2.5, "rr": [2.5, 4.0]} and y["fees"] == {"buy": 0.1}
+
+
+def _rb_frame():
+    """Harga sintetis: naik, jatuh 30% selama 12 hari (volume besar), lalu pembalikan di hari ke-N."""
+    import numpy as np
+    from src.indicators import add_indicators
+    n = 330
+    idx = pd.bdate_range("2024-01-01", periods=n)
+    c = np.r_[np.linspace(100, 160, 300), np.linspace(160, 112, 12), [112.5, 113.0, 118.5], np.linspace(119, 125, 15)]
+    o = np.r_[c[:1], c[:-1]] * 1.0
+    h, l = np.maximum(o, c) * 1.01, np.minimum(o, c) * 0.99
+    v = np.full(n, 1e6)
+    v[300:312] = 3e6
+    df = pd.DataFrame({"Open": o, "High": h, "Low": l, "Close": c, "Volume": v}, index=idx)
+    bench = pd.Series(np.linspace(1000, 1200, n), index=idx)
+    return add_indicators(df, bench)
+
+
+def test_rebound_signal_and_plan():
+    from src import rebound as RB
+    d = _rb_frame()
+    f = RB.features(d)
+    p = RB.params({})
+    m = RB.entry_mask(f, p)
+    assert m.iloc[:300].sum() == 0, "saham yang sedang naik tidak boleh disebut jenuh jual"
+    assert m.iloc[300:].sum() >= 1, "setelah jatuh tajam + pembalikan harus ada sinyal"
+    # tanpa konfirmasi sinyal tidak lebih sedikit; dengan filter SMA200 ketat tetap logis
+    assert RB.entry_mask(f, {**p, "confirm": "none"}).sum() >= m.sum()
+    day = m[m].index[0]
+    row = d.loc[day]
+    plan = RB.make_plan({"Close": row["Close"], "ATR14": row["ATR14"], "low5": f.loc[day, "low5"]}, p,
+                        {"buy": 0.0015, "sell": 0.0025})
+    assert plan["sl"] < plan["entry"] <= plan["entry_high"] and plan["entry"] < plan["tp1"] < plan["tp2"]
+    assert plan["sl_pct"] >= -p["max_sl_pct"] - 0.01 and plan["entry_mode"] == "open"
+    assert RB.fundamental_veto({"roe": -0.1}) and RB.fundamental_veto({"roe": 0.1, "eps_growth": -0.8})
+    assert RB.fundamental_veto({"roe": 0.1, "eps_growth": 0.1}) is None and RB.fundamental_veto(None) is None
+
+
+def test_rebound_backtest_runs():
+    import yaml
+    from src import backtest as bt
+    from src import rebound as RB
+    cfg = yaml.safe_load(open(ROOT / "config.yaml", encoding="utf-8"))
+    d = _rb_frame()
+    prep = RB.prepare({"X.JK": d}, bt.prepare({"X.JK": d}, ()))
+    tr = RB.trades_for(prep, RB.params(cfg), cfg, detail=True)
+    assert len(tr) >= 1 and set(["entry_px", "exit_px", "sl"]).issubset(tr.columns)
+    ok = tr[tr["outcome"] != "BATAL"]
+    assert (ok["entry_date"] > ok["date"]).all(), "masuk selalu SETELAH hari sinyal (tanpa lihat masa depan)"
+    base = RB.trades_for(prep, RB.params(cfg), cfg, baseline=True)
+    assert len(base) > len(tr)
 
 
 if __name__ == "__main__":

@@ -145,3 +145,12 @@ positions:                           # pemantau posisi pribadi (isi file positio
 notify:
   telegram: true                     # aktif hanya bila secret TELEGRAM_BOT_TOKEN & TELEGRAM_CHAT_ID diisi
   dashboard_url: "https://detoxfix.github.io/analisis-market/"
+
+# Modul REBOUND (saham jenuh jual + konfirmasi dasar) - eksperimen, MATI sampai hasil ujinya disetujui
+rebound:
+  enabled: false                     # true = sinyal Rebound muncul di dashboard/Telegram (sebagai bucket terpisah)
+  allocation: 0.10                   # porsi modal bucket Rebound (jangan menambah total; kurangi bucket lain bila aktif)
+  max_positions: 5
+  max_weight: 0.20
+  max_listed: 15                     # jumlah kandidat yang ditampilkan
+  params: {}                         # kosong = nilai bawaan di src/rebound.py (DEFAULTS); isi hasil tuning di sini

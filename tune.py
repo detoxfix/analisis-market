@@ -12,6 +12,7 @@ Hasil: docs/data/tuning.json (dibaca untuk menetapkan config.yaml).
     python tune.py --full     # grid lengkap syarat masuk + cara keluar
     python tune.py --propose  # usulan parameter bulanan (walk-forward + uji 6 bulan terakhir), TIDAK diterapkan
     python tune.py --realism  # bandingkan backtest lama vs realistis (universe per tanggal, slippage, ARB)
+    python tune.py --rebound  # uji modul Rebound (jenuh jual + konfirmasi dasar) vs pembanding
     python tune.py --demo     # uji coba data sintetis
 """
 from __future__ import annotations
@@ -28,6 +29,7 @@ import yaml
 
 from src import backtest as bt
 from src import portsim
+from src import rebound as RB
 from src.utils import load_json
 from src import data as D
 from src.indicators import add_indicators
@@ -332,17 +334,114 @@ def propose(cfg: dict, demo: bool = False) -> dict:
     return run_propose(prep, ind, cfg, n_uni, demo, t0)
 
 
+# ------------------------------------------------------------------ modul REBOUND (jenuh jual + konfirmasi dasar)
+RB_STAGE1 = {
+    "rsi_max": [30, 35],
+    "stretch_atr": [1.5, 2.5],
+    "min_dd20": [0.08, 0.15],
+    "confirm": ["hi", "soft"],
+    "cap_vol_min": [0.0, 1.3],
+    "max_below_sma200": [None, 0.30, 0.15],
+    "market_filter": ["none", "sma200"],
+}
+RB_STAGE2 = {"sl_pad_atr": [0.25, 0.5], "rr": [[1.0, 2.0], [1.5, 2.5]], "hold_max_days": [8, 12]}
+RB_MIN_N_IS = 60
+
+
+def _rb_row(tr: pd.DataFrame, split: str) -> dict:
+    return slim(bt.full_stats(tr, split))
+
+
+def run_rebound(ind, cfg, n_uni, demo, t0):
+    """Uji modul Rebound: grid syarat masuk (dipilih HANYA dari in-sample) lalu cara keluar, dibandingkan
+    dengan pembeli acak, plus simulasi portofolio. Hasil: docs/data/tuning.json['rebound'] + rebound_research.md."""
+    split = cfg["backtest"]["split_date"]
+    cut = pd.Timestamp(split)
+    prep = RB.prepare(ind, bt.prepare(ind, ()))
+    base_p = RB.params(cfg)
+    out = {"generated_at": now_wib().strftime("%Y-%m-%d %H:%M"), "demo": demo, "universe_today": n_uni,
+           "universe_backtest": len(ind), "split_date": split, "assumptions": bt.assumptions(cfg, ind)}
+
+    # pembanding: beli tanpa syarat (rencana & biaya sama) — apakah "jenuh jual" menambah sesuatu?
+    out["baseline"] = _rb_row(RB.trades_for(prep, base_p, cfg, baseline=True), split)
+
+    s1, keys = [], list(RB_STAGE1)
+    for combo in itertools.product(*RB_STAGE1.values()):
+        p = {**base_p, **dict(zip(keys, combo))}
+        st = bt.full_stats(RB.trades_for(prep, p, cfg), split)
+        s1.append({"params": dict(zip(keys, combo)), "obj": objective(st, RB_MIN_N_IS), "stats": slim(st)})
+    s1.sort(key=lambda x: -x["obj"])
+    log.info("Rebound tahap 1 selesai (%d varian), terbaik: %s", len(s1), s1[0]["params"])
+
+    s2, keys2 = [], list(RB_STAGE2)
+    for top in [x for x in s1 if x["obj"] > -math.inf][:TOP_STAGE1]:
+        for combo in itertools.product(*RB_STAGE2.values()):
+            p = {**base_p, **top["params"], **dict(zip(keys2, combo))}
+            st = bt.full_stats(RB.trades_for(prep, p, cfg), split)
+            s2.append({"params": {**top["params"], **dict(zip(keys2, combo))},
+                       "obj": objective(st, RB_MIN_N_IS), "stats": slim(st)})
+    s2.sort(key=lambda x: -x["obj"])
+
+    # ketahanan seluruh keluarga strategi: bukan hanya yang terbaik (cegah memilih keberuntungan)
+    oos = [x["stats"].get("out_sample", {}) for x in s1 if x["obj"] > -math.inf]
+    oos_avg = sorted(o["avg_ret"] for o in oos if o.get("avg_ret") is not None and (o.get("n") or 0) >= 20)
+    out["family"] = {
+        "variants": len(s1), "variants_enough_samples": len([x for x in s1 if x["obj"] > -math.inf]),
+        "oos_avg_ret_median": oos_avg[len(oos_avg) // 2] if oos_avg else None,
+        "oos_share_positive": (sum(1 for a in oos_avg if a > 0) / len(oos_avg)) if oos_avg else None,
+        "oos_variants_counted": len(oos_avg)}
+
+    best = next((x for x in s2 if x["obj"] > -math.inf), None)
+    out["best"] = best
+    if best:
+        pb = {**base_p, **best["params"]}
+        tr = RB.trades_for(prep, pb, cfg, detail=True)
+        filled = tr[tr["outcome"] != "BATAL"].dropna(subset=["entry_date"])
+        hc = {"allocation": float((cfg.get("rebound") or {}).get("allocation", 0.10)),
+              "max_positions": int((cfg.get("rebound") or {}).get("max_positions", 5)),
+              "max_weight": float((cfg.get("rebound") or {}).get("max_weight", 0.20))}
+        closes = pd.DataFrame({t: d["Close"] for t, d in ind.items()}).sort_index().ffill()
+        cal = closes.index[closes.index >= filled["date"].min()] if len(filled) else closes.index
+        if len(filled):
+            res = portsim.run_bucket(filled, closes, cal, float(cfg["capital"]), hc, cfg)
+            eq = res["equity"]
+            out["portfolio"] = {"all": pslim(res["stats"]),
+                                "in_sample": pslim(portsim.metrics(eq[eq.index < cut])),
+                                "out_sample": pslim(portsim.metrics(eq[eq.index >= cut])), "bucket": hc}
+            bch = pd.concat([d["BENCH"] for d in ind.values()], axis=1).bfill(axis=1).iloc[:, 0].reindex(closes.index).ffill()
+            b = bch.loc[cal].dropna()
+            out["portfolio"]["ihsg_out_sample"] = pslim(portsim.metrics(b[b.index >= cut])) if len(b) > 20 else {}
+        by_m = filled.assign(m=pd.to_datetime(filled["date"]).dt.to_period("Q").astype(str)).groupby("m")["ret"].agg(
+            ["count", "mean"])
+        out["by_quarter"] = {k: {"n": int(v["count"]), "avg_ret": float(v["mean"])} for k, v in by_m.iterrows()}
+    out["stage1_top"] = [{"params": x["params"], "obj": None if x["obj"] == -math.inf else round(x["obj"], 4),
+                          "stats": x["stats"]} for x in s1[:15]]
+    out["stage2_top"] = [{"params": x["params"], "obj": None if x["obj"] == -math.inf else round(x["obj"], 4),
+                          "stats": x["stats"]} for x in s2[:15]]
+    out["seconds"] = round(time.time() - t0)
+    path = ROOT / ("output/tuning_demo.json" if demo else "docs/data/tuning.json")
+    prev = load_json(path, {}) or {}
+    prev["rebound"] = out
+    dump_json(prev, path)
+    dump_json(out, ROOT / ("output/rebound_demo.json" if demo else "docs/data/rebound.json"))
+    log.info("Uji Rebound selesai dalam %d dtk -> %s", out["seconds"], path)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--demo", action="store_true")
     ap.add_argument("--full", action="store_true", help="grid lengkap syarat masuk & cara keluar")
     ap.add_argument("--realism", action="store_true", help="bandingkan backtest lama vs realistis")
     ap.add_argument("--propose", action="store_true", help="usulan parameter bulanan (tidak diterapkan)")
+    ap.add_argument("--rebound", action="store_true", help="uji modul Rebound (jenuh jual + konfirmasi dasar)")
     ap.add_argument("--config", default=str(ROOT / "config.yaml"))
     a = ap.parse_args()
     cfg = yaml.safe_load(open(a.config, encoding="utf-8"))
     t0 = time.time()
     ind, n_uni = load_data(cfg, a.demo)
+    if a.rebound:
+        run_rebound(ind, cfg, n_uni, a.demo, t0)
+        return
     prep = bt.prepare(ind, ("short", "medium"))
     log.info("Data siap: %d saham, %.0f dtk", n_uni, time.time() - t0)
     if a.propose:
@@ -395,7 +494,7 @@ def main():
     result["seconds"] = round(time.time() - t0)
     path = ROOT / ("output/tuning_demo.json" if a.demo else "docs/data/tuning.json")
     prev = load_json(path, {}) or {}
-    for k in ("exits", "realism"):
+    for k in ("exits", "realism", "rebound"):
         if k in prev:
             result[k] = prev[k]
     dump_json(result, path)

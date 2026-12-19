@@ -1,0 +1,50 @@
+name: Uji Rebound
+
+# Eksperimen modul Rebound (saham jenuh jual + konfirmasi dasar). Berjalan otomatis saat branch `rebound`
+# di-push, atau manual (Run workflow). Hasil: docs/data/rebound.json di branch yang sama.
+on:
+  push:
+    branches: [rebound]
+    paths:
+      - "src/rebound.py"
+      - "tune.py"
+      - "config.yaml"
+      - ".github/workflows/rebound.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ihsg-signal
+  cancel-in-progress: false
+
+jobs:
+  rebound:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependensi
+        run: pip install -r requirements.txt
+
+      - name: Tes unit
+        run: python tests/test_core.py
+
+      - name: Uji Rebound (data asli)
+        run: python tune.py --rebound
+
+      - name: Simpan hasil
+        run: |
+          git config user.name "ihsg-signal-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/rebound.json
+          git commit -m "Hasil uji Rebound $(TZ=Asia/Jakarta date +%F)" || echo "Tidak ada perubahan"
+          git pull --rebase origin "${GITHUB_REF_NAME}" || true
+          git push origin "HEAD:${GITHUB_REF_NAME}"
