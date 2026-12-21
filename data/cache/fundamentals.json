@@ -2250,8 +2250,8 @@
   "name": "PT ITSEC Asia Tbk",
   "sector": "Technology",
   "industry": "Software - Infrastructure",
-  "pe": 69.34306,
-  "pb": 16.944618,
+  "pe": 68.61314,
+  "pb": 16.766253,
   "roe": 0.31158,
   "der": 0.15053,
   "div_yield_raw": 0.0,
@@ -2261,8 +2261,8 @@
   "v": 3,
   "eps_growth": null,
   "rev_growth": 0.39,
-  "shares": 13488412044.0,
-  "ts": "2026-11-27T19:36:57"
+  "shares": 13488416944.0,
+  "ts": "2026-12-21T19:56:00"
  },
  "HEAL.JK": {
   "name": "PT Medikaloka Hermina Tbk",
