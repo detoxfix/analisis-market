@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22 04:48",
+ "generated_at": "2026-12-22 11:02",
  "as_of": "2026-12-21",
  "demo": false,
  "data_status": {
@@ -31,18 +31,12 @@
   }
  },
  "market": {
-  "bench": 5191.499023,
-  "bench_chg": 0.025728,
+  "bench": 5191.832031,
+  "bench_chg": 6.4e-05,
   "regime": "Bearish",
   "universe": 97,
   "scanned": 868,
   "series": [
-   [
-    "2026-06-18",
-    6172.34,
-    6752.54,
-    7852.19
-   ],
    [
     "2026-06-19",
     6177.14,
@@ -816,6 +810,12 @@
     5191.5,
     5279.03,
     6273.8
+   ],
+   [
+    "2026-12-21",
+    5191.83,
+    5264.15,
+    6257.78
    ]
   ],
   "above_sma50": false,
@@ -5844,20 +5844,50 @@
      "risks": [],
      "news": [
       {
-       "date": "2026-12-21",
-       "title": "Abadi Nusantara (PACK) Siap Rights Issue Rp 8,17 Triliun, Harga Pelaksanaan di Rp 150",
-       "source": "kontan.co.id",
-       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdU5Bc3BWdTNYR0t4NnBQQ3AxcEl6UExkRnJMbUZUWHl3T2lOTXIxNUFkMXRXdTktMWJ5M1kyeDdoR2tZc3o4V0hhWXlWeXBNUE9YalNXb2ZGTGp6SUpqeVMtQ04zcmFOUTVqSk1RdENVNmpCclVZaGFHZ0l3bW9HNHBMT1FhRFlXXzcyQmJoWFMwQ29wSjJqTkxTM0FLWmhmaVE3RWhyaVN4cmN4eUZBVlRLeXdnakdw0gGwAUFVX3lxTE4wTk41SE53TnpxaEdTeWg5ZDVpNFM3Zy1nR2U5bWdOTFZ3dThEc3QwTzQ3akVWMkRsTVhDSXZNd20zaHRVYmEyNFBJaFdKRnpKa3VQUTJoOUYwMlZzWkNiSm5uc3NTVUJOOHBJVlJ5WVdoR2hzQklUQUVoRm1DLTZlMFN6Q25hQWtaSmxoczdwRThXTE1kWjlVVHEwTHVkOE90cVFuR1o5OWJZRHhwa1ln?oc=5",
+       "date": "2026-12-22",
+       "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi dan Bayar Utang",
+       "source": "",
+       "link": "https://www.cnbcindonesia.com/market/20261222094754-17-796236/emiten-haji-isam--pack--rights-issue-dana-buat-akuisisi-bayar-utang",
        "categories": [
         "Right issue (dilusi)"
        ],
        "severity": "sedang"
       },
       {
-       "date": "2026-12-18",
-       "title": "Kongsi Haji Isam (PACK) Dapat Restu Rights Issue Rp8,2 Triliun",
+       "date": "2026-12-22",
+       "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akusisi & Bayar Utang",
+       "source": "CNBC Indonesia",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYzdhQzRqclE1M0ZPTnprZVBsemhpbTJ5SkZfMjRLdU53MGQxdThKbkl2cmwzRnhISEVfY3ZuOHJjVHpaTldCMDNEaGtSS3dQQWZLRnh1d1FxUzBkZ1JOb0NIQzBqUkQzeWs3WUw5ZTFoSEVnQ0lMcHE2cXltNEJhS2c1eEpVVjFjaFFTQmlGLUxFNlJBTVdTcDhJU2tXVTFFUFhBWWJzMFZteTNsVDFCOFlSSjdvN2hDY3VvdElXcHp1MVZPSmFF0gHMAUFVX3lxTE5pMVl2d1hoLWtaN0gycGxKS2hhTnM5YmY0X0MzRThWTDh6YkRxdExKaG5mTTdZbi1uNjV0NU9JT0hvQ2dxT2VQZVpqVkV3bTZxVUM0N2NPUzh5N3h3aDFPSUppd3YtWDdoczNpSVZ4OVNkNnE0eEtlV0pCaVV4R1ZIdlZlN1JrMUVVQ1h1OUlkQ1lyTVUzOEpXOW1RSjhYMU9oWF9tWTY5MkZPam5nRXZEMmQyRmlZMUtweTNNS0V4dTZDWU44akhtZGltag?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-22",
+       "title": "PACK Siapkan Rights Issue Rp8,17 Triliun, Mayoritas Dana untuk Akuisisi Denway",
+       "source": "Bisnis.com - Market",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzM4b2hwVFkzMmFQRGJ4NW11MHdDU2JuYk1HRUdfTml1cC1EWDhNRGRWVUNrY2xHQkxOZGJ1YzVGd0JXRWxxT2t6bDJTT01vT2ZpdkM1S1RMTUM1dXkzU3U0UTI1d0ZiRGxrcmdkdWJjY2xtTHY2NEVOUHZEZ0lZQWMxOHNFaG5nbEdhVEtPcUZHUFl0cVJLQ1MxMmxqWVZxLUJQRm43bEI0QklsUlVsamwzN1ZmLXFQNUUxLU9xb0h1LVJ6bHow?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-22",
+       "title": "Rights Issue Kongsi Haji Isam (PACK) di Harga Rp150 per Saham",
        "source": "Bloomberg Technoz",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd1o5bWk1NVJTS2UzRTN0SFZPbVBVdDRMS3FKLXk5U2s4Y3hNbTduLTNfb0FxYm4xVFR5SGRiUDB0cEtxMUhKWXZldHcwRUp4Q1NPbGZOemhsSDkxSndfa19PWFlZaWh1UGtPT2xhbWo1OEJJQ0tsYTFxNXJiMkJyallEbkpQQU5FNHFmV19WSTk2M2ZKN1VjSE5mMmZkX2w4cHJpenQtTWZSYmdQb0taVHNB?oc=5",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU2MwMnFPdkpvbEVsUS12WE8xQmZGbWtmM0htU1Zvb0pIWG4yelRRYU12d21jQm9UYmlrTExRNnZQMllqNEpPR0tvQ3lyeUgtZG10blRCUDBXbURpZmtDM3lScEltRTFBcWRkaTNfX0luWWNScW5yLVFTNFk4cktUZGxMeXpLRldZRkJzNFpTZ3NWenZwTXJxYklOTUtkaXE0Y1lpVlJVdXVtd3d3NGQ4dg?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-22",
+       "title": "PACK berencana rights issue hingga Rp8,18 trili...",
+       "source": "Pluang",
+       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOU0NzdmxQWG45VDZhY0RTdUJlUUJmQUZ1WHl6SU5XckZBelpMb0lfb2Zhdy1NNGZxa0t0MkQ2d1lBaFlncTdJWlo2b1JOQXpFa2FaaGNtQmgydWlSRFFBYVpvSkNmX2pFazBFbjAzaXRrZ2d5SjBz?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -10268,7 +10298,7 @@
      "atr_pct": 0.027421,
      "reasons": [
       "Harga di atas SMA50",
-      "Outperform IHSG +25.0% (3 bulan)",
+      "Outperform IHSG +24.9% (3 bulan)",
       "RSI 51 di rezim bullish"
      ],
      "risks": [],
@@ -10600,7 +10630,7 @@
      "atr_pct": 0.0284,
      "reasons": [
       "Harga di atas SMA50",
-      "Outperform IHSG +16.1% (3 bulan)",
+      "Outperform IHSG +16.0% (3 bulan)",
       "RSI 52 di rezim bullish"
      ],
      "risks": [],
@@ -14322,20 +14352,50 @@
      "risks": [],
      "news": [
       {
-       "date": "2026-12-21",
-       "title": "Abadi Nusantara (PACK) Siap Rights Issue Rp 8,17 Triliun, Harga Pelaksanaan di Rp 150",
-       "source": "kontan.co.id",
-       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdU5Bc3BWdTNYR0t4NnBQQ3AxcEl6UExkRnJMbUZUWHl3T2lOTXIxNUFkMXRXdTktMWJ5M1kyeDdoR2tZc3o4V0hhWXlWeXBNUE9YalNXb2ZGTGp6SUpqeVMtQ04zcmFOUTVqSk1RdENVNmpCclVZaGFHZ0l3bW9HNHBMT1FhRFlXXzcyQmJoWFMwQ29wSjJqTkxTM0FLWmhmaVE3RWhyaVN4cmN4eUZBVlRLeXdnakdw0gGwAUFVX3lxTE4wTk41SE53TnpxaEdTeWg5ZDVpNFM3Zy1nR2U5bWdOTFZ3dThEc3QwTzQ3akVWMkRsTVhDSXZNd20zaHRVYmEyNFBJaFdKRnpKa3VQUTJoOUYwMlZzWkNiSm5uc3NTVUJOOHBJVlJ5WVdoR2hzQklUQUVoRm1DLTZlMFN6Q25hQWtaSmxoczdwRThXTE1kWjlVVHEwTHVkOE90cVFuR1o5OWJZRHhwa1ln?oc=5",
+       "date": "2026-12-22",
+       "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi dan Bayar Utang",
+       "source": "",
+       "link": "https://www.cnbcindonesia.com/market/20261222094754-17-796236/emiten-haji-isam--pack--rights-issue-dana-buat-akuisisi-bayar-utang",
        "categories": [
         "Right issue (dilusi)"
        ],
        "severity": "sedang"
       },
       {
-       "date": "2026-12-18",
-       "title": "Kongsi Haji Isam (PACK) Dapat Restu Rights Issue Rp8,2 Triliun",
+       "date": "2026-12-22",
+       "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akusisi & Bayar Utang",
+       "source": "CNBC Indonesia",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYzdhQzRqclE1M0ZPTnprZVBsemhpbTJ5SkZfMjRLdU53MGQxdThKbkl2cmwzRnhISEVfY3ZuOHJjVHpaTldCMDNEaGtSS3dQQWZLRnh1d1FxUzBkZ1JOb0NIQzBqUkQzeWs3WUw5ZTFoSEVnQ0lMcHE2cXltNEJhS2c1eEpVVjFjaFFTQmlGLUxFNlJBTVdTcDhJU2tXVTFFUFhBWWJzMFZteTNsVDFCOFlSSjdvN2hDY3VvdElXcHp1MVZPSmFF0gHMAUFVX3lxTE5pMVl2d1hoLWtaN0gycGxKS2hhTnM5YmY0X0MzRThWTDh6YkRxdExKaG5mTTdZbi1uNjV0NU9JT0hvQ2dxT2VQZVpqVkV3bTZxVUM0N2NPUzh5N3h3aDFPSUppd3YtWDdoczNpSVZ4OVNkNnE0eEtlV0pCaVV4R1ZIdlZlN1JrMUVVQ1h1OUlkQ1lyTVUzOEpXOW1RSjhYMU9oWF9tWTY5MkZPam5nRXZEMmQyRmlZMUtweTNNS0V4dTZDWU44akhtZGltag?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-22",
+       "title": "PACK Siapkan Rights Issue Rp8,17 Triliun, Mayoritas Dana untuk Akuisisi Denway",
+       "source": "Bisnis.com - Market",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzM4b2hwVFkzMmFQRGJ4NW11MHdDU2JuYk1HRUdfTml1cC1EWDhNRGRWVUNrY2xHQkxOZGJ1YzVGd0JXRWxxT2t6bDJTT01vT2ZpdkM1S1RMTUM1dXkzU3U0UTI1d0ZiRGxrcmdkdWJjY2xtTHY2NEVOUHZEZ0lZQWMxOHNFaG5nbEdhVEtPcUZHUFl0cVJLQ1MxMmxqWVZxLUJQRm43bEI0QklsUlVsamwzN1ZmLXFQNUUxLU9xb0h1LVJ6bHow?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-22",
+       "title": "Rights Issue Kongsi Haji Isam (PACK) di Harga Rp150 per Saham",
        "source": "Bloomberg Technoz",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd1o5bWk1NVJTS2UzRTN0SFZPbVBVdDRMS3FKLXk5U2s4Y3hNbTduLTNfb0FxYm4xVFR5SGRiUDB0cEtxMUhKWXZldHcwRUp4Q1NPbGZOemhsSDkxSndfa19PWFlZaWh1UGtPT2xhbWo1OEJJQ0tsYTFxNXJiMkJyallEbkpQQU5FNHFmV19WSTk2M2ZKN1VjSE5mMmZkX2w4cHJpenQtTWZSYmdQb0taVHNB?oc=5",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU2MwMnFPdkpvbEVsUS12WE8xQmZGbWtmM0htU1Zvb0pIWG4yelRRYU12d21jQm9UYmlrTExRNnZQMllqNEpPR0tvQ3lyeUgtZG10blRCUDBXbURpZmtDM3lScEltRTFBcWRkaTNfX0luWWNScW5yLVFTNFk4cktUZGxMeXpLRldZRkJzNFpTZ3NWenZwTXJxYklOTUtkaXE0Y1lpVlJVdXVtd3d3NGQ4dg?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-22",
+       "title": "PACK berencana rights issue hingga Rp8,18 trili...",
+       "source": "Pluang",
+       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOU0NzdmxQWG45VDZhY0RTdUJlUUJmQUZ1WHl6SU5XckZBelpMb0lfb2Zhdy1NNGZxa0t0MkQ2d1lBaFlncTdJWlo2b1JOQXpFa2FaaGNtQmgydWlSRFFBYVpvSkNmX2pFazBFbjAzaXRrZ2d5SjBz?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -16106,9 +16166,9 @@
      "price": 1400.0,
      "chg_1d": -0.020979,
      "mcap": 9452156124600.0,
-     "score": -50.6,
+     "score": -50.7,
      "signal": "SELL",
-     "confidence": 0.506,
+     "confidence": 0.507,
      "atr_pct": 0.036135,
      "reasons": [
       "Harga di bawah SMA50",
@@ -20928,20 +20988,50 @@
      ],
      "news": [
       {
-       "date": "2026-12-21",
-       "title": "Abadi Nusantara (PACK) Siap Rights Issue Rp 8,17 Triliun, Harga Pelaksanaan di Rp 150",
-       "source": "kontan.co.id",
-       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdU5Bc3BWdTNYR0t4NnBQQ3AxcEl6UExkRnJMbUZUWHl3T2lOTXIxNUFkMXRXdTktMWJ5M1kyeDdoR2tZc3o4V0hhWXlWeXBNUE9YalNXb2ZGTGp6SUpqeVMtQ04zcmFOUTVqSk1RdENVNmpCclVZaGFHZ0l3bW9HNHBMT1FhRFlXXzcyQmJoWFMwQ29wSjJqTkxTM0FLWmhmaVE3RWhyaVN4cmN4eUZBVlRLeXdnakdw0gGwAUFVX3lxTE4wTk41SE53TnpxaEdTeWg5ZDVpNFM3Zy1nR2U5bWdOTFZ3dThEc3QwTzQ3akVWMkRsTVhDSXZNd20zaHRVYmEyNFBJaFdKRnpKa3VQUTJoOUYwMlZzWkNiSm5uc3NTVUJOOHBJVlJ5WVdoR2hzQklUQUVoRm1DLTZlMFN6Q25hQWtaSmxoczdwRThXTE1kWjlVVHEwTHVkOE90cVFuR1o5OWJZRHhwa1ln?oc=5",
+       "date": "2026-12-22",
+       "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi dan Bayar Utang",
+       "source": "",
+       "link": "https://www.cnbcindonesia.com/market/20261222094754-17-796236/emiten-haji-isam--pack--rights-issue-dana-buat-akuisisi-bayar-utang",
        "categories": [
         "Right issue (dilusi)"
        ],
        "severity": "sedang"
       },
       {
-       "date": "2026-12-18",
-       "title": "Kongsi Haji Isam (PACK) Dapat Restu Rights Issue Rp8,2 Triliun",
+       "date": "2026-12-22",
+       "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akusisi & Bayar Utang",
+       "source": "CNBC Indonesia",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYzdhQzRqclE1M0ZPTnprZVBsemhpbTJ5SkZfMjRLdU53MGQxdThKbkl2cmwzRnhISEVfY3ZuOHJjVHpaTldCMDNEaGtSS3dQQWZLRnh1d1FxUzBkZ1JOb0NIQzBqUkQzeWs3WUw5ZTFoSEVnQ0lMcHE2cXltNEJhS2c1eEpVVjFjaFFTQmlGLUxFNlJBTVdTcDhJU2tXVTFFUFhBWWJzMFZteTNsVDFCOFlSSjdvN2hDY3VvdElXcHp1MVZPSmFF0gHMAUFVX3lxTE5pMVl2d1hoLWtaN0gycGxKS2hhTnM5YmY0X0MzRThWTDh6YkRxdExKaG5mTTdZbi1uNjV0NU9JT0hvQ2dxT2VQZVpqVkV3bTZxVUM0N2NPUzh5N3h3aDFPSUppd3YtWDdoczNpSVZ4OVNkNnE0eEtlV0pCaVV4R1ZIdlZlN1JrMUVVQ1h1OUlkQ1lyTVUzOEpXOW1RSjhYMU9oWF9tWTY5MkZPam5nRXZEMmQyRmlZMUtweTNNS0V4dTZDWU44akhtZGltag?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-22",
+       "title": "PACK Siapkan Rights Issue Rp8,17 Triliun, Mayoritas Dana untuk Akuisisi Denway",
+       "source": "Bisnis.com - Market",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzM4b2hwVFkzMmFQRGJ4NW11MHdDU2JuYk1HRUdfTml1cC1EWDhNRGRWVUNrY2xHQkxOZGJ1YzVGd0JXRWxxT2t6bDJTT01vT2ZpdkM1S1RMTUM1dXkzU3U0UTI1d0ZiRGxrcmdkdWJjY2xtTHY2NEVOUHZEZ0lZQWMxOHNFaG5nbEdhVEtPcUZHUFl0cVJLQ1MxMmxqWVZxLUJQRm43bEI0QklsUlVsamwzN1ZmLXFQNUUxLU9xb0h1LVJ6bHow?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-22",
+       "title": "Rights Issue Kongsi Haji Isam (PACK) di Harga Rp150 per Saham",
        "source": "Bloomberg Technoz",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd1o5bWk1NVJTS2UzRTN0SFZPbVBVdDRMS3FKLXk5U2s4Y3hNbTduLTNfb0FxYm4xVFR5SGRiUDB0cEtxMUhKWXZldHcwRUp4Q1NPbGZOemhsSDkxSndfa19PWFlZaWh1UGtPT2xhbWo1OEJJQ0tsYTFxNXJiMkJyallEbkpQQU5FNHFmV19WSTk2M2ZKN1VjSE5mMmZkX2w4cHJpenQtTWZSYmdQb0taVHNB?oc=5",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU2MwMnFPdkpvbEVsUS12WE8xQmZGbWtmM0htU1Zvb0pIWG4yelRRYU12d21jQm9UYmlrTExRNnZQMllqNEpPR0tvQ3lyeUgtZG10blRCUDBXbURpZmtDM3lScEltRTFBcWRkaTNfX0luWWNScW5yLVFTNFk4cktUZGxMeXpLRldZRkJzNFpTZ3NWenZwTXJxYklOTUtkaXE0Y1lpVlJVdXVtd3d3NGQ4dg?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-22",
+       "title": "PACK berencana rights issue hingga Rp8,18 trili...",
+       "source": "Pluang",
+       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOU0NzdmxQWG45VDZhY0RTdUJlUUJmQUZ1WHl6SU5XckZBelpMb0lfb2Zhdy1NNGZxa0t0MkQ2d1lBaFlncTdJWlo2b1JOQXpFa2FaaGNtQmgydWlSRFFBYVpvSkNmX2pFazBFbjAzaXRrZ2d5SjBz?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -23325,7 +23415,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -1.7,
+    "score": -1.8,
     "signal": "HOLD"
    },
    "long": {
@@ -24722,20 +24812,50 @@
    "div_yield": 0.0,
    "news": [
     {
-     "date": "2026-12-21",
-     "title": "Abadi Nusantara (PACK) Siap Rights Issue Rp 8,17 Triliun, Harga Pelaksanaan di Rp 150",
-     "source": "kontan.co.id",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdU5Bc3BWdTNYR0t4NnBQQ3AxcEl6UExkRnJMbUZUWHl3T2lOTXIxNUFkMXRXdTktMWJ5M1kyeDdoR2tZc3o4V0hhWXlWeXBNUE9YalNXb2ZGTGp6SUpqeVMtQ04zcmFOUTVqSk1RdENVNmpCclVZaGFHZ0l3bW9HNHBMT1FhRFlXXzcyQmJoWFMwQ29wSjJqTkxTM0FLWmhmaVE3RWhyaVN4cmN4eUZBVlRLeXdnakdw0gGwAUFVX3lxTE4wTk41SE53TnpxaEdTeWg5ZDVpNFM3Zy1nR2U5bWdOTFZ3dThEc3QwTzQ3akVWMkRsTVhDSXZNd20zaHRVYmEyNFBJaFdKRnpKa3VQUTJoOUYwMlZzWkNiSm5uc3NTVUJOOHBJVlJ5WVdoR2hzQklUQUVoRm1DLTZlMFN6Q25hQWtaSmxoczdwRThXTE1kWjlVVHEwTHVkOE90cVFuR1o5OWJZRHhwa1ln?oc=5",
+     "date": "2026-12-22",
+     "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi dan Bayar Utang",
+     "source": "",
+     "link": "https://www.cnbcindonesia.com/market/20261222094754-17-796236/emiten-haji-isam--pack--rights-issue-dana-buat-akuisisi-bayar-utang",
      "categories": [
       "Right issue (dilusi)"
      ],
      "severity": "sedang"
     },
     {
-     "date": "2026-12-18",
-     "title": "Kongsi Haji Isam (PACK) Dapat Restu Rights Issue Rp8,2 Triliun",
+     "date": "2026-12-22",
+     "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akusisi & Bayar Utang",
+     "source": "CNBC Indonesia",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYzdhQzRqclE1M0ZPTnprZVBsemhpbTJ5SkZfMjRLdU53MGQxdThKbkl2cmwzRnhISEVfY3ZuOHJjVHpaTldCMDNEaGtSS3dQQWZLRnh1d1FxUzBkZ1JOb0NIQzBqUkQzeWs3WUw5ZTFoSEVnQ0lMcHE2cXltNEJhS2c1eEpVVjFjaFFTQmlGLUxFNlJBTVdTcDhJU2tXVTFFUFhBWWJzMFZteTNsVDFCOFlSSjdvN2hDY3VvdElXcHp1MVZPSmFF0gHMAUFVX3lxTE5pMVl2d1hoLWtaN0gycGxKS2hhTnM5YmY0X0MzRThWTDh6YkRxdExKaG5mTTdZbi1uNjV0NU9JT0hvQ2dxT2VQZVpqVkV3bTZxVUM0N2NPUzh5N3h3aDFPSUppd3YtWDdoczNpSVZ4OVNkNnE0eEtlV0pCaVV4R1ZIdlZlN1JrMUVVQ1h1OUlkQ1lyTVUzOEpXOW1RSjhYMU9oWF9tWTY5MkZPam5nRXZEMmQyRmlZMUtweTNNS0V4dTZDWU44akhtZGltag?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-22",
+     "title": "PACK Siapkan Rights Issue Rp8,17 Triliun, Mayoritas Dana untuk Akuisisi Denway",
+     "source": "Bisnis.com - Market",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzM4b2hwVFkzMmFQRGJ4NW11MHdDU2JuYk1HRUdfTml1cC1EWDhNRGRWVUNrY2xHQkxOZGJ1YzVGd0JXRWxxT2t6bDJTT01vT2ZpdkM1S1RMTUM1dXkzU3U0UTI1d0ZiRGxrcmdkdWJjY2xtTHY2NEVOUHZEZ0lZQWMxOHNFaG5nbEdhVEtPcUZHUFl0cVJLQ1MxMmxqWVZxLUJQRm43bEI0QklsUlVsamwzN1ZmLXFQNUUxLU9xb0h1LVJ6bHow?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-22",
+     "title": "Rights Issue Kongsi Haji Isam (PACK) di Harga Rp150 per Saham",
      "source": "Bloomberg Technoz",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd1o5bWk1NVJTS2UzRTN0SFZPbVBVdDRMS3FKLXk5U2s4Y3hNbTduLTNfb0FxYm4xVFR5SGRiUDB0cEtxMUhKWXZldHcwRUp4Q1NPbGZOemhsSDkxSndfa19PWFlZaWh1UGtPT2xhbWo1OEJJQ0tsYTFxNXJiMkJyallEbkpQQU5FNHFmV19WSTk2M2ZKN1VjSE5mMmZkX2w4cHJpenQtTWZSYmdQb0taVHNB?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU2MwMnFPdkpvbEVsUS12WE8xQmZGbWtmM0htU1Zvb0pIWG4yelRRYU12d21jQm9UYmlrTExRNnZQMllqNEpPR0tvQ3lyeUgtZG10blRCUDBXbURpZmtDM3lScEltRTFBcWRkaTNfX0luWWNScW5yLVFTNFk4cktUZGxMeXpLRldZRkJzNFpTZ3NWenZwTXJxYklOTUtkaXE0Y1lpVlJVdXVtd3d3NGQ4dg?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-22",
+     "title": "PACK berencana rights issue hingga Rp8,18 trili...",
+     "source": "Pluang",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOU0NzdmxQWG45VDZhY0RTdUJlUUJmQUZ1WHl6SU5XckZBelpMb0lfb2Zhdy1NNGZxa0t0MkQ2d1lBaFlncTdJWlo2b1JOQXpFa2FaaGNtQmgydWlSRFFBYVpvSkNmX2pFazBFbjAzaXRrZ2d5SjBz?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
@@ -24976,7 +25096,7 @@
     "signal": "STRONG SELL"
    },
    "medium": {
-    "score": -50.6,
+    "score": -50.7,
     "signal": "SELL"
    },
    "long": {
@@ -26757,8 +26877,8 @@
      "items": 100
     },
     "https://www.kabarbursa.com/feed/insight-emiten.xml": {
-     "status": "HTTP 415",
-     "items": 0
+     "status": "OK",
+     "items": 50
     },
     "https://www.antaranews.com/rss/ekonomi-bursa.xml": {
      "status": "OK",
@@ -26774,19 +26894,68 @@
     }
    },
    "google": {
-    "ok": 95,
-    "fail": 2,
-    "items": 9451,
-    "errors": {
-     "HTTP 429": 2
-    }
+    "ok": 97,
+    "fail": 0,
+    "items": 9648
    },
    "skipped_budget": 0,
-   "recent_items": 913,
+   "recent_items": 949,
    "stocks_flagged": 10,
-   "seconds": 77
+   "seconds": 83
   },
   "items": {
+   "PACK": [
+    {
+     "date": "2026-12-22",
+     "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi dan Bayar Utang",
+     "source": "",
+     "link": "https://www.cnbcindonesia.com/market/20261222094754-17-796236/emiten-haji-isam--pack--rights-issue-dana-buat-akuisisi-bayar-utang",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-22",
+     "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akusisi & Bayar Utang",
+     "source": "CNBC Indonesia",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYzdhQzRqclE1M0ZPTnprZVBsemhpbTJ5SkZfMjRLdU53MGQxdThKbkl2cmwzRnhISEVfY3ZuOHJjVHpaTldCMDNEaGtSS3dQQWZLRnh1d1FxUzBkZ1JOb0NIQzBqUkQzeWs3WUw5ZTFoSEVnQ0lMcHE2cXltNEJhS2c1eEpVVjFjaFFTQmlGLUxFNlJBTVdTcDhJU2tXVTFFUFhBWWJzMFZteTNsVDFCOFlSSjdvN2hDY3VvdElXcHp1MVZPSmFF0gHMAUFVX3lxTE5pMVl2d1hoLWtaN0gycGxKS2hhTnM5YmY0X0MzRThWTDh6YkRxdExKaG5mTTdZbi1uNjV0NU9JT0hvQ2dxT2VQZVpqVkV3bTZxVUM0N2NPUzh5N3h3aDFPSUppd3YtWDdoczNpSVZ4OVNkNnE0eEtlV0pCaVV4R1ZIdlZlN1JrMUVVQ1h1OUlkQ1lyTVUzOEpXOW1RSjhYMU9oWF9tWTY5MkZPam5nRXZEMmQyRmlZMUtweTNNS0V4dTZDWU44akhtZGltag?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-22",
+     "title": "PACK Siapkan Rights Issue Rp8,17 Triliun, Mayoritas Dana untuk Akuisisi Denway",
+     "source": "Bisnis.com - Market",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzM4b2hwVFkzMmFQRGJ4NW11MHdDU2JuYk1HRUdfTml1cC1EWDhNRGRWVUNrY2xHQkxOZGJ1YzVGd0JXRWxxT2t6bDJTT01vT2ZpdkM1S1RMTUM1dXkzU3U0UTI1d0ZiRGxrcmdkdWJjY2xtTHY2NEVOUHZEZ0lZQWMxOHNFaG5nbEdhVEtPcUZHUFl0cVJLQ1MxMmxqWVZxLUJQRm43bEI0QklsUlVsamwzN1ZmLXFQNUUxLU9xb0h1LVJ6bHow?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-22",
+     "title": "Rights Issue Kongsi Haji Isam (PACK) di Harga Rp150 per Saham",
+     "source": "Bloomberg Technoz",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU2MwMnFPdkpvbEVsUS12WE8xQmZGbWtmM0htU1Zvb0pIWG4yelRRYU12d21jQm9UYmlrTExRNnZQMllqNEpPR0tvQ3lyeUgtZG10blRCUDBXbURpZmtDM3lScEltRTFBcWRkaTNfX0luWWNScW5yLVFTNFk4cktUZGxMeXpLRldZRkJzNFpTZ3NWenZwTXJxYklOTUtkaXE0Y1lpVlJVdXVtd3d3NGQ4dg?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-22",
+     "title": "PACK berencana rights issue hingga Rp8,18 trili...",
+     "source": "Pluang",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOU0NzdmxQWG45VDZhY0RTdUJlUUJmQUZ1WHl6SU5XckZBelpMb0lfb2Zhdy1NNGZxa0t0MkQ2d1lBaFlncTdJWlo2b1JOQXpFa2FaaGNtQmgydWlSRFFBYVpvSkNmX2pFazBFbjAzaXRrZ2d5SjBz?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    }
+   ],
    "DSSA": [
     {
      "date": "2026-12-20",
@@ -26935,28 +27104,6 @@
      "title": "PTRO Siapkan Rights Issue 168,1 Juta Saham",
      "source": "Ajaib",
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ2FnVGtfc2JiU0ljSEhCX0lSNzNPUm15U0V0ZWs4WDE3X1QzNkxsYmZsX181Tkx0U3p0MHdJODJnVGRUeWMzQkpZUkkzM3l6Y3plcXhaMGFqTlRQUnBIQ0tIaXA0ZUZmY1dmUVYwbW1OLTZYdE03cHI5ckI3ek5mZ0hR?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    }
-   ],
-   "PACK": [
-    {
-     "date": "2026-12-21",
-     "title": "Abadi Nusantara (PACK) Siap Rights Issue Rp 8,17 Triliun, Harga Pelaksanaan di Rp 150",
-     "source": "kontan.co.id",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdU5Bc3BWdTNYR0t4NnBQQ3AxcEl6UExkRnJMbUZUWHl3T2lOTXIxNUFkMXRXdTktMWJ5M1kyeDdoR2tZc3o4V0hhWXlWeXBNUE9YalNXb2ZGTGp6SUpqeVMtQ04zcmFOUTVqSk1RdENVNmpCclVZaGFHZ0l3bW9HNHBMT1FhRFlXXzcyQmJoWFMwQ29wSjJqTkxTM0FLWmhmaVE3RWhyaVN4cmN4eUZBVlRLeXdnakdw0gGwAUFVX3lxTE4wTk41SE53TnpxaEdTeWg5ZDVpNFM3Zy1nR2U5bWdOTFZ3dThEc3QwTzQ3akVWMkRsTVhDSXZNd20zaHRVYmEyNFBJaFdKRnpKa3VQUTJoOUYwMlZzWkNiSm5uc3NTVUJOOHBJVlJ5WVdoR2hzQklUQUVoRm1DLTZlMFN6Q25hQWtaSmxoczdwRThXTE1kWjlVVHEwTHVkOE90cVFuR1o5OWJZRHhwa1ln?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-18",
-     "title": "Kongsi Haji Isam (PACK) Dapat Restu Rights Issue Rp8,2 Triliun",
-     "source": "Bloomberg Technoz",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd1o5bWk1NVJTS2UzRTN0SFZPbVBVdDRMS3FKLXk5U2s4Y3hNbTduLTNfb0FxYm4xVFR5SGRiUDB0cEtxMUhKWXZldHcwRUp4Q1NPbGZOemhsSDkxSndfa19PWFlZaWh1UGtPT2xhbWo1OEJJQ0tsYTFxNXJiMkJyallEbkpQQU5FNHFmV19WSTk2M2ZKN1VjSE5mMmZkX2w4cHJpenQtTWZSYmdQb0taVHNB?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
