@@ -2371,5 +2371,23 @@
   "rev_growth": 0.013,
   "shares": 80303054344.0,
   "ts": "2026-12-17T03:25:26"
+ },
+ "BIKE.JK": {
+  "name": "PT Bhineka Inovasi Ketahanan Energi Tbk",
+  "sector": "Consumer Cyclical",
+  "industry": "Leisure",
+  "pe": null,
+  "pb": 664.4566,
+  "roe": -1.71367,
+  "der": null,
+  "div_yield_raw": 0.0,
+  "eps_ttm": -83.12,
+  "bvps": 6.938,
+  "fin_currency": "IDR",
+  "v": 3,
+  "eps_growth": null,
+  "rev_growth": -0.827,
+  "shares": 1293916404.0,
+  "ts": "2026-12-23T17:31:21"
  }
 }
