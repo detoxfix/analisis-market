@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23 02:59",
+ "generated_at": "2026-12-23 10:28",
  "as_of": "2026-12-22",
  "demo": false,
  "data_status": {
@@ -9,8 +9,8 @@
   "stale": false,
   "text": null,
   "hourly": {
-   "filled": 801,
-   "date": "2026-12-22"
+   "filled": 0,
+   "date": null
   }
  },
  "params": {
@@ -31,12 +31,18 @@
   }
  },
  "market": {
-  "bench": 5186.450195,
-  "bench_chg": -0.001037,
+  "bench": 5191.832031,
+  "bench_chg": 6.4e-05,
   "regime": "Bearish",
   "universe": 95,
   "scanned": 868,
   "series": [
+   [
+    "2026-06-19",
+    6177.14,
+    6735.11,
+    7843.61
+   ],
    [
     "2026-06-22",
     6116.69,
@@ -810,12 +816,6 @@
     5191.83,
     5264.15,
     6257.78
-   ],
-   [
-    "2026-12-22",
-    5186.45,
-    5249.36,
-    6242.3
    ]
   ],
   "above_sma50": false,
@@ -1076,18 +1076,7 @@
       "RSI 79 kurang mendukung (lemah/jenuh beli)",
       "IHSG di bawah EMA20 (pasar lemah)"
      ],
-     "news": [
-      {
-       "date": "2026-12-20",
-       "title": "Emiten Hapsoro RATU Bakal Private Placement, Potensi Dilusi Capai 9,09%",
-       "source": "Fenesia Media Digital",
-       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNnRfWjlwYWlhTS14RWVac3hfSnI2MV9oRk5KRTFiTFRUMHI2VTZScWdJZldaNkRxSTdGT1hUZTNsVjNhWkF1MVNZampIRTJBWUY4NmxVNGdWaUh5TzZlbGRCaXFkSXJwVG0wT3dSQjZ4bWFXQWE5SzNNQjVSQXg5OUZ1bjRBeTFCanFUS3FDVklKTHfSAZgBQVVfeXFMUHd5N2xyNENxcVNwYjljYVlydUxZSnhndS1fY3JsMlozX1N0bmR4STBHMU5acUNZb295TTVTYjloWEZLY1pPNFJNUGpiM3dGNmt3YW0xMVlJZnRTRTJjOHZ6MUVNTFNPbXZiMFczb204VkdLWEFHZk5HWmgzTVFDT1F2STd4SWRkaXZoaC10Zk1pajZqUUdnOGU?oc=5",
-       "categories": [
-        "Private placement (dilusi)"
-       ],
-       "severity": "sedang"
-      }
-     ],
+     "news": null,
      "foreign_5d": -3530173500.0,
      "foreign_20d": -21790482000.0,
      "foreign_20d_pct": -0.040293,
@@ -1549,6 +1538,16 @@
       },
       {
        "date": "2026-12-18",
+       "title": "PTRO milik Prajogo Pangestu siapkan rights issue 168,1 juta saham",
+       "source": "IDNFinancials",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa256UWtCeUhQTURKWTl5WWZ1NG1Ybzd1RXQyU0FZSEI0QVMzdmNKaU1SeFE4c2FiUzhTcFhfRWNXVjdUM3JvUHZDYnZEQzJPc0NLOTJLOTlrRUdwYnRXS3dnRkJzTWpER0dSV3c2VUxrUFZBbHJXM3k1QmlQcjgzZUVsVlZvOW9TSUV1YmpzYTU3dXdSMk9OWmVQUUNTTE9RWDZjakF6cVRwdVF3eTNUWg?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-18",
        "title": "Tambah Modal Kerja, PTRO Bakal Menggelar Rights Issue",
        "source": "KONTAN",
        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdE85YkVteklNRFF6dVBEaENOMUNEUmJua3V1bjdKX09tU1Zzc2NqcW0zSjVVTWQ0a2o0bW9zemRnOG1ITjhPNm9ZZGlkai1COE5lYVZpcG1WQ0hNV0pZcmxQUEdGc0hSZm1Gc09RZlQ2bURzaTNVWHRWdVJNMzFYcW9TN2lUSVVNVjl4NktYdw?oc=5",
@@ -1562,16 +1561,6 @@
        "title": "PTRO Right Issue 168 Juta Saham Baru, Intip Profil hingga Rangkaian Aksi Korporasinya",
        "source": "TradingView",
        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nd3g5MTEtaFdOS2owRnllSEdpWmU0dU5DdlBRLUM5VzFTeUVnUkZQaWRTOFlTTjBYMV81aEwwT2dMWlhXWjI5eUJoMm5udXluU01fR2EzMkxmd0ZKUVRKNGF3RlA1QQ?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-17",
-       "title": "PTRO milik Prajogo Pangestu siapkan rights issue 168,1 juta saham",
-       "source": "IDNFinancials",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR25ja245cjdzWkZxRC1fYldyd29iTl9KRGU0RVRyQzdJbFdlMTdsRm92MGdWa1o4bGdvNHJVT2tGcTRENWh1eWktYkhmbWQ2bUpUMDR6Z2tPc3J2QTBrV1c3VmtOYVBSTFVRY3V0T2t5RE5VeU4tZTYydVlkeDJTVHdPbjY1U0VBRTRjYzYyNHJVMGNfMjZUQ0NndVJ5RmxEYWozZkJKX3U0OFFaNVE?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -2400,6 +2389,16 @@
      "risks": [],
      "news": [
       {
+       "date": "2026-12-23",
+       "title": "PACK Siapkan Rights Issue Rp8,2 Triliun, Terbitkan 54,5 Miliar Saham Baru",
+       "source": "Industry.co.id",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0Nia05zNy00Q3BiTk1VU3lNSTA5QlNXLV9uUmxpV2JBaXdVa0JwemFJcFlVaWJoZUZabW9ZajhaS2IwbXZmSjdKNFlGcHJTN2E5V19sOVR1LTJZVGhXdDA5VHFIbnYwZWJJV0RqSzhyVHJKcTc1VEpWUkJIYk5ONmlvRHlwaHVyRV8tclBTNGdVNWQ5WTJ1Ykd2SlZLem81TFBUX19oQV81ZUlpdUxWMw?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
        "date": "2026-12-22",
        "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi dan Bayar Utang",
        "source": "",
@@ -2414,16 +2413,6 @@
        "title": "PACK Siapkan Rights Issue Rp8,17 Triliun, Mayoritas Dana untuk Akuisisi Denway",
        "source": "Bisnis.com - Market",
        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzM4b2hwVFkzMmFQRGJ4NW11MHdDU2JuYk1HRUdfTml1cC1EWDhNRGRWVUNrY2xHQkxOZGJ1YzVGd0JXRWxxT2t6bDJTT01vT2ZpdkM1S1RMTUM1dXkzU3U0UTI1d0ZiRGxrcmdkdWJjY2xtTHY2NEVOUHZEZ0lZQWMxOHNFaG5nbEdhVEtPcUZHUFl0cVJLQ1MxMmxqWVZxLUJQRm43bEI0QklsUlVsamwzN1ZmLXFQNUUxLU9xb0h1LVJ6bHow?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-22",
-       "title": "Emiten Haji Isam PACK Siapkan Rights Issue Rp8,17 Triliun, Dana Sebagaian untuk Lunasi Pinjaman ke EEP",
-       "source": "Warta Ekonomi",
-       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVklZeTUtODBXNVRhMmpOaUJ6TXdPSHJadkt0b2liMk9QaS14RzZtb3hlSzhuMXJ2VXpHYXc3dGVZUzZZRVVOY1FmemxDLWFfTndlQTh6d2VEb0VwOE55U21ldUJBTlM5RmRtY2dFQ0FzZzVDUmdxY1JJR2ItZDFtN2JRTDhtV0djeVpxSUJzQlEtd1hMaFZ5dGhpWE5RMkl6MjNlTHIwcnV3ZTdZSGw4Tk1PTGFURnlNWUZZdVNkWnlVcGpmZFFPbVRZUWQ4REs3MlVOY9IB2gFBVV95cUxQd3l5STZoNWNNUnQ1ellCLW9CV1hUdEJSVkEyT3Zna0lSYVNIY2JvZElRWTU5R0ZXNUJ3alkxQTBwMzBmUi13Vmd0ZTZEMl84b09sX1VqTmE5MDg3ME5qQ3BxWWo3OU5HbHBUbkRYSkhZOC1ncTFxcDBrM2pOWUdBSU9NaUQxbjJPTkRFOXA4cmNQandoc2dEbF9hRFRLaXRGVDRjLU91NHMtajNsZnFBaXFPRW8xcUJzZGlVSW9lM2hUMG91azJtVHpKc1dYOFRwR0FEMGxsYkxZQQ?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -2804,100 +2793,6 @@
       2890.0,
       2870.0,
       2800.0
-     ]
-    },
-    {
-     "ticker": "VKTR.JK",
-     "code": "VKTR",
-     "name": "PT VKTR Teknologi Mobilitas Tbk",
-     "sector": "Consumer Cyclical",
-     "horizon": "short",
-     "price": 222.0,
-     "chg_1d": -0.017699,
-     "mcap": 13042500000000.0,
-     "score": -73.5,
-     "signal": "STRONG SELL",
-     "confidence": 0.735,
-     "atr_pct": 0.118264,
-     "reasons": [
-      "Harga di bawah EMA20 (tren pendek turun)",
-      "EMA9 di bawah EMA20 (dead cross pendek)",
-      "Volume 1.7x rata-rata pada hari turun (distribusi)"
-     ],
-     "risks": [],
-     "news": null,
-     "foreign_5d": 3497967800.0,
-     "foreign_20d": -7571174400.0,
-     "foreign_20d_pct": -0.004898,
-     "foreign_days": 20,
-     "foreign_last": "2026-11-20",
-     "action": "Jual seluruh posisi",
-     "sell_portion": 1.0,
-     "sell_zone_low": 222.0,
-     "sell_zone_high": 234.0,
-     "breakdown_level": 216.0,
-     "when_sell": "Jual saat pantulan (rebound) ke area jual pada T+1/T+2; jangan menunggu. Jangan buka posisi beli baru selama sinyal SELL.",
-     "spark": [
-      636.61,
-      664.81,
-      672.87,
-      664.81,
-      672.87,
-      670.0,
-      625.0,
-      645.0,
-      635.0,
-      570.0,
-      500.0,
-      440.0,
-      374.0,
-      348.0,
-      336.0,
-      360.0,
-      342.0,
-      400.0,
-      372.0,
-      346.0,
-      322.0,
-      300.0,
-      280.0,
-      284.0,
-      266.0,
-      248.0,
-      242.0,
-      232.0,
-      230.0,
-      248.0,
-      256.0,
-      320.0,
-      354.0,
-      330.0,
-      342.0,
-      326.0,
-      304.0,
-      284.0,
-      304.0,
-      292.0,
-      278.0,
-      302.0,
-      300.0,
-      314.0,
-      324.0,
-      316.0,
-      316.0,
-      306.0,
-      292.0,
-      302.0,
-      288.0,
-      296.0,
-      280.0,
-      262.0,
-      244.0,
-      228.0,
-      232.0,
-      216.0,
-      226.0,
-      222.0
      ]
     },
     {
@@ -3690,7 +3585,7 @@
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
-      "Volume 1.7x rata-rata pada hari turun (distribusi)"
+      "Volume 1.6x rata-rata pada hari turun (distribusi)"
      ],
      "risks": [
       "RSI 29 di zona momentum sehat"
@@ -5471,6 +5366,100 @@
       4430.0,
       4610.0,
       4640.0
+     ]
+    },
+    {
+     "ticker": "VKTR.JK",
+     "code": "VKTR",
+     "name": "PT VKTR Teknologi Mobilitas Tbk",
+     "sector": "Consumer Cyclical",
+     "horizon": "short",
+     "price": 222.0,
+     "chg_1d": -0.017699,
+     "mcap": 13042500000000.0,
+     "score": -58.5,
+     "signal": "SELL",
+     "confidence": 0.585,
+     "atr_pct": 0.118264,
+     "reasons": [
+      "Harga di bawah EMA20 (tren pendek turun)",
+      "EMA9 di bawah EMA20 (dead cross pendek)",
+      "IHSG di bawah EMA20 (pasar lemah)"
+     ],
+     "risks": [],
+     "news": null,
+     "foreign_5d": 3497967800.0,
+     "foreign_20d": -7571174400.0,
+     "foreign_20d_pct": -0.004898,
+     "foreign_days": 20,
+     "foreign_last": "2026-11-20",
+     "action": "Kurangi 50% posisi",
+     "sell_portion": 0.5,
+     "sell_zone_low": 222.0,
+     "sell_zone_high": 234.0,
+     "breakdown_level": 216.0,
+     "when_sell": "Kurangi saat pantulan ke area jual. Sisa posisi: cut loss bila close di bawah level breakdown. Jangan buka posisi beli baru selama sinyal SELL.",
+     "spark": [
+      636.61,
+      664.81,
+      672.87,
+      664.81,
+      672.87,
+      670.0,
+      625.0,
+      645.0,
+      635.0,
+      570.0,
+      500.0,
+      440.0,
+      374.0,
+      348.0,
+      336.0,
+      360.0,
+      342.0,
+      400.0,
+      372.0,
+      346.0,
+      322.0,
+      300.0,
+      280.0,
+      284.0,
+      266.0,
+      248.0,
+      242.0,
+      232.0,
+      230.0,
+      248.0,
+      256.0,
+      320.0,
+      354.0,
+      330.0,
+      342.0,
+      326.0,
+      304.0,
+      284.0,
+      304.0,
+      292.0,
+      278.0,
+      302.0,
+      300.0,
+      314.0,
+      324.0,
+      316.0,
+      316.0,
+      306.0,
+      292.0,
+      302.0,
+      288.0,
+      296.0,
+      280.0,
+      262.0,
+      244.0,
+      228.0,
+      232.0,
+      216.0,
+      226.0,
+      222.0
      ]
     },
     {
@@ -8010,7 +7999,7 @@
       "IHSG di bawah EMA20 (pasar lemah)"
      ],
      "risks": [
-      "Volume 4.2x rata-rata pada hari naik (akumulasi)"
+      "Volume 4.3x rata-rata pada hari naik (akumulasi)"
      ],
      "news": null,
      "foreign_5d": -25505312500.0,
@@ -8539,7 +8528,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 22: tren naik kuat",
-      "Outperform IHSG +16.4% (3 bulan)"
+      "Outperform IHSG +16.3% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -8649,7 +8638,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 23: tren naik kuat",
-      "Outperform IHSG +26.1% (3 bulan)"
+      "Outperform IHSG +26.0% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -8759,7 +8748,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 23: tren naik kuat",
-      "Outperform IHSG +23.2% (3 bulan)"
+      "Outperform IHSG +23.1% (3 bulan)"
      ],
      "risks": [],
      "news": [
@@ -8880,7 +8869,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 26: tren naik kuat",
-      "Outperform IHSG +19.0% (3 bulan)"
+      "Outperform IHSG +18.9% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -8989,7 +8978,7 @@
      "atr_pct": 0.032313,
      "reasons": [
       "Harga di atas SMA50",
-      "Outperform IHSG +18.3% (3 bulan)",
+      "Outperform IHSG +18.2% (3 bulan)",
       "MACD di atas sinyal & di atas nol"
      ],
      "risks": [],
@@ -9099,7 +9088,7 @@
      "atr_pct": 0.026535,
      "reasons": [
       "Harga di atas SMA50",
-      "Outperform IHSG +23.5% (3 bulan)",
+      "Outperform IHSG +23.4% (3 bulan)",
       "RSI 50 di rezim bullish"
      ],
      "risks": [],
@@ -9209,7 +9198,7 @@
      "atr_pct": 0.030367,
      "reasons": [
       "Harga di atas SMA50",
-      "Outperform IHSG +22.8% (3 bulan)",
+      "Outperform IHSG +22.7% (3 bulan)",
       "RSI 51 di rezim bullish"
      ],
      "risks": [],
@@ -9319,7 +9308,7 @@
      "atr_pct": 0.021935,
      "reasons": [
       "Harga di atas SMA50",
-      "Outperform IHSG +20.3% (3 bulan)",
+      "Outperform IHSG +20.2% (3 bulan)",
       "RSI 59 di rezim bullish"
      ],
      "risks": [],
@@ -9541,7 +9530,7 @@
      "atr_pct": 0.027686,
      "reasons": [
       "Harga di atas SMA50",
-      "Outperform IHSG +17.6% (3 bulan)",
+      "Outperform IHSG +17.5% (3 bulan)",
       "RSI 52 di rezim bullish"
      ],
      "risks": [],
@@ -9651,7 +9640,7 @@
      "atr_pct": 0.026802,
      "reasons": [
       "Harga di atas SMA50",
-      "Outperform IHSG +16.5% (3 bulan)",
+      "Outperform IHSG +16.4% (3 bulan)",
       "RSI 53 di rezim bullish"
      ],
      "risks": [],
@@ -9762,7 +9751,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 22: tren naik kuat",
-      "Outperform IHSG +15.3% (3 bulan)"
+      "Outperform IHSG +15.2% (3 bulan)"
      ],
      "risks": [
       "Struktur MA menengah melemah"
@@ -11018,9 +11007,9 @@
      "price": 1110.0,
      "chg_1d": -0.013333,
      "mcap": 27901216689720.0,
-     "score": -98.0,
+     "score": -98.2,
      "signal": "STRONG SELL",
-     "confidence": 0.98,
+     "confidence": 0.982,
      "atr_pct": 0.04287,
      "reasons": [
       "Harga di bawah SMA50",
@@ -11112,9 +11101,9 @@
      "price": 785.0,
      "chg_1d": 0.00641,
      "mcap": 32934089061085.0,
-     "score": -92.5,
+     "score": -92.7,
      "signal": "STRONG SELL",
-     "confidence": 0.925,
+     "confidence": 0.927,
      "atr_pct": 0.039148,
      "reasons": [
       "Harga di bawah SMA50",
@@ -11206,9 +11195,9 @@
      "price": 2530.0,
      "chg_1d": -0.007843,
      "mcap": 60797834754250.0,
-     "score": -92.0,
+     "score": -92.1,
      "signal": "STRONG SELL",
-     "confidence": 0.92,
+     "confidence": 0.921,
      "atr_pct": 0.031726,
      "reasons": [
       "Harga di bawah SMA50",
@@ -11582,9 +11571,9 @@
      "price": 1175.0,
      "chg_1d": -0.016736,
      "mcap": 23586332655000.0,
-     "score": -89.3,
+     "score": -89.4,
      "signal": "STRONG SELL",
-     "confidence": 0.893,
+     "confidence": 0.894,
      "atr_pct": 0.035839,
      "reasons": [
       "Harga di bawah SMA50",
@@ -11676,9 +11665,9 @@
      "price": 915.0,
      "chg_1d": -0.005435,
      "mcap": 12713101471635.0,
-     "score": -86.2,
+     "score": -86.3,
      "signal": "STRONG SELL",
-     "confidence": 0.862,
+     "confidence": 0.863,
      "atr_pct": 0.032035,
      "reasons": [
       "Harga di bawah SMA50",
@@ -12283,6 +12272,16 @@
      "risks": [],
      "news": [
       {
+       "date": "2026-12-23",
+       "title": "PACK Siapkan Rights Issue Rp8,2 Triliun, Terbitkan 54,5 Miliar Saham Baru",
+       "source": "Industry.co.id",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0Nia05zNy00Q3BiTk1VU3lNSTA5QlNXLV9uUmxpV2JBaXdVa0JwemFJcFlVaWJoZUZabW9ZajhaS2IwbXZmSjdKNFlGcHJTN2E5V19sOVR1LTJZVGhXdDA5VHFIbnYwZWJJV0RqSzhyVHJKcTc1VEpWUkJIYk5ONmlvRHlwaHVyRV8tclBTNGdVNWQ5WTJ1Ykd2SlZLem81TFBUX19oQV81ZUlpdUxWMw?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
        "date": "2026-12-22",
        "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi dan Bayar Utang",
        "source": "",
@@ -12297,16 +12296,6 @@
        "title": "PACK Siapkan Rights Issue Rp8,17 Triliun, Mayoritas Dana untuk Akuisisi Denway",
        "source": "Bisnis.com - Market",
        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzM4b2hwVFkzMmFQRGJ4NW11MHdDU2JuYk1HRUdfTml1cC1EWDhNRGRWVUNrY2xHQkxOZGJ1YzVGd0JXRWxxT2t6bDJTT01vT2ZpdkM1S1RMTUM1dXkzU3U0UTI1d0ZiRGxrcmdkdWJjY2xtTHY2NEVOUHZEZ0lZQWMxOHNFaG5nbEdhVEtPcUZHUFl0cVJLQ1MxMmxqWVZxLUJQRm43bEI0QklsUlVsamwzN1ZmLXFQNUUxLU9xb0h1LVJ6bHow?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-22",
-       "title": "Emiten Haji Isam PACK Siapkan Rights Issue Rp8,17 Triliun, Dana Sebagaian untuk Lunasi Pinjaman ke EEP",
-       "source": "Warta Ekonomi",
-       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVklZeTUtODBXNVRhMmpOaUJ6TXdPSHJadkt0b2liMk9QaS14RzZtb3hlSzhuMXJ2VXpHYXc3dGVZUzZZRVVOY1FmemxDLWFfTndlQTh6d2VEb0VwOE55U21ldUJBTlM5RmRtY2dFQ0FzZzVDUmdxY1JJR2ItZDFtN2JRTDhtV0djeVpxSUJzQlEtd1hMaFZ5dGhpWE5RMkl6MjNlTHIwcnV3ZTdZSGw4Tk1PTGFURnlNWUZZdVNkWnlVcGpmZFFPbVRZUWQ4REs3MlVOY9IB2gFBVV95cUxQd3l5STZoNWNNUnQ1ellCLW9CV1hUdEJSVkEyT3Zna0lSYVNIY2JvZElRWTU5R0ZXNUJ3alkxQTBwMzBmUi13Vmd0ZTZEMl84b09sX1VqTmE5MDg3ME5qQ3BxWWo3OU5HbHBUbkRYSkhZOC1ncTFxcDBrM2pOWUdBSU9NaUQxbjJPTkRFOXA4cmNQandoc2dEbF9hRFRLaXRGVDRjLU91NHMtajNsZnFBaXFPRW8xcUJzZGlVSW9lM2hUMG91azJtVHpKc1dYOFRwR0FEMGxsYkxZQQ?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -12615,9 +12604,9 @@
      "price": 1445.0,
      "chg_1d": 0.003472,
      "mcap": 35967182567880.0,
-     "score": -81.2,
+     "score": -81.4,
      "signal": "STRONG SELL",
-     "confidence": 0.812,
+     "confidence": 0.814,
      "atr_pct": 0.026942,
      "reasons": [
       "Harga di bawah SMA50",
@@ -12625,7 +12614,7 @@
       "ADX 26: tren turun kuat"
      ],
      "risks": [
-      "Outperform IHSG +1.6% (3 bulan)"
+      "Outperform IHSG +1.5% (3 bulan)"
      ],
      "news": [
       {
@@ -12722,9 +12711,9 @@
      "price": 466.0,
      "chg_1d": -0.008511,
      "mcap": 7432700000000.0,
-     "score": -79.6,
+     "score": -79.7,
      "signal": "STRONG SELL",
-     "confidence": 0.796,
+     "confidence": 0.797,
      "atr_pct": 0.041139,
      "reasons": [
       "Harga di bawah SMA50",
@@ -12816,9 +12805,9 @@
      "price": 464.0,
      "chg_1d": -0.008547,
      "mcap": 7993316724800.0,
-     "score": -77.1,
+     "score": -77.2,
      "signal": "STRONG SELL",
-     "confidence": 0.771,
+     "confidence": 0.772,
      "atr_pct": 0.037665,
      "reasons": [
       "Harga di bawah SMA50",
@@ -12910,9 +12899,9 @@
      "price": 720.0,
      "chg_1d": 0.0,
      "mcap": 10828356206400.0,
-     "score": -75.7,
+     "score": -75.8,
      "signal": "STRONG SELL",
-     "confidence": 0.757,
+     "confidence": 0.758,
      "atr_pct": 0.029017,
      "reasons": [
       "Harga di bawah SMA50",
@@ -13004,9 +12993,9 @@
      "price": 438.0,
      "chg_1d": -0.017937,
      "mcap": 8118634521690.0,
-     "score": -75.4,
+     "score": -75.5,
      "signal": "STRONG SELL",
-     "confidence": 0.754,
+     "confidence": 0.755,
      "atr_pct": 0.031622,
      "reasons": [
       "Harga di bawah SMA50",
@@ -13673,9 +13662,9 @@
      "price": 1400.0,
      "chg_1d": -0.007092,
      "mcap": 53410000000000.0,
-     "score": -74.5,
+     "score": -74.6,
      "signal": "STRONG SELL",
-     "confidence": 0.745,
+     "confidence": 0.746,
      "atr_pct": 0.031791,
      "reasons": [
       "Harga di bawah SMA50",
@@ -13683,7 +13672,7 @@
       "ADX 21: tren turun kuat"
      ],
      "risks": [
-      "Outperform IHSG +4.3% (3 bulan)"
+      "Outperform IHSG +4.2% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": -18265282500.0,
@@ -13769,9 +13758,9 @@
      "price": 660.0,
      "chg_1d": -0.007519,
      "mcap": 41645076000000.0,
-     "score": -68.2,
+     "score": -68.3,
      "signal": "STRONG SELL",
-     "confidence": 0.682,
+     "confidence": 0.683,
      "atr_pct": 0.033236,
      "reasons": [
       "Harga di bawah SMA50",
@@ -13863,9 +13852,9 @@
      "price": 1385.0,
      "chg_1d": -0.014235,
      "mcap": 9445650091525.0,
-     "score": -67.0,
+     "score": -67.1,
      "signal": "STRONG SELL",
-     "confidence": 0.67,
+     "confidence": 0.671,
      "atr_pct": 0.029381,
      "reasons": [
       "Harga di bawah SMA50",
@@ -13873,7 +13862,7 @@
       "ADX 25: tren turun kuat"
      ],
      "risks": [
-      "Outperform IHSG +7.3% (3 bulan)"
+      "Outperform IHSG +7.2% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": 20088787500.0,
@@ -13959,9 +13948,9 @@
      "price": 585.0,
      "chg_1d": 0.008621,
      "mcap": 9118342021230.0,
-     "score": -62.7,
+     "score": -62.8,
      "signal": "STRONG SELL",
-     "confidence": 0.627,
+     "confidence": 0.628,
      "atr_pct": 0.047431,
      "reasons": [
       "Harga di bawah SMA50",
@@ -14533,7 +14522,7 @@
       "ADX 27: tren turun kuat"
      ],
      "risks": [
-      "Outperform IHSG +11.2% (3 bulan)"
+      "Outperform IHSG +11.1% (3 bulan)"
      ],
      "news": [
       {
@@ -14630,9 +14619,9 @@
      "price": 358.0,
      "chg_1d": 0.011299,
      "mcap": 21157121135698.0,
-     "score": -58.8,
+     "score": -58.9,
      "signal": "SELL",
-     "confidence": 0.588,
+     "confidence": 0.589,
      "atr_pct": 0.033052,
      "reasons": [
       "Harga di bawah SMA50",
@@ -14640,7 +14629,7 @@
       "ADX 25: tren turun kuat"
      ],
      "risks": [
-      "Outperform IHSG +6.6% (3 bulan)"
+      "Outperform IHSG +6.5% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": 694017000.0,
@@ -14726,9 +14715,9 @@
      "price": 1390.0,
      "chg_1d": -0.007143,
      "mcap": 9384640723710.0,
-     "score": -57.2,
+     "score": -57.3,
      "signal": "SELL",
-     "confidence": 0.572,
+     "confidence": 0.573,
      "atr_pct": 0.035851,
      "reasons": [
       "Harga di bawah SMA50",
@@ -14822,9 +14811,9 @@
      "price": 575.0,
      "chg_1d": 0.0,
      "mcap": 16389800000000.0,
-     "score": -50.9,
+     "score": -51.1,
      "signal": "SELL",
-     "confidence": 0.509,
+     "confidence": 0.511,
      "atr_pct": 0.044826,
      "reasons": [
       "Harga di bawah SMA50",
@@ -14943,6 +14932,16 @@
       },
       {
        "date": "2026-12-18",
+       "title": "PTRO milik Prajogo Pangestu siapkan rights issue 168,1 juta saham",
+       "source": "IDNFinancials",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa256UWtCeUhQTURKWTl5WWZ1NG1Ybzd1RXQyU0FZSEI0QVMzdmNKaU1SeFE4c2FiUzhTcFhfRWNXVjdUM3JvUHZDYnZEQzJPc0NLOTJLOTlrRUdwYnRXS3dnRkJzTWpER0dSV3c2VUxrUFZBbHJXM3k1QmlQcjgzZUVsVlZvOW9TSUV1YmpzYTU3dXdSMk9OWmVQUUNTTE9RWDZjakF6cVRwdVF3eTNUWg?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-18",
        "title": "Tambah Modal Kerja, PTRO Bakal Menggelar Rights Issue",
        "source": "KONTAN",
        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdE85YkVteklNRFF6dVBEaENOMUNEUmJua3V1bjdKX09tU1Zzc2NqcW0zSjVVTWQ0a2o0bW9zemRnOG1ITjhPNm9ZZGlkai1COE5lYVZpcG1WQ0hNV0pZcmxQUEdGc0hSZm1Gc09RZlQ2bURzaTNVWHRWdVJNMzFYcW9TN2lUSVVNVjl4NktYdw?oc=5",
@@ -14956,16 +14955,6 @@
        "title": "PTRO Right Issue 168 Juta Saham Baru, Intip Profil hingga Rangkaian Aksi Korporasinya",
        "source": "TradingView",
        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nd3g5MTEtaFdOS2owRnllSEdpWmU0dU5DdlBRLUM5VzFTeUVnUkZQaWRTOFlTTjBYMV81aEwwT2dMWlhXWjI5eUJoMm5udXluU01fR2EzMkxmd0ZKUVRKNGF3RlA1QQ?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-17",
-       "title": "PTRO milik Prajogo Pangestu siapkan rights issue 168,1 juta saham",
-       "source": "IDNFinancials",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR25ja245cjdzWkZxRC1fYldyd29iTl9KRGU0RVRyQzdJbFdlMTdsRm92MGdWa1o4bGdvNHJVT2tGcTRENWh1eWktYkhmbWQ2bUpUMDR6Z2tPc3J2QTBrV1c3VmtOYVBSTFVRY3V0T2t5RE5VeU4tZTYydVlkeDJTVHdPbjY1U0VBRTRjYzYyNHJVMGNfMjZUQ0NndVJ5RmxEYWozZkJKX3U0OFFaNVE?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -15075,7 +15064,7 @@
       "ADX 20: tren turun kuat"
      ],
      "risks": [
-      "Outperform IHSG +12.3% (3 bulan)"
+      "Outperform IHSG +12.2% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": 8695499000.0,
@@ -15257,9 +15246,9 @@
      "price": 1710.0,
      "chg_1d": 0.023952,
      "mcap": 33947843400000.0,
-     "score": -43.3,
+     "score": -43.4,
      "signal": "SELL",
-     "confidence": 0.433,
+     "confidence": 0.434,
      "atr_pct": 0.028483,
      "reasons": [
       "Harga di bawah SMA50",
@@ -15267,7 +15256,7 @@
       "ADX 30: tren turun kuat"
      ],
      "risks": [
-      "Outperform IHSG +6.8% (3 bulan)"
+      "Outperform IHSG +6.7% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": -4850606000.0,
@@ -15363,7 +15352,7 @@
       "MACD di bawah sinyal & di bawah nol"
      ],
      "risks": [
-      "Outperform IHSG +12.3% (3 bulan)"
+      "Outperform IHSG +12.2% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": -7323261200.0,
@@ -15449,9 +15438,9 @@
      "price": 9025.0,
      "chg_1d": -0.013661,
      "mcap": 70276698134000.0,
-     "score": -42.5,
+     "score": -42.6,
      "signal": "SELL",
-     "confidence": 0.425,
+     "confidence": 0.426,
      "atr_pct": 0.03307,
      "reasons": [
       "Harga di bawah SMA50",
@@ -15459,7 +15448,7 @@
       "MACD di bawah sinyal & di bawah nol"
      ],
      "risks": [
-      "Outperform IHSG +7.1% (3 bulan)"
+      "Outperform IHSG +7.0% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": -34393565000.0,
@@ -15545,9 +15534,9 @@
      "price": 3580.0,
      "chg_1d": -0.027174,
      "mcap": 259615219208480.0,
-     "score": -37.2,
+     "score": -37.3,
      "signal": "SELL",
-     "confidence": 0.372,
+     "confidence": 0.373,
      "atr_pct": 0.043677,
      "reasons": [
       "Harga di bawah SMA50",
@@ -15641,9 +15630,9 @@
      "price": 2870.0,
      "chg_1d": -0.02381,
      "mcap": 33064292047500.0,
-     "score": -36.4,
+     "score": -36.5,
      "signal": "SELL",
-     "confidence": 0.364,
+     "confidence": 0.365,
      "atr_pct": 0.032008,
      "reasons": [
       "Harga di bawah SMA50",
@@ -15651,7 +15640,7 @@
       "RSI 38 di rezim bearish / jenuh beli"
      ],
      "risks": [
-      "Outperform IHSG +7.6% (3 bulan)"
+      "Outperform IHSG +7.5% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": -3975712000.0,
@@ -18596,6 +18585,16 @@
       },
       {
        "date": "2026-12-18",
+       "title": "PTRO milik Prajogo Pangestu siapkan rights issue 168,1 juta saham",
+       "source": "IDNFinancials",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa256UWtCeUhQTURKWTl5WWZ1NG1Ybzd1RXQyU0FZSEI0QVMzdmNKaU1SeFE4c2FiUzhTcFhfRWNXVjdUM3JvUHZDYnZEQzJPc0NLOTJLOTlrRUdwYnRXS3dnRkJzTWpER0dSV3c2VUxrUFZBbHJXM3k1QmlQcjgzZUVsVlZvOW9TSUV1YmpzYTU3dXdSMk9OWmVQUUNTTE9RWDZjakF6cVRwdVF3eTNUWg?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-18",
        "title": "Tambah Modal Kerja, PTRO Bakal Menggelar Rights Issue",
        "source": "KONTAN",
        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdE85YkVteklNRFF6dVBEaENOMUNEUmJua3V1bjdKX09tU1Zzc2NqcW0zSjVVTWQ0a2o0bW9zemRnOG1ITjhPNm9ZZGlkai1COE5lYVZpcG1WQ0hNV0pZcmxQUEdGc0hSZm1Gc09RZlQ2bURzaTNVWHRWdVJNMzFYcW9TN2lUSVVNVjl4NktYdw?oc=5",
@@ -18609,16 +18608,6 @@
        "title": "PTRO Right Issue 168 Juta Saham Baru, Intip Profil hingga Rangkaian Aksi Korporasinya",
        "source": "TradingView",
        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nd3g5MTEtaFdOS2owRnllSEdpWmU0dU5DdlBRLUM5VzFTeUVnUkZQaWRTOFlTTjBYMV81aEwwT2dMWlhXWjI5eUJoMm5udXluU01fR2EzMkxmd0ZKUVRKNGF3RlA1QQ?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-17",
-       "title": "PTRO milik Prajogo Pangestu siapkan rights issue 168,1 juta saham",
-       "source": "IDNFinancials",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR25ja245cjdzWkZxRC1fYldyd29iTl9KRGU0RVRyQzdJbFdlMTdsRm92MGdWa1o4bGdvNHJVT2tGcTRENWh1eWktYkhmbWQ2bUpUMDR6Z2tPc3J2QTBrV1c3VmtOYVBSTFVRY3V0T2t5RE5VeU4tZTYydVlkeDJTVHdPbjY1U0VBRTRjYzYyNHJVMGNfMjZUQ0NndVJ5RmxEYWozZkJKX3U0OFFaNVE?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -19597,6 +19586,16 @@
      ],
      "news": [
       {
+       "date": "2026-12-23",
+       "title": "PACK Siapkan Rights Issue Rp8,2 Triliun, Terbitkan 54,5 Miliar Saham Baru",
+       "source": "Industry.co.id",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0Nia05zNy00Q3BiTk1VU3lNSTA5QlNXLV9uUmxpV2JBaXdVa0JwemFJcFlVaWJoZUZabW9ZajhaS2IwbXZmSjdKNFlGcHJTN2E5V19sOVR1LTJZVGhXdDA5VHFIbnYwZWJJV0RqSzhyVHJKcTc1VEpWUkJIYk5ONmlvRHlwaHVyRV8tclBTNGdVNWQ5WTJ1Ykd2SlZLem81TFBUX19oQV81ZUlpdUxWMw?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
        "date": "2026-12-22",
        "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi dan Bayar Utang",
        "source": "",
@@ -19611,16 +19610,6 @@
        "title": "PACK Siapkan Rights Issue Rp8,17 Triliun, Mayoritas Dana untuk Akuisisi Denway",
        "source": "Bisnis.com - Market",
        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzM4b2hwVFkzMmFQRGJ4NW11MHdDU2JuYk1HRUdfTml1cC1EWDhNRGRWVUNrY2xHQkxOZGJ1YzVGd0JXRWxxT2t6bDJTT01vT2ZpdkM1S1RMTUM1dXkzU3U0UTI1d0ZiRGxrcmdkdWJjY2xtTHY2NEVOUHZEZ0lZQWMxOHNFaG5nbEdhVEtPcUZHUFl0cVJLQ1MxMmxqWVZxLUJQRm43bEI0QklsUlVsamwzN1ZmLXFQNUUxLU9xb0h1LVJ6bHow?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-22",
-       "title": "Emiten Haji Isam PACK Siapkan Rights Issue Rp8,17 Triliun, Dana Sebagaian untuk Lunasi Pinjaman ke EEP",
-       "source": "Warta Ekonomi",
-       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVklZeTUtODBXNVRhMmpOaUJ6TXdPSHJadkt0b2liMk9QaS14RzZtb3hlSzhuMXJ2VXpHYXc3dGVZUzZZRVVOY1FmemxDLWFfTndlQTh6d2VEb0VwOE55U21ldUJBTlM5RmRtY2dFQ0FzZzVDUmdxY1JJR2ItZDFtN2JRTDhtV0djeVpxSUJzQlEtd1hMaFZ5dGhpWE5RMkl6MjNlTHIwcnV3ZTdZSGw4Tk1PTGFURnlNWUZZdVNkWnlVcGpmZFFPbVRZUWQ4REs3MlVOY9IB2gFBVV95cUxQd3l5STZoNWNNUnQ1ellCLW9CV1hUdEJSVkEyT3Zna0lSYVNIY2JvZElRWTU5R0ZXNUJ3alkxQTBwMzBmUi13Vmd0ZTZEMl84b09sX1VqTmE5MDg3ME5qQ3BxWWo3OU5HbHBUbkRYSkhZOC1ncTFxcDBrM2pOWUdBSU9NaUQxbjJPTkRFOXA4cmNQandoc2dEbF9hRFRLaXRGVDRjLU91NHMtajNsZnFBaXFPRW8xcUJzZGlVSW9lM2hUMG91azJtVHpKc1dYOFRwR0FEMGxsYkxZQQ?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -20898,7 +20887,7 @@
    "price": 5975.0,
    "chg_1d": 0.0,
    "mcap": 729202739512500.0,
-   "avg_value_20d": 839367278671.667,
+   "avg_value_20d": 841292201531.0815,
    "pe": 12.370601,
    "pb": 2.589729,
    "roe": 0.21199,
@@ -20930,7 +20919,7 @@
    "price": 2970.0,
    "chg_1d": -0.01,
    "mcap": 445628932413390.0,
-   "avg_value_20d": 586035784690.4863,
+   "avg_value_20d": 585394861200.0,
    "pe": 7.203792,
    "pb": 1.351738,
    "roe": 0.18742,
@@ -20946,7 +20935,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -7.9,
+    "score": -8.0,
     "signal": "HOLD"
    },
    "long": {
@@ -20962,7 +20951,7 @@
    "price": 2920.0,
    "chg_1d": 0.020979,
    "mcap": 390655762400000.0,
-   "avg_value_20d": 120667634819.86382,
+   "avg_value_20d": 120922358650.0,
    "pe": 120.88452,
    "pb": null,
    "roe": 0.20714,
@@ -20994,7 +20983,7 @@
    "price": 3960.0,
    "chg_1d": 0.002532,
    "mcap": 365903999984160.0,
-   "avg_value_20d": 476592492426.2374,
+   "avg_value_20d": 475155401700.0,
    "pe": 5.661394,
    "pb": 1.234747,
    "roe": 0.21758,
@@ -21026,7 +21015,7 @@
    "price": 8425.0,
    "chg_1d": -0.008824,
    "mcap": 280833347375000.0,
-   "avg_value_20d": 12686960831.57509,
+   "avg_value_20d": 12715356500.0,
    "pe": 24.777075,
    "pb": null,
    "roe": 0.326,
@@ -21058,7 +21047,7 @@
    "price": 3580.0,
    "chg_1d": -0.027174,
    "mcap": 259615219208480.0,
-   "avg_value_20d": 134386250610.85977,
+   "avg_value_20d": 134309033100.0,
    "pe": 12.128465,
    "pb": null,
    "roe": 0.23271,
@@ -21074,7 +21063,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -37.2,
+    "score": -37.3,
     "signal": "SELL"
    },
    "long": {
@@ -21090,7 +21079,7 @@
    "price": 5600.0,
    "chg_1d": -0.00885,
    "mcap": 226707897584000.0,
-   "avg_value_20d": 195133004756.04794,
+   "avg_value_20d": 196016264375.0,
    "pe": 7.506702,
    "pb": 0.933422,
    "roe": 0.11631,
@@ -21122,7 +21111,7 @@
    "price": 2160.0,
    "chg_1d": -0.004608,
    "mcap": 213974387856000.0,
-   "avg_value_20d": 288295953928.61896,
+   "avg_value_20d": 287809337250.0,
    "pe": 13.483697,
    "pb": 1.771352,
    "roe": 0.16298,
@@ -21138,7 +21127,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": 25.8,
+    "score": 25.6,
     "signal": "HOLD"
    },
    "long": {
@@ -21154,7 +21143,7 @@
    "price": 3300.0,
    "chg_1d": 0.0,
    "mcap": 121850321293800.0,
-   "avg_value_20d": 123256029935.84187,
+   "avg_value_20d": 123312220550.0,
    "pe": 5.886525,
    "pb": 0.728384,
    "roe": 0.1216,
@@ -21197,7 +21186,7 @@
    "price": 1295.0,
    "chg_1d": 0.027778,
    "mcap": 112032450894140.0,
-   "avg_value_20d": 107940305220.4818,
+   "avg_value_20d": 107970442675.0,
    "pe": 363.7681,
    "pb": null,
    "roe": 0.03797,
@@ -21213,7 +21202,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -19.1,
+    "score": -19.3,
     "signal": "HOLD"
    },
    "long": {
@@ -21229,7 +21218,7 @@
    "price": 520.0,
    "chg_1d": 0.048387,
    "mcap": 100171801600000.0,
-   "avg_value_20d": 36680941961.05001,
+   "avg_value_20d": 36680658950.0,
    "pe": 16.387726,
    "pb": null,
    "roe": 0.18789,
@@ -21292,7 +21281,7 @@
    "price": 25025.0,
    "chg_1d": -0.020548,
    "mcap": 93346631778400.0,
-   "avg_value_20d": 64221025332.92777,
+   "avg_value_20d": 64505895125.0,
    "pe": 11.059225,
    "pb": 0.844598,
    "roe": 0.0741,
@@ -21324,7 +21313,7 @@
    "price": 6925.0,
    "chg_1d": 0.010949,
    "mcap": 80758712900000.0,
-   "avg_value_20d": 29029804910.21449,
+   "avg_value_20d": 28789879500.0,
    "pe": 9.507042,
    "pb": 1.42268,
    "roe": 0.13506,
@@ -21356,7 +21345,7 @@
    "price": 680.0,
    "chg_1d": 0.014925,
    "mcap": 79096292292000.0,
-   "avg_value_20d": 9226478659.650578,
+   "avg_value_20d": 9163741425.0,
    "pe": 9.391891,
    "pb": 2.861013,
    "roe": 0.31578,
@@ -21399,7 +21388,7 @@
    "price": 9025.0,
    "chg_1d": -0.013661,
    "mcap": 70276698134000.0,
-   "avg_value_20d": 135299084206.89177,
+   "avg_value_20d": 134728113280.55664,
    "pe": 4.877354,
    "pb": null,
    "roe": 0.23995,
@@ -21415,7 +21404,7 @@
     "signal": "STRONG SELL"
    },
    "medium": {
-    "score": -42.5,
+    "score": -42.6,
     "signal": "SELL"
    },
    "long": {
@@ -21431,7 +21420,7 @@
    "price": 2370.0,
    "chg_1d": -0.004202,
    "mcap": 68257171254000.0,
-   "avg_value_20d": 80766959514.61447,
+   "avg_value_20d": 80660373384.81812,
    "pe": 5.953883,
    "pb": null,
    "roe": 0.14188,
@@ -21463,7 +21452,7 @@
    "price": 4540.0,
    "chg_1d": -0.008734,
    "mcap": 66880401912400.0,
-   "avg_value_20d": 43539117309.04234,
+   "avg_value_20d": 43594570350.0,
    "pe": null,
    "pb": null,
    "roe": -0.06502,
@@ -21495,7 +21484,7 @@
    "price": 700.0,
    "chg_1d": 0.09375,
    "mcap": 65623052630800.0,
-   "avg_value_20d": 353498040933.3018,
+   "avg_value_20d": 347572637825.0,
    "pe": 24.29311,
    "pb": null,
    "roe": 0.06345,
@@ -21527,7 +21516,7 @@
    "price": 7250.0,
    "chg_1d": -0.003436,
    "mcap": 63658092125000.0,
-   "avg_value_20d": 42291290475.064285,
+   "avg_value_20d": 42272002000.0,
    "pe": 6.090535,
    "pb": 0.813609,
    "roe": 0.13095,
@@ -21559,7 +21548,7 @@
    "price": 2530.0,
    "chg_1d": -0.007843,
    "mcap": 60797834754250.0,
-   "avg_value_20d": 110944503203.67398,
+   "avg_value_20d": 110766357500.0,
    "pe": 6.965443,
    "pb": 1.563165,
    "roe": 0.28695,
@@ -21575,7 +21564,7 @@
     "signal": "STRONG SELL"
    },
    "medium": {
-    "score": -92.0,
+    "score": -92.1,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -21591,7 +21580,7 @@
    "price": 1400.0,
    "chg_1d": -0.007092,
    "mcap": 53410000000000.0,
-   "avg_value_20d": 28604601945.00251,
+   "avg_value_20d": 28655605357.08313,
    "pe": 15.261001,
    "pb": 12.780101,
    "roe": 1.01963,
@@ -21607,7 +21596,7 @@
     "signal": "STRONG SELL"
    },
    "medium": {
-    "score": -74.5,
+    "score": -74.6,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -21623,7 +21612,7 @@
    "price": 1065.0,
    "chg_1d": -0.031818,
    "mcap": 48636289685535.0,
-   "avg_value_20d": 45425001138.62549,
+   "avg_value_20d": 45151920850.0,
    "pe": 6.102407,
    "pb": 0.935478,
    "roe": 0.15801,
@@ -21666,7 +21655,7 @@
    "price": 129.0,
    "chg_1d": 0.0,
    "mcap": 47902265576772.0,
-   "avg_value_20d": 303356889918.2246,
+   "avg_value_20d": 299971574170.0,
    "pe": 23.688969,
    "pb": null,
    "roe": 0.08073,
@@ -21698,7 +21687,7 @@
    "price": 2500.0,
    "chg_1d": 0.012146,
    "mcap": 45473755495000.0,
-   "avg_value_20d": 14851554340.792156,
+   "avg_value_20d": 14901221250.0,
    "pe": 17.632832,
    "pb": 1.399209,
    "roe": 0.08189,
@@ -21730,7 +21719,7 @@
    "price": 1075.0,
    "chg_1d": 0.033654,
    "mcap": 44638839327500.0,
-   "avg_value_20d": 34079502171.142284,
+   "avg_value_20d": 34048451175.0,
    "pe": 11.800803,
    "pb": 2.260986,
    "roe": 0.19355,
@@ -21746,7 +21735,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -8.5,
+    "score": -8.6,
     "signal": "HOLD"
    },
    "long": {
@@ -21762,7 +21751,7 @@
    "price": 1820.0,
    "chg_1d": 0.002755,
    "mcap": 44540830463220.0,
-   "avg_value_20d": 56638354480.98877,
+   "avg_value_20d": 56650592925.0,
    "pe": 49.068485,
    "pb": null,
    "roe": 0.12639,
@@ -21794,7 +21783,7 @@
    "price": 4590.0,
    "chg_1d": -0.019231,
    "mcap": 44412001595190.0,
-   "avg_value_20d": 6059040141.617276,
+   "avg_value_20d": 5951109300.0,
    "pe": 10.017081,
    "pb": 0.836313,
    "roe": 0.08605,
@@ -21826,7 +21815,7 @@
    "price": 344.0,
    "chg_1d": 0.017751,
    "mcap": 42941304896800.0,
-   "avg_value_20d": 24789663063.79321,
+   "avg_value_20d": 24743392460.0,
    "pe": 34.285713,
    "pb": null,
    "roe": 0.06756,
@@ -21858,7 +21847,7 @@
    "price": 1330.0,
    "chg_1d": 0.0,
    "mcap": 42893578572810.0,
-   "avg_value_20d": 54509912204.00674,
+   "avg_value_20d": 54607397650.0,
    "pe": 6.314202,
    "pb": 1.14742,
    "roe": 0.18091,
@@ -21890,7 +21879,7 @@
    "price": 1040.0,
    "chg_1d": 0.009709,
    "mcap": 42517624760000.0,
-   "avg_value_20d": 31762911053.768547,
+   "avg_value_20d": 31712919950.0,
    "pe": 6.352535,
    "pb": null,
    "roe": 0.2307,
@@ -21922,7 +21911,7 @@
    "price": 770.0,
    "chg_1d": -0.025316,
    "mcap": 42278390000000.0,
-   "avg_value_20d": 5446838480.730008,
+   "avg_value_20d": 5460204425.0,
    "pe": 50.72464,
    "pb": 11.994908,
    "roe": 0.23944,
@@ -21954,7 +21943,7 @@
    "price": 660.0,
    "chg_1d": -0.007519,
    "mcap": 41645076000000.0,
-   "avg_value_20d": 19006075813.29861,
+   "avg_value_20d": 19223150310.348206,
    "pe": 3.855462,
    "pb": 0.917996,
    "roe": 0.24398,
@@ -21970,7 +21959,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -68.2,
+    "score": -68.3,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -21986,7 +21975,7 @@
    "price": 384.0,
    "chg_1d": 0.010526,
    "mcap": 41470241241600.0,
-   "avg_value_20d": 50152827836.48881,
+   "avg_value_20d": 50122055450.0,
    "pe": 16.066254,
    "pb": null,
    "roe": 0.13987,
@@ -22013,7 +22002,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -1.9,
+    "score": -2.0,
     "signal": "HOLD"
    },
    "long": {
@@ -22029,7 +22018,7 @@
    "price": 358.0,
    "chg_1d": 0.071856,
    "mcap": 40245966200000.0,
-   "avg_value_20d": 64034749880.17344,
+   "avg_value_20d": 63014887510.0,
    "pe": 22.097902,
    "pb": null,
    "roe": 0.30101,
@@ -22061,7 +22050,7 @@
    "price": 1590.0,
    "chg_1d": 0.019231,
    "mcap": 38543998031640.0,
-   "avg_value_20d": 38087866213.11645,
+   "avg_value_20d": 38073388025.0,
    "pe": 8.04907,
    "pb": null,
    "roe": 0.11188,
@@ -22093,7 +22082,7 @@
    "price": 3610.0,
    "chg_1d": 0.019774,
    "mcap": 38048622167740.0,
-   "avg_value_20d": 36904319150.47428,
+   "avg_value_20d": 36738413900.0,
    "pe": 12.776009,
    "pb": null,
    "roe": 0.06067,
@@ -22109,7 +22098,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -5.6,
+    "score": -5.7,
     "signal": "HOLD"
    },
    "long": {
@@ -22125,7 +22114,7 @@
    "price": 775.0,
    "chg_1d": 0.02649,
    "mcap": 36280378443500.0,
-   "avg_value_20d": 24232900850.346294,
+   "avg_value_20d": 24244403275.0,
    "pe": 9.445313,
    "pb": 1.412907,
    "roe": 0.1513,
@@ -22157,7 +22146,7 @@
    "price": 1445.0,
    "chg_1d": 0.003472,
    "mcap": 35967182567880.0,
-   "avg_value_20d": 7721131620.456286,
+   "avg_value_20d": 7686137010.901489,
    "pe": 5.853015,
    "pb": 0.62229,
    "roe": 0.10725,
@@ -22184,7 +22173,7 @@
     "signal": "STRONG SELL"
    },
    "medium": {
-    "score": -81.2,
+    "score": -81.4,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -22200,7 +22189,7 @@
    "price": 2140.0,
    "chg_1d": -0.004651,
    "mcap": 35091720000000.0,
-   "avg_value_20d": 36628527963.40347,
+   "avg_value_20d": 36575967500.0,
    "pe": 4.571429,
    "pb": 0.937722,
    "roe": 0.21837,
@@ -22232,7 +22221,7 @@
    "price": 1710.0,
    "chg_1d": 0.023952,
    "mcap": 33947843400000.0,
-   "avg_value_20d": 11746194486.173946,
+   "avg_value_20d": 11945905450.0,
    "pe": 7.381046,
    "pb": 2.846608,
    "roe": 0.39415,
@@ -22248,7 +22237,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -43.3,
+    "score": -43.4,
     "signal": "SELL"
    },
    "long": {
@@ -22264,7 +22253,7 @@
    "price": 236.0,
    "chg_1d": 0.008547,
    "mcap": 33461033519768.0,
-   "avg_value_20d": 357713890399.9143,
+   "avg_value_20d": 356077090020.0,
    "pe": 53.82831,
    "pb": null,
    "roe": 0.03515,
@@ -22296,7 +22285,7 @@
    "price": 1495.0,
    "chg_1d": 0.027491,
    "mcap": 33426256088875.0,
-   "avg_value_20d": 6329262315.044538,
+   "avg_value_20d": 6273683825.0,
    "pe": 9.693944,
    "pb": 1.744018,
    "roe": 0.19018,
@@ -22328,7 +22317,7 @@
    "price": 4200.0,
    "chg_1d": 0.016949,
    "mcap": 33325668600000.0,
-   "avg_value_20d": 12291694903.869003,
+   "avg_value_20d": 12294750550.0,
    "pe": 15.355583,
    "pb": 4.761724,
    "roe": 0.30537,
@@ -22360,7 +22349,7 @@
    "price": 2870.0,
    "chg_1d": -0.02381,
    "mcap": 33064292047500.0,
-   "avg_value_20d": 40091724522.02045,
+   "avg_value_20d": 39608612700.0,
    "pe": 5.697674,
    "pb": 1.248527,
    "roe": 0.24898,
@@ -22376,7 +22365,7 @@
     "signal": "STRONG SELL"
    },
    "medium": {
-    "score": -36.4,
+    "score": -36.5,
     "signal": "SELL"
    },
    "long": {
@@ -22392,7 +22381,7 @@
    "price": 785.0,
    "chg_1d": 0.00641,
    "mcap": 32934089061085.0,
-   "avg_value_20d": 14410161211.07656,
+   "avg_value_20d": 14398443825.0,
    "pe": 11.880883,
    "pb": null,
    "roe": 0.07884,
@@ -22408,7 +22397,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -92.5,
+    "score": -92.7,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -22424,7 +22413,7 @@
    "price": 1805.0,
    "chg_1d": 0.0,
    "mcap": 32850751724055.0,
-   "avg_value_20d": 25534933907.586998,
+   "avg_value_20d": 25532159400.0,
    "pe": null,
    "pb": 1.194588,
    "roe": -0.11328,
@@ -22440,7 +22429,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -2.8,
+    "score": -3.0,
     "signal": "HOLD"
    },
    "long": {
@@ -22456,7 +22445,7 @@
    "price": 16800.0,
    "chg_1d": 0.019727,
    "mcap": 32324678400000.0,
-   "avg_value_20d": 15591740644.209148,
+   "avg_value_20d": 15749750125.0,
    "pe": 6.385449,
    "pb": 0.484322,
    "roe": 0.07791,
@@ -22488,7 +22477,7 @@
    "price": 5575.0,
    "chg_1d": 0.0,
    "mcap": 30500729896075.0,
-   "avg_value_20d": 18463682554.407383,
+   "avg_value_20d": 18308606500.0,
    "pe": 3.06543,
    "pb": null,
    "roe": 0.0839,
@@ -22520,7 +22509,7 @@
    "price": 24925.0,
    "chg_1d": -0.00499,
    "mcap": 28163380625000.0,
-   "avg_value_20d": 20841566819.058987,
+   "avg_value_20d": 20790744625.0,
    "pe": 7.210605,
    "pb": null,
    "roe": 0.1195,
@@ -22552,7 +22541,7 @@
    "price": 1110.0,
    "chg_1d": -0.013333,
    "mcap": 27901216689720.0,
-   "avg_value_20d": 55769408377.19651,
+   "avg_value_20d": 55386531400.0,
    "pe": 4.87245,
    "pb": null,
    "roe": 0.17434,
@@ -22568,7 +22557,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -98.0,
+    "score": -98.2,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -22584,7 +22573,7 @@
    "price": 595.0,
    "chg_1d": 0.017094,
    "mcap": 23708855296875.0,
-   "avg_value_20d": 78853172647.36026,
+   "avg_value_20d": 79240826200.0,
    "pe": null,
    "pb": null,
    "roe": 0.1317,
@@ -22616,7 +22605,7 @@
    "price": 2350.0,
    "chg_1d": 0.073059,
    "mcap": 23702217500000.0,
-   "avg_value_20d": 59958998446.959274,
+   "avg_value_20d": 60022157650.0,
    "pe": 42.55748,
    "pb": null,
    "roe": 0.11533,
@@ -22627,6 +22616,16 @@
      "title": "Petrosea (PTRO) Siapkan Rights Issue 168,1 Juta Saham, Simak Jadwal dan Rasionya",
      "source": "Ajaib",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORnVGc09aWHZtWU4yZ253WmViMS1VMFhNa2Q0NGd4OEg4Nmx5M2U2TUhoUzFtUFFYY3o2LXBrOVByVDlnMGMwZ3JmWkFCVFA4Zy1BVG1ySHVZNS1tY3NCQXBtb3V1YkE5S3pjMFItMEd1NmVlZ1oydEYybG56MXBCRg?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-18",
+     "title": "PTRO milik Prajogo Pangestu siapkan rights issue 168,1 juta saham",
+     "source": "IDNFinancials",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa256UWtCeUhQTURKWTl5WWZ1NG1Ybzd1RXQyU0FZSEI0QVMzdmNKaU1SeFE4c2FiUzhTcFhfRWNXVjdUM3JvUHZDYnZEQzJPc0NLOTJLOTlrRUdwYnRXS3dnRkJzTWpER0dSV3c2VUxrUFZBbHJXM3k1QmlQcjgzZUVsVlZvOW9TSUV1YmpzYTU3dXdSMk9OWmVQUUNTTE9RWDZjakF6cVRwdVF3eTNUWg?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
@@ -22647,16 +22646,6 @@
      "title": "PTRO Right Issue 168 Juta Saham Baru, Intip Profil hingga Rangkaian Aksi Korporasinya",
      "source": "TradingView",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nd3g5MTEtaFdOS2owRnllSEdpWmU0dU5DdlBRLUM5VzFTeUVnUkZQaWRTOFlTTjBYMV81aEwwT2dMWlhXWjI5eUJoMm5udXluU01fR2EzMkxmd0ZKUVRKNGF3RlA1QQ?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-17",
-     "title": "PTRO milik Prajogo Pangestu siapkan rights issue 168,1 juta saham",
-     "source": "IDNFinancials",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR25ja245cjdzWkZxRC1fYldyd29iTl9KRGU0RVRyQzdJbFdlMTdsRm92MGdWa1o4bGdvNHJVT2tGcTRENWh1eWktYkhmbWQ2bUpUMDR6Z2tPc3J2QTBrV1c3VmtOYVBSTFVRY3V0T2t5RE5VeU4tZTYydVlkeDJTVHdPbjY1U0VBRTRjYzYyNHJVMGNfMjZUQ0NndVJ5RmxEYWozZkJKX3U0OFFaNVE?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
@@ -22699,7 +22688,7 @@
    "price": 1175.0,
    "chg_1d": -0.016736,
    "mcap": 23586332655000.0,
-   "avg_value_20d": 25318519164.324398,
+   "avg_value_20d": 25277525925.0,
    "pe": 7.792631,
    "pb": 1.883031,
    "roe": 0.22207,
@@ -22715,7 +22704,7 @@
     "signal": "STRONG SELL"
    },
    "medium": {
-    "score": -89.3,
+    "score": -89.4,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -22731,7 +22720,7 @@
    "price": 358.0,
    "chg_1d": 0.011299,
    "mcap": 21157121135698.0,
-   "avg_value_20d": 8027756218.790044,
+   "avg_value_20d": 7934734040.0,
    "pe": 5.117647,
    "pb": 0.68749,
    "roe": 0.14213,
@@ -22747,7 +22736,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -58.8,
+    "score": -58.9,
     "signal": "SELL"
    },
    "long": {
@@ -22763,7 +22752,7 @@
    "price": 2800.0,
    "chg_1d": -0.02439,
    "mcap": 20853709671200.0,
-   "avg_value_20d": 93276522223.54494,
+   "avg_value_20d": 93308003600.0,
    "pe": 4.459877,
    "pb": 1.797873,
    "roe": 0.49345,
@@ -22795,7 +22784,7 @@
    "price": 5975.0,
    "chg_1d": -0.008299,
    "mcap": 20500663559025.0,
-   "avg_value_20d": 6194880512.35075,
+   "avg_value_20d": 6176389000.0,
    "pe": 7.936403,
    "pb": 0.859736,
    "roe": 0.11088,
@@ -22827,7 +22816,7 @@
    "price": 1970.0,
    "chg_1d": -0.002532,
    "mcap": 20484405144000.0,
-   "avg_value_20d": 7137216575.190552,
+   "avg_value_20d": 7119874575.0,
    "pe": 11.390819,
    "pb": 2.502828,
    "roe": 0.22619,
@@ -22859,7 +22848,7 @@
    "price": 810.0,
    "chg_1d": -0.012195,
    "mcap": 20440350000000.0,
-   "avg_value_20d": 23769376515.428616,
+   "avg_value_20d": 23731215114.74121,
    "pe": 8.594386,
    "pb": null,
    "roe": 0.36055,
@@ -22891,7 +22880,7 @@
    "price": 2190.0,
    "chg_1d": 0.0,
    "mcap": 20215156459500.0,
-   "avg_value_20d": 13785469675.288965,
+   "avg_value_20d": 13748364350.0,
    "pe": 51.10852,
    "pb": 9.162605,
    "roe": 0.19304,
@@ -22923,7 +22912,7 @@
    "price": 326.0,
    "chg_1d": 0.0,
    "mcap": 20196859125600.0,
-   "avg_value_20d": 8463270482.41683,
+   "avg_value_20d": 8448697600.0,
    "pe": 9.914321,
    "pb": 1.90678,
    "roe": 0.1952,
@@ -22955,7 +22944,7 @@
    "price": 2740.0,
    "chg_1d": -0.01083,
    "mcap": 19886567088000.0,
-   "avg_value_20d": 21825473146.984234,
+   "avg_value_20d": 21892386950.0,
    "pe": 5.728165,
    "pb": 0.543289,
    "roe": 0.07894,
@@ -22987,7 +22976,7 @@
    "price": 9350.0,
    "chg_1d": -0.002667,
    "mcap": 17995835913550.0,
-   "avg_value_20d": 11957904491.756184,
+   "avg_value_20d": 11937474750.0,
    "pe": 7.864456,
    "pb": 0.744819,
    "roe": 0.09861,
@@ -23019,7 +23008,7 @@
    "price": 214.0,
    "chg_1d": -0.009259,
    "mcap": 17881770973016.0,
-   "avg_value_20d": 23391957668.964317,
+   "avg_value_20d": 23279771420.0,
    "pe": 8.152773,
    "pb": 0.552532,
    "roe": 0.06545,
@@ -23051,7 +23040,7 @@
    "price": 575.0,
    "chg_1d": 0.0,
    "mcap": 16389800000000.0,
-   "avg_value_20d": 9041939211.421925,
+   "avg_value_20d": 9006595875.0,
    "pe": 8.591065,
    "pb": 1.687721,
    "roe": 0.2155,
@@ -23067,7 +23056,7 @@
     "signal": "STRONG SELL"
    },
    "medium": {
-    "score": -50.9,
+    "score": -51.1,
     "signal": "SELL"
    },
    "long": {
@@ -23083,7 +23072,7 @@
    "price": 1290.0,
    "chg_1d": -0.007692,
    "mcap": 15127282009290.0,
-   "avg_value_20d": 28556736256.8185,
+   "avg_value_20d": 28555502550.0,
    "pe": 3.086644,
    "pb": 0.694236,
    "roe": 0.25112,
@@ -23115,7 +23104,7 @@
    "price": 314.0,
    "chg_1d": 0.00641,
    "mcap": 15122115153600.0,
-   "avg_value_20d": 10471256200.387547,
+   "avg_value_20d": 10476177950.0,
    "pe": 7.655502,
    "pb": 0.664755,
    "roe": 0.09013,
@@ -23147,7 +23136,7 @@
    "price": 900.0,
    "chg_1d": 0.005587,
    "mcap": 14940000000000.0,
-   "avg_value_20d": 8243309477.314333,
+   "avg_value_20d": 8182471150.0,
    "pe": 6.089809,
    "pb": 0.95413,
    "roe": 0.17667,
@@ -23179,7 +23168,7 @@
    "price": 236.0,
    "chg_1d": -0.04065,
    "mcap": 14496642549988.0,
-   "avg_value_20d": 17002051049.858831,
+   "avg_value_20d": 16993590140.0,
    "pe": 161.53847,
    "pb": 0.40757,
    "roe": 0.01034,
@@ -23211,7 +23200,7 @@
    "price": 4640.0,
    "chg_1d": 0.006508,
    "mcap": 14445357364800.0,
-   "avg_value_20d": 11880770507.232304,
+   "avg_value_20d": 11937735750.0,
    "pe": 1.969537,
    "pb": null,
    "roe": 0.13147,
@@ -23243,7 +23232,7 @@
    "price": 5075.0,
    "chg_1d": 0.0,
    "mcap": 13278737500000.0,
-   "avg_value_20d": 5204493464.38778,
+   "avg_value_20d": 5201282750.0,
    "pe": 5.7355,
    "pb": null,
    "roe": 0.47845,
@@ -23275,7 +23264,7 @@
    "price": 222.0,
    "chg_1d": -0.017699,
    "mcap": 13042500000000.0,
-   "avg_value_20d": 39838605669.95836,
+   "avg_value_20d": 39419455450.0,
    "pe": null,
    "pb": 9.055085,
    "roe": 0.00357,
@@ -23287,8 +23276,8 @@
    "foreign_days": 20,
    "foreign_last": "2026-11-20",
    "short": {
-    "score": -73.5,
-    "signal": "STRONG SELL"
+    "score": -58.5,
+    "signal": "SELL"
    },
    "medium": {
     "score": -100.0,
@@ -23307,7 +23296,7 @@
    "price": 915.0,
    "chg_1d": -0.005435,
    "mcap": 12713101471635.0,
-   "avg_value_20d": 11163252248.416786,
+   "avg_value_20d": 11184671050.0,
    "pe": 3.164336,
    "pb": 0.334346,
    "roe": 0.11066,
@@ -23323,7 +23312,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -86.2,
+    "score": -86.3,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -23339,7 +23328,7 @@
    "price": 725.0,
    "chg_1d": 0.0,
    "mcap": 12415990400000.0,
-   "avg_value_20d": 5351854222.570273,
+   "avg_value_20d": 5392660650.0,
    "pe": null,
    "pb": 5.46885,
    "roe": -0.06919,
@@ -23371,7 +23360,7 @@
    "price": 720.0,
    "chg_1d": 0.0,
    "mcap": 10828356206400.0,
-   "avg_value_20d": 6522816046.270614,
+   "avg_value_20d": 6500005800.946045,
    "pe": 6.268501,
    "pb": 0.930431,
    "roe": 0.1549,
@@ -23387,7 +23376,7 @@
     "signal": "STRONG SELL"
    },
    "medium": {
-    "score": -75.7,
+    "score": -75.8,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -23403,7 +23392,7 @@
    "price": 8575.0,
    "chg_1d": 0.088889,
    "mcap": 10311437500000.0,
-   "avg_value_20d": 34083388134.79547,
+   "avg_value_20d": 34416090625.0,
    "pe": 8.141752,
    "pb": 2.604193,
    "roe": 0.46115,
@@ -23435,23 +23424,12 @@
    "price": 3600.0,
    "chg_1d": 0.090909,
    "mcap": 9774193680000.0,
-   "avg_value_20d": 43217659111.1437,
+   "avg_value_20d": 45938054375.0,
    "pe": 17.392744,
    "pb": null,
    "roe": 0.55656,
    "div_yield": 0.0179,
-   "news": [
-    {
-     "date": "2026-12-20",
-     "title": "Emiten Hapsoro RATU Bakal Private Placement, Potensi Dilusi Capai 9,09%",
-     "source": "Fenesia Media Digital",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNnRfWjlwYWlhTS14RWVac3hfSnI2MV9oRk5KRTFiTFRUMHI2VTZScWdJZldaNkRxSTdGT1hUZTNsVjNhWkF1MVNZampIRTJBWUY4NmxVNGdWaUh5TzZlbGRCaXFkSXJwVG0wT3dSQjZ4bWFXQWE5SzNNQjVSQXg5OUZ1bjRBeTFCanFUS3FDVklKTHfSAZgBQVVfeXFMUHd5N2xyNENxcVNwYjljYVlydUxZSnhndS1fY3JsMlozX1N0bmR4STBHMU5acUNZb295TTVTYjloWEZLY1pPNFJNUGpiM3dGNmt3YW0xMVlJZnRTRTJjOHZ6MUVNTFNPbXZiMFczb204VkdLWEFHZk5HWmgzTVFDT1F2STd4SWRkaXZoaC10Zk1pajZqUUdnOGU?oc=5",
-     "categories": [
-      "Private placement (dilusi)"
-     ],
-     "severity": "sedang"
-    }
-   ],
+   "news": null,
    "foreign_5d": -3530173500.0,
    "foreign_20d": -21790482000.0,
    "foreign_20d_pct": -0.040293,
@@ -23462,7 +23440,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": 14.8,
+    "score": 14.7,
     "signal": "HOLD"
    },
    "long": {
@@ -23478,7 +23456,7 @@
    "price": 462.0,
    "chg_1d": -0.00431,
    "mcap": 9764560575000.0,
-   "avg_value_20d": 75713749792.92264,
+   "avg_value_20d": 79331605485.0,
    "pe": 13.786875,
    "pb": null,
    "roe": 0.21242,
@@ -23510,7 +23488,7 @@
    "price": 364.0,
    "chg_1d": 0.005525,
    "mcap": 9631440000000.0,
-   "avg_value_20d": 27450138516.930912,
+   "avg_value_20d": 27519567160.0,
    "pe": 2.632166,
    "pb": null,
    "roe": 0.51382,
@@ -23542,7 +23520,7 @@
    "price": 236.0,
    "chg_1d": -0.008403,
    "mcap": 9602234481584.0,
-   "avg_value_20d": 159454246539.4184,
+   "avg_value_20d": 158007518840.0,
    "pe": 2.248677,
    "pb": 1.125844,
    "roe": 0.70732,
@@ -23574,7 +23552,7 @@
    "price": 1385.0,
    "chg_1d": -0.014235,
    "mcap": 9445650091525.0,
-   "avg_value_20d": 6928145883.388329,
+   "avg_value_20d": 6902938925.0,
    "pe": 4.002859,
    "pb": 0.629164,
    "roe": 0.16711,
@@ -23590,7 +23568,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -67.0,
+    "score": -67.1,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -23606,7 +23584,7 @@
    "price": 306.0,
    "chg_1d": -0.019231,
    "mcap": 9416023400412.0,
-   "avg_value_20d": 44176735973.82732,
+   "avg_value_20d": 45679975540.0,
    "pe": 303.0303,
    "pb": 3.376401,
    "roe": 0.01729,
@@ -23638,7 +23616,7 @@
    "price": 1390.0,
    "chg_1d": -0.007143,
    "mcap": 9384640723710.0,
-   "avg_value_20d": 11125161859.26738,
+   "avg_value_20d": 11193912375.0,
    "pe": 15.888889,
    "pb": 0.219015,
    "roe": 0.01023,
@@ -23654,7 +23632,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -57.2,
+    "score": -57.3,
     "signal": "SELL"
    },
    "long": {
@@ -23670,7 +23648,7 @@
    "price": 585.0,
    "chg_1d": 0.008621,
    "mcap": 9118342021230.0,
-   "avg_value_20d": 30421762180.526447,
+   "avg_value_20d": 30031959175.0,
    "pe": 41.758244,
    "pb": 3.546232,
    "roe": 0.08073,
@@ -23686,7 +23664,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -62.7,
+    "score": -62.8,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -23702,12 +23680,22 @@
    "price": 264.0,
    "chg_1d": -0.09589,
    "mcap": 9013511356344.0,
-   "avg_value_20d": 41783736064.84548,
+   "avg_value_20d": 40595449270.0,
    "pe": 19.571045,
    "pb": 2.789853,
    "roe": 0.08349,
    "div_yield": 0.0,
    "news": [
+    {
+     "date": "2026-12-23",
+     "title": "PACK Siapkan Rights Issue Rp8,2 Triliun, Terbitkan 54,5 Miliar Saham Baru",
+     "source": "Industry.co.id",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0Nia05zNy00Q3BiTk1VU3lNSTA5QlNXLV9uUmxpV2JBaXdVa0JwemFJcFlVaWJoZUZabW9ZajhaS2IwbXZmSjdKNFlGcHJTN2E5V19sOVR1LTJZVGhXdDA5VHFIbnYwZWJJV0RqSzhyVHJKcTc1VEpWUkJIYk5ONmlvRHlwaHVyRV8tclBTNGdVNWQ5WTJ1Ykd2SlZLem81TFBUX19oQV81ZUlpdUxWMw?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
     {
      "date": "2026-12-22",
      "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi dan Bayar Utang",
@@ -23723,16 +23711,6 @@
      "title": "PACK Siapkan Rights Issue Rp8,17 Triliun, Mayoritas Dana untuk Akuisisi Denway",
      "source": "Bisnis.com - Market",
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzM4b2hwVFkzMmFQRGJ4NW11MHdDU2JuYk1HRUdfTml1cC1EWDhNRGRWVUNrY2xHQkxOZGJ1YzVGd0JXRWxxT2t6bDJTT01vT2ZpdkM1S1RMTUM1dXkzU3U0UTI1d0ZiRGxrcmdkdWJjY2xtTHY2NEVOUHZEZ0lZQWMxOHNFaG5nbEdhVEtPcUZHUFl0cVJLQ1MxMmxqWVZxLUJQRm43bEI0QklsUlVsamwzN1ZmLXFQNUUxLU9xb0h1LVJ6bHow?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-22",
-     "title": "Emiten Haji Isam PACK Siapkan Rights Issue Rp8,17 Triliun, Dana Sebagaian untuk Lunasi Pinjaman ke EEP",
-     "source": "Warta Ekonomi",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVklZeTUtODBXNVRhMmpOaUJ6TXdPSHJadkt0b2liMk9QaS14RzZtb3hlSzhuMXJ2VXpHYXc3dGVZUzZZRVVOY1FmemxDLWFfTndlQTh6d2VEb0VwOE55U21ldUJBTlM5RmRtY2dFQ0FzZzVDUmdxY1JJR2ItZDFtN2JRTDhtV0djeVpxSUJzQlEtd1hMaFZ5dGhpWE5RMkl6MjNlTHIwcnV3ZTdZSGw4Tk1PTGFURnlNWUZZdVNkWnlVcGpmZFFPbVRZUWQ4REs3MlVOY9IB2gFBVV95cUxQd3l5STZoNWNNUnQ1ellCLW9CV1hUdEJSVkEyT3Zna0lSYVNIY2JvZElRWTU5R0ZXNUJ3alkxQTBwMzBmUi13Vmd0ZTZEMl84b09sX1VqTmE5MDg3ME5qQ3BxWWo3OU5HbHBUbkRYSkhZOC1ncTFxcDBrM2pOWUdBSU9NaUQxbjJPTkRFOXA4cmNQandoc2dEbF9hRFRLaXRGVDRjLU91NHMtajNsZnFBaXFPRW8xcUJzZGlVSW9lM2hUMG91azJtVHpKc1dYOFRwR0FEMGxsYkxZQQ?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
@@ -23785,7 +23763,7 @@
    "price": 438.0,
    "chg_1d": -0.017937,
    "mcap": 8118634521690.0,
-   "avg_value_20d": 23394234808.970596,
+   "avg_value_20d": 23422047900.0,
    "pe": 3.448819,
    "pb": 0.328378,
    "roe": 0.09352,
@@ -23801,7 +23779,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -75.4,
+    "score": -75.5,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -23817,7 +23795,7 @@
    "price": 464.0,
    "chg_1d": -0.008547,
    "mcap": 7993316724800.0,
-   "avg_value_20d": 16258299776.565805,
+   "avg_value_20d": 16136602250.0,
    "pe": 6.667616,
    "pb": null,
    "roe": 0.17152,
@@ -23833,7 +23811,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -77.1,
+    "score": -77.2,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -23849,7 +23827,7 @@
    "price": 376.0,
    "chg_1d": -0.025907,
    "mcap": 7960433545312.0,
-   "avg_value_20d": 6969478495.067945,
+   "avg_value_20d": 6990224520.0,
    "pe": 3.880289,
    "pb": 0.174134,
    "roe": 0.04552,
@@ -23881,7 +23859,7 @@
    "price": 1450.0,
    "chg_1d": 0.024735,
    "mcap": 7554778400000.0,
-   "avg_value_20d": 26680623450.655136,
+   "avg_value_20d": 26410006150.0,
    "pe": 16.40689,
    "pb": null,
    "roe": 0.04053,
@@ -23913,7 +23891,7 @@
    "price": 466.0,
    "chg_1d": -0.008511,
    "mcap": 7432700000000.0,
-   "avg_value_20d": 13786022948.71872,
+   "avg_value_20d": 13754863920.0,
    "pe": 4.905263,
    "pb": 0.737223,
    "roe": 0.16479,
@@ -23929,7 +23907,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -79.6,
+    "score": -79.7,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -23945,7 +23923,7 @@
    "price": 153.0,
    "chg_1d": -0.006494,
    "mcap": 7374310998300.0,
-   "avg_value_20d": 6349051818.881994,
+   "avg_value_20d": 6332699495.0,
    "pe": 4.231504,
    "pb": 1.022603,
    "roe": 0.25895,
@@ -23977,7 +23955,7 @@
    "price": 530.0,
    "chg_1d": 0.029126,
    "mcap": 7273067252000.0,
-   "avg_value_20d": 5832937562.37231,
+   "avg_value_20d": 5791121885.0,
    "pe": 18.889309,
    "pb": 0.758379,
    "roe": 0.04196,
@@ -24009,7 +23987,7 @@
    "price": 6025.0,
    "chg_1d": -0.00823,
    "mcap": 7230000000000.0,
-   "avg_value_20d": 9510771398.281868,
+   "avg_value_20d": 9467443250.0,
    "pe": 50.944332,
    "pb": 35.081913,
    "roe": 0.31954,
@@ -24041,7 +24019,7 @@
    "price": 378.0,
    "chg_1d": -0.005263,
    "mcap": 6471507306600.0,
-   "avg_value_20d": 6586332037.918336,
+   "avg_value_20d": 6485059490.0,
    "pe": 8.14558,
    "pb": 0.978532,
    "roe": 0.12173,
@@ -24073,7 +24051,7 @@
    "price": 1300.0,
    "chg_1d": -0.015152,
    "mcap": 5986841120000.0,
-   "avg_value_20d": 8314809644.256047,
+   "avg_value_20d": 8325845875.0,
    "pe": 4.635035,
    "pb": 1.533432,
    "roe": 0.3847,
@@ -24116,7 +24094,7 @@
    "price": 1080.0,
    "chg_1d": 0.0,
    "mcap": 5081669395200.0,
-   "avg_value_20d": 5264214003.615193,
+   "avg_value_20d": 5289033375.0,
    "pe": 20.235607,
    "pb": 0.854135,
    "roe": 0.0606,
@@ -25415,20 +25393,30 @@
     }
    },
    "google": {
-    "ok": 90,
-    "fail": 5,
-    "items": 8941,
+    "ok": 88,
+    "fail": 7,
+    "items": 8740,
     "errors": {
-     "HTTP 429": 5
+     "HTTP 429": 7
     }
    },
    "skipped_budget": 0,
-   "recent_items": 852,
-   "stocks_flagged": 10,
-   "seconds": 81
+   "recent_items": 860,
+   "stocks_flagged": 9,
+   "seconds": 84
   },
   "items": {
    "PACK": [
+    {
+     "date": "2026-12-23",
+     "title": "PACK Siapkan Rights Issue Rp8,2 Triliun, Terbitkan 54,5 Miliar Saham Baru",
+     "source": "Industry.co.id",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0Nia05zNy00Q3BiTk1VU3lNSTA5QlNXLV9uUmxpV2JBaXdVa0JwemFJcFlVaWJoZUZabW9ZajhaS2IwbXZmSjdKNFlGcHJTN2E5V19sOVR1LTJZVGhXdDA5VHFIbnYwZWJJV0RqSzhyVHJKcTc1VEpWUkJIYk5ONmlvRHlwaHVyRV8tclBTNGdVNWQ5WTJ1Ykd2SlZLem81TFBUX19oQV81ZUlpdUxWMw?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
     {
      "date": "2026-12-22",
      "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi dan Bayar Utang",
@@ -25444,16 +25432,6 @@
      "title": "PACK Siapkan Rights Issue Rp8,17 Triliun, Mayoritas Dana untuk Akuisisi Denway",
      "source": "Bisnis.com - Market",
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzM4b2hwVFkzMmFQRGJ4NW11MHdDU2JuYk1HRUdfTml1cC1EWDhNRGRWVUNrY2xHQkxOZGJ1YzVGd0JXRWxxT2t6bDJTT01vT2ZpdkM1S1RMTUM1dXkzU3U0UTI1d0ZiRGxrcmdkdWJjY2xtTHY2NEVOUHZEZ0lZQWMxOHNFaG5nbEdhVEtPcUZHUFl0cVJLQ1MxMmxqWVZxLUJQRm43bEI0QklsUlVsamwzN1ZmLXFQNUUxLU9xb0h1LVJ6bHow?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-22",
-     "title": "Emiten Haji Isam PACK Siapkan Rights Issue Rp8,17 Triliun, Dana Sebagaian untuk Lunasi Pinjaman ke EEP",
-     "source": "Warta Ekonomi",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVklZeTUtODBXNVRhMmpOaUJ6TXdPSHJadkt0b2liMk9QaS14RzZtb3hlSzhuMXJ2VXpHYXc3dGVZUzZZRVVOY1FmemxDLWFfTndlQTh6d2VEb0VwOE55U21ldUJBTlM5RmRtY2dFQ0FzZzVDUmdxY1JJR2ItZDFtN2JRTDhtV0djeVpxSUJzQlEtd1hMaFZ5dGhpWE5RMkl6MjNlTHIwcnV3ZTdZSGw4Tk1PTGFURnlNWUZZdVNkWnlVcGpmZFFPbVRZUWQ4REs3MlVOY9IB2gFBVV95cUxQd3l5STZoNWNNUnQ1ellCLW9CV1hUdEJSVkEyT3Zna0lSYVNIY2JvZElRWTU5R0ZXNUJ3alkxQTBwMzBmUi13Vmd0ZTZEMl84b09sX1VqTmE5MDg3ME5qQ3BxWWo3OU5HbHBUbkRYSkhZOC1ncTFxcDBrM2pOWUdBSU9NaUQxbjJPTkRFOXA4cmNQandoc2dEbF9hRFRLaXRGVDRjLU91NHMtajNsZnFBaXFPRW8xcUJzZGlVSW9lM2hUMG91azJtVHpKc1dYOFRwR0FEMGxsYkxZQQ?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
@@ -25585,6 +25563,16 @@
     },
     {
      "date": "2026-12-18",
+     "title": "PTRO milik Prajogo Pangestu siapkan rights issue 168,1 juta saham",
+     "source": "IDNFinancials",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa256UWtCeUhQTURKWTl5WWZ1NG1Ybzd1RXQyU0FZSEI0QVMzdmNKaU1SeFE4c2FiUzhTcFhfRWNXVjdUM3JvUHZDYnZEQzJPc0NLOTJLOTlrRUdwYnRXS3dnRkJzTWpER0dSV3c2VUxrUFZBbHJXM3k1QmlQcjgzZUVsVlZvOW9TSUV1YmpzYTU3dXdSMk9OWmVQUUNTTE9RWDZjakF6cVRwdVF3eTNUWg?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-18",
      "title": "Tambah Modal Kerja, PTRO Bakal Menggelar Rights Issue",
      "source": "KONTAN",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdE85YkVteklNRFF6dVBEaENOMUNEUmJua3V1bjdKX09tU1Zzc2NqcW0zSjVVTWQ0a2o0bW9zemRnOG1ITjhPNm9ZZGlkai1COE5lYVZpcG1WQ0hNV0pZcmxQUEdGc0hSZm1Gc09RZlQ2bURzaTNVWHRWdVJNMzFYcW9TN2lUSVVNVjl4NktYdw?oc=5",
@@ -25605,33 +25593,11 @@
     },
     {
      "date": "2026-12-17",
-     "title": "PTRO milik Prajogo Pangestu siapkan rights issue 168,1 juta saham",
-     "source": "IDNFinancials",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR25ja245cjdzWkZxRC1fYldyd29iTl9KRGU0RVRyQzdJbFdlMTdsRm92MGdWa1o4bGdvNHJVT2tGcTRENWh1eWktYkhmbWQ2bUpUMDR6Z2tPc3J2QTBrV1c3VmtOYVBSTFVRY3V0T2t5RE5VeU4tZTYydVlkeDJTVHdPbjY1U0VBRTRjYzYyNHJVMGNfMjZUQ0NndVJ5RmxEYWozZkJKX3U0OFFaNVE?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-17",
      "title": "PTRO Siapkan Rights Issue 168,1 Juta Saham",
      "source": "Ajaib",
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ2FnVGtfc2JiU0ljSEhCX0lSNzNPUm15U0V0ZWs4WDE3X1QzNkxsYmZsX181Tkx0U3p0MHdJODJnVGRUeWMzQkpZUkkzM3l6Y3plcXhaMGFqTlRQUnBIQ0tIaXA0ZUZmY1dmUVYwbW1OLTZYdE03cHI5ckI3ek5mZ0hR?oc=5",
      "categories": [
       "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    }
-   ],
-   "RATU": [
-    {
-     "date": "2026-12-20",
-     "title": "Emiten Hapsoro RATU Bakal Private Placement, Potensi Dilusi Capai 9,09%",
-     "source": "Fenesia Media Digital",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNnRfWjlwYWlhTS14RWVac3hfSnI2MV9oRk5KRTFiTFRUMHI2VTZScWdJZldaNkRxSTdGT1hUZTNsVjNhWkF1MVNZampIRTJBWUY4NmxVNGdWaUh5TzZlbGRCaXFkSXJwVG0wT3dSQjZ4bWFXQWE5SzNNQjVSQXg5OUZ1bjRBeTFCanFUS3FDVklKTHfSAZgBQVVfeXFMUHd5N2xyNENxcVNwYjljYVlydUxZSnhndS1fY3JsMlozX1N0bmR4STBHMU5acUNZb295TTVTYjloWEZLY1pPNFJNUGpiM3dGNmt3YW0xMVlJZnRTRTJjOHZ6MUVNTFNPbXZiMFczb204VkdLWEFHZk5HWmgzTVFDT1F2STd4SWRkaXZoaC10Zk1pajZqUUdnOGU?oc=5",
-     "categories": [
-      "Private placement (dilusi)"
      ],
      "severity": "sedang"
     }
@@ -30195,7 +30161,6 @@
   "Daftar emiten & jumlah saham: idx.co.id (publik)",
   "Harga OHLCV harian, jumlah saham & fundamental: Yahoo Finance via yfinance (open source, Apache-2.0)",
   "Arsip fundamental harian & laporan keuangan (kuartalan/tahunan) disimpan di repo: data/fundamentals_history",
-  "Hari bursa terakhir (2026-12-22) untuk 801 saham dihitung dari data per jam Yahoo karena data harian belum terbit",
   "Transaksi asing harian: idx.co.id (ringkasan perdagangan saham)",
   "Peringatan berita: Google News RSS & RSS portal berita (judul + kata kunci risiko)"
  ]
