@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 00:28",
+ "generated_at": "2026-12-24 02:41",
  "as_of": "2026-12-23",
  "demo": false,
  "data_status": {
@@ -2288,6 +2288,16 @@
        "severity": "sedang"
       },
       {
+       "date": "2026-12-23",
+       "title": "Geber Ekspansi, PACK Gelar Rights Issue Rp 8,18 Triliun",
+       "source": "TradingView",
+       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KX0IxTGhyTjA2TnR5N0tWZlpIc05ZemNoaHhGblN6bTJZQ3BGa0gtVjY2UExHOU42NWVfOTc3eUdIUHpPTnFQOEVGb1Zxc3k5TFp4cFgyVEdLY093QTdIUUg3NmFLMVk?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
        "date": "2026-12-22",
        "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi dan Bayar Utang",
        "source": "",
@@ -2312,16 +2322,6 @@
        "title": "Saham PACK Anjlok 9,59 Persen di Tengah Rencana Rights Issue",
        "source": "Limapagi",
        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CNVB1MU5TZm1QbUxzbk9QQXhmZ2JVZW1tMVUxUVJ4V0NJQVdqVFg0eTlyNE1tV3VVRnVid1FuaUZDUWc5MUZLSExoYzdUdXY5Y2h5WEdILXdzeHlOdGY2RzA0aFI?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-22",
-       "title": "PACK Siapkan Rights Issue Rp8,17 Triliun, Mayoritas Dana untuk Akuisisi Denway",
-       "source": "Bisnis.com - Market",
-       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzM4b2hwVFkzMmFQRGJ4NW11MHdDU2JuYk1HRUdfTml1cC1EWDhNRGRWVUNrY2xHQkxOZGJ1YzVGd0JXRWxxT2t6bDJTT01vT2ZpdkM1S1RMTUM1dXkzU3U0UTI1d0ZiRGxrcmdkdWJjY2xtTHY2NEVOUHZEZ0lZQWMxOHNFaG5nbEdhVEtPcUZHUFl0cVJLQ1MxMmxqWVZxLUJQRm43bEI0QklsUlVsamwzN1ZmLXFQNUUxLU9xb0h1LVJ6bHow?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -3090,18 +3090,7 @@
       "IHSG di bawah EMA20 (pasar lemah)"
      ],
      "risks": [],
-     "news": [
-      {
-       "date": "2026-12-20",
-       "title": "BERITA POPULER: Ajaib Sekuritas Kena Sanksi hingga Potensi Dividen BBNI",
-       "source": "investor.id",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbVNnc0RoSDZ5VTlMUUZFM0lEZTh3NlJGcE5iM2hEeW5JWkJzbHM0eDFEX0djLTBjdW5pRkE3U0loTERXUmowZDJkc0lwVkt0YU9ILU8wNjNCOEdaYUtjaEVNMlg0UHVkckFwd2M2SWx4dXVfSXY1akNzcFhWSFpTUVFEaTlvdTJRU1JTLWwwNEgydk5fQTJjc2tBWTFtN2pyRVJURGdYQQ?oc=5",
-       "categories": [
-        "Sanksi / denda"
-       ],
-       "severity": "sedang"
-      }
-     ],
+     "news": null,
      "foreign_5d": -34061648000.0,
      "foreign_20d": -288049201000.0,
      "foreign_20d_pct": -0.086427,
@@ -12137,6 +12126,16 @@
        "severity": "sedang"
       },
       {
+       "date": "2026-12-23",
+       "title": "Geber Ekspansi, PACK Gelar Rights Issue Rp 8,18 Triliun",
+       "source": "TradingView",
+       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KX0IxTGhyTjA2TnR5N0tWZlpIc05ZemNoaHhGblN6bTJZQ3BGa0gtVjY2UExHOU42NWVfOTc3eUdIUHpPTnFQOEVGb1Zxc3k5TFp4cFgyVEdLY093QTdIUUg3NmFLMVk?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
        "date": "2026-12-22",
        "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi dan Bayar Utang",
        "source": "",
@@ -12161,16 +12160,6 @@
        "title": "Saham PACK Anjlok 9,59 Persen di Tengah Rencana Rights Issue",
        "source": "Limapagi",
        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CNVB1MU5TZm1QbUxzbk9QQXhmZ2JVZW1tMVUxUVJ4V0NJQVdqVFg0eTlyNE1tV3VVRnVid1FuaUZDUWc5MUZLSExoYzdUdXY5Y2h5WEdILXdzeHlOdGY2RzA0aFI?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-22",
-       "title": "PACK Siapkan Rights Issue Rp8,17 Triliun, Mayoritas Dana untuk Akuisisi Denway",
-       "source": "Bisnis.com - Market",
-       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzM4b2hwVFkzMmFQRGJ4NW11MHdDU2JuYk1HRUdfTml1cC1EWDhNRGRWVUNrY2xHQkxOZGJ1YzVGd0JXRWxxT2t6bDJTT01vT2ZpdkM1S1RMTUM1dXkzU3U0UTI1d0ZiRGxrcmdkdWJjY2xtTHY2NEVOUHZEZ0lZQWMxOHNFaG5nbEdhVEtPcUZHUFl0cVJLQ1MxMmxqWVZxLUJQRm43bEI0QklsUlVsamwzN1ZmLXFQNUUxLU9xb0h1LVJ6bHow?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -14370,18 +14359,7 @@
      "risks": [
       "Outperform IHSG +11.6% (3 bulan)"
      ],
-     "news": [
-      {
-       "date": "2026-12-20",
-       "title": "BERITA POPULER: Ajaib Sekuritas Kena Sanksi hingga Potensi Dividen BBNI",
-       "source": "investor.id",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbVNnc0RoSDZ5VTlMUUZFM0lEZTh3NlJGcE5iM2hEeW5JWkJzbHM0eDFEX0djLTBjdW5pRkE3U0loTERXUmowZDJkc0lwVkt0YU9ILU8wNjNCOEdaYUtjaEVNMlg0UHVkckFwd2M2SWx4dXVfSXY1akNzcFhWSFpTUVFEaTlvdTJRU1JTLWwwNEgydk5fQTJjc2tBWTFtN2pyRVJURGdYQQ?oc=5",
-       "categories": [
-        "Sanksi / denda"
-       ],
-       "severity": "sedang"
-      }
-     ],
+     "news": null,
      "foreign_5d": -34061648000.0,
      "foreign_20d": -288049201000.0,
      "foreign_20d_pct": -0.086427,
@@ -19379,6 +19357,16 @@
        "severity": "sedang"
       },
       {
+       "date": "2026-12-23",
+       "title": "Geber Ekspansi, PACK Gelar Rights Issue Rp 8,18 Triliun",
+       "source": "TradingView",
+       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KX0IxTGhyTjA2TnR5N0tWZlpIc05ZemNoaHhGblN6bTJZQ3BGa0gtVjY2UExHOU42NWVfOTc3eUdIUHpPTnFQOEVGb1Zxc3k5TFp4cFgyVEdLY093QTdIUUg3NmFLMVk?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
        "date": "2026-12-22",
        "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi dan Bayar Utang",
        "source": "",
@@ -19403,16 +19391,6 @@
        "title": "Saham PACK Anjlok 9,59 Persen di Tengah Rencana Rights Issue",
        "source": "Limapagi",
        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CNVB1MU5TZm1QbUxzbk9QQXhmZ2JVZW1tMVUxUVJ4V0NJQVdqVFg0eTlyNE1tV3VVRnVid1FuaUZDUWc5MUZLSExoYzdUdXY5Y2h5WEdILXdzeHlOdGY2RzA0aFI?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-22",
-       "title": "PACK Siapkan Rights Issue Rp8,17 Triliun, Mayoritas Dana untuk Akuisisi Denway",
-       "source": "Bisnis.com - Market",
-       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzM4b2hwVFkzMmFQRGJ4NW11MHdDU2JuYk1HRUdfTml1cC1EWDhNRGRWVUNrY2xHQkxOZGJ1YzVGd0JXRWxxT2t6bDJTT01vT2ZpdkM1S1RMTUM1dXkzU3U0UTI1d0ZiRGxrcmdkdWJjY2xtTHY2NEVOUHZEZ0lZQWMxOHNFaG5nbEdhVEtPcUZHUFl0cVJLQ1MxMmxqWVZxLUJQRm43bEI0QklsUlVsamwzN1ZmLXFQNUUxLU9xb0h1LVJ6bHow?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -20443,7 +20421,7 @@
    "price": 2740.0,
    "chg_1d": -0.061644,
    "mcap": 366574242800000.0,
-   "avg_value_20d": 128209546649.51091,
+   "avg_value_20d": 128044542036.63394,
    "pe": 120.88452,
    "pb": null,
    "roe": 0.20714,
@@ -20507,7 +20485,7 @@
    "price": 8400.0,
    "chg_1d": -0.002967,
    "mcap": 280000014000000.0,
-   "avg_value_20d": 11976314087.414824,
+   "avg_value_20d": 11975560675.993597,
    "pe": 24.777075,
    "pb": null,
    "roe": 0.326,
@@ -20571,7 +20549,7 @@
    "price": 5650.0,
    "chg_1d": 0.008929,
    "mcap": 228732075241000.0,
-   "avg_value_20d": 197097221938.24823,
+   "avg_value_20d": 196764609387.96603,
    "pe": 7.506702,
    "pb": 0.933422,
    "roe": 0.11631,
@@ -20640,18 +20618,7 @@
    "pb": 0.728384,
    "roe": 0.1216,
    "div_yield": 0.1092,
-   "news": [
-    {
-     "date": "2026-12-20",
-     "title": "BERITA POPULER: Ajaib Sekuritas Kena Sanksi hingga Potensi Dividen BBNI",
-     "source": "investor.id",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbVNnc0RoSDZ5VTlMUUZFM0lEZTh3NlJGcE5iM2hEeW5JWkJzbHM0eDFEX0djLTBjdW5pRkE3U0loTERXUmowZDJkc0lwVkt0YU9ILU8wNjNCOEdaYUtjaEVNMlg0UHVkckFwd2M2SWx4dXVfSXY1akNzcFhWSFpTUVFEaTlvdTJRU1JTLWwwNEgydk5fQTJjc2tBWTFtN2pyRVJURGdYQQ?oc=5",
-     "categories": [
-      "Sanksi / denda"
-     ],
-     "severity": "sedang"
-    }
-   ],
+   "news": null,
    "foreign_5d": -34061648000.0,
    "foreign_20d": -288049201000.0,
    "foreign_20d_pct": -0.086427,
@@ -20793,7 +20760,7 @@
    "price": 24975.0,
    "chg_1d": -0.001998,
    "mcap": 93160125021600.0,
-   "avg_value_20d": 62639538445.23275,
+   "avg_value_20d": 62515916972.37124,
    "pe": 11.059225,
    "pb": 0.844598,
    "roe": 0.0741,
@@ -20996,7 +20963,7 @@
    "price": 7250.0,
    "chg_1d": 0.0,
    "mcap": 63658092125000.0,
-   "avg_value_20d": 39593819837.985306,
+   "avg_value_20d": 39593768563.63303,
    "pe": 6.090535,
    "pb": 0.813609,
    "roe": 0.13095,
@@ -21028,7 +20995,7 @@
    "price": 665.0,
    "chg_1d": -0.05,
    "mcap": 62341899999260.0,
-   "avg_value_20d": 349742882421.6372,
+   "avg_value_20d": 349495295090.5746,
    "pe": 24.29311,
    "pb": null,
    "roe": 0.06345,
@@ -21092,7 +21059,7 @@
    "price": 1380.0,
    "chg_1d": -0.014286,
    "mcap": 52647000000000.0,
-   "avg_value_20d": 26999674486.821045,
+   "avg_value_20d": 26980850118.48598,
    "pe": 15.261001,
    "pb": 12.780101,
    "roe": 1.01963,
@@ -21167,7 +21134,7 @@
    "price": 128.0,
    "chg_1d": -0.007752,
    "mcap": 47530930184704.0,
-   "avg_value_20d": 293581173723.48755,
+   "avg_value_20d": 293206654017.5811,
    "pe": 23.688969,
    "pb": null,
    "roe": 0.08073,
@@ -21199,7 +21166,7 @@
    "price": 1085.0,
    "chg_1d": 0.009302,
    "mcap": 45054084344500.0,
-   "avg_value_20d": 33369506109.12093,
+   "avg_value_20d": 33369341240.111195,
    "pe": 11.800803,
    "pb": 2.260986,
    "roe": 0.19355,
@@ -21470,6 +21437,16 @@
       "Private placement (dilusi)"
      ],
      "severity": "sedang"
+    },
+    {
+     "date": "2026-12-18",
+     "title": "Saham MBMA turun 2,51% di tengah rencana private placement",
+     "source": "JournalArta",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZmMyNmZCT2NLSWVQSmlHenJ3N0JSNWUzTDNVNE1ldlJpcm13aEwwX0JaVzdmOEtaRTFfMUtfeWZJYXdUbE8tcmUyZ3dTVTFxZjF5aHBoMGRvZTVUaC1rTGwwcnUwUWhMay1DWDNWRWZ2eXNmOWQ3eGZrZkJISWlLQ2FrYTRkR0J3VTgyR1RCMzBrdVhZdUo5OUpYd2puUQ?oc=5",
+     "categories": [
+      "Private placement (dilusi)"
+     ],
+     "severity": "sedang"
     }
    ],
    "foreign_5d": 46209365000.0,
@@ -21498,7 +21475,7 @@
    "price": 332.0,
    "chg_1d": -0.034884,
    "mcap": 41443352400400.0,
-   "avg_value_20d": 23157210987.60891,
+   "avg_value_20d": 23153942138.132393,
    "pe": 34.285713,
    "pb": null,
    "roe": 0.06756,
@@ -21669,7 +21646,7 @@
    "price": 775.0,
    "chg_1d": 0.0,
    "mcap": 36280378443500.0,
-   "avg_value_20d": 23174576545.38109,
+   "avg_value_20d": 23174527243.23205,
    "pe": 9.445313,
    "pb": 1.412907,
    "roe": 0.1513,
@@ -21765,7 +21742,7 @@
    "price": 1685.0,
    "chg_1d": -0.01462,
    "mcap": 33451529900000.0,
-   "avg_value_20d": 12034429466.96103,
+   "avg_value_20d": 12019164869.729567,
    "pe": 7.381046,
    "pb": 2.846608,
    "roe": 0.39415,
@@ -21797,7 +21774,7 @@
    "price": 1495.0,
    "chg_1d": 0.0,
    "mcap": 33426256088875.0,
-   "avg_value_20d": 6200944978.88925,
+   "avg_value_20d": 6200226181.897909,
    "pe": 9.693944,
    "pb": 1.744018,
    "roe": 0.19018,
@@ -21861,7 +21838,7 @@
    "price": 2890.0,
    "chg_1d": 0.006969,
    "mcap": 33294705232500.0,
-   "avg_value_20d": 39441920937.97647,
+   "avg_value_20d": 39355280633.350685,
    "pe": 5.697674,
    "pb": 1.248527,
    "roe": 0.24898,
@@ -21957,7 +21934,7 @@
    "price": 16650.0,
    "chg_1d": -0.008929,
    "mcap": 32036065200000.0,
-   "avg_value_20d": 16017545370.185404,
+   "avg_value_20d": 16017348535.705997,
    "pe": 6.385449,
    "pb": 0.484322,
    "roe": 0.07791,
@@ -22232,7 +22209,7 @@
    "price": 362.0,
    "chg_1d": 0.011173,
    "mcap": 21393513550622.0,
-   "avg_value_20d": 8606501137.414412,
+   "avg_value_20d": 8587139507.641006,
    "pe": 5.117647,
    "pb": 0.68749,
    "roe": 0.14213,
@@ -22424,7 +22401,7 @@
    "price": 2190.0,
    "chg_1d": 0.0,
    "mcap": 20215156459500.0,
-   "avg_value_20d": 13132106116.10771,
+   "avg_value_20d": 13129526750.48527,
    "pe": 51.10852,
    "pb": 9.162605,
    "roe": 0.19304,
@@ -22488,7 +22465,7 @@
    "price": 9350.0,
    "chg_1d": 0.0,
    "mcap": 17995835913550.0,
-   "avg_value_20d": 11760166854.991215,
+   "avg_value_20d": 11734178537.270573,
    "pe": 7.864456,
    "pb": 0.744819,
    "roe": 0.09861,
@@ -22584,7 +22561,7 @@
    "price": 312.0,
    "chg_1d": -0.006369,
    "mcap": 15025795948800.0,
-   "avg_value_20d": 10577836557.277802,
+   "avg_value_20d": 10577570278.20014,
    "pe": 7.655502,
    "pb": 0.664755,
    "roe": 0.09013,
@@ -22712,7 +22689,7 @@
    "price": 234.0,
    "chg_1d": -0.008475,
    "mcap": 14373789647022.0,
-   "avg_value_20d": 16594420024.121906,
+   "avg_value_20d": 16595104496.2449,
    "pe": 161.53847,
    "pb": 0.40757,
    "roe": 0.01034,
@@ -22808,7 +22785,7 @@
    "price": 905.0,
    "chg_1d": -0.010929,
    "mcap": 12574160471945.0,
-   "avg_value_20d": 10951151626.05415,
+   "avg_value_20d": 10946919665.37537,
    "pe": 3.164336,
    "pb": 0.334346,
    "roe": 0.11066,
@@ -23032,7 +23009,7 @@
    "price": 312.0,
    "chg_1d": 0.019608,
    "mcap": 9600651310224.0,
-   "avg_value_20d": 46533616890.16609,
+   "avg_value_20d": 46505127053.988686,
    "pe": 303.0303,
    "pb": 3.376401,
    "roe": 0.01729,
@@ -23128,7 +23105,7 @@
    "price": 1395.0,
    "chg_1d": 0.003597,
    "mcap": 9418398424155.0,
-   "avg_value_20d": 11055466571.598476,
+   "avg_value_20d": 11047599137.887058,
    "pe": 15.888889,
    "pb": 0.219015,
    "roe": 0.01023,
@@ -23160,7 +23137,7 @@
    "price": 585.0,
    "chg_1d": 0.0,
    "mcap": 9118342021230.0,
-   "avg_value_20d": 29905186400.960094,
+   "avg_value_20d": 29904915705.370323,
    "pe": 41.758244,
    "pb": 3.546232,
    "roe": 0.08073,
@@ -23192,7 +23169,7 @@
    "price": 7075.0,
    "chg_1d": 0.174274,
    "mcap": 8490000000000.0,
-   "avg_value_20d": 10467480519.366024,
+   "avg_value_20d": 10428706574.057262,
    "pe": 50.944332,
    "pb": 35.081913,
    "roe": 0.31954,
@@ -23256,7 +23233,7 @@
    "price": 238.0,
    "chg_1d": -0.098485,
    "mcap": 8125817056098.0,
-   "avg_value_20d": 42315938829.49125,
+   "avg_value_20d": 42139451233.9265,
    "pe": 19.571045,
    "pb": 2.789853,
    "roe": 0.08349,
@@ -23267,6 +23244,16 @@
      "title": "PACK Siapkan Rights Issue Rp8,2 Triliun, Terbitkan 54,5 Miliar Saham Baru",
      "source": "Industry.co.id",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0Nia05zNy00Q3BiTk1VU3lNSTA5QlNXLV9uUmxpV2JBaXdVa0JwemFJcFlVaWJoZUZabW9ZajhaS2IwbXZmSjdKNFlGcHJTN2E5V19sOVR1LTJZVGhXdDA5VHFIbnYwZWJJV0RqSzhyVHJKcTc1VEpWUkJIYk5ONmlvRHlwaHVyRV8tclBTNGdVNWQ5WTJ1Ykd2SlZLem81TFBUX19oQV81ZUlpdUxWMw?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-23",
+     "title": "Geber Ekspansi, PACK Gelar Rights Issue Rp 8,18 Triliun",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KX0IxTGhyTjA2TnR5N0tWZlpIc05ZemNoaHhGblN6bTJZQ3BGa0gtVjY2UExHOU42NWVfOTc3eUdIUHpPTnFQOEVGb1Zxc3k5TFp4cFgyVEdLY093QTdIUUg3NmFLMVk?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
@@ -23301,16 +23288,6 @@
       "Right issue (dilusi)"
      ],
      "severity": "sedang"
-    },
-    {
-     "date": "2026-12-22",
-     "title": "PACK Siapkan Rights Issue Rp8,17 Triliun, Mayoritas Dana untuk Akuisisi Denway",
-     "source": "Bisnis.com - Market",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzM4b2hwVFkzMmFQRGJ4NW11MHdDU2JuYk1HRUdfTml1cC1EWDhNRGRWVUNrY2xHQkxOZGJ1YzVGd0JXRWxxT2t6bDJTT01vT2ZpdkM1S1RMTUM1dXkzU3U0UTI1d0ZiRGxrcmdkdWJjY2xtTHY2NEVOUHZEZ0lZQWMxOHNFaG5nbEdhVEtPcUZHUFl0cVJLQ1MxMmxqWVZxLUJQRm43bEI0QklsUlVsamwzN1ZmLXFQNUUxLU9xb0h1LVJ6bHow?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
     }
    ],
    "foreign_5d": -29731854200.0,
@@ -23339,7 +23316,7 @@
    "price": 378.0,
    "chg_1d": 0.005319,
    "mcap": 8002776276936.0,
-   "avg_value_20d": 6935943800.459285,
+   "avg_value_20d": 6935418536.246158,
    "pe": 3.880289,
    "pb": 0.174134,
    "roe": 0.04552,
@@ -23499,7 +23476,7 @@
    "price": 520.0,
    "chg_1d": -0.018868,
    "mcap": 7135839568000.0,
-   "avg_value_20d": 5679140709.73234,
+   "avg_value_20d": 5675421755.070799,
    "pe": 18.889309,
    "pb": 0.758379,
    "roe": 0.04196,
@@ -23531,7 +23508,7 @@
    "price": 376.0,
    "chg_1d": -0.005291,
    "mcap": 6437266527200.0,
-   "avg_value_20d": 7111161869.322355,
+   "avg_value_20d": 7094910366.491644,
    "pe": 8.14558,
    "pb": 0.978532,
    "roe": 0.12173,
@@ -24937,17 +24914,17 @@
     }
    },
    "google": {
-    "ok": 93,
-    "fail": 3,
-    "items": 9232,
+    "ok": 94,
+    "fail": 2,
+    "items": 9333,
     "errors": {
-     "HTTP 429": 3
+     "HTTP 429": 2
     }
    },
    "skipped_budget": 0,
-   "recent_items": 925,
-   "stocks_flagged": 9,
-   "seconds": 79
+   "recent_items": 917,
+   "stocks_flagged": 8,
+   "seconds": 81
   },
   "items": {
    "DSSA": [
@@ -25014,6 +24991,16 @@
      "severity": "sedang"
     },
     {
+     "date": "2026-12-23",
+     "title": "Geber Ekspansi, PACK Gelar Rights Issue Rp 8,18 Triliun",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KX0IxTGhyTjA2TnR5N0tWZlpIc05ZemNoaHhGblN6bTJZQ3BGa0gtVjY2UExHOU42NWVfOTc3eUdIUHpPTnFQOEVGb1Zxc3k5TFp4cFgyVEdLY093QTdIUUg3NmFLMVk?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
      "date": "2026-12-22",
      "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi dan Bayar Utang",
      "source": "",
@@ -25040,28 +25027,6 @@
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CNVB1MU5TZm1QbUxzbk9QQXhmZ2JVZW1tMVUxUVJ4V0NJQVdqVFg0eTlyNE1tV3VVRnVid1FuaUZDUWc5MUZLSExoYzdUdXY5Y2h5WEdILXdzeHlOdGY2RzA0aFI?oc=5",
      "categories": [
       "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-22",
-     "title": "PACK Siapkan Rights Issue Rp8,17 Triliun, Mayoritas Dana untuk Akuisisi Denway",
-     "source": "Bisnis.com - Market",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzM4b2hwVFkzMmFQRGJ4NW11MHdDU2JuYk1HRUdfTml1cC1EWDhNRGRWVUNrY2xHQkxOZGJ1YzVGd0JXRWxxT2t6bDJTT01vT2ZpdkM1S1RMTUM1dXkzU3U0UTI1d0ZiRGxrcmdkdWJjY2xtTHY2NEVOUHZEZ0lZQWMxOHNFaG5nbEdhVEtPcUZHUFl0cVJLQ1MxMmxqWVZxLUJQRm43bEI0QklsUlVsamwzN1ZmLXFQNUUxLU9xb0h1LVJ6bHow?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    }
-   ],
-   "BBNI": [
-    {
-     "date": "2026-12-20",
-     "title": "BERITA POPULER: Ajaib Sekuritas Kena Sanksi hingga Potensi Dividen BBNI",
-     "source": "investor.id",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbVNnc0RoSDZ5VTlMUUZFM0lEZTh3NlJGcE5iM2hEeW5JWkJzbHM0eDFEX0djLTBjdW5pRkE3U0loTERXUmowZDJkc0lwVkt0YU9ILU8wNjNCOEdaYUtjaEVNMlg0UHVkckFwd2M2SWx4dXVfSXY1akNzcFhWSFpTUVFEaTlvdTJRU1JTLWwwNEgydk5fQTJjc2tBWTFtN2pyRVJURGdYQQ?oc=5",
-     "categories": [
-      "Sanksi / denda"
      ],
      "severity": "sedang"
     }
@@ -25096,6 +25061,16 @@
      "title": "​10 Emiten BNBR-EMAS-MBMA-ENAK-BINA Private Placement, Cermati Peluang & Risikonya",
      "source": "kontan.co.id",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdmNEN210TzhSWUU5UEtYUzFaUmwtc2l0cHJBdUFQVFhraEFEcVRsX2RwU0VHWUtPUl9VS1lLTklMYTR1d0dJNGViVS1ERGhnUVVnOGI3NU1pcTNGY1ZCRS1ER3FvT3dmcE9fdW1sSTJQWFVHUGdSZU5qN3BvWDJpU0xXdlhWVENONHhBb0NtR0JOM0NpZ3VNWXprVWc2WUZGUFdlMHhfUzhjY1lmYmtGaTNOZEbSAawBQVVfeXFMTnZ5WGVPMkNIbGZNS29zd19uTFJ6T0NFc0h1Uks0enRKU01CejUxWDc2TXdXNXcyVzB0ZzlPUFpoeTdCTjlnMTlLTFhDTUJlTy10ZUlSM3lpU3lNVVpoeXNXbmp4Wk1RZWw5MXFTZ0xKOEd6X1pVU241dDhZRUZKcXMyTXlGaHNxMi1oSXBEOHEwa2R4Y0Z0YjEzVXFVTW5la0hEQTVOeXdGODQ5eA?oc=5",
+     "categories": [
+      "Private placement (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-18",
+     "title": "Saham MBMA turun 2,51% di tengah rencana private placement",
+     "source": "JournalArta",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZmMyNmZCT2NLSWVQSmlHenJ3N0JSNWUzTDNVNE1ldlJpcm13aEwwX0JaVzdmOEtaRTFfMUtfeWZJYXdUbE8tcmUyZ3dTVTFxZjF5aHBoMGRvZTVUaC1rTGwwcnUwUWhMay1DWDNWRWZ2eXNmOWQ3eGZrZkJISWlLQ2FrYTRkR0J3VTgyR1RCMzBrdVhZdUo5OUpYd2puUQ?oc=5",
      "categories": [
       "Private placement (dilusi)"
      ],
