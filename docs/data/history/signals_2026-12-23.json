@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-24 10:34",
+ "generated_at": "2026-12-25 00:23",
  "as_of": "2026-12-23",
  "demo": false,
  "data_status": {
   "as_of": "2026-12-23",
-  "expected": "2026-12-23",
-  "lag": 0,
-  "stale": false,
-  "text": null,
+  "expected": "2026-12-24",
+  "lag": 1,
+  "stale": true,
+  "text": "Data harga terakhir 23-12-2026, padahal seharusnya sudah ada data 24-12-2026 (1 hari bursa terlewat). Sinyal hari ini memakai harga lama — cek ulang di aplikasi sekuritas sebelum transaksi. Abaikan bila hari itu libur bursa (tambahkan ke data.holidays di config.yaml).",
   "hourly": {
    "filled": 0,
    "date": null
@@ -1555,26 +1555,6 @@
         "Right issue (dilusi)"
        ],
        "severity": "sedang"
-      },
-      {
-       "date": "2026-12-17",
-       "title": "Petrosea (PTRO) Rencanakan Rights Issue, Cermati Rekomendasi Analis",
-       "source": "kontan.co.id",
-       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU3FDV1hselQ0LUdwUUhOczc5LU96OGJSOU94ZG11d1JHN2hBeHZmZTF3aXlXY2x6Q01Ia2NHaE5Kc0pPMTZ5UWVnc0pSZFR6THhuRktnRlhxN1JURHRuZlVBbjljUGFlb0RjWlBmZWNsWjVtYUIzNGlOZkF5R0tOTzhmNE1mQWFxMjJNS1UteU1zeFZZby1La1JJNW9CZjk20gGYAUFVX3lxTE1Cc2hCWm1lY2J4enZtd0QybElqdzlPeHh5RUFPcGptODNxc1FSN1R2RDdRRHZXUlhNb19NNi10QTRTcy1WRlNMdVB3RlZWN2RDSUtEWGNGS1ZQU0VkQUt0azBJX1Vabmx5b3F3SVJlLU9kcDlVWF9rbkdkX0hmcHpCWDgxUnoxS2pjS1VQVXMwZXJZTHJsNXpD?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-17",
-       "title": "PTRO Siapkan Rights Issue 168,1 Juta Saham",
-       "source": "Ajaib",
-       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ2FnVGtfc2JiU0ljSEhCX0lSNzNPUm15U0V0ZWs4WDE3X1QzNkxsYmZsX181Tkx0U3p0MHdJODJnVGRUeWMzQkpZUkkzM3l6Y3plcXhaMGFqTlRQUnBIQ0tIaXA0ZUZmY1dmUVYwbW1OLTZYdE03cHI5ckI3ek5mZ0hR?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
       }
      ],
      "foreign_5d": -29172169000.0,
@@ -2279,6 +2259,16 @@
      "news": [
       {
        "date": "2026-12-23",
+       "title": "Geber Ekspansi, PACK Gelar Rights Issue Rp 8,18 Triliun",
+       "source": "KONTAN",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMTZ5V0FiZnZkb3B6OGp2d2VBeHY0UEFmNGRYdGw0TTNRNnVmT3F4ZEN5elVsZHhzZzJmQzNiUXl0NmVRVWNvSTFqbFVvRnVXVE9NYS1uOGNMZVdFeXNaWG1JY21Bd3BCeHNzaUl6WGtDTTVPN1E3aUdmQzRUMXUwMWxBU185UndZcnZUd29JZG8?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-23",
        "title": "PACK Siapkan Rights Issue Rp8,2 Triliun, Terbitkan 54,5 Miliar Saham Baru",
        "source": "Industry.co.id",
        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0Nia05zNy00Q3BiTk1VU3lNSTA5QlNXLV9uUmxpV2JBaXdVa0JwemFJcFlVaWJoZUZabW9ZajhaS2IwbXZmSjdKNFlGcHJTN2E5V19sOVR1LTJZVGhXdDA5VHFIbnYwZWJJV0RqSzhyVHJKcTc1VEpWUkJIYk5ONmlvRHlwaHVyRV8tclBTNGdVNWQ5WTJ1Ykd2SlZLem81TFBUX19oQV81ZUlpdUxWMw?oc=5",
@@ -2288,10 +2278,10 @@
        "severity": "sedang"
       },
       {
-       "date": "2026-12-23",
-       "title": "Geber Ekspansi, PACK Gelar Rights Issue Rp 8,18 Triliun",
-       "source": "TradingView",
-       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KX0IxTGhyTjA2TnR5N0tWZlpIc05ZemNoaHhGblN6bTJZQ3BGa0gtVjY2UExHOU42NWVfOTc3eUdIUHpPTnFQOEVGb1Zxc3k5TFp4cFgyVEdLY093QTdIUUg3NmFLMVk?oc=5",
+       "date": "2026-12-22",
+       "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi & Bayar Utang",
+       "source": "CNBC Indonesia",
+       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa283V0lCS1RPU3ZoVmxZUWhTN1o2ZkdfT09RMHJ3UlpzZDhHLW9yY29jcVloWkV1ZjM2ZzI2R0xJRURORndydkN4SGU0Q215cU54NGlLaXhWc3pPajVFR000ejlPUTBoSGhWemdCLU9jV2tqSzZDOGZRQlRDRmtRWmt5YTlfNVVpdGw0WjJQWkQ5YTNscGlKRWRycDdCMU8yM0xtdm8taTc3TVRkWEZnM0hmTEtkSGNtdm16cWJNMDlnb20xcnFoSdIBzgFBVV95cUxNYjQyd2I3RzZfLVlveXJ6cXBPeEtzZGxOWW5Qbm5fUk43SXRVTmx4TmltRVBkVnF4VXVNUVZQdFVTdVhHWmJIcjF3ODZmUE9ZXzhEME9SWWdRV3NicUExOEkwcmRxUzEtdzdDOHAyRmsySjlGMS1xMFp5QmJNQTc1RnM5d1puSHNLcWdMd1Q1ODNDRFo4MENfcXJRRm9EdWpNelp6SEJiWkhYNWFOdmNLc3d6X0VuTmlSM3VheTFNczBSeXl2SllKbmFCU2JFQQ?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -2299,9 +2289,9 @@
       },
       {
        "date": "2026-12-22",
-       "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi dan Bayar Utang",
-       "source": "",
-       "link": "https://www.cnbcindonesia.com/market/20261222094754-17-796236/emiten-haji-isam--pack--rights-issue-dana-buat-akuisisi-bayar-utang",
+       "title": "Rights Issue Kongsi Haji Isam (PACK) di Harga Rp150 per Saham",
+       "source": "Bloomberg Technoz",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU2MwMnFPdkpvbEVsUS12WE8xQmZGbWtmM0htU1Zvb0pIWG4yelRRYU12d21jQm9UYmlrTExRNnZQMllqNEpPR0tvQ3lyeUgtZG10blRCUDBXbURpZmtDM3lScEltRTFBcWRkaTNfX0luWWNScW5yLVFTNFk4cktUZGxMeXpLRldZRkJzNFpTZ3NWenZwTXJxYklOTUtkaXE0Y1lpVlJVdXVtd3d3NGQ4dg?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -2312,16 +2302,6 @@
        "title": "Saham PACK Anjlok 9,59 Persen di Tengah Rencana Rights Issue",
        "source": "Limapagi",
        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CNVB1MU5TZm1QbUxzbk9QQXhmZ2JVZW1tMVUxUVJ4V0NJQVdqVFg0eTlyNE1tV3VVRnVid1FuaUZDUWc5MUZLSExoYzdUdXY5Y2h5WEdILXdzeHlOdGY2RzA0aFI?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-22",
-       "title": "PACK Siapkan Rights Issue Rp8,17 Triliun, Mayoritas Dana untuk Akuisisi Denway",
-       "source": "Bisnis.com - Market",
-       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzM4b2hwVFkzMmFQRGJ4NW11MHdDU2JuYk1HRUdfTml1cC1EWDhNRGRWVUNrY2xHQkxOZGJ1YzVGd0JXRWxxT2t6bDJTT01vT2ZpdkM1S1RMTUM1dXkzU3U0UTI1d0ZiRGxrcmdkdWJjY2xtTHY2NEVOUHZEZ0lZQWMxOHNFaG5nbEdhVEtPcUZHUFl0cVJLQ1MxMmxqWVZxLUJQRm43bEI0QklsUlVsamwzN1ZmLXFQNUUxLU9xb0h1LVJ6bHow?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -6810,9 +6790,9 @@
      "news": [
       {
        "date": "2026-12-24",
-       "title": "OJK Denda Tiga Sekuritas Rp9,075 Miliar Terkait Transaksi Saham DSSA",
-       "source": "",
-       "link": "https://www.idxchannel.com/market-news/ojk-denda-tiga-sekuritas-rp9075-miliar-terkait-transaksi-saham-dssa",
+       "title": "OJK Denda Rp 10,075 Miliar Tiga Sekuritas Terkait Saham DSSA - kumparan.com",
+       "source": "Kumparan.com",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcTQ1UEppWDdpbG5WT3M3VTlEV2NvbXgxN3JaRmFZUjN2THVGcklsZ1I3bkJ2UUNWNThpQ0RCUGlWS0lxQVZ2bE56TlNIaFNuZy16eUFIcFVqeDBkTFhxZkI2RHNuM1lqeEp3T3NqZFRadTA4YWZUeHNSU285Vmh1V21BNjFfdmZrb05EaHZ0V3hzU05yZjE2Tl9sVkJ4Vjk3YjBFODZja2ZNT21v0gG0AUFVX3lxTE4tVWRURHppYUxzQ3o0MFJ4dG1TczNlZEtfcDRiQ3hHc3AwbU9qZjd4ZldDUElxUWVZNnlZMFUtWEROeWgwdUhtMXVDcW9Kb2hIekdMUG9zMEVaMWdyS2xIWTBvUXFpZl96ek1vekp0M2wxZ1dHbUZET3FQcFBsNm1tLUU3aUswbWs1bEo3c1pQQkJiX01mUkllVWR5aTlVTDJiV2tKNTJWT1IxQVktNlBiMlhTdg?oc=5",
        "categories": [
         "Sanksi / denda"
        ],
@@ -6830,9 +6810,9 @@
       },
       {
        "date": "2026-12-24",
-       "title": "OJK Denda 3 Perusahaan Efek Rp10,075 Miliar Terkait DSSA",
-       "source": "borneonews",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb0JiTHpILUhySnl4MnJGRmJiel9mV3lQMjhzYkNCMDFBZ3NVeVd2V2t6WFFSV1pMS1lVSHdIbGkwUWo2RGtRS2dKdkxYZ1Z0bml2NzJZNkZsR1hLVGEyelJzV2NLMm05dW1LTTNDXzdnVFpjM014VUxYNjU2SzRGc1Fzc1JralVSUHNmcnlldXJ5bF9iSTQ3TXRLZmlXQQ?oc=5",
+       "title": "Lagi, OJK Beri Sanksi Tiga Pelaku Transaksi Saham DSSA",
+       "source": "Media Asuransi News",
+       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPek1PWEdDZmF1djNwOTU5QUpRUVBKUE5jN3p6dmRfVzFFUENqX3hSQTFkTmx0N0dWMVAwUlBpRVl4UEVWSGgxaGNET3hLV3kyMmJrWUtOZ0Q0SE9oOFpoYzEzdFQweGNESkVOTUFHOW1yM1pLUGxZenRVVHVULXdjcXU4U2hZRTdZRVExMlhlSVk3dm1NUUFvcg?oc=5",
        "categories": [
         "Sanksi / denda"
        ],
@@ -6840,19 +6820,19 @@
       },
       {
        "date": "2026-12-24",
-       "title": "OJK Denda Tiga Perusahaan Efek Rp10,075 Miliar Terkait DSSA",
-       "source": "cwibc.co.id",
-       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MVE1JcUxPaXJaaDlJb3dLNmFIenQ5SEk3ejdOdFBOWHMxVzhwMWlyVXBCNEw5amw2RjBKNm5UMXlWUEFaUzh0WnByc0ZtWXBQLVRXWFdWdnFjUGVtYlo4?oc=5",
+       "title": "OJK Denda 3 Perusahaan Sekuritas Rp 10,075 Miliar Terkait Transaksi Saham DSSA",
+       "source": "Kompas.com",
+       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVWRaakZxWWk0VEN3X1pNcHNTcVBNbkoyY3VmaXNjMWFta042YUlHS0hNNVEteVQwbXQzVWhnRE1ReFpFbXZKX3dXeXBBZmdiMXBVNzhtMk1YSGZ3VWZCRlRiQzRRS1dodGZ3X1JRMy1sUjJ1X2RLQ2lBa0lxV1hraUR2LWlfeUVhaF8ybGhvTGd2UlFKZ3Q2VVQtUC13UHNWR1VUOE9rbk0zV05mZUdrdTZGTXRESTBrNF9SdGgzaHhENlQ3RXRvVjZGaDY2UWpQcXE0?oc=5",
        "categories": [
         "Sanksi / denda"
        ],
        "severity": "sedang"
       },
       {
-       "date": "2026-12-23",
-       "title": "Amantara Sekuritas Disanksi OJK Imbas Kasus DSSA, Ini Pelanggarannya",
-       "source": "",
-       "link": "https://www.cnbcindonesia.com/market/20261223171730-17-796893/amantara-sekuritas-disanksi-ojk-imbas-kasus-dssa-ini-pelanggarannya",
+       "date": "2026-12-24",
+       "title": "OJK Denda 3 Perusahaan Sekuritas Terkait Transaksi Saham DSSA",
+       "source": "Langgam.id",
+       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbDdxN3lJbVhubGR1WjI0UHc3bl91YkZ1MnM3UEE5VUl1MkM0Q2sxTWtwRW9Pc2c0ZkhFMWpKM1ZYOWdadVROM3gtUTlBRzEzbmpvX2JNQmRsbW5yN3JVcXJObm9QS05iRk14dVlvRjA4TDc4UHUtSGxwVDFBN2tiRHhhcU9yb01W?oc=5",
        "categories": [
         "Sanksi / denda"
        ],
@@ -11207,9 +11187,9 @@
      "news": [
       {
        "date": "2026-12-24",
-       "title": "OJK Denda Tiga Sekuritas Rp9,075 Miliar Terkait Transaksi Saham DSSA",
-       "source": "",
-       "link": "https://www.idxchannel.com/market-news/ojk-denda-tiga-sekuritas-rp9075-miliar-terkait-transaksi-saham-dssa",
+       "title": "OJK Denda Rp 10,075 Miliar Tiga Sekuritas Terkait Saham DSSA - kumparan.com",
+       "source": "Kumparan.com",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcTQ1UEppWDdpbG5WT3M3VTlEV2NvbXgxN3JaRmFZUjN2THVGcklsZ1I3bkJ2UUNWNThpQ0RCUGlWS0lxQVZ2bE56TlNIaFNuZy16eUFIcFVqeDBkTFhxZkI2RHNuM1lqeEp3T3NqZFRadTA4YWZUeHNSU285Vmh1V21BNjFfdmZrb05EaHZ0V3hzU05yZjE2Tl9sVkJ4Vjk3YjBFODZja2ZNT21v0gG0AUFVX3lxTE4tVWRURHppYUxzQ3o0MFJ4dG1TczNlZEtfcDRiQ3hHc3AwbU9qZjd4ZldDUElxUWVZNnlZMFUtWEROeWgwdUhtMXVDcW9Kb2hIekdMUG9zMEVaMWdyS2xIWTBvUXFpZl96ek1vekp0M2wxZ1dHbUZET3FQcFBsNm1tLUU3aUswbWs1bEo3c1pQQkJiX01mUkllVWR5aTlVTDJiV2tKNTJWT1IxQVktNlBiMlhTdg?oc=5",
        "categories": [
         "Sanksi / denda"
        ],
@@ -11227,9 +11207,9 @@
       },
       {
        "date": "2026-12-24",
-       "title": "OJK Denda 3 Perusahaan Efek Rp10,075 Miliar Terkait DSSA",
-       "source": "borneonews",
-       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb0JiTHpILUhySnl4MnJGRmJiel9mV3lQMjhzYkNCMDFBZ3NVeVd2V2t6WFFSV1pMS1lVSHdIbGkwUWo2RGtRS2dKdkxYZ1Z0bml2NzJZNkZsR1hLVGEyelJzV2NLMm05dW1LTTNDXzdnVFpjM014VUxYNjU2SzRGc1Fzc1JralVSUHNmcnlldXJ5bF9iSTQ3TXRLZmlXQQ?oc=5",
+       "title": "Lagi, OJK Beri Sanksi Tiga Pelaku Transaksi Saham DSSA",
+       "source": "Media Asuransi News",
+       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPek1PWEdDZmF1djNwOTU5QUpRUVBKUE5jN3p6dmRfVzFFUENqX3hSQTFkTmx0N0dWMVAwUlBpRVl4UEVWSGgxaGNET3hLV3kyMmJrWUtOZ0Q0SE9oOFpoYzEzdFQweGNESkVOTUFHOW1yM1pLUGxZenRVVHVULXdjcXU4U2hZRTdZRVExMlhlSVk3dm1NUUFvcg?oc=5",
        "categories": [
         "Sanksi / denda"
        ],
@@ -11237,19 +11217,19 @@
       },
       {
        "date": "2026-12-24",
-       "title": "OJK Denda Tiga Perusahaan Efek Rp10,075 Miliar Terkait DSSA",
-       "source": "cwibc.co.id",
-       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MVE1JcUxPaXJaaDlJb3dLNmFIenQ5SEk3ejdOdFBOWHMxVzhwMWlyVXBCNEw5amw2RjBKNm5UMXlWUEFaUzh0WnByc0ZtWXBQLVRXWFdWdnFjUGVtYlo4?oc=5",
+       "title": "OJK Denda 3 Perusahaan Sekuritas Rp 10,075 Miliar Terkait Transaksi Saham DSSA",
+       "source": "Kompas.com",
+       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVWRaakZxWWk0VEN3X1pNcHNTcVBNbkoyY3VmaXNjMWFta042YUlHS0hNNVEteVQwbXQzVWhnRE1ReFpFbXZKX3dXeXBBZmdiMXBVNzhtMk1YSGZ3VWZCRlRiQzRRS1dodGZ3X1JRMy1sUjJ1X2RLQ2lBa0lxV1hraUR2LWlfeUVhaF8ybGhvTGd2UlFKZ3Q2VVQtUC13UHNWR1VUOE9rbk0zV05mZUdrdTZGTXRESTBrNF9SdGgzaHhENlQ3RXRvVjZGaDY2UWpQcXE0?oc=5",
        "categories": [
         "Sanksi / denda"
        ],
        "severity": "sedang"
       },
       {
-       "date": "2026-12-23",
-       "title": "Amantara Sekuritas Disanksi OJK Imbas Kasus DSSA, Ini Pelanggarannya",
-       "source": "",
-       "link": "https://www.cnbcindonesia.com/market/20261223171730-17-796893/amantara-sekuritas-disanksi-ojk-imbas-kasus-dssa-ini-pelanggarannya",
+       "date": "2026-12-24",
+       "title": "OJK Denda 3 Perusahaan Sekuritas Terkait Transaksi Saham DSSA",
+       "source": "Langgam.id",
+       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbDdxN3lJbVhubGR1WjI0UHc3bl91YkZ1MnM3UEE5VUl1MkM0Q2sxTWtwRW9Pc2c0ZkhFMWpKM1ZYOWdadVROM3gtUTlBRzEzbmpvX2JNQmRsbW5yN3JVcXJObm9QS05iRk14dVlvRjA4TDc4UHUtSGxwVDFBN2tiRHhhcU9yb01W?oc=5",
        "categories": [
         "Sanksi / denda"
        ],
@@ -12021,6 +12001,16 @@
      "news": [
       {
        "date": "2026-12-23",
+       "title": "Geber Ekspansi, PACK Gelar Rights Issue Rp 8,18 Triliun",
+       "source": "KONTAN",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMTZ5V0FiZnZkb3B6OGp2d2VBeHY0UEFmNGRYdGw0TTNRNnVmT3F4ZEN5elVsZHhzZzJmQzNiUXl0NmVRVWNvSTFqbFVvRnVXVE9NYS1uOGNMZVdFeXNaWG1JY21Bd3BCeHNzaUl6WGtDTTVPN1E3aUdmQzRUMXUwMWxBU185UndZcnZUd29JZG8?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-23",
        "title": "PACK Siapkan Rights Issue Rp8,2 Triliun, Terbitkan 54,5 Miliar Saham Baru",
        "source": "Industry.co.id",
        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0Nia05zNy00Q3BiTk1VU3lNSTA5QlNXLV9uUmxpV2JBaXdVa0JwemFJcFlVaWJoZUZabW9ZajhaS2IwbXZmSjdKNFlGcHJTN2E5V19sOVR1LTJZVGhXdDA5VHFIbnYwZWJJV0RqSzhyVHJKcTc1VEpWUkJIYk5ONmlvRHlwaHVyRV8tclBTNGdVNWQ5WTJ1Ykd2SlZLem81TFBUX19oQV81ZUlpdUxWMw?oc=5",
@@ -12030,10 +12020,10 @@
        "severity": "sedang"
       },
       {
-       "date": "2026-12-23",
-       "title": "Geber Ekspansi, PACK Gelar Rights Issue Rp 8,18 Triliun",
-       "source": "TradingView",
-       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KX0IxTGhyTjA2TnR5N0tWZlpIc05ZemNoaHhGblN6bTJZQ3BGa0gtVjY2UExHOU42NWVfOTc3eUdIUHpPTnFQOEVGb1Zxc3k5TFp4cFgyVEdLY093QTdIUUg3NmFLMVk?oc=5",
+       "date": "2026-12-22",
+       "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi & Bayar Utang",
+       "source": "CNBC Indonesia",
+       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa283V0lCS1RPU3ZoVmxZUWhTN1o2ZkdfT09RMHJ3UlpzZDhHLW9yY29jcVloWkV1ZjM2ZzI2R0xJRURORndydkN4SGU0Q215cU54NGlLaXhWc3pPajVFR000ejlPUTBoSGhWemdCLU9jV2tqSzZDOGZRQlRDRmtRWmt5YTlfNVVpdGw0WjJQWkQ5YTNscGlKRWRycDdCMU8yM0xtdm8taTc3TVRkWEZnM0hmTEtkSGNtdm16cWJNMDlnb20xcnFoSdIBzgFBVV95cUxNYjQyd2I3RzZfLVlveXJ6cXBPeEtzZGxOWW5Qbm5fUk43SXRVTmx4TmltRVBkVnF4VXVNUVZQdFVTdVhHWmJIcjF3ODZmUE9ZXzhEME9SWWdRV3NicUExOEkwcmRxUzEtdzdDOHAyRmsySjlGMS1xMFp5QmJNQTc1RnM5d1puSHNLcWdMd1Q1ODNDRFo4MENfcXJRRm9EdWpNelp6SEJiWkhYNWFOdmNLc3d6X0VuTmlSM3VheTFNczBSeXl2SllKbmFCU2JFQQ?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -12041,9 +12031,9 @@
       },
       {
        "date": "2026-12-22",
-       "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi dan Bayar Utang",
-       "source": "",
-       "link": "https://www.cnbcindonesia.com/market/20261222094754-17-796236/emiten-haji-isam--pack--rights-issue-dana-buat-akuisisi-bayar-utang",
+       "title": "Rights Issue Kongsi Haji Isam (PACK) di Harga Rp150 per Saham",
+       "source": "Bloomberg Technoz",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU2MwMnFPdkpvbEVsUS12WE8xQmZGbWtmM0htU1Zvb0pIWG4yelRRYU12d21jQm9UYmlrTExRNnZQMllqNEpPR0tvQ3lyeUgtZG10blRCUDBXbURpZmtDM3lScEltRTFBcWRkaTNfX0luWWNScW5yLVFTNFk4cktUZGxMeXpLRldZRkJzNFpTZ3NWenZwTXJxYklOTUtkaXE0Y1lpVlJVdXVtd3d3NGQ4dg?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -12054,16 +12044,6 @@
        "title": "Saham PACK Anjlok 9,59 Persen di Tengah Rencana Rights Issue",
        "source": "Limapagi",
        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CNVB1MU5TZm1QbUxzbk9QQXhmZ2JVZW1tMVUxUVJ4V0NJQVdqVFg0eTlyNE1tV3VVRnVid1FuaUZDUWc5MUZLSExoYzdUdXY5Y2h5WEdILXdzeHlOdGY2RzA0aFI?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-22",
-       "title": "PACK Siapkan Rights Issue Rp8,17 Triliun, Mayoritas Dana untuk Akuisisi Denway",
-       "source": "Bisnis.com - Market",
-       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzM4b2hwVFkzMmFQRGJ4NW11MHdDU2JuYk1HRUdfTml1cC1EWDhNRGRWVUNrY2xHQkxOZGJ1YzVGd0JXRWxxT2t6bDJTT01vT2ZpdkM1S1RMTUM1dXkzU3U0UTI1d0ZiRGxrcmdkdWJjY2xtTHY2NEVOUHZEZ0lZQWMxOHNFaG5nbEdhVEtPcUZHUFl0cVJLQ1MxMmxqWVZxLUJQRm43bEI0QklsUlVsamwzN1ZmLXFQNUUxLU9xb0h1LVJ6bHow?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -18066,26 +18046,6 @@
         "Right issue (dilusi)"
        ],
        "severity": "sedang"
-      },
-      {
-       "date": "2026-12-17",
-       "title": "Petrosea (PTRO) Rencanakan Rights Issue, Cermati Rekomendasi Analis",
-       "source": "kontan.co.id",
-       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU3FDV1hselQ0LUdwUUhOczc5LU96OGJSOU94ZG11d1JHN2hBeHZmZTF3aXlXY2x6Q01Ia2NHaE5Kc0pPMTZ5UWVnc0pSZFR6THhuRktnRlhxN1JURHRuZlVBbjljUGFlb0RjWlBmZWNsWjVtYUIzNGlOZkF5R0tOTzhmNE1mQWFxMjJNS1UteU1zeFZZby1La1JJNW9CZjk20gGYAUFVX3lxTE1Cc2hCWm1lY2J4enZtd0QybElqdzlPeHh5RUFPcGptODNxc1FSN1R2RDdRRHZXUlhNb19NNi10QTRTcy1WRlNMdVB3RlZWN2RDSUtEWGNGS1ZQU0VkQUt0azBJX1Vabmx5b3F3SVJlLU9kcDlVWF9rbkdkX0hmcHpCWDgxUnoxS2pjS1VQVXMwZXJZTHJsNXpD?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-17",
-       "title": "PTRO Siapkan Rights Issue 168,1 Juta Saham",
-       "source": "Ajaib",
-       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ2FnVGtfc2JiU0ljSEhCX0lSNzNPUm15U0V0ZWs4WDE3X1QzNkxsYmZsX181Tkx0U3p0MHdJODJnVGRUeWMzQkpZUkkzM3l6Y3plcXhaMGFqTlRQUnBIQ0tIaXA0ZUZmY1dmUVYwbW1OLTZYdE03cHI5ckI3ek5mZ0hR?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
       }
      ],
      "foreign_5d": -29172169000.0,
@@ -19150,6 +19110,16 @@
      "news": [
       {
        "date": "2026-12-23",
+       "title": "Geber Ekspansi, PACK Gelar Rights Issue Rp 8,18 Triliun",
+       "source": "KONTAN",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMTZ5V0FiZnZkb3B6OGp2d2VBeHY0UEFmNGRYdGw0TTNRNnVmT3F4ZEN5elVsZHhzZzJmQzNiUXl0NmVRVWNvSTFqbFVvRnVXVE9NYS1uOGNMZVdFeXNaWG1JY21Bd3BCeHNzaUl6WGtDTTVPN1E3aUdmQzRUMXUwMWxBU185UndZcnZUd29JZG8?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-23",
        "title": "PACK Siapkan Rights Issue Rp8,2 Triliun, Terbitkan 54,5 Miliar Saham Baru",
        "source": "Industry.co.id",
        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0Nia05zNy00Q3BiTk1VU3lNSTA5QlNXLV9uUmxpV2JBaXdVa0JwemFJcFlVaWJoZUZabW9ZajhaS2IwbXZmSjdKNFlGcHJTN2E5V19sOVR1LTJZVGhXdDA5VHFIbnYwZWJJV0RqSzhyVHJKcTc1VEpWUkJIYk5ONmlvRHlwaHVyRV8tclBTNGdVNWQ5WTJ1Ykd2SlZLem81TFBUX19oQV81ZUlpdUxWMw?oc=5",
@@ -19159,10 +19129,10 @@
        "severity": "sedang"
       },
       {
-       "date": "2026-12-23",
-       "title": "Geber Ekspansi, PACK Gelar Rights Issue Rp 8,18 Triliun",
-       "source": "TradingView",
-       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KX0IxTGhyTjA2TnR5N0tWZlpIc05ZemNoaHhGblN6bTJZQ3BGa0gtVjY2UExHOU42NWVfOTc3eUdIUHpPTnFQOEVGb1Zxc3k5TFp4cFgyVEdLY093QTdIUUg3NmFLMVk?oc=5",
+       "date": "2026-12-22",
+       "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi & Bayar Utang",
+       "source": "CNBC Indonesia",
+       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa283V0lCS1RPU3ZoVmxZUWhTN1o2ZkdfT09RMHJ3UlpzZDhHLW9yY29jcVloWkV1ZjM2ZzI2R0xJRURORndydkN4SGU0Q215cU54NGlLaXhWc3pPajVFR000ejlPUTBoSGhWemdCLU9jV2tqSzZDOGZRQlRDRmtRWmt5YTlfNVVpdGw0WjJQWkQ5YTNscGlKRWRycDdCMU8yM0xtdm8taTc3TVRkWEZnM0hmTEtkSGNtdm16cWJNMDlnb20xcnFoSdIBzgFBVV95cUxNYjQyd2I3RzZfLVlveXJ6cXBPeEtzZGxOWW5Qbm5fUk43SXRVTmx4TmltRVBkVnF4VXVNUVZQdFVTdVhHWmJIcjF3ODZmUE9ZXzhEME9SWWdRV3NicUExOEkwcmRxUzEtdzdDOHAyRmsySjlGMS1xMFp5QmJNQTc1RnM5d1puSHNLcWdMd1Q1ODNDRFo4MENfcXJRRm9EdWpNelp6SEJiWkhYNWFOdmNLc3d6X0VuTmlSM3VheTFNczBSeXl2SllKbmFCU2JFQQ?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -19170,9 +19140,9 @@
       },
       {
        "date": "2026-12-22",
-       "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi dan Bayar Utang",
-       "source": "",
-       "link": "https://www.cnbcindonesia.com/market/20261222094754-17-796236/emiten-haji-isam--pack--rights-issue-dana-buat-akuisisi-bayar-utang",
+       "title": "Rights Issue Kongsi Haji Isam (PACK) di Harga Rp150 per Saham",
+       "source": "Bloomberg Technoz",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU2MwMnFPdkpvbEVsUS12WE8xQmZGbWtmM0htU1Zvb0pIWG4yelRRYU12d21jQm9UYmlrTExRNnZQMllqNEpPR0tvQ3lyeUgtZG10blRCUDBXbURpZmtDM3lScEltRTFBcWRkaTNfX0luWWNScW5yLVFTNFk4cktUZGxMeXpLRldZRkJzNFpTZ3NWenZwTXJxYklOTUtkaXE0Y1lpVlJVdXVtd3d3NGQ4dg?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -19183,16 +19153,6 @@
        "title": "Saham PACK Anjlok 9,59 Persen di Tengah Rencana Rights Issue",
        "source": "Limapagi",
        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CNVB1MU5TZm1QbUxzbk9QQXhmZ2JVZW1tMVUxUVJ4V0NJQVdqVFg0eTlyNE1tV3VVRnVid1FuaUZDUWc5MUZLSExoYzdUdXY5Y2h5WEdILXdzeHlOdGY2RzA0aFI?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-22",
-       "title": "PACK Siapkan Rights Issue Rp8,17 Triliun, Mayoritas Dana untuk Akuisisi Denway",
-       "source": "Bisnis.com - Market",
-       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzM4b2hwVFkzMmFQRGJ4NW11MHdDU2JuYk1HRUdfTml1cC1EWDhNRGRWVUNrY2xHQkxOZGJ1YzVGd0JXRWxxT2t6bDJTT01vT2ZpdkM1S1RMTUM1dXkzU3U0UTI1d0ZiRGxrcmdkdWJjY2xtTHY2NEVOUHZEZ0lZQWMxOHNFaG5nbEdhVEtPcUZHUFl0cVJLQ1MxMmxqWVZxLUJQRm43bEI0QklsUlVsamwzN1ZmLXFQNUUxLU9xb0h1LVJ6bHow?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -20498,9 +20458,9 @@
    "news": [
     {
      "date": "2026-12-24",
-     "title": "OJK Denda Tiga Sekuritas Rp9,075 Miliar Terkait Transaksi Saham DSSA",
-     "source": "",
-     "link": "https://www.idxchannel.com/market-news/ojk-denda-tiga-sekuritas-rp9075-miliar-terkait-transaksi-saham-dssa",
+     "title": "OJK Denda Rp 10,075 Miliar Tiga Sekuritas Terkait Saham DSSA - kumparan.com",
+     "source": "Kumparan.com",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcTQ1UEppWDdpbG5WT3M3VTlEV2NvbXgxN3JaRmFZUjN2THVGcklsZ1I3bkJ2UUNWNThpQ0RCUGlWS0lxQVZ2bE56TlNIaFNuZy16eUFIcFVqeDBkTFhxZkI2RHNuM1lqeEp3T3NqZFRadTA4YWZUeHNSU285Vmh1V21BNjFfdmZrb05EaHZ0V3hzU05yZjE2Tl9sVkJ4Vjk3YjBFODZja2ZNT21v0gG0AUFVX3lxTE4tVWRURHppYUxzQ3o0MFJ4dG1TczNlZEtfcDRiQ3hHc3AwbU9qZjd4ZldDUElxUWVZNnlZMFUtWEROeWgwdUhtMXVDcW9Kb2hIekdMUG9zMEVaMWdyS2xIWTBvUXFpZl96ek1vekp0M2wxZ1dHbUZET3FQcFBsNm1tLUU3aUswbWs1bEo3c1pQQkJiX01mUkllVWR5aTlVTDJiV2tKNTJWT1IxQVktNlBiMlhTdg?oc=5",
      "categories": [
       "Sanksi / denda"
      ],
@@ -20518,9 +20478,9 @@
     },
     {
      "date": "2026-12-24",
-     "title": "OJK Denda 3 Perusahaan Efek Rp10,075 Miliar Terkait DSSA",
-     "source": "borneonews",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb0JiTHpILUhySnl4MnJGRmJiel9mV3lQMjhzYkNCMDFBZ3NVeVd2V2t6WFFSV1pMS1lVSHdIbGkwUWo2RGtRS2dKdkxYZ1Z0bml2NzJZNkZsR1hLVGEyelJzV2NLMm05dW1LTTNDXzdnVFpjM014VUxYNjU2SzRGc1Fzc1JralVSUHNmcnlldXJ5bF9iSTQ3TXRLZmlXQQ?oc=5",
+     "title": "Lagi, OJK Beri Sanksi Tiga Pelaku Transaksi Saham DSSA",
+     "source": "Media Asuransi News",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPek1PWEdDZmF1djNwOTU5QUpRUVBKUE5jN3p6dmRfVzFFUENqX3hSQTFkTmx0N0dWMVAwUlBpRVl4UEVWSGgxaGNET3hLV3kyMmJrWUtOZ0Q0SE9oOFpoYzEzdFQweGNESkVOTUFHOW1yM1pLUGxZenRVVHVULXdjcXU4U2hZRTdZRVExMlhlSVk3dm1NUUFvcg?oc=5",
      "categories": [
       "Sanksi / denda"
      ],
@@ -20528,19 +20488,19 @@
     },
     {
      "date": "2026-12-24",
-     "title": "OJK Denda Tiga Perusahaan Efek Rp10,075 Miliar Terkait DSSA",
-     "source": "cwibc.co.id",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MVE1JcUxPaXJaaDlJb3dLNmFIenQ5SEk3ejdOdFBOWHMxVzhwMWlyVXBCNEw5amw2RjBKNm5UMXlWUEFaUzh0WnByc0ZtWXBQLVRXWFdWdnFjUGVtYlo4?oc=5",
+     "title": "OJK Denda 3 Perusahaan Sekuritas Rp 10,075 Miliar Terkait Transaksi Saham DSSA",
+     "source": "Kompas.com",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVWRaakZxWWk0VEN3X1pNcHNTcVBNbkoyY3VmaXNjMWFta042YUlHS0hNNVEteVQwbXQzVWhnRE1ReFpFbXZKX3dXeXBBZmdiMXBVNzhtMk1YSGZ3VWZCRlRiQzRRS1dodGZ3X1JRMy1sUjJ1X2RLQ2lBa0lxV1hraUR2LWlfeUVhaF8ybGhvTGd2UlFKZ3Q2VVQtUC13UHNWR1VUOE9rbk0zV05mZUdrdTZGTXRESTBrNF9SdGgzaHhENlQ3RXRvVjZGaDY2UWpQcXE0?oc=5",
      "categories": [
       "Sanksi / denda"
      ],
      "severity": "sedang"
     },
     {
-     "date": "2026-12-23",
-     "title": "Amantara Sekuritas Disanksi OJK Imbas Kasus DSSA, Ini Pelanggarannya",
-     "source": "",
-     "link": "https://www.cnbcindonesia.com/market/20261223171730-17-796893/amantara-sekuritas-disanksi-ojk-imbas-kasus-dssa-ini-pelanggarannya",
+     "date": "2026-12-24",
+     "title": "OJK Denda 3 Perusahaan Sekuritas Terkait Transaksi Saham DSSA",
+     "source": "Langgam.id",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbDdxN3lJbVhubGR1WjI0UHc3bl91YkZ1MnM3UEE5VUl1MkM0Q2sxTWtwRW9Pc2c0ZkhFMWpKM1ZYOWdadVROM3gtUTlBRzEzbmpvX2JNQmRsbW5yN3JVcXJObm9QS05iRk14dVlvRjA4TDc4UHUtSGxwVDFBN2tiRHhhcU9yb01W?oc=5",
      "categories": [
       "Sanksi / denda"
      ],
@@ -21229,28 +21189,7 @@
    "pb": null,
    "roe": 0.13987,
    "div_yield": 0.0,
-   "news": [
-    {
-     "date": "2026-12-18",
-     "title": "​10 Emiten BNBR-EMAS-MBMA-ENAK-BINA Private Placement, Cermati Peluang & Risikonya",
-     "source": "kontan.co.id",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdmNEN210TzhSWUU5UEtYUzFaUmwtc2l0cHJBdUFQVFhraEFEcVRsX2RwU0VHWUtPUl9VS1lLTklMYTR1d0dJNGViVS1ERGhnUVVnOGI3NU1pcTNGY1ZCRS1ER3FvT3dmcE9fdW1sSTJQWFVHUGdSZU5qN3BvWDJpU0xXdlhWVENONHhBb0NtR0JOM0NpZ3VNWXprVWc2WUZGUFdlMHhfUzhjY1lmYmtGaTNOZEbSAawBQVVfeXFMTnZ5WGVPMkNIbGZNS29zd19uTFJ6T0NFc0h1Uks0enRKU01CejUxWDc2TXdXNXcyVzB0ZzlPUFpoeTdCTjlnMTlLTFhDTUJlTy10ZUlSM3lpU3lNVVpoeXNXbmp4Wk1RZWw5MXFTZ0xKOEd6X1pVU241dDhZRUZKcXMyTXlGaHNxMi1oSXBEOHEwa2R4Y0Z0YjEzVXFVTW5la0hEQTVOeXdGODQ5eA?oc=5",
-     "categories": [
-      "Private placement (dilusi)"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-18",
-     "title": "Saham MBMA turun 2,51% di tengah rencana private placement",
-     "source": "JournalArta",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZmMyNmZCT2NLSWVQSmlHenJ3N0JSNWUzTDNVNE1ldlJpcm13aEwwX0JaVzdmOEtaRTFfMUtfeWZJYXdUbE8tcmUyZ3dTVTFxZjF5aHBoMGRvZTVUaC1rTGwwcnUwUWhMay1DWDNWRWZ2eXNmOWQ3eGZrZkJISWlLQ2FrYTRkR0J3VTgyR1RCMzBrdVhZdUo5OUpYd2puUQ?oc=5",
-     "categories": [
-      "Private placement (dilusi)"
-     ],
-     "severity": "sedang"
-    }
-   ],
+   "news": null,
    "foreign_5d": 46209365000.0,
    "foreign_20d": 104164943400.0,
    "foreign_20d_pct": 0.099819,
@@ -21895,26 +21834,6 @@
      "title": "PTRO milik Prajogo Pangestu siapkan rights issue 168,1 juta saham",
      "source": "IDNFinancials",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa256UWtCeUhQTURKWTl5WWZ1NG1Ybzd1RXQyU0FZSEI0QVMzdmNKaU1SeFE4c2FiUzhTcFhfRWNXVjdUM3JvUHZDYnZEQzJPc0NLOTJLOTlrRUdwYnRXS3dnRkJzTWpER0dSV3c2VUxrUFZBbHJXM3k1QmlQcjgzZUVsVlZvOW9TSUV1YmpzYTU3dXdSMk9OWmVQUUNTTE9RWDZjakF6cVRwdVF3eTNUWg?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-17",
-     "title": "Petrosea (PTRO) Rencanakan Rights Issue, Cermati Rekomendasi Analis",
-     "source": "kontan.co.id",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU3FDV1hselQ0LUdwUUhOczc5LU96OGJSOU94ZG11d1JHN2hBeHZmZTF3aXlXY2x6Q01Ia2NHaE5Kc0pPMTZ5UWVnc0pSZFR6THhuRktnRlhxN1JURHRuZlVBbjljUGFlb0RjWlBmZWNsWjVtYUIzNGlOZkF5R0tOTzhmNE1mQWFxMjJNS1UteU1zeFZZby1La1JJNW9CZjk20gGYAUFVX3lxTE1Cc2hCWm1lY2J4enZtd0QybElqdzlPeHh5RUFPcGptODNxc1FSN1R2RDdRRHZXUlhNb19NNi10QTRTcy1WRlNMdVB3RlZWN2RDSUtEWGNGS1ZQU0VkQUt0azBJX1Vabmx5b3F3SVJlLU9kcDlVWF9rbkdkX0hmcHpCWDgxUnoxS2pjS1VQVXMwZXJZTHJsNXpD?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-17",
-     "title": "PTRO Siapkan Rights Issue 168,1 Juta Saham",
-     "source": "Ajaib",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ2FnVGtfc2JiU0ljSEhCX0lSNzNPUm15U0V0ZWs4WDE3X1QzNkxsYmZsX181Tkx0U3p0MHdJODJnVGRUeWMzQkpZUkkzM3l6Y3plcXhaMGFqTlRQUnBIQ0tIaXA0ZUZmY1dmUVYwbW1OLTZYdE03cHI5ckI3ek5mZ0hR?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
@@ -23043,6 +22962,16 @@
    "news": [
     {
      "date": "2026-12-23",
+     "title": "Geber Ekspansi, PACK Gelar Rights Issue Rp 8,18 Triliun",
+     "source": "KONTAN",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMTZ5V0FiZnZkb3B6OGp2d2VBeHY0UEFmNGRYdGw0TTNRNnVmT3F4ZEN5elVsZHhzZzJmQzNiUXl0NmVRVWNvSTFqbFVvRnVXVE9NYS1uOGNMZVdFeXNaWG1JY21Bd3BCeHNzaUl6WGtDTTVPN1E3aUdmQzRUMXUwMWxBU185UndZcnZUd29JZG8?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-23",
      "title": "PACK Siapkan Rights Issue Rp8,2 Triliun, Terbitkan 54,5 Miliar Saham Baru",
      "source": "Industry.co.id",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0Nia05zNy00Q3BiTk1VU3lNSTA5QlNXLV9uUmxpV2JBaXdVa0JwemFJcFlVaWJoZUZabW9ZajhaS2IwbXZmSjdKNFlGcHJTN2E5V19sOVR1LTJZVGhXdDA5VHFIbnYwZWJJV0RqSzhyVHJKcTc1VEpWUkJIYk5ONmlvRHlwaHVyRV8tclBTNGdVNWQ5WTJ1Ykd2SlZLem81TFBUX19oQV81ZUlpdUxWMw?oc=5",
@@ -23052,10 +22981,10 @@
      "severity": "sedang"
     },
     {
-     "date": "2026-12-23",
-     "title": "Geber Ekspansi, PACK Gelar Rights Issue Rp 8,18 Triliun",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KX0IxTGhyTjA2TnR5N0tWZlpIc05ZemNoaHhGblN6bTJZQ3BGa0gtVjY2UExHOU42NWVfOTc3eUdIUHpPTnFQOEVGb1Zxc3k5TFp4cFgyVEdLY093QTdIUUg3NmFLMVk?oc=5",
+     "date": "2026-12-22",
+     "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi & Bayar Utang",
+     "source": "CNBC Indonesia",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa283V0lCS1RPU3ZoVmxZUWhTN1o2ZkdfT09RMHJ3UlpzZDhHLW9yY29jcVloWkV1ZjM2ZzI2R0xJRURORndydkN4SGU0Q215cU54NGlLaXhWc3pPajVFR000ejlPUTBoSGhWemdCLU9jV2tqSzZDOGZRQlRDRmtRWmt5YTlfNVVpdGw0WjJQWkQ5YTNscGlKRWRycDdCMU8yM0xtdm8taTc3TVRkWEZnM0hmTEtkSGNtdm16cWJNMDlnb20xcnFoSdIBzgFBVV95cUxNYjQyd2I3RzZfLVlveXJ6cXBPeEtzZGxOWW5Qbm5fUk43SXRVTmx4TmltRVBkVnF4VXVNUVZQdFVTdVhHWmJIcjF3ODZmUE9ZXzhEME9SWWdRV3NicUExOEkwcmRxUzEtdzdDOHAyRmsySjlGMS1xMFp5QmJNQTc1RnM5d1puSHNLcWdMd1Q1ODNDRFo4MENfcXJRRm9EdWpNelp6SEJiWkhYNWFOdmNLc3d6X0VuTmlSM3VheTFNczBSeXl2SllKbmFCU2JFQQ?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
@@ -23063,9 +22992,9 @@
     },
     {
      "date": "2026-12-22",
-     "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi dan Bayar Utang",
-     "source": "",
-     "link": "https://www.cnbcindonesia.com/market/20261222094754-17-796236/emiten-haji-isam--pack--rights-issue-dana-buat-akuisisi-bayar-utang",
+     "title": "Rights Issue Kongsi Haji Isam (PACK) di Harga Rp150 per Saham",
+     "source": "Bloomberg Technoz",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU2MwMnFPdkpvbEVsUS12WE8xQmZGbWtmM0htU1Zvb0pIWG4yelRRYU12d21jQm9UYmlrTExRNnZQMllqNEpPR0tvQ3lyeUgtZG10blRCUDBXbURpZmtDM3lScEltRTFBcWRkaTNfX0luWWNScW5yLVFTNFk4cktUZGxMeXpLRldZRkJzNFpTZ3NWenZwTXJxYklOTUtkaXE0Y1lpVlJVdXVtd3d3NGQ4dg?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
@@ -23076,16 +23005,6 @@
      "title": "Saham PACK Anjlok 9,59 Persen di Tengah Rencana Rights Issue",
      "source": "Limapagi",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CNVB1MU5TZm1QbUxzbk9QQXhmZ2JVZW1tMVUxUVJ4V0NJQVdqVFg0eTlyNE1tV3VVRnVid1FuaUZDUWc5MUZLSExoYzdUdXY5Y2h5WEdILXdzeHlOdGY2RzA0aFI?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-22",
-     "title": "PACK Siapkan Rights Issue Rp8,17 Triliun, Mayoritas Dana untuk Akuisisi Denway",
-     "source": "Bisnis.com - Market",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzM4b2hwVFkzMmFQRGJ4NW11MHdDU2JuYk1HRUdfTml1cC1EWDhNRGRWVUNrY2xHQkxOZGJ1YzVGd0JXRWxxT2t6bDJTT01vT2ZpdkM1S1RMTUM1dXkzU3U0UTI1d0ZiRGxrcmdkdWJjY2xtTHY2NEVOUHZEZ0lZQWMxOHNFaG5nbEdhVEtPcUZHUFl0cVJLQ1MxMmxqWVZxLUJQRm43bEI0QklsUlVsamwzN1ZmLXFQNUUxLU9xb0h1LVJ6bHow?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
@@ -24667,8 +24586,8 @@
      "items": 100
     },
     "https://www.kabarbursa.com/feed/insight-emiten.xml": {
-     "status": "HTTP 415",
-     "items": 0
+     "status": "OK",
+     "items": 50
     },
     "https://www.antaranews.com/rss/ekonomi-bursa.xml": {
      "status": "OK",
@@ -24684,25 +24603,25 @@
     }
    },
    "google": {
-    "ok": 93,
-    "fail": 2,
-    "items": 9234,
+    "ok": 94,
+    "fail": 1,
+    "items": 9347,
     "errors": {
-     "HTTP 429": 2
+     "HTTP 429": 1
     }
    },
    "skipped_budget": 0,
-   "recent_items": 917,
-   "stocks_flagged": 8,
-   "seconds": 82
+   "recent_items": 872,
+   "stocks_flagged": 7,
+   "seconds": 87
   },
   "items": {
    "DSSA": [
     {
      "date": "2026-12-24",
-     "title": "OJK Denda Tiga Sekuritas Rp9,075 Miliar Terkait Transaksi Saham DSSA",
-     "source": "",
-     "link": "https://www.idxchannel.com/market-news/ojk-denda-tiga-sekuritas-rp9075-miliar-terkait-transaksi-saham-dssa",
+     "title": "OJK Denda Rp 10,075 Miliar Tiga Sekuritas Terkait Saham DSSA - kumparan.com",
+     "source": "Kumparan.com",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcTQ1UEppWDdpbG5WT3M3VTlEV2NvbXgxN3JaRmFZUjN2THVGcklsZ1I3bkJ2UUNWNThpQ0RCUGlWS0lxQVZ2bE56TlNIaFNuZy16eUFIcFVqeDBkTFhxZkI2RHNuM1lqeEp3T3NqZFRadTA4YWZUeHNSU285Vmh1V21BNjFfdmZrb05EaHZ0V3hzU05yZjE2Tl9sVkJ4Vjk3YjBFODZja2ZNT21v0gG0AUFVX3lxTE4tVWRURHppYUxzQ3o0MFJ4dG1TczNlZEtfcDRiQ3hHc3AwbU9qZjd4ZldDUElxUWVZNnlZMFUtWEROeWgwdUhtMXVDcW9Kb2hIekdMUG9zMEVaMWdyS2xIWTBvUXFpZl96ek1vekp0M2wxZ1dHbUZET3FQcFBsNm1tLUU3aUswbWs1bEo3c1pQQkJiX01mUkllVWR5aTlVTDJiV2tKNTJWT1IxQVktNlBiMlhTdg?oc=5",
      "categories": [
       "Sanksi / denda"
      ],
@@ -24720,9 +24639,9 @@
     },
     {
      "date": "2026-12-24",
-     "title": "OJK Denda 3 Perusahaan Efek Rp10,075 Miliar Terkait DSSA",
-     "source": "borneonews",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb0JiTHpILUhySnl4MnJGRmJiel9mV3lQMjhzYkNCMDFBZ3NVeVd2V2t6WFFSV1pMS1lVSHdIbGkwUWo2RGtRS2dKdkxYZ1Z0bml2NzJZNkZsR1hLVGEyelJzV2NLMm05dW1LTTNDXzdnVFpjM014VUxYNjU2SzRGc1Fzc1JralVSUHNmcnlldXJ5bF9iSTQ3TXRLZmlXQQ?oc=5",
+     "title": "Lagi, OJK Beri Sanksi Tiga Pelaku Transaksi Saham DSSA",
+     "source": "Media Asuransi News",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPek1PWEdDZmF1djNwOTU5QUpRUVBKUE5jN3p6dmRfVzFFUENqX3hSQTFkTmx0N0dWMVAwUlBpRVl4UEVWSGgxaGNET3hLV3kyMmJrWUtOZ0Q0SE9oOFpoYzEzdFQweGNESkVOTUFHOW1yM1pLUGxZenRVVHVULXdjcXU4U2hZRTdZRVExMlhlSVk3dm1NUUFvcg?oc=5",
      "categories": [
       "Sanksi / denda"
      ],
@@ -24730,73 +24649,21 @@
     },
     {
      "date": "2026-12-24",
-     "title": "OJK Denda Tiga Perusahaan Efek Rp10,075 Miliar Terkait DSSA",
-     "source": "cwibc.co.id",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MVE1JcUxPaXJaaDlJb3dLNmFIenQ5SEk3ejdOdFBOWHMxVzhwMWlyVXBCNEw5amw2RjBKNm5UMXlWUEFaUzh0WnByc0ZtWXBQLVRXWFdWdnFjUGVtYlo4?oc=5",
+     "title": "OJK Denda 3 Perusahaan Sekuritas Rp 10,075 Miliar Terkait Transaksi Saham DSSA",
+     "source": "Kompas.com",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVWRaakZxWWk0VEN3X1pNcHNTcVBNbkoyY3VmaXNjMWFta042YUlHS0hNNVEteVQwbXQzVWhnRE1ReFpFbXZKX3dXeXBBZmdiMXBVNzhtMk1YSGZ3VWZCRlRiQzRRS1dodGZ3X1JRMy1sUjJ1X2RLQ2lBa0lxV1hraUR2LWlfeUVhaF8ybGhvTGd2UlFKZ3Q2VVQtUC13UHNWR1VUOE9rbk0zV05mZUdrdTZGTXRESTBrNF9SdGgzaHhENlQ3RXRvVjZGaDY2UWpQcXE0?oc=5",
      "categories": [
       "Sanksi / denda"
      ],
      "severity": "sedang"
     },
     {
-     "date": "2026-12-23",
-     "title": "Amantara Sekuritas Disanksi OJK Imbas Kasus DSSA, Ini Pelanggarannya",
-     "source": "",
-     "link": "https://www.cnbcindonesia.com/market/20261223171730-17-796893/amantara-sekuritas-disanksi-ojk-imbas-kasus-dssa-ini-pelanggarannya",
+     "date": "2026-12-24",
+     "title": "OJK Denda 3 Perusahaan Sekuritas Terkait Transaksi Saham DSSA",
+     "source": "Langgam.id",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbDdxN3lJbVhubGR1WjI0UHc3bl91YkZ1MnM3UEE5VUl1MkM0Q2sxTWtwRW9Pc2c0ZkhFMWpKM1ZYOWdadVROM3gtUTlBRzEzbmpvX2JNQmRsbW5yN3JVcXJObm9QS05iRk14dVlvRjA4TDc4UHUtSGxwVDFBN2tiRHhhcU9yb01W?oc=5",
      "categories": [
       "Sanksi / denda"
-     ],
-     "severity": "sedang"
-    }
-   ],
-   "PACK": [
-    {
-     "date": "2026-12-23",
-     "title": "PACK Siapkan Rights Issue Rp8,2 Triliun, Terbitkan 54,5 Miliar Saham Baru",
-     "source": "Industry.co.id",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0Nia05zNy00Q3BiTk1VU3lNSTA5QlNXLV9uUmxpV2JBaXdVa0JwemFJcFlVaWJoZUZabW9ZajhaS2IwbXZmSjdKNFlGcHJTN2E5V19sOVR1LTJZVGhXdDA5VHFIbnYwZWJJV0RqSzhyVHJKcTc1VEpWUkJIYk5ONmlvRHlwaHVyRV8tclBTNGdVNWQ5WTJ1Ykd2SlZLem81TFBUX19oQV81ZUlpdUxWMw?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-23",
-     "title": "Geber Ekspansi, PACK Gelar Rights Issue Rp 8,18 Triliun",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KX0IxTGhyTjA2TnR5N0tWZlpIc05ZemNoaHhGblN6bTJZQ3BGa0gtVjY2UExHOU42NWVfOTc3eUdIUHpPTnFQOEVGb1Zxc3k5TFp4cFgyVEdLY093QTdIUUg3NmFLMVk?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-22",
-     "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi dan Bayar Utang",
-     "source": "",
-     "link": "https://www.cnbcindonesia.com/market/20261222094754-17-796236/emiten-haji-isam--pack--rights-issue-dana-buat-akuisisi-bayar-utang",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-22",
-     "title": "Saham PACK Anjlok 9,59 Persen di Tengah Rencana Rights Issue",
-     "source": "Limapagi",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CNVB1MU5TZm1QbUxzbk9QQXhmZ2JVZW1tMVUxUVJ4V0NJQVdqVFg0eTlyNE1tV3VVRnVid1FuaUZDUWc5MUZLSExoYzdUdXY5Y2h5WEdILXdzeHlOdGY2RzA0aFI?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-22",
-     "title": "PACK Siapkan Rights Issue Rp8,17 Triliun, Mayoritas Dana untuk Akuisisi Denway",
-     "source": "Bisnis.com - Market",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzM4b2hwVFkzMmFQRGJ4NW11MHdDU2JuYk1HRUdfTml1cC1EWDhNRGRWVUNrY2xHQkxOZGJ1YzVGd0JXRWxxT2t6bDJTT01vT2ZpdkM1S1RMTUM1dXkzU3U0UTI1d0ZiRGxrcmdkdWJjY2xtTHY2NEVOUHZEZ0lZQWMxOHNFaG5nbEdhVEtPcUZHUFl0cVJLQ1MxMmxqWVZxLUJQRm43bEI0QklsUlVsamwzN1ZmLXFQNUUxLU9xb0h1LVJ6bHow?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
      ],
      "severity": "sedang"
     }
@@ -24821,28 +24688,6 @@
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRnB2cFJhOXEtc1hLWFdHc2MzYXFQTlRpV2FzWGwxN1p4OGtXN2hqVGNIbXk1azFnV210b2JVZm02RWRYNlZFUjZNT0FnU3VKUXRDdmdKcURxSEtSZlhVVEc5ZVV1S01DcXpVaHpjZTVsM2pqT0JzVDFjQnRzNlFfbGpwZlA4ZmdCWUJOTjZVbmtqY05mbG1qQmpMaEotUnNTb0VrLTNjWE1rSTA?oc=5",
      "categories": [
       "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    }
-   ],
-   "MBMA": [
-    {
-     "date": "2026-12-18",
-     "title": "​10 Emiten BNBR-EMAS-MBMA-ENAK-BINA Private Placement, Cermati Peluang & Risikonya",
-     "source": "kontan.co.id",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdmNEN210TzhSWUU5UEtYUzFaUmwtc2l0cHJBdUFQVFhraEFEcVRsX2RwU0VHWUtPUl9VS1lLTklMYTR1d0dJNGViVS1ERGhnUVVnOGI3NU1pcTNGY1ZCRS1ER3FvT3dmcE9fdW1sSTJQWFVHUGdSZU5qN3BvWDJpU0xXdlhWVENONHhBb0NtR0JOM0NpZ3VNWXprVWc2WUZGUFdlMHhfUzhjY1lmYmtGaTNOZEbSAawBQVVfeXFMTnZ5WGVPMkNIbGZNS29zd19uTFJ6T0NFc0h1Uks0enRKU01CejUxWDc2TXdXNXcyVzB0ZzlPUFpoeTdCTjlnMTlLTFhDTUJlTy10ZUlSM3lpU3lNVVpoeXNXbmp4Wk1RZWw5MXFTZ0xKOEd6X1pVU241dDhZRUZKcXMyTXlGaHNxMi1oSXBEOHEwa2R4Y0Z0YjEzVXFVTW5la0hEQTVOeXdGODQ5eA?oc=5",
-     "categories": [
-      "Private placement (dilusi)"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-18",
-     "title": "Saham MBMA turun 2,51% di tengah rencana private placement",
-     "source": "JournalArta",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZmMyNmZCT2NLSWVQSmlHenJ3N0JSNWUzTDNVNE1ldlJpcm13aEwwX0JaVzdmOEtaRTFfMUtfeWZJYXdUbE8tcmUyZ3dTVTFxZjF5aHBoMGRvZTVUaC1rTGwwcnUwUWhMay1DWDNWRWZ2eXNmOWQ3eGZrZkJISWlLQ2FrYTRkR0J3VTgyR1RCMzBrdVhZdUo5OUpYd2puUQ?oc=5",
-     "categories": [
-      "Private placement (dilusi)"
      ],
      "severity": "sedang"
     }
@@ -24889,22 +24734,54 @@
       "Right issue (dilusi)"
      ],
      "severity": "sedang"
-    },
+    }
+   ],
+   "PACK": [
     {
-     "date": "2026-12-17",
-     "title": "Petrosea (PTRO) Rencanakan Rights Issue, Cermati Rekomendasi Analis",
-     "source": "kontan.co.id",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU3FDV1hselQ0LUdwUUhOczc5LU96OGJSOU94ZG11d1JHN2hBeHZmZTF3aXlXY2x6Q01Ia2NHaE5Kc0pPMTZ5UWVnc0pSZFR6THhuRktnRlhxN1JURHRuZlVBbjljUGFlb0RjWlBmZWNsWjVtYUIzNGlOZkF5R0tOTzhmNE1mQWFxMjJNS1UteU1zeFZZby1La1JJNW9CZjk20gGYAUFVX3lxTE1Cc2hCWm1lY2J4enZtd0QybElqdzlPeHh5RUFPcGptODNxc1FSN1R2RDdRRHZXUlhNb19NNi10QTRTcy1WRlNMdVB3RlZWN2RDSUtEWGNGS1ZQU0VkQUt0azBJX1Vabmx5b3F3SVJlLU9kcDlVWF9rbkdkX0hmcHpCWDgxUnoxS2pjS1VQVXMwZXJZTHJsNXpD?oc=5",
+     "date": "2026-12-23",
+     "title": "Geber Ekspansi, PACK Gelar Rights Issue Rp 8,18 Triliun",
+     "source": "KONTAN",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMTZ5V0FiZnZkb3B6OGp2d2VBeHY0UEFmNGRYdGw0TTNRNnVmT3F4ZEN5elVsZHhzZzJmQzNiUXl0NmVRVWNvSTFqbFVvRnVXVE9NYS1uOGNMZVdFeXNaWG1JY21Bd3BCeHNzaUl6WGtDTTVPN1E3aUdmQzRUMXUwMWxBU185UndZcnZUd29JZG8?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
      "severity": "sedang"
     },
     {
-     "date": "2026-12-17",
-     "title": "PTRO Siapkan Rights Issue 168,1 Juta Saham",
-     "source": "Ajaib",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ2FnVGtfc2JiU0ljSEhCX0lSNzNPUm15U0V0ZWs4WDE3X1QzNkxsYmZsX181Tkx0U3p0MHdJODJnVGRUeWMzQkpZUkkzM3l6Y3plcXhaMGFqTlRQUnBIQ0tIaXA0ZUZmY1dmUVYwbW1OLTZYdE03cHI5ckI3ek5mZ0hR?oc=5",
+     "date": "2026-12-23",
+     "title": "PACK Siapkan Rights Issue Rp8,2 Triliun, Terbitkan 54,5 Miliar Saham Baru",
+     "source": "Industry.co.id",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0Nia05zNy00Q3BiTk1VU3lNSTA5QlNXLV9uUmxpV2JBaXdVa0JwemFJcFlVaWJoZUZabW9ZajhaS2IwbXZmSjdKNFlGcHJTN2E5V19sOVR1LTJZVGhXdDA5VHFIbnYwZWJJV0RqSzhyVHJKcTc1VEpWUkJIYk5ONmlvRHlwaHVyRV8tclBTNGdVNWQ5WTJ1Ykd2SlZLem81TFBUX19oQV81ZUlpdUxWMw?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-22",
+     "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi & Bayar Utang",
+     "source": "CNBC Indonesia",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa283V0lCS1RPU3ZoVmxZUWhTN1o2ZkdfT09RMHJ3UlpzZDhHLW9yY29jcVloWkV1ZjM2ZzI2R0xJRURORndydkN4SGU0Q215cU54NGlLaXhWc3pPajVFR000ejlPUTBoSGhWemdCLU9jV2tqSzZDOGZRQlRDRmtRWmt5YTlfNVVpdGw0WjJQWkQ5YTNscGlKRWRycDdCMU8yM0xtdm8taTc3TVRkWEZnM0hmTEtkSGNtdm16cWJNMDlnb20xcnFoSdIBzgFBVV95cUxNYjQyd2I3RzZfLVlveXJ6cXBPeEtzZGxOWW5Qbm5fUk43SXRVTmx4TmltRVBkVnF4VXVNUVZQdFVTdVhHWmJIcjF3ODZmUE9ZXzhEME9SWWdRV3NicUExOEkwcmRxUzEtdzdDOHAyRmsySjlGMS1xMFp5QmJNQTc1RnM5d1puSHNLcWdMd1Q1ODNDRFo4MENfcXJRRm9EdWpNelp6SEJiWkhYNWFOdmNLc3d6X0VuTmlSM3VheTFNczBSeXl2SllKbmFCU2JFQQ?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-22",
+     "title": "Rights Issue Kongsi Haji Isam (PACK) di Harga Rp150 per Saham",
+     "source": "Bloomberg Technoz",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU2MwMnFPdkpvbEVsUS12WE8xQmZGbWtmM0htU1Zvb0pIWG4yelRRYU12d21jQm9UYmlrTExRNnZQMllqNEpPR0tvQ3lyeUgtZG10blRCUDBXbURpZmtDM3lScEltRTFBcWRkaTNfX0luWWNScW5yLVFTNFk4cktUZGxMeXpLRldZRkJzNFpTZ3NWenZwTXJxYklOTUtkaXE0Y1lpVlJVdXVtd3d3NGQ4dg?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-22",
+     "title": "Saham PACK Anjlok 9,59 Persen di Tengah Rencana Rights Issue",
+     "source": "Limapagi",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CNVB1MU5TZm1QbUxzbk9QQXhmZ2JVZW1tMVUxUVJ4V0NJQVdqVFg0eTlyNE1tV3VVRnVid1FuaUZDUWc5MUZLSExoYzdUdXY5Y2h5WEdILXdzeHlOdGY2RzA0aFI?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
