@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 02:41",
+ "generated_at": "2026-12-24 10:34",
  "as_of": "2026-12-23",
  "demo": false,
  "data_status": {
@@ -9,8 +9,8 @@
   "stale": false,
   "text": null,
   "hourly": {
-   "filled": 789,
-   "date": "2026-12-23"
+   "filled": 0,
+   "date": null
   }
  },
  "params": {
@@ -34,7 +34,7 @@
   "bench": 5189.205078,
   "bench_chg": 0.000531,
   "regime": "Bearish",
-  "universe": 96,
+  "universe": 95,
   "scanned": 868,
   "series": [
    [
@@ -1558,9 +1558,9 @@
       },
       {
        "date": "2026-12-17",
-       "title": "PTRO Right Issue 168 Juta Saham Baru, Intip Profil hingga Rangkaian Aksi Korporasinya",
-       "source": "TradingView",
-       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nd3g5MTEtaFdOS2owRnllSEdpWmU0dU5DdlBRLUM5VzFTeUVnUkZQaWRTOFlTTjBYMV81aEwwT2dMWlhXWjI5eUJoMm5udXluU01fR2EzMkxmd0ZKUVRKNGF3RlA1QQ?oc=5",
+       "title": "Petrosea (PTRO) Rencanakan Rights Issue, Cermati Rekomendasi Analis",
+       "source": "kontan.co.id",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU3FDV1hselQ0LUdwUUhOczc5LU96OGJSOU94ZG11d1JHN2hBeHZmZTF3aXlXY2x6Q01Ia2NHaE5Kc0pPMTZ5UWVnc0pSZFR6THhuRktnRlhxN1JURHRuZlVBbjljUGFlb0RjWlBmZWNsWjVtYUIzNGlOZkF5R0tOTzhmNE1mQWFxMjJNS1UteU1zeFZZby1La1JJNW9CZjk20gGYAUFVX3lxTE1Cc2hCWm1lY2J4enZtd0QybElqdzlPeHh5RUFPcGptODNxc1FSN1R2RDdRRHZXUlhNb19NNi10QTRTcy1WRlNMdVB3RlZWN2RDSUtEWGNGS1ZQU0VkQUt0azBJX1Vabmx5b3F3SVJlLU9kcDlVWF9rbkdkX0hmcHpCWDgxUnoxS2pjS1VQVXMwZXJZTHJsNXpD?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -1568,9 +1568,9 @@
       },
       {
        "date": "2026-12-17",
-       "title": "Petrosea (PTRO) Rencanakan Rights Issue, Cermati Rekomendasi Analis",
-       "source": "kontan.co.id",
-       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU3FDV1hselQ0LUdwUUhOczc5LU96OGJSOU94ZG11d1JHN2hBeHZmZTF3aXlXY2x6Q01Ia2NHaE5Kc0pPMTZ5UWVnc0pSZFR6THhuRktnRlhxN1JURHRuZlVBbjljUGFlb0RjWlBmZWNsWjVtYUIzNGlOZkF5R0tOTzhmNE1mQWFxMjJNS1UteU1zeFZZby1La1JJNW9CZjk20gGYAUFVX3lxTE1Cc2hCWm1lY2J4enZtd0QybElqdzlPeHh5RUFPcGptODNxc1FSN1R2RDdRRHZXUlhNb19NNi10QTRTcy1WRlNMdVB3RlZWN2RDSUtEWGNGS1ZQU0VkQUt0azBJX1Vabmx5b3F3SVJlLU9kcDlVWF9rbkdkX0hmcHpCWDgxUnoxS2pjS1VQVXMwZXJZTHJsNXpD?oc=5",
+       "title": "PTRO Siapkan Rights Issue 168,1 Juta Saham",
+       "source": "Ajaib",
+       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ2FnVGtfc2JiU0ljSEhCX0lSNzNPUm15U0V0ZWs4WDE3X1QzNkxsYmZsX181Tkx0U3p0MHdJODJnVGRUeWMzQkpZUkkzM3l6Y3plcXhaMGFqTlRQUnBIQ0tIaXA0ZUZmY1dmUVYwbW1OLTZYdE03cHI5ckI3ek5mZ0hR?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -2309,9 +2309,9 @@
       },
       {
        "date": "2026-12-22",
-       "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akusisi & Bayar Utang",
-       "source": "CNBC Indonesia",
-       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYzdhQzRqclE1M0ZPTnprZVBsemhpbTJ5SkZfMjRLdU53MGQxdThKbkl2cmwzRnhISEVfY3ZuOHJjVHpaTldCMDNEaGtSS3dQQWZLRnh1d1FxUzBkZ1JOb0NIQzBqUkQzeWs3WUw5ZTFoSEVnQ0lMcHE2cXltNEJhS2c1eEpVVjFjaFFTQmlGLUxFNlJBTVdTcDhJU2tXVTFFUFhBWWJzMFZteTNsVDFCOFlSSjdvN2hDY3VvdElXcHp1MVZPSmFF0gHMAUFVX3lxTE5pMVl2d1hoLWtaN0gycGxKS2hhTnM5YmY0X0MzRThWTDh6YkRxdExKaG5mTTdZbi1uNjV0NU9JT0hvQ2dxT2VQZVpqVkV3bTZxVUM0N2NPUzh5N3h3aDFPSUppd3YtWDdoczNpSVZ4OVNkNnE0eEtlV0pCaVV4R1ZIdlZlN1JrMUVVQ1h1OUlkQ1lyTVUzOEpXOW1RSjhYMU9oWF9tWTY5MkZPam5nRXZEMmQyRmlZMUtweTNNS0V4dTZDWU44akhtZGltag?oc=5",
+       "title": "Saham PACK Anjlok 9,59 Persen di Tengah Rencana Rights Issue",
+       "source": "Limapagi",
+       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CNVB1MU5TZm1QbUxzbk9QQXhmZ2JVZW1tMVUxUVJ4V0NJQVdqVFg0eTlyNE1tV3VVRnVid1FuaUZDUWc5MUZLSExoYzdUdXY5Y2h5WEdILXdzeHlOdGY2RzA0aFI?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -2319,9 +2319,9 @@
       },
       {
        "date": "2026-12-22",
-       "title": "Saham PACK Anjlok 9,59 Persen di Tengah Rencana Rights Issue",
-       "source": "Limapagi",
-       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CNVB1MU5TZm1QbUxzbk9QQXhmZ2JVZW1tMVUxUVJ4V0NJQVdqVFg0eTlyNE1tV3VVRnVid1FuaUZDUWc5MUZLSExoYzdUdXY5Y2h5WEdILXdzeHlOdGY2RzA0aFI?oc=5",
+       "title": "PACK Siapkan Rights Issue Rp8,17 Triliun, Mayoritas Dana untuk Akuisisi Denway",
+       "source": "Bisnis.com - Market",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzM4b2hwVFkzMmFQRGJ4NW11MHdDU2JuYk1HRUdfTml1cC1EWDhNRGRWVUNrY2xHQkxOZGJ1YzVGd0JXRWxxT2t6bDJTT01vT2ZpdkM1S1RMTUM1dXkzU3U0UTI1d0ZiRGxrcmdkdWJjY2xtTHY2NEVOUHZEZ0lZQWMxOHNFaG5nbEdhVEtPcUZHUFl0cVJLQ1MxMmxqWVZxLUJQRm43bEI0QklsUlVsamwzN1ZmLXFQNUUxLU9xb0h1LVJ6bHow?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -3090,7 +3090,18 @@
       "IHSG di bawah EMA20 (pasar lemah)"
      ],
      "risks": [],
-     "news": null,
+     "news": [
+      {
+       "date": "2026-12-20",
+       "title": "BERITA POPULER: Ajaib Sekuritas Kena Sanksi hingga Potensi Dividen BBNI",
+       "source": "investor.id",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbVNnc0RoSDZ5VTlMUUZFM0lEZTh3NlJGcE5iM2hEeW5JWkJzbHM0eDFEX0djLTBjdW5pRkE3U0loTERXUmowZDJkc0lwVkt0YU9ILU8wNjNCOEdaYUtjaEVNMlg0UHVkckFwd2M2SWx4dXVfSXY1akNzcFhWSFpTUVFEaTlvdTJRU1JTLWwwNEgydk5fQTJjc2tBWTFtN2pyRVJURGdYQQ?oc=5",
+       "categories": [
+        "Sanksi / denda"
+       ],
+       "severity": "sedang"
+      }
+     ],
      "foreign_5d": -34061648000.0,
      "foreign_20d": -288049201000.0,
      "foreign_20d_pct": -0.086427,
@@ -4880,7 +4891,7 @@
      "score": -58.5,
      "signal": "SELL",
      "confidence": 0.585,
-     "atr_pct": 0.028236,
+     "atr_pct": 0.028729,
      "reasons": [
       "Harga di bawah EMA20 (tren pendek turun)",
       "EMA9 di bawah EMA20 (dead cross pendek)",
@@ -5618,6 +5629,102 @@
       154.0,
       153.0,
       153.0
+     ]
+    },
+    {
+     "ticker": "CUAN.JK",
+     "code": "CUAN",
+     "name": "PT Petrindo Jaya Kreasi Tbk",
+     "sector": "Energy",
+     "horizon": "short",
+     "price": 338.0,
+     "chg_1d": -0.055866,
+     "mcap": 37997588200000.0,
+     "score": -54.0,
+     "signal": "SELL",
+     "confidence": 0.54,
+     "atr_pct": 0.08273,
+     "reasons": [
+      "Harga di bawah EMA20 (tren pendek turun)",
+      "EMA9 di bawah EMA20 (dead cross pendek)",
+      "Volume 1.6x rata-rata pada hari turun (distribusi)"
+     ],
+     "risks": [
+      "Histogram MACD positif & menguat"
+     ],
+     "news": null,
+     "foreign_5d": -56610380400.0,
+     "foreign_20d": -59686759000.0,
+     "foreign_20d_pct": -0.023382,
+     "foreign_days": 20,
+     "foreign_last": "2026-11-20",
+     "action": "Kurangi 50% posisi",
+     "sell_portion": 0.5,
+     "sell_zone_low": 338.0,
+     "sell_zone_high": 350.0,
+     "breakdown_level": 302.0,
+     "when_sell": "Kurangi saat pantulan ke area jual. Sisa posisi: cut loss bila close di bawah level breakdown. Jangan buka posisi beli baru selama sinyal SELL.",
+     "spark": [
+      865.0,
+      845.0,
+      850.0,
+      850.0,
+      840.0,
+      765.0,
+      770.0,
+      655.0,
+      665.0,
+      665.0,
+      630.0,
+      540.0,
+      505.0,
+      505.0,
+      505.0,
+      496.0,
+      510.0,
+      482.0,
+      456.0,
+      432.0,
+      410.0,
+      382.0,
+      408.0,
+      380.0,
+      358.0,
+      360.0,
+      358.0,
+      354.0,
+      380.0,
+      364.0,
+      390.0,
+      414.0,
+      388.0,
+      378.0,
+      360.0,
+      342.0,
+      320.0,
+      400.0,
+      372.0,
+      346.0,
+      360.0,
+      368.0,
+      392.0,
+      408.0,
+      392.0,
+      390.0,
+      382.0,
+      362.0,
+      364.0,
+      346.0,
+      348.0,
+      332.0,
+      322.0,
+      312.0,
+      310.0,
+      306.0,
+      316.0,
+      334.0,
+      358.0,
+      338.0
      ]
     },
     {
@@ -6680,102 +6787,6 @@
      ]
     },
     {
-     "ticker": "BIKE.JK",
-     "code": "BIKE",
-     "name": "PT Bhineka Inovasi Ketahanan Energi Tbk",
-     "sector": "Consumer Cyclical",
-     "horizon": "short",
-     "price": 4610.0,
-     "chg_1d": 0.129902,
-     "mcap": 5964954622440.0,
-     "score": -43.5,
-     "signal": "SELL",
-     "confidence": 0.435,
-     "atr_pct": 0.084836,
-     "reasons": [
-      "Harga di bawah EMA20 (tren pendek turun)",
-      "EMA9 di bawah EMA20 (dead cross pendek)",
-      "IHSG di bawah EMA20 (pasar lemah)"
-     ],
-     "risks": [
-      "Volume 1.8x rata-rata pada hari naik (akumulasi)"
-     ],
-     "news": null,
-     "foreign_5d": 0.0,
-     "foreign_20d": 0.0,
-     "foreign_20d_pct": null,
-     "foreign_days": 20,
-     "foreign_last": "2026-11-20",
-     "action": "Kurangi 50% posisi",
-     "sell_portion": 0.5,
-     "sell_zone_low": 4610.0,
-     "sell_zone_high": 4800.0,
-     "breakdown_level": 4080.0,
-     "when_sell": "Kurangi saat pantulan ke area jual. Sisa posisi: cut loss bila close di bawah level breakdown. Jangan buka posisi beli baru selama sinyal SELL.",
-     "spark": [
-      1505.0,
-      1505.0,
-      1505.0,
-      1505.0,
-      1505.0,
-      1715.0,
-      2140.0,
-      2670.0,
-      3330.0,
-      4160.0,
-      4370.0,
-      4200.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      4790.0,
-      5000.0,
-      5325.0,
-      5400.0,
-      5025.0,
-      5200.0,
-      4840.0,
-      4740.0,
-      4700.0,
-      4380.0,
-      4080.0,
-      4610.0
-     ]
-    },
-    {
      "ticker": "DSSA.JK",
      "code": "DSSA",
      "name": "PT Dian Swastatika Sentosa Tbk",
@@ -6799,9 +6810,39 @@
      "news": [
       {
        "date": "2026-12-24",
+       "title": "OJK Denda Tiga Sekuritas Rp9,075 Miliar Terkait Transaksi Saham DSSA",
+       "source": "",
+       "link": "https://www.idxchannel.com/market-news/ojk-denda-tiga-sekuritas-rp9075-miliar-terkait-transaksi-saham-dssa",
+       "categories": [
+        "Sanksi / denda"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-24",
+       "title": "OJK Denda Tiga Sekuritas Rp10,075 Miliar Terkait Saham DSSA",
+       "source": "Radio Idola Semarang",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbUVEdGVndE9pSFgyeUFkdkJGbDFXRDhBb3U2LTdVMHpJdlVhbkhRc3VtUmx1VF9xRGk1a2doZlFFa0ktVjUyNXhnMXhHaDhwc3V1TFFZZlg4bUJuYWRSRkt5MmxzU1B2aXVjWkk2cE1XUF9aYmtHMnFmUmN1eldydFFLWVRydVhNd2w5SEpOWW0?oc=5",
+       "categories": [
+        "Sanksi / denda"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-24",
        "title": "OJK Denda 3 Perusahaan Efek Rp10,075 Miliar Terkait DSSA",
        "source": "borneonews",
        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb0JiTHpILUhySnl4MnJGRmJiel9mV3lQMjhzYkNCMDFBZ3NVeVd2V2t6WFFSV1pMS1lVSHdIbGkwUWo2RGtRS2dKdkxYZ1Z0bml2NzJZNkZsR1hLVGEyelJzV2NLMm05dW1LTTNDXzdnVFpjM014VUxYNjU2SzRGc1Fzc1JralVSUHNmcnlldXJ5bF9iSTQ3TXRLZmlXQQ?oc=5",
+       "categories": [
+        "Sanksi / denda"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-24",
+       "title": "OJK Denda Tiga Perusahaan Efek Rp10,075 Miliar Terkait DSSA",
+       "source": "cwibc.co.id",
+       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MVE1JcUxPaXJaaDlJb3dLNmFIenQ5SEk3ejdOdFBOWHMxVzhwMWlyVXBCNEw5amw2RjBKNm5UMXlWUEFaUzh0WnByc0ZtWXBQLVRXWFdWdnFjUGVtYlo4?oc=5",
        "categories": [
         "Sanksi / denda"
        ],
@@ -6812,36 +6853,6 @@
        "title": "Amantara Sekuritas Disanksi OJK Imbas Kasus DSSA, Ini Pelanggarannya",
        "source": "",
        "link": "https://www.cnbcindonesia.com/market/20261223171730-17-796893/amantara-sekuritas-disanksi-ojk-imbas-kasus-dssa-ini-pelanggarannya",
-       "categories": [
-        "Sanksi / denda"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-23",
-       "title": "OJK denda Rp10,1 miliar ke 3 perusahaan efek dan 8 pihak terkait DSSA",
-       "source": "",
-       "link": "https://www.antaranews.com/berita/5934875/ojk-denda-rp101-miliar-ke-3-perusahaan-efek-dan-8-pihak-terkait-dssa",
-       "categories": [
-        "Sanksi / denda"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-23",
-       "title": "OJK Denda 3 Sekuritas Rp10,07 Miliar Terkait Saham DSSA",
-       "source": "Bareksa.com",
-       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQVV1cTVaRENqZDFRd0R1NWVtTjBGVDh4ek4tSjVIMmxYM1BLYWdJTGI0b28xWjFTLWxVZ2FBa2dhVExZTTlabFRvNUFMNHVMenBIdlJpUGxBSFZLeF9yYVRwS3BKOWV0S1BDWG40enRrMlg3aUFkdnRqV0otSGtoS1ZNQkM4ZlBNNWthdGdNdTZCTEpwZHU5MEJ6WGx3bUJsX0Z5Rg?oc=5",
-       "categories": [
-        "Sanksi / denda"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-23",
-       "title": "OJK Denda Tiga Sekuritas Rp10,075 Miliar Terkait Transaksi Saham DSSA",
-       "source": "Berita Moneter",
-       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQkpILVJUOU42Y3Q3RWowMUprd2dUOXVnY2pZQmhnUWxkN0VtX0hyRF9aM3NtY0VQX3c5d1ZoWkF2VHRZSFBuZU9FWHBsbEo2STByQUthamVFOUpyYVEydDVpc0ZNUk1aY0dDd2tiVTh3MllESDNza1Q2N1pwakVsdnBiYjQxRDJqZ3dkeUNkV1lpWkFheVoyX09Fdw?oc=5",
        "categories": [
         "Sanksi / denda"
        ],
@@ -7208,102 +7219,6 @@
       665.0,
       660.0,
       660.0
-     ]
-    },
-    {
-     "ticker": "CUAN.JK",
-     "code": "CUAN",
-     "name": "PT Petrindo Jaya Kreasi Tbk",
-     "sector": "Energy",
-     "horizon": "short",
-     "price": 338.0,
-     "chg_1d": -0.055866,
-     "mcap": 37997588200000.0,
-     "score": -39.0,
-     "signal": "SELL",
-     "confidence": 0.39,
-     "atr_pct": 0.08273,
-     "reasons": [
-      "Harga di bawah EMA20 (tren pendek turun)",
-      "EMA9 di bawah EMA20 (dead cross pendek)",
-      "IHSG di bawah EMA20 (pasar lemah)"
-     ],
-     "risks": [
-      "Histogram MACD positif & menguat"
-     ],
-     "news": null,
-     "foreign_5d": -56610380400.0,
-     "foreign_20d": -59686759000.0,
-     "foreign_20d_pct": -0.023382,
-     "foreign_days": 20,
-     "foreign_last": "2026-11-20",
-     "action": "Kurangi 50% posisi",
-     "sell_portion": 0.5,
-     "sell_zone_low": 338.0,
-     "sell_zone_high": 350.0,
-     "breakdown_level": 302.0,
-     "when_sell": "Kurangi saat pantulan ke area jual. Sisa posisi: cut loss bila close di bawah level breakdown. Jangan buka posisi beli baru selama sinyal SELL.",
-     "spark": [
-      865.0,
-      845.0,
-      850.0,
-      850.0,
-      840.0,
-      765.0,
-      770.0,
-      655.0,
-      665.0,
-      665.0,
-      630.0,
-      540.0,
-      505.0,
-      505.0,
-      505.0,
-      496.0,
-      510.0,
-      482.0,
-      456.0,
-      432.0,
-      410.0,
-      382.0,
-      408.0,
-      380.0,
-      358.0,
-      360.0,
-      358.0,
-      354.0,
-      380.0,
-      364.0,
-      390.0,
-      414.0,
-      388.0,
-      378.0,
-      360.0,
-      342.0,
-      320.0,
-      400.0,
-      372.0,
-      346.0,
-      360.0,
-      368.0,
-      392.0,
-      408.0,
-      392.0,
-      390.0,
-      382.0,
-      362.0,
-      364.0,
-      346.0,
-      348.0,
-      332.0,
-      322.0,
-      312.0,
-      310.0,
-      306.0,
-      316.0,
-      334.0,
-      358.0,
-      338.0
      ]
     },
     {
@@ -8763,18 +8678,7 @@
       "Outperform IHSG +21.7% (3 bulan)"
      ],
      "risks": [],
-     "news": [
-      {
-       "date": "2026-12-17",
-       "title": "PMI Lebih Berpeluang Divestasi Saham HMSP daripada Delisting",
-       "source": "Limapagi",
-       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ob3F6QlNYNjBrWXotb3Rsb2JZNDZwTW40SE51QTF1aVVwVUsyZWVmckhYVWZGS3lmUHNHLXdmSjNwZnNNRkhpYjFZUUlpTXdNYUNLQXBIR3BrWGZM?oc=5",
-       "categories": [
-        "Suspensi / delisting"
-       ],
-       "severity": "tinggi"
-      }
-     ],
+     "news": null,
      "foreign_5d": -4075914000.0,
      "foreign_20d": -4010795500.0,
      "foreign_20d_pct": -0.032574,
@@ -9755,7 +9659,7 @@
      ]
     }
    ],
-   "n_held": 19,
+   "n_held": 18,
    "rules": {
     "min_score": 60,
     "market_filter": "sma50",
@@ -11303,9 +11207,39 @@
      "news": [
       {
        "date": "2026-12-24",
+       "title": "OJK Denda Tiga Sekuritas Rp9,075 Miliar Terkait Transaksi Saham DSSA",
+       "source": "",
+       "link": "https://www.idxchannel.com/market-news/ojk-denda-tiga-sekuritas-rp9075-miliar-terkait-transaksi-saham-dssa",
+       "categories": [
+        "Sanksi / denda"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-24",
+       "title": "OJK Denda Tiga Sekuritas Rp10,075 Miliar Terkait Saham DSSA",
+       "source": "Radio Idola Semarang",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbUVEdGVndE9pSFgyeUFkdkJGbDFXRDhBb3U2LTdVMHpJdlVhbkhRc3VtUmx1VF9xRGk1a2doZlFFa0ktVjUyNXhnMXhHaDhwc3V1TFFZZlg4bUJuYWRSRkt5MmxzU1B2aXVjWkk2cE1XUF9aYmtHMnFmUmN1eldydFFLWVRydVhNd2w5SEpOWW0?oc=5",
+       "categories": [
+        "Sanksi / denda"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-24",
        "title": "OJK Denda 3 Perusahaan Efek Rp10,075 Miliar Terkait DSSA",
        "source": "borneonews",
        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb0JiTHpILUhySnl4MnJGRmJiel9mV3lQMjhzYkNCMDFBZ3NVeVd2V2t6WFFSV1pMS1lVSHdIbGkwUWo2RGtRS2dKdkxYZ1Z0bml2NzJZNkZsR1hLVGEyelJzV2NLMm05dW1LTTNDXzdnVFpjM014VUxYNjU2SzRGc1Fzc1JralVSUHNmcnlldXJ5bF9iSTQ3TXRLZmlXQQ?oc=5",
+       "categories": [
+        "Sanksi / denda"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-24",
+       "title": "OJK Denda Tiga Perusahaan Efek Rp10,075 Miliar Terkait DSSA",
+       "source": "cwibc.co.id",
+       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MVE1JcUxPaXJaaDlJb3dLNmFIenQ5SEk3ejdOdFBOWHMxVzhwMWlyVXBCNEw5amw2RjBKNm5UMXlWUEFaUzh0WnByc0ZtWXBQLVRXWFdWdnFjUGVtYlo4?oc=5",
        "categories": [
         "Sanksi / denda"
        ],
@@ -11316,36 +11250,6 @@
        "title": "Amantara Sekuritas Disanksi OJK Imbas Kasus DSSA, Ini Pelanggarannya",
        "source": "",
        "link": "https://www.cnbcindonesia.com/market/20261223171730-17-796893/amantara-sekuritas-disanksi-ojk-imbas-kasus-dssa-ini-pelanggarannya",
-       "categories": [
-        "Sanksi / denda"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-23",
-       "title": "OJK denda Rp10,1 miliar ke 3 perusahaan efek dan 8 pihak terkait DSSA",
-       "source": "",
-       "link": "https://www.antaranews.com/berita/5934875/ojk-denda-rp101-miliar-ke-3-perusahaan-efek-dan-8-pihak-terkait-dssa",
-       "categories": [
-        "Sanksi / denda"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-23",
-       "title": "OJK Denda 3 Sekuritas Rp10,07 Miliar Terkait Saham DSSA",
-       "source": "Bareksa.com",
-       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQVV1cTVaRENqZDFRd0R1NWVtTjBGVDh4ek4tSjVIMmxYM1BLYWdJTGI0b28xWjFTLWxVZ2FBa2dhVExZTTlabFRvNUFMNHVMenBIdlJpUGxBSFZLeF9yYVRwS3BKOWV0S1BDWG40enRrMlg3aUFkdnRqV0otSGtoS1ZNQkM4ZlBNNWthdGdNdTZCTEpwZHU5MEJ6WGx3bUJsX0Z5Rg?oc=5",
-       "categories": [
-        "Sanksi / denda"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-23",
-       "title": "OJK Denda Tiga Sekuritas Rp10,075 Miliar Terkait Transaksi Saham DSSA",
-       "source": "Berita Moneter",
-       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQkpILVJUOU42Y3Q3RWowMUprd2dUOXVnY2pZQmhnUWxkN0VtX0hyRF9aM3NtY0VQX3c5d1ZoWkF2VHRZSFBuZU9FWHBsbEo2STByQUthamVFOUpyYVEydDVpc0ZNUk1aY0dDd2tiVTh3MllESDNza1Q2N1pwakVsdnBiYjQxRDJqZ3dkeUNkV1lpWkFheVoyX09Fdw?oc=5",
        "categories": [
         "Sanksi / denda"
        ],
@@ -12147,9 +12051,9 @@
       },
       {
        "date": "2026-12-22",
-       "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akusisi & Bayar Utang",
-       "source": "CNBC Indonesia",
-       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYzdhQzRqclE1M0ZPTnprZVBsemhpbTJ5SkZfMjRLdU53MGQxdThKbkl2cmwzRnhISEVfY3ZuOHJjVHpaTldCMDNEaGtSS3dQQWZLRnh1d1FxUzBkZ1JOb0NIQzBqUkQzeWs3WUw5ZTFoSEVnQ0lMcHE2cXltNEJhS2c1eEpVVjFjaFFTQmlGLUxFNlJBTVdTcDhJU2tXVTFFUFhBWWJzMFZteTNsVDFCOFlSSjdvN2hDY3VvdElXcHp1MVZPSmFF0gHMAUFVX3lxTE5pMVl2d1hoLWtaN0gycGxKS2hhTnM5YmY0X0MzRThWTDh6YkRxdExKaG5mTTdZbi1uNjV0NU9JT0hvQ2dxT2VQZVpqVkV3bTZxVUM0N2NPUzh5N3h3aDFPSUppd3YtWDdoczNpSVZ4OVNkNnE0eEtlV0pCaVV4R1ZIdlZlN1JrMUVVQ1h1OUlkQ1lyTVUzOEpXOW1RSjhYMU9oWF9tWTY5MkZPam5nRXZEMmQyRmlZMUtweTNNS0V4dTZDWU44akhtZGltag?oc=5",
+       "title": "Saham PACK Anjlok 9,59 Persen di Tengah Rencana Rights Issue",
+       "source": "Limapagi",
+       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CNVB1MU5TZm1QbUxzbk9QQXhmZ2JVZW1tMVUxUVJ4V0NJQVdqVFg0eTlyNE1tV3VVRnVid1FuaUZDUWc5MUZLSExoYzdUdXY5Y2h5WEdILXdzeHlOdGY2RzA0aFI?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -12157,9 +12061,9 @@
       },
       {
        "date": "2026-12-22",
-       "title": "Saham PACK Anjlok 9,59 Persen di Tengah Rencana Rights Issue",
-       "source": "Limapagi",
-       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CNVB1MU5TZm1QbUxzbk9QQXhmZ2JVZW1tMVUxUVJ4V0NJQVdqVFg0eTlyNE1tV3VVRnVid1FuaUZDUWc5MUZLSExoYzdUdXY5Y2h5WEdILXdzeHlOdGY2RzA0aFI?oc=5",
+       "title": "PACK Siapkan Rights Issue Rp8,17 Triliun, Mayoritas Dana untuk Akuisisi Denway",
+       "source": "Bisnis.com - Market",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzM4b2hwVFkzMmFQRGJ4NW11MHdDU2JuYk1HRUdfTml1cC1EWDhNRGRWVUNrY2xHQkxOZGJ1YzVGd0JXRWxxT2t6bDJTT01vT2ZpdkM1S1RMTUM1dXkzU3U0UTI1d0ZiRGxrcmdkdWJjY2xtTHY2NEVOUHZEZ0lZQWMxOHNFaG5nbEdhVEtPcUZHUFl0cVJLQ1MxMmxqWVZxLUJQRm43bEI0QklsUlVsamwzN1ZmLXFQNUUxLU9xb0h1LVJ6bHow?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -13312,7 +13216,7 @@
      "score": -74.7,
      "signal": "STRONG SELL",
      "confidence": 0.747,
-     "atr_pct": 0.028236,
+     "atr_pct": 0.028729,
      "reasons": [
       "Harga di bawah SMA50",
       "Struktur MA menengah melemah",
@@ -14359,7 +14263,18 @@
      "risks": [
       "Outperform IHSG +11.6% (3 bulan)"
      ],
-     "news": null,
+     "news": [
+      {
+       "date": "2026-12-20",
+       "title": "BERITA POPULER: Ajaib Sekuritas Kena Sanksi hingga Potensi Dividen BBNI",
+       "source": "investor.id",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbVNnc0RoSDZ5VTlMUUZFM0lEZTh3NlJGcE5iM2hEeW5JWkJzbHM0eDFEX0djLTBjdW5pRkE3U0loTERXUmowZDJkc0lwVkt0YU9ILU8wNjNCOEdaYUtjaEVNMlg0UHVkckFwd2M2SWx4dXVfSXY1akNzcFhWSFpTUVFEaTlvdTJRU1JTLWwwNEgydk5fQTJjc2tBWTFtN2pyRVJURGdYQQ?oc=5",
+       "categories": [
+        "Sanksi / denda"
+       ],
+       "severity": "sedang"
+      }
+     ],
      "foreign_5d": -34061648000.0,
      "foreign_20d": -288049201000.0,
      "foreign_20d_pct": -0.086427,
@@ -17135,119 +17050,6 @@
      ]
     },
     {
-     "ticker": "BIKE.JK",
-     "code": "BIKE",
-     "name": "PT Bhineka Inovasi Ketahanan Energi Tbk",
-     "sector": "Consumer Cyclical",
-     "horizon": "long",
-     "price": 4610.0,
-     "chg_1d": 0.129902,
-     "mcap": 5964954622440.0,
-     "score": 40.0,
-     "signal": "BUY",
-     "confidence": 0.24,
-     "atr_pct": 0.084836,
-     "reasons": [
-      "Harga di atas SMA200 (uptrend primer)",
-      "Momentum 12 bulan +548%",
-      "SMA200 menanjak"
-     ],
-     "risks": [
-      "ROE -171.4% (profitabilitas rendah)",
-      "Dividen kecil / tidak ada"
-     ],
-     "news": null,
-     "foreign_5d": 0.0,
-     "foreign_20d": 0.0,
-     "foreign_20d_pct": null,
-     "foreign_days": 20,
-     "foreign_last": "2026-11-20",
-     "entry": 4610.0,
-     "entry_low": 4030.0,
-     "entry_high": 4610.0,
-     "tp1": 6000.0,
-     "tp2": 7400.0,
-     "sl": 3680.0,
-     "tp1_pct": 0.301518,
-     "tp2_pct": 0.605206,
-     "sl_pct": -0.201735,
-     "rr1": 1.446003,
-     "rr2": 2.922039,
-     "max_hold_days": 500,
-     "entry_mode": "open",
-     "limit_days": 3,
-     "trail_ma": 0,
-     "market_exit": "none",
-     "market_exit_ma": "sma50",
-     "market_exit_confirm": 1,
-     "hold": "6-24 bulan",
-     "when_buy": "Cicil 3 tahap (mis. 40/30/30) dalam 2-4 minggu di area beli; tambah saat koreksi ke SMA50. Jangan beli di atas 4.610.",
-     "when_sell": "Ambil sebagian di TP1, sisanya dibiarkan berjalan selama fundamental & tren primer utuh. Keluar bila close mingguan di bawah SL / SMA200, atau sinyal berubah STRONG SELL. Review tiap rilis laporan keuangan kuartalan.",
-     "held": "Di luar kuota posisi",
-     "spark": [
-      1505.0,
-      1505.0,
-      1505.0,
-      1505.0,
-      1505.0,
-      1715.0,
-      2140.0,
-      2670.0,
-      3330.0,
-      4160.0,
-      4370.0,
-      4200.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      5150.0,
-      4790.0,
-      5000.0,
-      5325.0,
-      5400.0,
-      5025.0,
-      5200.0,
-      4840.0,
-      4740.0,
-      4700.0,
-      4380.0,
-      4080.0,
-      4610.0
-     ]
-    },
-    {
      "ticker": "ASII.JK",
      "code": "ASII",
      "name": "PT Astra International Tbk",
@@ -17597,7 +17399,7 @@
      "score": 34.2,
      "signal": "BUY",
      "confidence": 0.308,
-     "atr_pct": 0.028236,
+     "atr_pct": 0.028729,
      "reasons": [
       "ROE 15.5% (profitabilitas tinggi)",
       "Laba tumbuh +29% YoY",
@@ -18267,9 +18069,9 @@
       },
       {
        "date": "2026-12-17",
-       "title": "PTRO Right Issue 168 Juta Saham Baru, Intip Profil hingga Rangkaian Aksi Korporasinya",
-       "source": "TradingView",
-       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nd3g5MTEtaFdOS2owRnllSEdpWmU0dU5DdlBRLUM5VzFTeUVnUkZQaWRTOFlTTjBYMV81aEwwT2dMWlhXWjI5eUJoMm5udXluU01fR2EzMkxmd0ZKUVRKNGF3RlA1QQ?oc=5",
+       "title": "Petrosea (PTRO) Rencanakan Rights Issue, Cermati Rekomendasi Analis",
+       "source": "kontan.co.id",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU3FDV1hselQ0LUdwUUhOczc5LU96OGJSOU94ZG11d1JHN2hBeHZmZTF3aXlXY2x6Q01Ia2NHaE5Kc0pPMTZ5UWVnc0pSZFR6THhuRktnRlhxN1JURHRuZlVBbjljUGFlb0RjWlBmZWNsWjVtYUIzNGlOZkF5R0tOTzhmNE1mQWFxMjJNS1UteU1zeFZZby1La1JJNW9CZjk20gGYAUFVX3lxTE1Cc2hCWm1lY2J4enZtd0QybElqdzlPeHh5RUFPcGptODNxc1FSN1R2RDdRRHZXUlhNb19NNi10QTRTcy1WRlNMdVB3RlZWN2RDSUtEWGNGS1ZQU0VkQUt0azBJX1Vabmx5b3F3SVJlLU9kcDlVWF9rbkdkX0hmcHpCWDgxUnoxS2pjS1VQVXMwZXJZTHJsNXpD?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -18277,9 +18079,9 @@
       },
       {
        "date": "2026-12-17",
-       "title": "Petrosea (PTRO) Rencanakan Rights Issue, Cermati Rekomendasi Analis",
-       "source": "kontan.co.id",
-       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU3FDV1hselQ0LUdwUUhOczc5LU96OGJSOU94ZG11d1JHN2hBeHZmZTF3aXlXY2x6Q01Ia2NHaE5Kc0pPMTZ5UWVnc0pSZFR6THhuRktnRlhxN1JURHRuZlVBbjljUGFlb0RjWlBmZWNsWjVtYUIzNGlOZkF5R0tOTzhmNE1mQWFxMjJNS1UteU1zeFZZby1La1JJNW9CZjk20gGYAUFVX3lxTE1Cc2hCWm1lY2J4enZtd0QybElqdzlPeHh5RUFPcGptODNxc1FSN1R2RDdRRHZXUlhNb19NNi10QTRTcy1WRlNMdVB3RlZWN2RDSUtEWGNGS1ZQU0VkQUt0azBJX1Vabmx5b3F3SVJlLU9kcDlVWF9rbkdkX0hmcHpCWDgxUnoxS2pjS1VQVXMwZXJZTHJsNXpD?oc=5",
+       "title": "PTRO Siapkan Rights Issue 168,1 Juta Saham",
+       "source": "Ajaib",
+       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ2FnVGtfc2JiU0ljSEhCX0lSNzNPUm15U0V0ZWs4WDE3X1QzNkxsYmZsX181Tkx0U3p0MHdJODJnVGRUeWMzQkpZUkkzM3l6Y3plcXhaMGFqTlRQUnBIQ0tIaXA0ZUZmY1dmUVYwbW1OLTZYdE03cHI5ckI3ek5mZ0hR?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -19378,9 +19180,9 @@
       },
       {
        "date": "2026-12-22",
-       "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akusisi & Bayar Utang",
-       "source": "CNBC Indonesia",
-       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYzdhQzRqclE1M0ZPTnprZVBsemhpbTJ5SkZfMjRLdU53MGQxdThKbkl2cmwzRnhISEVfY3ZuOHJjVHpaTldCMDNEaGtSS3dQQWZLRnh1d1FxUzBkZ1JOb0NIQzBqUkQzeWs3WUw5ZTFoSEVnQ0lMcHE2cXltNEJhS2c1eEpVVjFjaFFTQmlGLUxFNlJBTVdTcDhJU2tXVTFFUFhBWWJzMFZteTNsVDFCOFlSSjdvN2hDY3VvdElXcHp1MVZPSmFF0gHMAUFVX3lxTE5pMVl2d1hoLWtaN0gycGxKS2hhTnM5YmY0X0MzRThWTDh6YkRxdExKaG5mTTdZbi1uNjV0NU9JT0hvQ2dxT2VQZVpqVkV3bTZxVUM0N2NPUzh5N3h3aDFPSUppd3YtWDdoczNpSVZ4OVNkNnE0eEtlV0pCaVV4R1ZIdlZlN1JrMUVVQ1h1OUlkQ1lyTVUzOEpXOW1RSjhYMU9oWF9tWTY5MkZPam5nRXZEMmQyRmlZMUtweTNNS0V4dTZDWU44akhtZGltag?oc=5",
+       "title": "Saham PACK Anjlok 9,59 Persen di Tengah Rencana Rights Issue",
+       "source": "Limapagi",
+       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CNVB1MU5TZm1QbUxzbk9QQXhmZ2JVZW1tMVUxUVJ4V0NJQVdqVFg0eTlyNE1tV3VVRnVid1FuaUZDUWc5MUZLSExoYzdUdXY5Y2h5WEdILXdzeHlOdGY2RzA0aFI?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -19388,9 +19190,9 @@
       },
       {
        "date": "2026-12-22",
-       "title": "Saham PACK Anjlok 9,59 Persen di Tengah Rencana Rights Issue",
-       "source": "Limapagi",
-       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CNVB1MU5TZm1QbUxzbk9QQXhmZ2JVZW1tMVUxUVJ4V0NJQVdqVFg0eTlyNE1tV3VVRnVid1FuaUZDUWc5MUZLSExoYzdUdXY5Y2h5WEdILXdzeHlOdGY2RzA0aFI?oc=5",
+       "title": "PACK Siapkan Rights Issue Rp8,17 Triliun, Mayoritas Dana untuk Akuisisi Denway",
+       "source": "Bisnis.com - Market",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzM4b2hwVFkzMmFQRGJ4NW11MHdDU2JuYk1HRUdfTml1cC1EWDhNRGRWVUNrY2xHQkxOZGJ1YzVGd0JXRWxxT2t6bDJTT01vT2ZpdkM1S1RMTUM1dXkzU3U0UTI1d0ZiRGxrcmdkdWJjY2xtTHY2NEVOUHZEZ0lZQWMxOHNFaG5nbEdhVEtPcUZHUFl0cVJLQ1MxMmxqWVZxLUJQRm43bEI0QklsUlVsamwzN1ZmLXFQNUUxLU9xb0h1LVJ6bHow?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -20357,7 +20159,7 @@
    "price": 5950.0,
    "chg_1d": -0.004184,
    "mcap": 726151682025000.0,
-   "avg_value_20d": 815697033909.1692,
+   "avg_value_20d": 822485917251.1597,
    "pe": 12.370601,
    "pb": 2.589729,
    "roe": 0.21199,
@@ -20389,7 +20191,7 @@
    "price": 2990.0,
    "chg_1d": 0.006734,
    "mcap": 448629800645130.0,
-   "avg_value_20d": 571960064816.3608,
+   "avg_value_20d": 579269477100.0,
    "pe": 7.203792,
    "pb": 1.351738,
    "roe": 0.18742,
@@ -20421,7 +20223,7 @@
    "price": 2740.0,
    "chg_1d": -0.061644,
    "mcap": 366574242800000.0,
-   "avg_value_20d": 128044542036.63394,
+   "avg_value_20d": 127970779550.0,
    "pe": 120.88452,
    "pb": null,
    "roe": 0.20714,
@@ -20453,7 +20255,7 @@
    "price": 3950.0,
    "chg_1d": -0.002525,
    "mcap": 364979999984200.0,
-   "avg_value_20d": 458058377645.11145,
+   "avg_value_20d": 458158747450.0,
    "pe": 5.661394,
    "pb": 1.234747,
    "roe": 0.21758,
@@ -20485,7 +20287,7 @@
    "price": 8400.0,
    "chg_1d": -0.002967,
    "mcap": 280000014000000.0,
-   "avg_value_20d": 11975560675.993597,
+   "avg_value_20d": 11988688250.0,
    "pe": 24.777075,
    "pb": null,
    "roe": 0.326,
@@ -20517,7 +20319,7 @@
    "price": 3560.0,
    "chg_1d": -0.005587,
    "mcap": 258164854855360.0,
-   "avg_value_20d": 130365653896.79163,
+   "avg_value_20d": 130450669300.0,
    "pe": 12.128465,
    "pb": null,
    "roe": 0.23271,
@@ -20549,7 +20351,7 @@
    "price": 5650.0,
    "chg_1d": 0.008929,
    "mcap": 228732075241000.0,
-   "avg_value_20d": 196764609387.96603,
+   "avg_value_20d": 199092587875.0,
    "pe": 7.506702,
    "pb": 0.933422,
    "roe": 0.11631,
@@ -20581,7 +20383,7 @@
    "price": 2180.0,
    "chg_1d": 0.009259,
    "mcap": 215955632188000.0,
-   "avg_value_20d": 272188284754.94427,
+   "avg_value_20d": 272433879350.0,
    "pe": 13.483697,
    "pb": 1.771352,
    "roe": 0.16298,
@@ -20613,12 +20415,23 @@
    "price": 3290.0,
    "chg_1d": -0.00303,
    "mcap": 121481077895940.0,
-   "avg_value_20d": 124885103267.03801,
+   "avg_value_20d": 124866085200.0,
    "pe": 5.886525,
    "pb": 0.728384,
    "roe": 0.1216,
    "div_yield": 0.1092,
-   "news": null,
+   "news": [
+    {
+     "date": "2026-12-20",
+     "title": "BERITA POPULER: Ajaib Sekuritas Kena Sanksi hingga Potensi Dividen BBNI",
+     "source": "investor.id",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbVNnc0RoSDZ5VTlMUUZFM0lEZTh3NlJGcE5iM2hEeW5JWkJzbHM0eDFEX0djLTBjdW5pRkE3U0loTERXUmowZDJkc0lwVkt0YU9ILU8wNjNCOEdaYUtjaEVNMlg0UHVkckFwd2M2SWx4dXVfSXY1akNzcFhWSFpTUVFEaTlvdTJRU1JTLWwwNEgydk5fQTJjc2tBWTFtN2pyRVJURGdYQQ?oc=5",
+     "categories": [
+      "Sanksi / denda"
+     ],
+     "severity": "sedang"
+    }
+   ],
    "foreign_5d": -34061648000.0,
    "foreign_20d": -288049201000.0,
    "foreign_20d_pct": -0.086427,
@@ -20645,7 +20458,7 @@
    "price": 1300.0,
    "chg_1d": 0.003861,
    "mcap": 112465008619600.0,
-   "avg_value_20d": 109940222801.93549,
+   "avg_value_20d": 110336469250.0,
    "pe": 363.7681,
    "pb": null,
    "roe": 0.03797,
@@ -20677,12 +20490,32 @@
    "price": 520.0,
    "chg_1d": 0.0,
    "mcap": 100171801600000.0,
-   "avg_value_20d": 35158706394.82248,
+   "avg_value_20d": 35536960275.0,
    "pe": 16.387726,
    "pb": null,
    "roe": 0.18789,
    "div_yield": 0.0,
    "news": [
+    {
+     "date": "2026-12-24",
+     "title": "OJK Denda Tiga Sekuritas Rp9,075 Miliar Terkait Transaksi Saham DSSA",
+     "source": "",
+     "link": "https://www.idxchannel.com/market-news/ojk-denda-tiga-sekuritas-rp9075-miliar-terkait-transaksi-saham-dssa",
+     "categories": [
+      "Sanksi / denda"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-24",
+     "title": "OJK Denda Tiga Sekuritas Rp10,075 Miliar Terkait Saham DSSA",
+     "source": "Radio Idola Semarang",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbUVEdGVndE9pSFgyeUFkdkJGbDFXRDhBb3U2LTdVMHpJdlVhbkhRc3VtUmx1VF9xRGk1a2doZlFFa0ktVjUyNXhnMXhHaDhwc3V1TFFZZlg4bUJuYWRSRkt5MmxzU1B2aXVjWkk2cE1XUF9aYmtHMnFmUmN1eldydFFLWVRydVhNd2w5SEpOWW0?oc=5",
+     "categories": [
+      "Sanksi / denda"
+     ],
+     "severity": "sedang"
+    },
     {
      "date": "2026-12-24",
      "title": "OJK Denda 3 Perusahaan Efek Rp10,075 Miliar Terkait DSSA",
@@ -20694,40 +20527,20 @@
      "severity": "sedang"
     },
     {
+     "date": "2026-12-24",
+     "title": "OJK Denda Tiga Perusahaan Efek Rp10,075 Miliar Terkait DSSA",
+     "source": "cwibc.co.id",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MVE1JcUxPaXJaaDlJb3dLNmFIenQ5SEk3ejdOdFBOWHMxVzhwMWlyVXBCNEw5amw2RjBKNm5UMXlWUEFaUzh0WnByc0ZtWXBQLVRXWFdWdnFjUGVtYlo4?oc=5",
+     "categories": [
+      "Sanksi / denda"
+     ],
+     "severity": "sedang"
+    },
+    {
      "date": "2026-12-23",
      "title": "Amantara Sekuritas Disanksi OJK Imbas Kasus DSSA, Ini Pelanggarannya",
      "source": "",
      "link": "https://www.cnbcindonesia.com/market/20261223171730-17-796893/amantara-sekuritas-disanksi-ojk-imbas-kasus-dssa-ini-pelanggarannya",
-     "categories": [
-      "Sanksi / denda"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-23",
-     "title": "OJK denda Rp10,1 miliar ke 3 perusahaan efek dan 8 pihak terkait DSSA",
-     "source": "",
-     "link": "https://www.antaranews.com/berita/5934875/ojk-denda-rp101-miliar-ke-3-perusahaan-efek-dan-8-pihak-terkait-dssa",
-     "categories": [
-      "Sanksi / denda"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-23",
-     "title": "OJK Denda 3 Sekuritas Rp10,07 Miliar Terkait Saham DSSA",
-     "source": "Bareksa.com",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQVV1cTVaRENqZDFRd0R1NWVtTjBGVDh4ek4tSjVIMmxYM1BLYWdJTGI0b28xWjFTLWxVZ2FBa2dhVExZTTlabFRvNUFMNHVMenBIdlJpUGxBSFZLeF9yYVRwS3BKOWV0S1BDWG40enRrMlg3aUFkdnRqV0otSGtoS1ZNQkM4ZlBNNWthdGdNdTZCTEpwZHU5MEJ6WGx3bUJsX0Z5Rg?oc=5",
-     "categories": [
-      "Sanksi / denda"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-23",
-     "title": "OJK Denda Tiga Sekuritas Rp10,075 Miliar Terkait Transaksi Saham DSSA",
-     "source": "Berita Moneter",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQkpILVJUOU42Y3Q3RWowMUprd2dUOXVnY2pZQmhnUWxkN0VtX0hyRF9aM3NtY0VQX3c5d1ZoWkF2VHRZSFBuZU9FWHBsbEo2STByQUthamVFOUpyYVEydDVpc0ZNUk1aY0dDd2tiVTh3MllESDNza1Q2N1pwakVsdnBiYjQxRDJqZ3dkeUNkV1lpWkFheVoyX09Fdw?oc=5",
      "categories": [
       "Sanksi / denda"
      ],
@@ -20760,7 +20573,7 @@
    "price": 24975.0,
    "chg_1d": -0.001998,
    "mcap": 93160125021600.0,
-   "avg_value_20d": 62515916972.37124,
+   "avg_value_20d": 62528763125.0,
    "pe": 11.059225,
    "pb": 0.844598,
    "roe": 0.0741,
@@ -20792,7 +20605,7 @@
    "price": 6925.0,
    "chg_1d": 0.0,
    "mcap": 80758712900000.0,
-   "avg_value_20d": 26740322216.623333,
+   "avg_value_20d": 26665299125.0,
    "pe": 9.507042,
    "pb": 1.42268,
    "roe": 0.13506,
@@ -20824,23 +20637,12 @@
    "price": 670.0,
    "chg_1d": -0.014706,
    "mcap": 77933111523000.0,
-   "avg_value_20d": 9305511619.728985,
+   "avg_value_20d": 9290801975.0,
    "pe": 9.391891,
    "pb": 2.861013,
    "roe": 0.31578,
    "div_yield": 0.084,
-   "news": [
-    {
-     "date": "2026-12-17",
-     "title": "PMI Lebih Berpeluang Divestasi Saham HMSP daripada Delisting",
-     "source": "Limapagi",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ob3F6QlNYNjBrWXotb3Rsb2JZNDZwTW40SE51QTF1aVVwVUsyZWVmckhYVWZGS3lmUHNHLXdmSjNwZnNNRkhpYjFZUUlpTXdNYUNLQXBIR3BrWGZM?oc=5",
-     "categories": [
-      "Suspensi / delisting"
-     ],
-     "severity": "tinggi"
-    }
-   ],
+   "news": null,
    "foreign_5d": -4075914000.0,
    "foreign_20d": -4010795500.0,
    "foreign_20d_pct": -0.032574,
@@ -20867,7 +20669,7 @@
    "price": 9050.0,
    "chg_1d": 0.00277,
    "mcap": 70471370428000.0,
-   "avg_value_20d": 133084209389.06563,
+   "avg_value_20d": 132860357145.55176,
    "pe": 4.877354,
    "pb": null,
    "roe": 0.23995,
@@ -20899,7 +20701,7 @@
    "price": 2370.0,
    "chg_1d": 0.0,
    "mcap": 68257171254000.0,
-   "avg_value_20d": 81843790860.10542,
+   "avg_value_20d": 81912250255.177,
    "pe": 5.953883,
    "pb": null,
    "roe": 0.14188,
@@ -20931,7 +20733,7 @@
    "price": 4500.0,
    "chg_1d": -0.008811,
    "mcap": 66291147270000.0,
-   "avg_value_20d": 43735092193.84541,
+   "avg_value_20d": 43617022950.0,
    "pe": null,
    "pb": null,
    "roe": -0.06502,
@@ -20963,7 +20765,7 @@
    "price": 7250.0,
    "chg_1d": 0.0,
    "mcap": 63658092125000.0,
-   "avg_value_20d": 39593768563.63303,
+   "avg_value_20d": 39507751375.0,
    "pe": 6.090535,
    "pb": 0.813609,
    "roe": 0.13095,
@@ -20995,7 +20797,7 @@
    "price": 665.0,
    "chg_1d": -0.05,
    "mcap": 62341899999260.0,
-   "avg_value_20d": 349495295090.5746,
+   "avg_value_20d": 353356149525.0,
    "pe": 24.29311,
    "pb": null,
    "roe": 0.06345,
@@ -21027,7 +20829,7 @@
    "price": 2530.0,
    "chg_1d": 0.0,
    "mcap": 60797834754250.0,
-   "avg_value_20d": 109559066700.7217,
+   "avg_value_20d": 110065819500.0,
    "pe": 6.965443,
    "pb": 1.563165,
    "roe": 0.28695,
@@ -21059,7 +20861,7 @@
    "price": 1380.0,
    "chg_1d": -0.014286,
    "mcap": 52647000000000.0,
-   "avg_value_20d": 26980850118.48598,
+   "avg_value_20d": 26817170678.928833,
    "pe": 15.261001,
    "pb": 12.780101,
    "roe": 1.01963,
@@ -21091,7 +20893,7 @@
    "price": 1050.0,
    "chg_1d": -0.014085,
    "mcap": 47951271520950.0,
-   "avg_value_20d": 43536725567.46503,
+   "avg_value_20d": 43688148100.0,
    "pe": 6.102407,
    "pb": 0.935478,
    "roe": 0.15801,
@@ -21134,7 +20936,7 @@
    "price": 128.0,
    "chg_1d": -0.007752,
    "mcap": 47530930184704.0,
-   "avg_value_20d": 293206654017.5811,
+   "avg_value_20d": 292431973830.0,
    "pe": 23.688969,
    "pb": null,
    "roe": 0.08073,
@@ -21166,7 +20968,7 @@
    "price": 1085.0,
    "chg_1d": 0.009302,
    "mcap": 45054084344500.0,
-   "avg_value_20d": 33369341240.111195,
+   "avg_value_20d": 33287145475.0,
    "pe": 11.800803,
    "pb": 2.260986,
    "roe": 0.19355,
@@ -21198,7 +21000,7 @@
    "price": 1825.0,
    "chg_1d": 0.002747,
    "mcap": 44663195382075.0,
-   "avg_value_20d": 55501696211.94649,
+   "avg_value_20d": 55756948800.0,
    "pe": 49.068485,
    "pb": null,
    "roe": 0.12639,
@@ -21230,7 +21032,7 @@
    "price": 2450.0,
    "chg_1d": -0.02,
    "mcap": 44564280385100.0,
-   "avg_value_20d": 14734139524.908825,
+   "avg_value_20d": 14749761750.0,
    "pe": 17.632832,
    "pb": 1.399209,
    "roe": 0.08189,
@@ -21262,7 +21064,7 @@
    "price": 4560.0,
    "chg_1d": -0.006536,
    "mcap": 44121727074960.0,
-   "avg_value_20d": 5688170261.231488,
+   "avg_value_20d": 5725696900.0,
    "pe": 10.017081,
    "pb": 0.836313,
    "roe": 0.08605,
@@ -21294,7 +21096,7 @@
    "price": 1340.0,
    "chg_1d": 0.007519,
    "mcap": 43216086682380.0,
-   "avg_value_20d": 52564490809.72752,
+   "avg_value_20d": 52619088000.0,
    "pe": 6.314202,
    "pb": 1.14742,
    "roe": 0.18091,
@@ -21326,7 +21128,7 @@
    "price": 1030.0,
    "chg_1d": -0.009615,
    "mcap": 42108801445000.0,
-   "avg_value_20d": 30390091929.397095,
+   "avg_value_20d": 30313387300.0,
    "pe": 6.352535,
    "pb": null,
    "roe": 0.2307,
@@ -21358,7 +21160,7 @@
    "price": 760.0,
    "chg_1d": -0.012987,
    "mcap": 41729320000000.0,
-   "avg_value_20d": 5440876596.005194,
+   "avg_value_20d": 5439442775.0,
    "pe": 50.72464,
    "pb": 11.994908,
    "roe": 0.23944,
@@ -21390,7 +21192,7 @@
    "price": 660.0,
    "chg_1d": 0.0,
    "mcap": 41645076000000.0,
-   "avg_value_20d": 19549507899.52128,
+   "avg_value_20d": 19426304032.102356,
    "pe": 3.855462,
    "pb": 0.917996,
    "roe": 0.24398,
@@ -21422,7 +21224,7 @@
    "price": 384.0,
    "chg_1d": 0.0,
    "mcap": 41470241241600.0,
-   "avg_value_20d": 48264650380.79518,
+   "avg_value_20d": 48294537320.0,
    "pe": 16.066254,
    "pb": null,
    "roe": 0.13987,
@@ -21475,7 +21277,7 @@
    "price": 332.0,
    "chg_1d": -0.034884,
    "mcap": 41443352400400.0,
-   "avg_value_20d": 23153942138.132393,
+   "avg_value_20d": 23459615960.0,
    "pe": 34.285713,
    "pb": null,
    "roe": 0.06756,
@@ -21507,7 +21309,7 @@
    "price": 338.0,
    "chg_1d": -0.055866,
    "mcap": 37997588200000.0,
-   "avg_value_20d": 63702791325.71641,
+   "avg_value_20d": 64707642300.0,
    "pe": 22.097902,
    "pb": null,
    "roe": 0.30101,
@@ -21519,7 +21321,7 @@
    "foreign_days": 20,
    "foreign_last": "2026-11-20",
    "short": {
-    "score": -39.0,
+    "score": -54.0,
     "signal": "SELL"
    },
    "medium": {
@@ -21539,7 +21341,7 @@
    "price": 1565.0,
    "chg_1d": -0.015723,
    "mcap": 37937960326740.0,
-   "avg_value_20d": 37905280509.110466,
+   "avg_value_20d": 37938017375.0,
    "pe": 8.04907,
    "pb": null,
    "roe": 0.11188,
@@ -21571,7 +21373,7 @@
    "price": 3580.0,
    "chg_1d": -0.00831,
    "mcap": 37732428631720.0,
-   "avg_value_20d": 35410312455.52153,
+   "avg_value_20d": 35306481700.0,
    "pe": 12.776009,
    "pb": null,
    "roe": 0.06067,
@@ -21603,7 +21405,7 @@
    "price": 1465.0,
    "chg_1d": 0.013841,
    "mcap": 36464998243560.0,
-   "avg_value_20d": 7495178928.031092,
+   "avg_value_20d": 7566786524.735718,
    "pe": 5.853015,
    "pb": 0.62229,
    "roe": 0.10725,
@@ -21646,7 +21448,7 @@
    "price": 775.0,
    "chg_1d": 0.0,
    "mcap": 36280378443500.0,
-   "avg_value_20d": 23174527243.23205,
+   "avg_value_20d": 23067831525.0,
    "pe": 9.445313,
    "pb": 1.412907,
    "roe": 0.1513,
@@ -21678,7 +21480,7 @@
    "price": 2120.0,
    "chg_1d": -0.009346,
    "mcap": 34763760000000.0,
-   "avg_value_20d": 35941554595.90566,
+   "avg_value_20d": 35983185900.0,
    "pe": 4.571429,
    "pb": 0.937722,
    "roe": 0.21837,
@@ -21710,7 +21512,7 @@
    "price": 4320.0,
    "chg_1d": 0.028571,
    "mcap": 34277830560000.0,
-   "avg_value_20d": 11580494128.154268,
+   "avg_value_20d": 11625984100.0,
    "pe": 15.355583,
    "pb": 4.761724,
    "roe": 0.30537,
@@ -21742,7 +21544,7 @@
    "price": 1685.0,
    "chg_1d": -0.01462,
    "mcap": 33451529900000.0,
-   "avg_value_20d": 12019164869.729567,
+   "avg_value_20d": 11981042125.0,
    "pe": 7.381046,
    "pb": 2.846608,
    "roe": 0.39415,
@@ -21774,7 +21576,7 @@
    "price": 1495.0,
    "chg_1d": 0.0,
    "mcap": 33426256088875.0,
-   "avg_value_20d": 6200226181.897909,
+   "avg_value_20d": 6193683825.0,
    "pe": 9.693944,
    "pb": 1.744018,
    "roe": 0.19018,
@@ -21806,7 +21608,7 @@
    "price": 795.0,
    "chg_1d": 0.012739,
    "mcap": 33353631596895.0,
-   "avg_value_20d": 14601475728.65801,
+   "avg_value_20d": 14591693850.0,
    "pe": 11.880883,
    "pb": null,
    "roe": 0.07884,
@@ -21838,7 +21640,7 @@
    "price": 2890.0,
    "chg_1d": 0.006969,
    "mcap": 33294705232500.0,
-   "avg_value_20d": 39355280633.350685,
+   "avg_value_20d": 39099295100.0,
    "pe": 5.697674,
    "pb": 1.248527,
    "roe": 0.24898,
@@ -21870,7 +21672,7 @@
    "price": 1815.0,
    "chg_1d": 0.00554,
    "mcap": 33032750348565.0,
-   "avg_value_20d": 24666993075.714535,
+   "avg_value_20d": 24659518150.0,
    "pe": null,
    "pb": 1.194588,
    "roe": -0.11328,
@@ -21902,7 +21704,7 @@
    "price": 232.0,
    "chg_1d": -0.016949,
    "mcap": 32893897358416.0,
-   "avg_value_20d": 353577050682.54285,
+   "avg_value_20d": 354214235260.0,
    "pe": 53.82831,
    "pb": null,
    "roe": 0.03515,
@@ -21934,7 +21736,7 @@
    "price": 16650.0,
    "chg_1d": -0.008929,
    "mcap": 32036065200000.0,
-   "avg_value_20d": 16017348535.705997,
+   "avg_value_20d": 15983510250.0,
    "pe": 6.385449,
    "pb": 0.484322,
    "roe": 0.07791,
@@ -21966,7 +21768,7 @@
    "price": 5750.0,
    "chg_1d": 0.03139,
    "mcap": 31458151910750.0,
-   "avg_value_20d": 18103348899.29542,
+   "avg_value_20d": 18337466750.0,
    "pe": 3.06543,
    "pb": null,
    "roe": 0.0839,
@@ -21998,7 +21800,7 @@
    "price": 24925.0,
    "chg_1d": 0.0,
    "mcap": 28163380625000.0,
-   "avg_value_20d": 24323742216.414936,
+   "avg_value_20d": 23366189500.0,
    "pe": 7.210605,
    "pb": null,
    "roe": 0.1195,
@@ -22030,7 +21832,7 @@
    "price": 1110.0,
    "chg_1d": 0.0,
    "mcap": 27901216689720.0,
-   "avg_value_20d": 53975590113.322586,
+   "avg_value_20d": 54051552100.0,
    "pe": 4.87245,
    "pb": null,
    "roe": 0.17434,
@@ -22062,7 +21864,7 @@
    "price": 2500.0,
    "chg_1d": 0.06383,
    "mcap": 25215125000000.0,
-   "avg_value_20d": 71346226179.5757,
+   "avg_value_20d": 72542324450.0,
    "pe": 42.55748,
    "pb": null,
    "roe": 0.11533,
@@ -22100,9 +21902,9 @@
     },
     {
      "date": "2026-12-17",
-     "title": "PTRO Right Issue 168 Juta Saham Baru, Intip Profil hingga Rangkaian Aksi Korporasinya",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nd3g5MTEtaFdOS2owRnllSEdpWmU0dU5DdlBRLUM5VzFTeUVnUkZQaWRTOFlTTjBYMV81aEwwT2dMWlhXWjI5eUJoMm5udXluU01fR2EzMkxmd0ZKUVRKNGF3RlA1QQ?oc=5",
+     "title": "Petrosea (PTRO) Rencanakan Rights Issue, Cermati Rekomendasi Analis",
+     "source": "kontan.co.id",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU3FDV1hselQ0LUdwUUhOczc5LU96OGJSOU94ZG11d1JHN2hBeHZmZTF3aXlXY2x6Q01Ia2NHaE5Kc0pPMTZ5UWVnc0pSZFR6THhuRktnRlhxN1JURHRuZlVBbjljUGFlb0RjWlBmZWNsWjVtYUIzNGlOZkF5R0tOTzhmNE1mQWFxMjJNS1UteU1zeFZZby1La1JJNW9CZjk20gGYAUFVX3lxTE1Cc2hCWm1lY2J4enZtd0QybElqdzlPeHh5RUFPcGptODNxc1FSN1R2RDdRRHZXUlhNb19NNi10QTRTcy1WRlNMdVB3RlZWN2RDSUtEWGNGS1ZQU0VkQUt0azBJX1Vabmx5b3F3SVJlLU9kcDlVWF9rbkdkX0hmcHpCWDgxUnoxS2pjS1VQVXMwZXJZTHJsNXpD?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
@@ -22110,9 +21912,9 @@
     },
     {
      "date": "2026-12-17",
-     "title": "Petrosea (PTRO) Rencanakan Rights Issue, Cermati Rekomendasi Analis",
-     "source": "kontan.co.id",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU3FDV1hselQ0LUdwUUhOczc5LU96OGJSOU94ZG11d1JHN2hBeHZmZTF3aXlXY2x6Q01Ia2NHaE5Kc0pPMTZ5UWVnc0pSZFR6THhuRktnRlhxN1JURHRuZlVBbjljUGFlb0RjWlBmZWNsWjVtYUIzNGlOZkF5R0tOTzhmNE1mQWFxMjJNS1UteU1zeFZZby1La1JJNW9CZjk20gGYAUFVX3lxTE1Cc2hCWm1lY2J4enZtd0QybElqdzlPeHh5RUFPcGptODNxc1FSN1R2RDdRRHZXUlhNb19NNi10QTRTcy1WRlNMdVB3RlZWN2RDSUtEWGNGS1ZQU0VkQUt0azBJX1Vabmx5b3F3SVJlLU9kcDlVWF9rbkdkX0hmcHpCWDgxUnoxS2pjS1VQVXMwZXJZTHJsNXpD?oc=5",
+     "title": "PTRO Siapkan Rights Issue 168,1 Juta Saham",
+     "source": "Ajaib",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ2FnVGtfc2JiU0ljSEhCX0lSNzNPUm15U0V0ZWs4WDE3X1QzNkxsYmZsX181Tkx0U3p0MHdJODJnVGRUeWMzQkpZUkkzM3l6Y3plcXhaMGFqTlRQUnBIQ0tIaXA0ZUZmY1dmUVYwbW1OLTZYdE03cHI5ckI3ek5mZ0hR?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
@@ -22145,7 +21947,7 @@
    "price": 1200.0,
    "chg_1d": 0.021277,
    "mcap": 24088169520000.0,
-   "avg_value_20d": 24720547863.558884,
+   "avg_value_20d": 24810949425.0,
    "pe": 7.792631,
    "pb": 1.883031,
    "roe": 0.22207,
@@ -22177,7 +21979,7 @@
    "price": 585.0,
    "chg_1d": -0.016807,
    "mcap": 23310387140625.0,
-   "avg_value_20d": 79073214807.18361,
+   "avg_value_20d": 79496989500.0,
    "pe": null,
    "pb": null,
    "roe": 0.1317,
@@ -22209,7 +22011,7 @@
    "price": 362.0,
    "chg_1d": 0.011173,
    "mcap": 21393513550622.0,
-   "avg_value_20d": 8587139507.641006,
+   "avg_value_20d": 8505270440.0,
    "pe": 5.117647,
    "pb": 0.68749,
    "roe": 0.14213,
@@ -22241,7 +22043,7 @@
    "price": 2870.0,
    "chg_1d": 0.025,
    "mcap": 21375052412980.0,
-   "avg_value_20d": 85650948508.65588,
+   "avg_value_20d": 86186954350.0,
    "pe": 4.459877,
    "pb": 1.797873,
    "roe": 0.49345,
@@ -22273,7 +22075,7 @@
    "price": 820.0,
    "chg_1d": 0.012346,
    "mcap": 20692700000000.0,
-   "avg_value_20d": 23220597609.292736,
+   "avg_value_20d": 23150486505.433044,
    "pe": 8.594386,
    "pb": null,
    "roe": 0.36055,
@@ -22305,7 +22107,7 @@
    "price": 1975.0,
    "chg_1d": 0.002538,
    "mcap": 20536396020000.0,
-   "avg_value_20d": 6449603261.209147,
+   "avg_value_20d": 6459835575.0,
    "pe": 11.390819,
    "pb": 2.502828,
    "roe": 0.22619,
@@ -22337,7 +22139,7 @@
    "price": 2800.0,
    "chg_1d": 0.021898,
    "mcap": 20322039360000.0,
-   "avg_value_20d": 21952124692.269386,
+   "avg_value_20d": 21958658950.0,
    "pe": 5.728165,
    "pb": 0.543289,
    "roe": 0.07894,
@@ -22369,7 +22171,7 @@
    "price": 5900.0,
    "chg_1d": -0.012552,
    "mcap": 20243333054100.0,
-   "avg_value_20d": 5272873015.518557,
+   "avg_value_20d": 5254588750.0,
    "pe": 7.936403,
    "pb": 0.859736,
    "roe": 0.11088,
@@ -22401,7 +22203,7 @@
    "price": 2190.0,
    "chg_1d": 0.0,
    "mcap": 20215156459500.0,
-   "avg_value_20d": 13129526750.48527,
+   "avg_value_20d": 13111972100.0,
    "pe": 51.10852,
    "pb": 9.162605,
    "roe": 0.19304,
@@ -22433,7 +22235,7 @@
    "price": 326.0,
    "chg_1d": 0.0,
    "mcap": 20196859125600.0,
-   "avg_value_20d": 7915549957.92272,
+   "avg_value_20d": 7881323290.0,
    "pe": 9.914321,
    "pb": 1.90678,
    "roe": 0.1952,
@@ -22465,7 +22267,7 @@
    "price": 9350.0,
    "chg_1d": 0.0,
    "mcap": 17995835913550.0,
-   "avg_value_20d": 11734178537.270573,
+   "avg_value_20d": 11667569500.0,
    "pe": 7.864456,
    "pb": 0.744819,
    "roe": 0.09861,
@@ -22497,11 +22299,11 @@
    "price": 214.0,
    "chg_1d": 0.0,
    "mcap": 17881770973016.0,
-   "avg_value_20d": 23712662628.504044,
-   "pe": 8.152773,
-   "pb": 0.552532,
+   "avg_value_20d": 23472618470.0,
+   "pe": 8.230769,
+   "pb": 0.532621,
    "roe": 0.06545,
-   "div_yield": 0.1078,
+   "div_yield": 0.1198,
    "news": null,
    "foreign_5d": -8661908400.0,
    "foreign_20d": -3989138600.0,
@@ -22529,7 +22331,7 @@
    "price": 565.0,
    "chg_1d": -0.017391,
    "mcap": 16104760000000.0,
-   "avg_value_20d": 8586682425.227338,
+   "avg_value_20d": 8575588600.0,
    "pe": 8.591065,
    "pb": 1.687721,
    "roe": 0.2155,
@@ -22561,7 +22363,7 @@
    "price": 312.0,
    "chg_1d": -0.006369,
    "mcap": 15025795948800.0,
-   "avg_value_20d": 10577570278.20014,
+   "avg_value_20d": 10509030530.0,
    "pe": 7.655502,
    "pb": 0.664755,
    "roe": 0.09013,
@@ -22593,7 +22395,7 @@
    "price": 1280.0,
    "chg_1d": -0.007752,
    "mcap": 15010016257280.0,
-   "avg_value_20d": 27451170968.76554,
+   "avg_value_20d": 27509173800.0,
    "pe": 3.086644,
    "pb": 0.694236,
    "roe": 0.25112,
@@ -22625,7 +22427,7 @@
    "price": 895.0,
    "chg_1d": -0.005556,
    "mcap": 14857000000000.0,
-   "avg_value_20d": 8363123127.367894,
+   "avg_value_20d": 8343004050.0,
    "pe": 6.089809,
    "pb": 0.95413,
    "roe": 0.17667,
@@ -22657,7 +22459,7 @@
    "price": 4680.0,
    "chg_1d": 0.008621,
    "mcap": 14569886307600.0,
-   "avg_value_20d": 12260849455.065687,
+   "avg_value_20d": 12179935150.0,
    "pe": 1.969537,
    "pb": null,
    "roe": 0.13147,
@@ -22689,7 +22491,7 @@
    "price": 234.0,
    "chg_1d": -0.008475,
    "mcap": 14373789647022.0,
-   "avg_value_20d": 16595104496.2449,
+   "avg_value_20d": 16616749520.0,
    "pe": 161.53847,
    "pb": 0.40757,
    "roe": 0.01034,
@@ -22721,7 +22523,7 @@
    "price": 5100.0,
    "chg_1d": 0.004926,
    "mcap": 13344150000000.0,
-   "avg_value_20d": 5103106329.035973,
+   "avg_value_20d": 5090627000.0,
    "pe": 5.7355,
    "pb": null,
    "roe": 0.47845,
@@ -22753,7 +22555,7 @@
    "price": 218.0,
    "chg_1d": -0.018018,
    "mcap": 12807500000000.0,
-   "avg_value_20d": 39888995507.8027,
+   "avg_value_20d": 40063012880.0,
    "pe": null,
    "pb": 9.055085,
    "roe": 0.00357,
@@ -22785,7 +22587,7 @@
    "price": 905.0,
    "chg_1d": -0.010929,
    "mcap": 12574160471945.0,
-   "avg_value_20d": 10946919665.37537,
+   "avg_value_20d": 10983136975.0,
    "pe": 3.164336,
    "pb": 0.334346,
    "roe": 0.11066,
@@ -22817,7 +22619,7 @@
    "price": 730.0,
    "chg_1d": 0.006897,
    "mcap": 12501617920000.0,
-   "avg_value_20d": 5470952661.125234,
+   "avg_value_20d": 5433050225.0,
    "pe": null,
    "pb": 5.46885,
    "roe": -0.06919,
@@ -22849,7 +22651,7 @@
    "price": 9100.0,
    "chg_1d": 0.061224,
    "mcap": 10942750000000.0,
-   "avg_value_20d": 34803604722.60291,
+   "avg_value_20d": 34667912125.0,
    "pe": 8.141752,
    "pb": 2.604193,
    "roe": 0.46115,
@@ -22881,7 +22683,7 @@
    "price": 725.0,
    "chg_1d": 0.006944,
    "mcap": 10903553124500.0,
-   "avg_value_20d": 6556738261.928396,
+   "avg_value_20d": 6561802691.436768,
    "pe": 6.268501,
    "pb": 0.930431,
    "roe": 0.1549,
@@ -22913,7 +22715,7 @@
    "price": 3750.0,
    "chg_1d": 0.041667,
    "mcap": 10181451750000.0,
-   "avg_value_20d": 53935728645.26405,
+   "avg_value_20d": 53398308450.0,
    "pe": 17.392744,
    "pb": null,
    "roe": 0.55656,
@@ -22945,7 +22747,7 @@
    "price": 366.0,
    "chg_1d": 0.005495,
    "mcap": 9684360000000.0,
-   "avg_value_20d": 27532401019.52113,
+   "avg_value_20d": 27424171000.0,
    "pe": 2.632166,
    "pb": null,
    "roe": 0.51382,
@@ -22977,7 +22779,7 @@
    "price": 236.0,
    "chg_1d": 0.0,
    "mcap": 9602234481584.0,
-   "avg_value_20d": 157243170850.675,
+   "avg_value_20d": 157495691900.0,
    "pe": 2.248677,
    "pb": 1.125844,
    "roe": 0.70732,
@@ -23009,7 +22811,7 @@
    "price": 312.0,
    "chg_1d": 0.019608,
    "mcap": 9600651310224.0,
-   "avg_value_20d": 46505127053.988686,
+   "avg_value_20d": 45986232290.0,
    "pe": 303.0303,
    "pb": 3.376401,
    "roe": 0.01729,
@@ -23041,7 +22843,7 @@
    "price": 1395.0,
    "chg_1d": 0.00722,
    "mcap": 9513849731175.0,
-   "avg_value_20d": 7086951761.265782,
+   "avg_value_20d": 7065298250.0,
    "pe": 4.002859,
    "pb": 0.629164,
    "roe": 0.16711,
@@ -23073,7 +22875,7 @@
    "price": 450.0,
    "chg_1d": -0.025974,
    "mcap": 9510935625000.0,
-   "avg_value_20d": 81955903779.89282,
+   "avg_value_20d": 82050254395.0,
    "pe": 13.786875,
    "pb": null,
    "roe": 0.21242,
@@ -23105,7 +22907,7 @@
    "price": 1395.0,
    "chg_1d": 0.003597,
    "mcap": 9418398424155.0,
-   "avg_value_20d": 11047599137.887058,
+   "avg_value_20d": 11066126800.0,
    "pe": 15.888889,
    "pb": 0.219015,
    "roe": 0.01023,
@@ -23137,7 +22939,7 @@
    "price": 585.0,
    "chg_1d": 0.0,
    "mcap": 9118342021230.0,
-   "avg_value_20d": 29904915705.370323,
+   "avg_value_20d": 30925238425.0,
    "pe": 41.758244,
    "pb": 3.546232,
    "roe": 0.08073,
@@ -23169,7 +22971,7 @@
    "price": 7075.0,
    "chg_1d": 0.174274,
    "mcap": 8490000000000.0,
-   "avg_value_20d": 10428706574.057262,
+   "avg_value_20d": 10479586375.0,
    "pe": 50.944332,
    "pb": 35.081913,
    "roe": 0.31954,
@@ -23201,7 +23003,7 @@
    "price": 440.0,
    "chg_1d": 0.004566,
    "mcap": 8155705912200.0,
-   "avg_value_20d": 22689866347.208317,
+   "avg_value_20d": 22720353360.0,
    "pe": 3.448819,
    "pb": 0.328378,
    "roe": 0.09352,
@@ -23233,7 +23035,7 @@
    "price": 238.0,
    "chg_1d": -0.098485,
    "mcap": 8125817056098.0,
-   "avg_value_20d": 42139451233.9265,
+   "avg_value_20d": 42513013700.0,
    "pe": 19.571045,
    "pb": 2.789853,
    "roe": 0.08349,
@@ -23271,9 +23073,9 @@
     },
     {
      "date": "2026-12-22",
-     "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akusisi & Bayar Utang",
-     "source": "CNBC Indonesia",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYzdhQzRqclE1M0ZPTnprZVBsemhpbTJ5SkZfMjRLdU53MGQxdThKbkl2cmwzRnhISEVfY3ZuOHJjVHpaTldCMDNEaGtSS3dQQWZLRnh1d1FxUzBkZ1JOb0NIQzBqUkQzeWs3WUw5ZTFoSEVnQ0lMcHE2cXltNEJhS2c1eEpVVjFjaFFTQmlGLUxFNlJBTVdTcDhJU2tXVTFFUFhBWWJzMFZteTNsVDFCOFlSSjdvN2hDY3VvdElXcHp1MVZPSmFF0gHMAUFVX3lxTE5pMVl2d1hoLWtaN0gycGxKS2hhTnM5YmY0X0MzRThWTDh6YkRxdExKaG5mTTdZbi1uNjV0NU9JT0hvQ2dxT2VQZVpqVkV3bTZxVUM0N2NPUzh5N3h3aDFPSUppd3YtWDdoczNpSVZ4OVNkNnE0eEtlV0pCaVV4R1ZIdlZlN1JrMUVVQ1h1OUlkQ1lyTVUzOEpXOW1RSjhYMU9oWF9tWTY5MkZPam5nRXZEMmQyRmlZMUtweTNNS0V4dTZDWU44akhtZGltag?oc=5",
+     "title": "Saham PACK Anjlok 9,59 Persen di Tengah Rencana Rights Issue",
+     "source": "Limapagi",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CNVB1MU5TZm1QbUxzbk9QQXhmZ2JVZW1tMVUxUVJ4V0NJQVdqVFg0eTlyNE1tV3VVRnVid1FuaUZDUWc5MUZLSExoYzdUdXY5Y2h5WEdILXdzeHlOdGY2RzA0aFI?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
@@ -23281,9 +23083,9 @@
     },
     {
      "date": "2026-12-22",
-     "title": "Saham PACK Anjlok 9,59 Persen di Tengah Rencana Rights Issue",
-     "source": "Limapagi",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CNVB1MU5TZm1QbUxzbk9QQXhmZ2JVZW1tMVUxUVJ4V0NJQVdqVFg0eTlyNE1tV3VVRnVid1FuaUZDUWc5MUZLSExoYzdUdXY5Y2h5WEdILXdzeHlOdGY2RzA0aFI?oc=5",
+     "title": "PACK Siapkan Rights Issue Rp8,17 Triliun, Mayoritas Dana untuk Akuisisi Denway",
+     "source": "Bisnis.com - Market",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzM4b2hwVFkzMmFQRGJ4NW11MHdDU2JuYk1HRUdfTml1cC1EWDhNRGRWVUNrY2xHQkxOZGJ1YzVGd0JXRWxxT2t6bDJTT01vT2ZpdkM1S1RMTUM1dXkzU3U0UTI1d0ZiRGxrcmdkdWJjY2xtTHY2NEVOUHZEZ0lZQWMxOHNFaG5nbEdhVEtPcUZHUFl0cVJLQ1MxMmxqWVZxLUJQRm43bEI0QklsUlVsamwzN1ZmLXFQNUUxLU9xb0h1LVJ6bHow?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
@@ -23316,7 +23118,7 @@
    "price": 378.0,
    "chg_1d": 0.005319,
    "mcap": 8002776276936.0,
-   "avg_value_20d": 6935418536.246158,
+   "avg_value_20d": 6934199080.0,
    "pe": 3.880289,
    "pb": 0.174134,
    "roe": 0.04552,
@@ -23348,7 +23150,7 @@
    "price": 462.0,
    "chg_1d": -0.00431,
    "mcap": 7958862773400.0,
-   "avg_value_20d": 15452759082.05277,
+   "avg_value_20d": 15430499665.0,
    "pe": 6.667616,
    "pb": null,
    "roe": 0.17152,
@@ -23380,7 +23182,7 @@
    "price": 1430.0,
    "chg_1d": -0.013793,
    "mcap": 7450574560000.0,
-   "avg_value_20d": 26028084449.351704,
+   "avg_value_20d": 25858416175.0,
    "pe": 16.40689,
    "pb": null,
    "roe": 0.04053,
@@ -23412,7 +23214,7 @@
    "price": 466.0,
    "chg_1d": 0.0,
    "mcap": 7432700000000.0,
-   "avg_value_20d": 13276839270.371557,
+   "avg_value_20d": 13283931475.0,
    "pe": 4.905263,
    "pb": 0.737223,
    "roe": 0.16479,
@@ -23444,7 +23246,7 @@
    "price": 153.0,
    "chg_1d": 0.0,
    "mcap": 7374310998300.0,
-   "avg_value_20d": 6138392491.910142,
+   "avg_value_20d": 6153700955.0,
    "pe": 4.231504,
    "pb": 1.022603,
    "roe": 0.25895,
@@ -23476,7 +23278,7 @@
    "price": 520.0,
    "chg_1d": -0.018868,
    "mcap": 7135839568000.0,
-   "avg_value_20d": 5675421755.070799,
+   "avg_value_20d": 5689888385.0,
    "pe": 18.889309,
    "pb": 0.758379,
    "roe": 0.04196,
@@ -23508,7 +23310,7 @@
    "price": 376.0,
    "chg_1d": -0.005291,
    "mcap": 6437266527200.0,
-   "avg_value_20d": 7094910366.491644,
+   "avg_value_20d": 6929590800.0,
    "pe": 8.14558,
    "pb": 0.978532,
    "roe": 0.12173,
@@ -23540,7 +23342,7 @@
    "price": 1310.0,
    "chg_1d": 0.007692,
    "mcap": 6032893744000.0,
-   "avg_value_20d": 8214435338.209398,
+   "avg_value_20d": 8194502025.0,
    "pe": 4.635035,
    "pb": 1.533432,
    "roe": 0.3847,
@@ -23576,38 +23378,6 @@
    }
   },
   {
-   "ticker": "BIKE.JK",
-   "code": "BIKE",
-   "name": "PT Bhineka Inovasi Ketahanan Energi Tbk",
-   "sector": "Consumer Cyclical",
-   "price": 4610.0,
-   "chg_1d": 0.129902,
-   "mcap": 5964954622440.0,
-   "avg_value_20d": 5070261236.985979,
-   "pe": null,
-   "pb": null,
-   "roe": -1.71367,
-   "div_yield": 0.0,
-   "news": null,
-   "foreign_5d": 0.0,
-   "foreign_20d": 0.0,
-   "foreign_20d_pct": null,
-   "foreign_days": 20,
-   "foreign_last": "2026-11-20",
-   "short": {
-    "score": -43.5,
-    "signal": "SELL"
-   },
-   "medium": {
-    "score": 30.0,
-    "signal": "BUY"
-   },
-   "long": {
-    "score": 40.0,
-    "signal": "BUY"
-   }
-  },
-  {
    "ticker": "SSIA.JK",
    "code": "SSIA",
    "name": "PT Surya Semesta Internusa Tbk",
@@ -23615,7 +23385,7 @@
    "price": 1075.0,
    "chg_1d": -0.00463,
    "mcap": 5058143148000.0,
-   "avg_value_20d": 5031520579.348763,
+   "avg_value_20d": 5057650675.0,
    "pe": 20.235607,
    "pb": 0.854135,
    "roe": 0.0606,
@@ -24914,9 +24684,9 @@
     }
    },
    "google": {
-    "ok": 94,
+    "ok": 93,
     "fail": 2,
-    "items": 9333,
+    "items": 9234,
     "errors": {
      "HTTP 429": 2
     }
@@ -24924,10 +24694,30 @@
    "skipped_budget": 0,
    "recent_items": 917,
    "stocks_flagged": 8,
-   "seconds": 81
+   "seconds": 82
   },
   "items": {
    "DSSA": [
+    {
+     "date": "2026-12-24",
+     "title": "OJK Denda Tiga Sekuritas Rp9,075 Miliar Terkait Transaksi Saham DSSA",
+     "source": "",
+     "link": "https://www.idxchannel.com/market-news/ojk-denda-tiga-sekuritas-rp9075-miliar-terkait-transaksi-saham-dssa",
+     "categories": [
+      "Sanksi / denda"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-24",
+     "title": "OJK Denda Tiga Sekuritas Rp10,075 Miliar Terkait Saham DSSA",
+     "source": "Radio Idola Semarang",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbUVEdGVndE9pSFgyeUFkdkJGbDFXRDhBb3U2LTdVMHpJdlVhbkhRc3VtUmx1VF9xRGk1a2doZlFFa0ktVjUyNXhnMXhHaDhwc3V1TFFZZlg4bUJuYWRSRkt5MmxzU1B2aXVjWkk2cE1XUF9aYmtHMnFmUmN1eldydFFLWVRydVhNd2w5SEpOWW0?oc=5",
+     "categories": [
+      "Sanksi / denda"
+     ],
+     "severity": "sedang"
+    },
     {
      "date": "2026-12-24",
      "title": "OJK Denda 3 Perusahaan Efek Rp10,075 Miliar Terkait DSSA",
@@ -24939,40 +24729,20 @@
      "severity": "sedang"
     },
     {
+     "date": "2026-12-24",
+     "title": "OJK Denda Tiga Perusahaan Efek Rp10,075 Miliar Terkait DSSA",
+     "source": "cwibc.co.id",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MVE1JcUxPaXJaaDlJb3dLNmFIenQ5SEk3ejdOdFBOWHMxVzhwMWlyVXBCNEw5amw2RjBKNm5UMXlWUEFaUzh0WnByc0ZtWXBQLVRXWFdWdnFjUGVtYlo4?oc=5",
+     "categories": [
+      "Sanksi / denda"
+     ],
+     "severity": "sedang"
+    },
+    {
      "date": "2026-12-23",
      "title": "Amantara Sekuritas Disanksi OJK Imbas Kasus DSSA, Ini Pelanggarannya",
      "source": "",
      "link": "https://www.cnbcindonesia.com/market/20261223171730-17-796893/amantara-sekuritas-disanksi-ojk-imbas-kasus-dssa-ini-pelanggarannya",
-     "categories": [
-      "Sanksi / denda"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-23",
-     "title": "OJK denda Rp10,1 miliar ke 3 perusahaan efek dan 8 pihak terkait DSSA",
-     "source": "",
-     "link": "https://www.antaranews.com/berita/5934875/ojk-denda-rp101-miliar-ke-3-perusahaan-efek-dan-8-pihak-terkait-dssa",
-     "categories": [
-      "Sanksi / denda"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-23",
-     "title": "OJK Denda 3 Sekuritas Rp10,07 Miliar Terkait Saham DSSA",
-     "source": "Bareksa.com",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQVV1cTVaRENqZDFRd0R1NWVtTjBGVDh4ek4tSjVIMmxYM1BLYWdJTGI0b28xWjFTLWxVZ2FBa2dhVExZTTlabFRvNUFMNHVMenBIdlJpUGxBSFZLeF9yYVRwS3BKOWV0S1BDWG40enRrMlg3aUFkdnRqV0otSGtoS1ZNQkM4ZlBNNWthdGdNdTZCTEpwZHU5MEJ6WGx3bUJsX0Z5Rg?oc=5",
-     "categories": [
-      "Sanksi / denda"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-23",
-     "title": "OJK Denda Tiga Sekuritas Rp10,075 Miliar Terkait Transaksi Saham DSSA",
-     "source": "Berita Moneter",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQkpILVJUOU42Y3Q3RWowMUprd2dUOXVnY2pZQmhnUWxkN0VtX0hyRF9aM3NtY0VQX3c5d1ZoWkF2VHRZSFBuZU9FWHBsbEo2STByQUthamVFOUpyYVEydDVpc0ZNUk1aY0dDd2tiVTh3MllESDNza1Q2N1pwakVsdnBiYjQxRDJqZ3dkeUNkV1lpWkFheVoyX09Fdw?oc=5",
      "categories": [
       "Sanksi / denda"
      ],
@@ -25012,16 +24782,6 @@
     },
     {
      "date": "2026-12-22",
-     "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akusisi & Bayar Utang",
-     "source": "CNBC Indonesia",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYzdhQzRqclE1M0ZPTnprZVBsemhpbTJ5SkZfMjRLdU53MGQxdThKbkl2cmwzRnhISEVfY3ZuOHJjVHpaTldCMDNEaGtSS3dQQWZLRnh1d1FxUzBkZ1JOb0NIQzBqUkQzeWs3WUw5ZTFoSEVnQ0lMcHE2cXltNEJhS2c1eEpVVjFjaFFTQmlGLUxFNlJBTVdTcDhJU2tXVTFFUFhBWWJzMFZteTNsVDFCOFlSSjdvN2hDY3VvdElXcHp1MVZPSmFF0gHMAUFVX3lxTE5pMVl2d1hoLWtaN0gycGxKS2hhTnM5YmY0X0MzRThWTDh6YkRxdExKaG5mTTdZbi1uNjV0NU9JT0hvQ2dxT2VQZVpqVkV3bTZxVUM0N2NPUzh5N3h3aDFPSUppd3YtWDdoczNpSVZ4OVNkNnE0eEtlV0pCaVV4R1ZIdlZlN1JrMUVVQ1h1OUlkQ1lyTVUzOEpXOW1RSjhYMU9oWF9tWTY5MkZPam5nRXZEMmQyRmlZMUtweTNNS0V4dTZDWU44akhtZGltag?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-22",
      "title": "Saham PACK Anjlok 9,59 Persen di Tengah Rencana Rights Issue",
      "source": "Limapagi",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CNVB1MU5TZm1QbUxzbk9QQXhmZ2JVZW1tMVUxUVJ4V0NJQVdqVFg0eTlyNE1tV3VVRnVid1FuaUZDUWc5MUZLSExoYzdUdXY5Y2h5WEdILXdzeHlOdGY2RzA0aFI?oc=5",
@@ -25029,18 +24789,28 @@
       "Right issue (dilusi)"
      ],
      "severity": "sedang"
+    },
+    {
+     "date": "2026-12-22",
+     "title": "PACK Siapkan Rights Issue Rp8,17 Triliun, Mayoritas Dana untuk Akuisisi Denway",
+     "source": "Bisnis.com - Market",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzM4b2hwVFkzMmFQRGJ4NW11MHdDU2JuYk1HRUdfTml1cC1EWDhNRGRWVUNrY2xHQkxOZGJ1YzVGd0JXRWxxT2t6bDJTT01vT2ZpdkM1S1RMTUM1dXkzU3U0UTI1d0ZiRGxrcmdkdWJjY2xtTHY2NEVOUHZEZ0lZQWMxOHNFaG5nbEdhVEtPcUZHUFl0cVJLQ1MxMmxqWVZxLUJQRm43bEI0QklsUlVsamwzN1ZmLXFQNUUxLU9xb0h1LVJ6bHow?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
     }
    ],
-   "HMSP": [
+   "BBNI": [
     {
-     "date": "2026-12-17",
-     "title": "PMI Lebih Berpeluang Divestasi Saham HMSP daripada Delisting",
-     "source": "Limapagi",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ob3F6QlNYNjBrWXotb3Rsb2JZNDZwTW40SE51QTF1aVVwVUsyZWVmckhYVWZGS3lmUHNHLXdmSjNwZnNNRkhpYjFZUUlpTXdNYUNLQXBIR3BrWGZM?oc=5",
+     "date": "2026-12-20",
+     "title": "BERITA POPULER: Ajaib Sekuritas Kena Sanksi hingga Potensi Dividen BBNI",
+     "source": "investor.id",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbVNnc0RoSDZ5VTlMUUZFM0lEZTh3NlJGcE5iM2hEeW5JWkJzbHM0eDFEX0djLTBjdW5pRkE3U0loTERXUmowZDJkc0lwVkt0YU9ILU8wNjNCOEdaYUtjaEVNMlg0UHVkckFwd2M2SWx4dXVfSXY1akNzcFhWSFpTUVFEaTlvdTJRU1JTLWwwNEgydk5fQTJjc2tBWTFtN2pyRVJURGdYQQ?oc=5",
      "categories": [
-      "Suspensi / delisting"
+      "Sanksi / denda"
      ],
-     "severity": "tinggi"
+     "severity": "sedang"
     }
    ],
    "BRIS": [
@@ -25122,9 +24892,9 @@
     },
     {
      "date": "2026-12-17",
-     "title": "PTRO Right Issue 168 Juta Saham Baru, Intip Profil hingga Rangkaian Aksi Korporasinya",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nd3g5MTEtaFdOS2owRnllSEdpWmU0dU5DdlBRLUM5VzFTeUVnUkZQaWRTOFlTTjBYMV81aEwwT2dMWlhXWjI5eUJoMm5udXluU01fR2EzMkxmd0ZKUVRKNGF3RlA1QQ?oc=5",
+     "title": "Petrosea (PTRO) Rencanakan Rights Issue, Cermati Rekomendasi Analis",
+     "source": "kontan.co.id",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU3FDV1hselQ0LUdwUUhOczc5LU96OGJSOU94ZG11d1JHN2hBeHZmZTF3aXlXY2x6Q01Ia2NHaE5Kc0pPMTZ5UWVnc0pSZFR6THhuRktnRlhxN1JURHRuZlVBbjljUGFlb0RjWlBmZWNsWjVtYUIzNGlOZkF5R0tOTzhmNE1mQWFxMjJNS1UteU1zeFZZby1La1JJNW9CZjk20gGYAUFVX3lxTE1Cc2hCWm1lY2J4enZtd0QybElqdzlPeHh5RUFPcGptODNxc1FSN1R2RDdRRHZXUlhNb19NNi10QTRTcy1WRlNMdVB3RlZWN2RDSUtEWGNGS1ZQU0VkQUt0azBJX1Vabmx5b3F3SVJlLU9kcDlVWF9rbkdkX0hmcHpCWDgxUnoxS2pjS1VQVXMwZXJZTHJsNXpD?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
@@ -25132,9 +24902,9 @@
     },
     {
      "date": "2026-12-17",
-     "title": "Petrosea (PTRO) Rencanakan Rights Issue, Cermati Rekomendasi Analis",
-     "source": "kontan.co.id",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU3FDV1hselQ0LUdwUUhOczc5LU96OGJSOU94ZG11d1JHN2hBeHZmZTF3aXlXY2x6Q01Ia2NHaE5Kc0pPMTZ5UWVnc0pSZFR6THhuRktnRlhxN1JURHRuZlVBbjljUGFlb0RjWlBmZWNsWjVtYUIzNGlOZkF5R0tOTzhmNE1mQWFxMjJNS1UteU1zeFZZby1La1JJNW9CZjk20gGYAUFVX3lxTE1Cc2hCWm1lY2J4enZtd0QybElqdzlPeHh5RUFPcGptODNxc1FSN1R2RDdRRHZXUlhNb19NNi10QTRTcy1WRlNMdVB3RlZWN2RDSUtEWGNGS1ZQU0VkQUt0azBJX1Vabmx5b3F3SVJlLU9kcDlVWF9rbkdkX0hmcHpCWDgxUnoxS2pjS1VQVXMwZXJZTHJsNXpD?oc=5",
+     "title": "PTRO Siapkan Rights Issue 168,1 Juta Saham",
+     "source": "Ajaib",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ2FnVGtfc2JiU0ljSEhCX0lSNzNPUm15U0V0ZWs4WDE3X1QzNkxsYmZsX181Tkx0U3p0MHdJODJnVGRUeWMzQkpZUkkzM3l6Y3plcXhaMGFqTlRQUnBIQ0tIaXA0ZUZmY1dmUVYwbW1OLTZYdE03cHI5ckI3ek5mZ0hR?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
@@ -29700,7 +29470,6 @@
   "Daftar emiten & jumlah saham: idx.co.id (publik)",
   "Harga OHLCV harian, jumlah saham & fundamental: Yahoo Finance via yfinance (open source, Apache-2.0)",
   "Arsip fundamental harian & laporan keuangan (kuartalan/tahunan) disimpan di repo: data/fundamentals_history",
-  "Hari bursa terakhir (2026-12-23) untuk 789 saham dihitung dari data per jam Yahoo karena data harian belum terbit",
   "Transaksi asing harian: idx.co.id (ringkasan perdagangan saham)",
   "Peringatan berita: Google News RSS & RSS portal berita (judul + kata kunci risiko)"
  ]
