@@ -1,11 +1,11 @@
 {
  "failed": {
-  "curl_safari": "2026-12-25T17:18:27",
-  "cloudscraper": "2026-12-25T17:18:27",
-  "requests": "2026-12-25T17:18:27",
-  "browser": "2026-12-25T17:18:27",
-  "curl_firefox": "2026-12-25T17:18:27",
-  "curl_chrome": "2026-12-25T17:18:27"
+  "curl_safari": "2026-12-25T19:25:44",
+  "cloudscraper": "2026-12-25T19:25:44",
+  "requests": "2026-12-25T19:25:44",
+  "browser": "2026-12-25T19:25:44",
+  "curl_firefox": "2026-12-25T19:25:44",
+  "curl_chrome": "2026-12-25T19:25:44"
  },
  "method": "curl_firefox"
 }
