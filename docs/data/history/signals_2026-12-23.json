@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26 02:25",
+ "generated_at": "2026-12-28 10:03",
  "as_of": "2026-12-23",
  "demo": false,
  "data_status": {
@@ -2227,6 +2227,16 @@
      ],
      "news": [
       {
+       "date": "2026-12-27",
+       "title": "PACK Siapkan Rights Issue Rp8,18 Triliun pada 2027",
+       "source": "https://www.suaralandak.co.id/",
+       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IV2VVNHo4eDFVWEVVRkJHTG5VT1MyZDRyR0ozQWJ4MU1naEZpVUpXSi1NVEhwTkdlcjViWndkVFFQeDFuTkZLTy1vb3NTQkIxaTlVdE1KQXQ1R3hoeTFfRmg3cFE3d3JOWTVr?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
        "date": "2026-12-23",
        "title": "Geber Ekspansi, PACK Gelar Rights Issue Rp 8,18 Triliun",
        "source": "KONTAN",
@@ -2251,16 +2261,6 @@
        "title": "Rights Issue Kongsi Haji Isam (PACK) di Harga Rp150 per Saham",
        "source": "Bloomberg Technoz",
        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU2MwMnFPdkpvbEVsUS12WE8xQmZGbWtmM0htU1Zvb0pIWG4yelRRYU12d21jQm9UYmlrTExRNnZQMllqNEpPR0tvQ3lyeUgtZG10blRCUDBXbURpZmtDM3lScEltRTFBcWRkaTNfX0luWWNScW5yLVFTNFk4cktUZGxMeXpLRldZRkJzNFpTZ3NWenZwTXJxYklOTUtkaXE0Y1lpVlJVdXVtd3d3NGQ4dg?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-22",
-       "title": "PACK Siap Rights Issue Rp8,17 Triliun, Rp5,73 Triliun untuk Akuisisi",
-       "source": "IDX Channel",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS1o4am5acWRPVEZua05xU0dQVjlCVHhxZXZFY19pRjl0OWZSSDdkeG9SYkFrVm0ybno3aXZnSVgxc1lscDRZZmNEQ1Zvc3F6LUsxSFNwc3Q3SThPRTVSMUJpSTEySjY0WmdRX1FhS1pfRWo1Q3BMUnJTRUQ4VzEzdHN2UGlSMlNhZTF5NHFuTllxWGNvdk9MWnNhNklFNGVnTGxOQm9NcURRTjl30gGsAUFVX3lxTFBLWjhqblpxZE9URm5rTnFTR1BWOUJUeHFldkVjX2lGOXQ5ZlJIN2R4b1JiQWtWbTJuejdpdmdJWDFzWWxwNFlmY0RDVm9zcXotSzFIU3BzdDdJOE9FNVIxQmlJMTJKNjRaZ1FfUWFLWl9FajVDcExSclNFRDhXMTN0c3ZQaVIyU2FlMXk0cW5OWXFYY292T0xac2E2SUU0ZWdMbE5Cb01xRFFOOXc?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -2466,10 +2466,10 @@
      "risks": [],
      "news": [
       {
-       "date": "2026-12-19",
-       "title": "BSI (BRIS) Gelar Rights Issue Februari 2027, Siapkan 6,8 Miliar Saham Baru",
-       "source": "IDX Channel",
-       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRnB2cFJhOXEtc1hLWFdHc2MzYXFQTlRpV2FzWGwxN1p4OGtXN2hqVGNIbXk1azFnV210b2JVZm02RWRYNlZFUjZNT0FnU3VKUXRDdmdKcURxSEtSZlhVVEc5ZVV1S01DcXpVaHpjZTVsM2pqT0JzVDFjQnRzNlFfbGpwZlA4ZmdCWUJOTjZVbmtqY05mbG1qQmpMaEotUnNTb0VrLTNjWE1rSTA?oc=5",
+       "date": "2026-12-25",
+       "title": "BSI (BRIS) Siapkan Rights Issue Maksimal 6,8 Miliar Saham",
+       "source": "TradingView",
+       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02aUpsOXo3RDVHQUU4N1NBTzAyczZtNU8xS2c3Vlh4OE1LY09DQWcyalVnRG9Ic0lvQ3dnRFRxMmx0VGx5aWxCSWo3aTBicUpNUUthZWNmTE9fSGs1SlI0X2FXS011Zw?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -3039,18 +3039,7 @@
       "IHSG di bawah EMA20 (pasar lemah)"
      ],
      "risks": [],
-     "news": [
-      {
-       "date": "2026-12-20",
-       "title": "BERITA POPULER: Ajaib Sekuritas Kena Sanksi hingga Potensi Dividen BBNI",
-       "source": "investor.id",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbVNnc0RoSDZ5VTlMUUZFM0lEZTh3NlJGcE5iM2hEeW5JWkJzbHM0eDFEX0djLTBjdW5pRkE3U0loTERXUmowZDJkc0lwVkt0YU9ILU8wNjNCOEdaYUtjaEVNMlg0UHVkckFwd2M2SWx4dXVfSXY1akNzcFhWSFpTUVFEaTlvdTJRU1JTLWwwNEgydk5fQTJjc2tBWTFtN2pyRVJURGdYQQ?oc=5",
-       "categories": [
-        "Sanksi / denda"
-       ],
-       "severity": "sedang"
-      }
-     ],
+     "news": null,
      "foreign_5d": -34061648000.0,
      "foreign_20d": -288049201000.0,
      "foreign_20d_pct": -0.086427,
@@ -3614,18 +3603,7 @@
       "IHSG di bawah EMA20 (pasar lemah)"
      ],
      "risks": [],
-     "news": [
-      {
-       "date": "2026-12-19",
-       "title": "BNGA Diterpa Rumor Delisting, Simak 27 Saham Bank Free Float di Bawah 15 Persen",
-       "source": "IDX Channel",
-       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQlFWbmVCbUowWERVTWdWYUpaRWFCY25RNURxQXcwT2paSjdsMlduZWMtOGQ3Y1BWTjhqdVNkeE1CbnNQd0xEYkIxWWFEajI5eTZXSGhtTzhkVWN6bHVhUnYzbVRmRkhwUWRpUTBlRS05Vk9zd3YtTEVocVJ1dFVkeTA1OU53YVpTOG5Na1JzckhYbTJkeHROTkk3dFA0aDFtb2tyb3FVcnVQTmxfOXBCTDkxdnMtZw?oc=5",
-       "categories": [
-        "Suspensi / delisting"
-       ],
-       "severity": "tinggi"
-      }
-     ],
+     "news": null,
      "foreign_5d": -2163355500.0,
      "foreign_20d": -21881579500.0,
      "foreign_20d_pct": -0.118619,
@@ -6361,18 +6339,7 @@
      "risks": [
       "Histogram MACD positif & menguat"
      ],
-     "news": [
-      {
-       "date": "2026-12-19",
-       "title": "Butuh Dana Beli Bahan Baku Emas, HRTA Private Placement 460 Juta Saham",
-       "source": "IDX Channel",
-       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLUtBNjdJN3ZybVZXbWxNaERvejMyZndfOXBSOXFGd24yNEJBdlJXUkN1b1hvN2pYcXJpRTNlWjg5ZTFhdDQxTUNzNEJROWM2NG8zSmJFRXY2X25lNkZXU1p3OFlCS2NnNlQteFl6cXctR2VrZ1pBUzM2dTk0ZE1nSEdCTGNWRUVYbFpDaG9tQVFzWWJYYUtDZ1M1VW1PN3lyRzFkSGVkM1VOZw?oc=5",
-       "categories": [
-        "Private placement (dilusi)"
-       ],
-       "severity": "sedang"
-      }
-     ],
+     "news": null,
      "foreign_5d": -6472281000.0,
      "foreign_20d": -581408000.0,
      "foreign_20d_pct": -0.001878,
@@ -6758,10 +6725,40 @@
      ],
      "news": [
       {
-       "date": "2026-12-25",
-       "title": "OJK Denda Aldiracita Sekuritas Rp2,85 Miliar Terkait Kasus Saham DSSA",
-       "source": "KalderaNews",
-       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSm1SVm9Qd1FJYmxDVlk4TkN5bkdQTGIwQVZqYy1TMm1Ha1R4RmV6UnFkNDdSbmo0WnRnNnhEajlMOW5wdm50SWE1Ung2aV9wemJlbmlvbW9wYlAxX1JhUU41SEJNUTVmZ19OczByQjM3enJRX1VWbTV1Y0dEbGE0bFVoS2JYendONVBIUzVmZkRXUUlqOWpuOEI2ODc2WE1iOFRFRXJRUDQ?oc=5",
+       "date": "2026-12-28",
+       "title": "OJK Denda Tiga Sekuritas Rp10,075 Miliar Terkait Transaksi Saham DSSA, Sejumlah Petinggi Dibekukan Izinnya",
+       "source": "Rakyatku.com",
+       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONG5ZdWQ1U2g2cXZjbXJVNElVcW9ZWVpqRWRYOXNjOG9MTjlaWUZzb1haVzFOeGxHM1NBZnF1MTgwY3BLX2FoUkFsb3doamFMRExpQl8xbjJ2aXJ6d0ZBdjdoMVRNMndyX0dDTzIwZnhoWE1IaUdvN1h4c0FNUXVLUUZQN09wbTdvaEF0c1EyVDNETEh6TTFxcHNVdi1YaXZDYm9QWFo1OFd4QUQwMFN0Y1lQY3NkV0ViVjI3TzNsSEdrSFNaSHk2QU45ekNPMGV4U2tJ0gHYAUFVX3lxTE5wZHBRdnV2bGhKS05QOXhhS0dZd2xPQjFNZnBBdktiTWZCQXEtTjFuVk9rdGpxZGNUX2EweG0zX0VfNGg2c1lIN3JWUG56SXNWOEtMbFFVUVFvSXEtV2U2ekZLcjZPbTFzanZLS081WUh1ZFhyT0QzZlVwT0dwX29vY2RNQmxPWFo3dXdHaWVmVmFiMHNuVEVHaV93RmZZdHp3Y19FbmNtUWJzMm5PdUlWYzdOQW1vVFhMRmEwckxmLWZ6RlNUNjUyV0xFQ1M5MDVjWGc5NUlVVw?oc=5",
+       "categories": [
+        "Sanksi / denda"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-28",
+       "title": "OJK Denda Tiga Perusahaan Sekuritas Rp10,07 Miliar Terkait Transaksi Saham DSSA",
+       "source": "Jawa Pos",
+       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU1Z3RTd4enpEVUhfZzlfSC1qWG9kYkpaSVZrTXZUTUthbENnWGVYY3NnWlJ0alFIWGJZdUV1eURzaTZzU25jS0w5SXVuMHV5LTdsYVgwVVVXSzk3dFlxOW01aWNQVW5rejBnTXBpRWVhNkJHeVo4NW51YjRRR3VGbW5kV1VtOFNzaVVtVzVnY2hBVkkyMFM5WEt3ZERmN21EQTh3LUpLc2pLd2Z3NzIzYzdwQkp0LTZFemppVEVES2VpUdIBxwFBVV95cUxNWjZiQzJLcy10OWZUQzB3WUI1alVYQWNTOEh4QXNsSXFzZUNqc1ZIbVRrNElYOFhRSlFyRnhZTldEenU4NTJQdjNQQmhwSXNXRm9BQXJJZVpKZHJqeldwc2hqZk9TOUtqTW14RUtDZTQyM2pDaDdZM2hkb082NC11Q3RMZ2JFanlaVVMtQjluWDE4WnJtbGZqbnpONkRkdHdmMXZmaGp6bnJNUllxaVNyYXd2QlpaOEVnRlhESXRRWVdpS3JObmZF?oc=5",
+       "categories": [
+        "Sanksi / denda"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-27",
+       "title": "Penyebab OJK Sanksi Sekuritas Terkait Transaksi Saham DSSA",
+       "source": "Bisnis.com - Market",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWE5kNlR3RmJtekVoRzRrMTktT3poM3c1VnBmRk12X0N0c1BrNmxpNjFUeFd0M3pQUmxyX2I0SUk2TDBqQkNlYXJMdFo4eW83dk9KUnB0MEt5UDZYOUxGRjNGVHotMWpPdWdMMXl0ZHV6WWNkeFYwN3RuMU9oYkQzclpXTWlzbGo5OWVERXM5NGVXclFJUjFteVpYN0tXOC1qSmM3QjA3djFpQ3VG?oc=5",
+       "categories": [
+        "Sanksi / denda"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-26",
+       "title": "Populer Ekonomi: OJK Sanksi Terkait Saham DSSA hingga 13 Tol Fungsional Gratis",
+       "source": "MetroTVNews.com",
+       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTUt0Vy16OXE2MUVTV2RoWEdBUzRwSktoaFJqS0RIWkQ0OTJJSWRlMGJzVVBBRkJQdG5kTkxlVnNiTzh6c19fN1F0am1NcS1OQ1lrNzczZVpqVVJvelhRVmp3MjlPSm5DQzRCeXBKZVFKMUNia216QjRVdUxxNTBOUkloa3EzckRsZEZ5LThzUWtPR2F5emY3NmlxcGNSNndSOVFnZWtTM01LblpkT2dUYm1yMVZ3RFhiOGJj?oc=5",
        "categories": [
         "Sanksi / denda"
        ],
@@ -6772,36 +6769,6 @@
        "title": "OJK Denda Tiga Sekuritas Rp10,075 Miliar Terkait Transaksi Saham DSSA",
        "source": "Infobanknews",
        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT2FWdm9idHlrNTl0NVEzanFTOUpDakdrWTA1MlhfQVpkUHhLZ0x0aTEwSVhYVi1KZHR4YmRKLXNsNFI4djNETXRsZFZBY01wOWF5NTJfVDFTLXhhVlhpTHBidGtBUmZPc2lwbjd0Q3NMSkJnU2VmdjFsam1oU2lDWDNGOFVJNGJOV244cl9ZX3prNDBFMnd6Yw?oc=5",
-       "categories": [
-        "Sanksi / denda"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-25",
-       "title": "OJK Sanksi Tiga Perusahaan Efek dan Delapan Pihak Terkait Transaksi Saham DSSA",
-       "source": "ekonomi.rakyat.news",
-       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOEpESkZPZ3NlalM1STVjV0VqM244aXZuMC10V25TOTYzQWptcmpaVjRHZlpCYnVkemxzR0lDeTRPWmNYZFkyLU9ORThacmpWX002dXBrYjFxcm80M0lDVDNYelVfQnRnbzhfYkhNUkVReU9wTGVEZ0dzZk9PaFJCT09uYWZrZDc2b3RjLTNvRng1Ri1fSGNYWFd6elNrOXgtTlVCYzRnbmFWYTNnb3dnU1pFMUFGb2ljLWfSAb8BQVVfeXFMUHBQTm1LbUxucVZUUERuS3hiYlplREhmWURQcnY2dVVEdXBsVHZjWUxFdGl4SVFHSHl0R25WV01vdUxDcXRJRjg0Z2dHTWFBS291NS1Wb2pGdERack1OTWxTSHlRUUtYMzJSeHA3WEdLTFRiYXJCUktRelV6Y2dKNzI1LVFoRVk5SFVuc0NTUjd5VFJPNTlMSHZVSFZ1TWRjSlh4YllFR2lwYUptUUVaRXVXdFMwdmtieTJHU2ExVmc?oc=5",
-       "categories": [
-        "Sanksi / denda"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-25",
-       "title": "OJK Denda Tiga Sekuritas Rp9,08 Miliar terkait DSSA, Delapan Individu Ikut Disanksi",
-       "source": "KabarBursa.com",
-       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOREtCRFZLbFRwZ2NTcWNVS0ppR2FiZV9hWm1MdmlZQksxTERUWGd4VWo2cVJlNE5USFJ1eTdpMzJCNnhDeUlLdktzMnptRzZ6RENCT2wxOHhxVm9IZmNieVpUcVhJOVhnNXpJM0I5QkpCV0hjSHJuMnltcm5fa2RDX2VLV2RFSEdyM2k5enFkMFJCanJwVjdFY3lrRmRwYy0yZkdVNmhndF9mRXFCVHYwVjlZNnV3NnplZkdTN2U1UG9Zdw?oc=5",
-       "categories": [
-        "Sanksi / denda"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-25",
-       "title": "OJK Denda Tiga Sekuritas Rp10,075 Miliar dalam Kasus DSSA",
-       "source": "https://www.suaralandak.co.id/",
-       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xZjFNckZfWUc1VWpqSDJ5QzJfWDVYVURKamhVcjBZb04yS3dmRDdWb01jT0lna19VOGF5cGtxRVFTSnNtYUU1M1dVR0t6bGpYaUJON21CWWFMd1BUTHdmQ0RZNDVFZ2FIaENZYw?oc=5",
        "categories": [
         "Sanksi / denda"
        ],
@@ -11155,10 +11122,40 @@
      "risks": [],
      "news": [
       {
-       "date": "2026-12-25",
-       "title": "OJK Denda Aldiracita Sekuritas Rp2,85 Miliar Terkait Kasus Saham DSSA",
-       "source": "KalderaNews",
-       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSm1SVm9Qd1FJYmxDVlk4TkN5bkdQTGIwQVZqYy1TMm1Ha1R4RmV6UnFkNDdSbmo0WnRnNnhEajlMOW5wdm50SWE1Ung2aV9wemJlbmlvbW9wYlAxX1JhUU41SEJNUTVmZ19OczByQjM3enJRX1VWbTV1Y0dEbGE0bFVoS2JYendONVBIUzVmZkRXUUlqOWpuOEI2ODc2WE1iOFRFRXJRUDQ?oc=5",
+       "date": "2026-12-28",
+       "title": "OJK Denda Tiga Sekuritas Rp10,075 Miliar Terkait Transaksi Saham DSSA, Sejumlah Petinggi Dibekukan Izinnya",
+       "source": "Rakyatku.com",
+       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONG5ZdWQ1U2g2cXZjbXJVNElVcW9ZWVpqRWRYOXNjOG9MTjlaWUZzb1haVzFOeGxHM1NBZnF1MTgwY3BLX2FoUkFsb3doamFMRExpQl8xbjJ2aXJ6d0ZBdjdoMVRNMndyX0dDTzIwZnhoWE1IaUdvN1h4c0FNUXVLUUZQN09wbTdvaEF0c1EyVDNETEh6TTFxcHNVdi1YaXZDYm9QWFo1OFd4QUQwMFN0Y1lQY3NkV0ViVjI3TzNsSEdrSFNaSHk2QU45ekNPMGV4U2tJ0gHYAUFVX3lxTE5wZHBRdnV2bGhKS05QOXhhS0dZd2xPQjFNZnBBdktiTWZCQXEtTjFuVk9rdGpxZGNUX2EweG0zX0VfNGg2c1lIN3JWUG56SXNWOEtMbFFVUVFvSXEtV2U2ekZLcjZPbTFzanZLS081WUh1ZFhyT0QzZlVwT0dwX29vY2RNQmxPWFo3dXdHaWVmVmFiMHNuVEVHaV93RmZZdHp3Y19FbmNtUWJzMm5PdUlWYzdOQW1vVFhMRmEwckxmLWZ6RlNUNjUyV0xFQ1M5MDVjWGc5NUlVVw?oc=5",
+       "categories": [
+        "Sanksi / denda"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-28",
+       "title": "OJK Denda Tiga Perusahaan Sekuritas Rp10,07 Miliar Terkait Transaksi Saham DSSA",
+       "source": "Jawa Pos",
+       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU1Z3RTd4enpEVUhfZzlfSC1qWG9kYkpaSVZrTXZUTUthbENnWGVYY3NnWlJ0alFIWGJZdUV1eURzaTZzU25jS0w5SXVuMHV5LTdsYVgwVVVXSzk3dFlxOW01aWNQVW5rejBnTXBpRWVhNkJHeVo4NW51YjRRR3VGbW5kV1VtOFNzaVVtVzVnY2hBVkkyMFM5WEt3ZERmN21EQTh3LUpLc2pLd2Z3NzIzYzdwQkp0LTZFemppVEVES2VpUdIBxwFBVV95cUxNWjZiQzJLcy10OWZUQzB3WUI1alVYQWNTOEh4QXNsSXFzZUNqc1ZIbVRrNElYOFhRSlFyRnhZTldEenU4NTJQdjNQQmhwSXNXRm9BQXJJZVpKZHJqeldwc2hqZk9TOUtqTW14RUtDZTQyM2pDaDdZM2hkb082NC11Q3RMZ2JFanlaVVMtQjluWDE4WnJtbGZqbnpONkRkdHdmMXZmaGp6bnJNUllxaVNyYXd2QlpaOEVnRlhESXRRWVdpS3JObmZF?oc=5",
+       "categories": [
+        "Sanksi / denda"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-27",
+       "title": "Penyebab OJK Sanksi Sekuritas Terkait Transaksi Saham DSSA",
+       "source": "Bisnis.com - Market",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWE5kNlR3RmJtekVoRzRrMTktT3poM3c1VnBmRk12X0N0c1BrNmxpNjFUeFd0M3pQUmxyX2I0SUk2TDBqQkNlYXJMdFo4eW83dk9KUnB0MEt5UDZYOUxGRjNGVHotMWpPdWdMMXl0ZHV6WWNkeFYwN3RuMU9oYkQzclpXTWlzbGo5OWVERXM5NGVXclFJUjFteVpYN0tXOC1qSmM3QjA3djFpQ3VG?oc=5",
+       "categories": [
+        "Sanksi / denda"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-26",
+       "title": "Populer Ekonomi: OJK Sanksi Terkait Saham DSSA hingga 13 Tol Fungsional Gratis",
+       "source": "MetroTVNews.com",
+       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTUt0Vy16OXE2MUVTV2RoWEdBUzRwSktoaFJqS0RIWkQ0OTJJSWRlMGJzVVBBRkJQdG5kTkxlVnNiTzh6c19fN1F0am1NcS1OQ1lrNzczZVpqVVJvelhRVmp3MjlPSm5DQzRCeXBKZVFKMUNia216QjRVdUxxNTBOUkloa3EzckRsZEZ5LThzUWtPR2F5emY3NmlxcGNSNndSOVFnZWtTM01LblpkT2dUYm1yMVZ3RFhiOGJj?oc=5",
        "categories": [
         "Sanksi / denda"
        ],
@@ -11169,36 +11166,6 @@
        "title": "OJK Denda Tiga Sekuritas Rp10,075 Miliar Terkait Transaksi Saham DSSA",
        "source": "Infobanknews",
        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT2FWdm9idHlrNTl0NVEzanFTOUpDakdrWTA1MlhfQVpkUHhLZ0x0aTEwSVhYVi1KZHR4YmRKLXNsNFI4djNETXRsZFZBY01wOWF5NTJfVDFTLXhhVlhpTHBidGtBUmZPc2lwbjd0Q3NMSkJnU2VmdjFsam1oU2lDWDNGOFVJNGJOV244cl9ZX3prNDBFMnd6Yw?oc=5",
-       "categories": [
-        "Sanksi / denda"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-25",
-       "title": "OJK Sanksi Tiga Perusahaan Efek dan Delapan Pihak Terkait Transaksi Saham DSSA",
-       "source": "ekonomi.rakyat.news",
-       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOEpESkZPZ3NlalM1STVjV0VqM244aXZuMC10V25TOTYzQWptcmpaVjRHZlpCYnVkemxzR0lDeTRPWmNYZFkyLU9ORThacmpWX002dXBrYjFxcm80M0lDVDNYelVfQnRnbzhfYkhNUkVReU9wTGVEZ0dzZk9PaFJCT09uYWZrZDc2b3RjLTNvRng1Ri1fSGNYWFd6elNrOXgtTlVCYzRnbmFWYTNnb3dnU1pFMUFGb2ljLWfSAb8BQVVfeXFMUHBQTm1LbUxucVZUUERuS3hiYlplREhmWURQcnY2dVVEdXBsVHZjWUxFdGl4SVFHSHl0R25WV01vdUxDcXRJRjg0Z2dHTWFBS291NS1Wb2pGdERack1OTWxTSHlRUUtYMzJSeHA3WEdLTFRiYXJCUktRelV6Y2dKNzI1LVFoRVk5SFVuc0NTUjd5VFJPNTlMSHZVSFZ1TWRjSlh4YllFR2lwYUptUUVaRXVXdFMwdmtieTJHU2ExVmc?oc=5",
-       "categories": [
-        "Sanksi / denda"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-25",
-       "title": "OJK Denda Tiga Sekuritas Rp9,08 Miliar terkait DSSA, Delapan Individu Ikut Disanksi",
-       "source": "KabarBursa.com",
-       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOREtCRFZLbFRwZ2NTcWNVS0ppR2FiZV9hWm1MdmlZQksxTERUWGd4VWo2cVJlNE5USFJ1eTdpMzJCNnhDeUlLdktzMnptRzZ6RENCT2wxOHhxVm9IZmNieVpUcVhJOVhnNXpJM0I5QkpCV0hjSHJuMnltcm5fa2RDX2VLV2RFSEdyM2k5enFkMFJCanJwVjdFY3lrRmRwYy0yZkdVNmhndF9mRXFCVHYwVjlZNnV3NnplZkdTN2U1UG9Zdw?oc=5",
-       "categories": [
-        "Sanksi / denda"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-25",
-       "title": "OJK Denda Tiga Sekuritas Rp10,075 Miliar dalam Kasus DSSA",
-       "source": "https://www.suaralandak.co.id/",
-       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xZjFNckZfWUc1VWpqSDJ5QzJfWDVYVURKamhVcjBZb04yS3dmRDdWb01jT0lna19VOGF5cGtxRVFTSnNtYUU1M1dVR0t6bGpYaUJON21CWWFMd1BUTHdmQ0RZNDVFZ2FIaENZYw?oc=5",
        "categories": [
         "Sanksi / denda"
        ],
@@ -11300,10 +11267,10 @@
      "risks": [],
      "news": [
       {
-       "date": "2026-12-19",
-       "title": "BSI (BRIS) Gelar Rights Issue Februari 2027, Siapkan 6,8 Miliar Saham Baru",
-       "source": "IDX Channel",
-       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRnB2cFJhOXEtc1hLWFdHc2MzYXFQTlRpV2FzWGwxN1p4OGtXN2hqVGNIbXk1azFnV210b2JVZm02RWRYNlZFUjZNT0FnU3VKUXRDdmdKcURxSEtSZlhVVEc5ZVV1S01DcXpVaHpjZTVsM2pqT0JzVDFjQnRzNlFfbGpwZlA4ZmdCWUJOTjZVbmtqY05mbG1qQmpMaEotUnNTb0VrLTNjWE1rSTA?oc=5",
+       "date": "2026-12-25",
+       "title": "BSI (BRIS) Siapkan Rights Issue Maksimal 6,8 Miliar Saham",
+       "source": "TradingView",
+       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02aUpsOXo3RDVHQUU4N1NBTzAyczZtNU8xS2c3Vlh4OE1LY09DQWcyalVnRG9Ic0lvQ3dnRFRxMmx0VGx5aWxCSWo3aTBicUpNUUthZWNmTE9fSGs1SlI0X2FXS011Zw?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -11969,6 +11936,16 @@
      "risks": [],
      "news": [
       {
+       "date": "2026-12-27",
+       "title": "PACK Siapkan Rights Issue Rp8,18 Triliun pada 2027",
+       "source": "https://www.suaralandak.co.id/",
+       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IV2VVNHo4eDFVWEVVRkJHTG5VT1MyZDRyR0ozQWJ4MU1naEZpVUpXSi1NVEhwTkdlcjViWndkVFFQeDFuTkZLTy1vb3NTQkIxaTlVdE1KQXQ1R3hoeTFfRmg3cFE3d3JOWTVr?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
        "date": "2026-12-23",
        "title": "Geber Ekspansi, PACK Gelar Rights Issue Rp 8,18 Triliun",
        "source": "KONTAN",
@@ -11993,16 +11970,6 @@
        "title": "Rights Issue Kongsi Haji Isam (PACK) di Harga Rp150 per Saham",
        "source": "Bloomberg Technoz",
        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU2MwMnFPdkpvbEVsUS12WE8xQmZGbWtmM0htU1Zvb0pIWG4yelRRYU12d21jQm9UYmlrTExRNnZQMllqNEpPR0tvQ3lyeUgtZG10blRCUDBXbURpZmtDM3lScEltRTFBcWRkaTNfX0luWWNScW5yLVFTNFk4cktUZGxMeXpLRldZRkJzNFpTZ3NWenZwTXJxYklOTUtkaXE0Y1lpVlJVdXVtd3d3NGQ4dg?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-22",
-       "title": "PACK Siap Rights Issue Rp8,17 Triliun, Rp5,73 Triliun untuk Akuisisi",
-       "source": "IDX Channel",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS1o4am5acWRPVEZua05xU0dQVjlCVHhxZXZFY19pRjl0OWZSSDdkeG9SYkFrVm0ybno3aXZnSVgxc1lscDRZZmNEQ1Zvc3F6LUsxSFNwc3Q3SThPRTVSMUJpSTEySjY0WmdRX1FhS1pfRWo1Q3BMUnJTRUQ4VzEzdHN2UGlSMlNhZTF5NHFuTllxWGNvdk9MWnNhNklFNGVnTGxOQm9NcURRTjl30gGsAUFVX3lxTFBLWjhqblpxZE9URm5rTnFTR1BWOUJUeHFldkVjX2lGOXQ5ZlJIN2R4b1JiQWtWbTJuejdpdmdJWDFzWWxwNFlmY0RDVm9zcXotSzFIU3BzdDdJOE9FNVIxQmlJMTJKNjRaZ1FfUWFLWl9FajVDcExSclNFRDhXMTN0c3ZQaVIyU2FlMXk0cW5OWXFYY292T0xac2E2SUU0ZWdMbE5Cb01xRFFOOXc?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -12396,18 +12363,7 @@
      "risks": [
       "Outperform IHSG +2.6% (3 bulan)"
      ],
-     "news": [
-      {
-       "date": "2026-12-19",
-       "title": "BNGA Diterpa Rumor Delisting, Simak 27 Saham Bank Free Float di Bawah 15 Persen",
-       "source": "IDX Channel",
-       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQlFWbmVCbUowWERVTWdWYUpaRWFCY25RNURxQXcwT2paSjdsMlduZWMtOGQ3Y1BWTjhqdVNkeE1CbnNQd0xEYkIxWWFEajI5eTZXSGhtTzhkVWN6bHVhUnYzbVRmRkhwUWRpUTBlRS05Vk9zd3YtTEVocVJ1dFVkeTA1OU53YVpTOG5Na1JzckhYbTJkeHROTkk3dFA0aDFtb2tyb3FVcnVQTmxfOXBCTDkxdnMtZw?oc=5",
-       "categories": [
-        "Suspensi / delisting"
-       ],
-       "severity": "tinggi"
-      }
-     ],
+     "news": null,
      "foreign_5d": -2163355500.0,
      "foreign_20d": -21881579500.0,
      "foreign_20d_pct": -0.118619,
@@ -13067,18 +13023,7 @@
       "ADX 26: tren turun kuat"
      ],
      "risks": [],
-     "news": [
-      {
-       "date": "2026-12-19",
-       "title": "Butuh Dana Beli Bahan Baku Emas, HRTA Private Placement 460 Juta Saham",
-       "source": "IDX Channel",
-       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLUtBNjdJN3ZybVZXbWxNaERvejMyZndfOXBSOXFGd24yNEJBdlJXUkN1b1hvN2pYcXJpRTNlWjg5ZTFhdDQxTUNzNEJROWM2NG8zSmJFRXY2X25lNkZXU1p3OFlCS2NnNlQteFl6cXctR2VrZ1pBUzM2dTk0ZE1nSEdCTGNWRUVYbFpDaG9tQVFzWWJYYUtDZ1M1VW1PN3lyRzFkSGVkM1VOZw?oc=5",
-       "categories": [
-        "Private placement (dilusi)"
-       ],
-       "severity": "sedang"
-      }
-     ],
+     "news": null,
      "foreign_5d": -6472281000.0,
      "foreign_20d": -581408000.0,
      "foreign_20d_pct": -0.001878,
@@ -14212,18 +14157,7 @@
      "risks": [
       "Outperform IHSG +11.6% (3 bulan)"
      ],
-     "news": [
-      {
-       "date": "2026-12-20",
-       "title": "BERITA POPULER: Ajaib Sekuritas Kena Sanksi hingga Potensi Dividen BBNI",
-       "source": "investor.id",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbVNnc0RoSDZ5VTlMUUZFM0lEZTh3NlJGcE5iM2hEeW5JWkJzbHM0eDFEX0djLTBjdW5pRkE3U0loTERXUmowZDJkc0lwVkt0YU9ILU8wNjNCOEdaYUtjaEVNMlg0UHVkckFwd2M2SWx4dXVfSXY1akNzcFhWSFpTUVFEaTlvdTJRU1JTLWwwNEgydk5fQTJjc2tBWTFtN2pyRVJURGdYQQ?oc=5",
-       "categories": [
-        "Sanksi / denda"
-       ],
-       "severity": "sedang"
-      }
-     ],
+     "news": null,
      "foreign_5d": -34061648000.0,
      "foreign_20d": -288049201000.0,
      "foreign_20d_pct": -0.086427,
@@ -19257,10 +19191,40 @@
      ],
      "news": [
       {
-       "date": "2026-12-25",
-       "title": "OJK Denda Aldiracita Sekuritas Rp2,85 Miliar Terkait Kasus Saham DSSA",
-       "source": "KalderaNews",
-       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSm1SVm9Qd1FJYmxDVlk4TkN5bkdQTGIwQVZqYy1TMm1Ha1R4RmV6UnFkNDdSbmo0WnRnNnhEajlMOW5wdm50SWE1Ung2aV9wemJlbmlvbW9wYlAxX1JhUU41SEJNUTVmZ19OczByQjM3enJRX1VWbTV1Y0dEbGE0bFVoS2JYendONVBIUzVmZkRXUUlqOWpuOEI2ODc2WE1iOFRFRXJRUDQ?oc=5",
+       "date": "2026-12-28",
+       "title": "OJK Denda Tiga Sekuritas Rp10,075 Miliar Terkait Transaksi Saham DSSA, Sejumlah Petinggi Dibekukan Izinnya",
+       "source": "Rakyatku.com",
+       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONG5ZdWQ1U2g2cXZjbXJVNElVcW9ZWVpqRWRYOXNjOG9MTjlaWUZzb1haVzFOeGxHM1NBZnF1MTgwY3BLX2FoUkFsb3doamFMRExpQl8xbjJ2aXJ6d0ZBdjdoMVRNMndyX0dDTzIwZnhoWE1IaUdvN1h4c0FNUXVLUUZQN09wbTdvaEF0c1EyVDNETEh6TTFxcHNVdi1YaXZDYm9QWFo1OFd4QUQwMFN0Y1lQY3NkV0ViVjI3TzNsSEdrSFNaSHk2QU45ekNPMGV4U2tJ0gHYAUFVX3lxTE5wZHBRdnV2bGhKS05QOXhhS0dZd2xPQjFNZnBBdktiTWZCQXEtTjFuVk9rdGpxZGNUX2EweG0zX0VfNGg2c1lIN3JWUG56SXNWOEtMbFFVUVFvSXEtV2U2ekZLcjZPbTFzanZLS081WUh1ZFhyT0QzZlVwT0dwX29vY2RNQmxPWFo3dXdHaWVmVmFiMHNuVEVHaV93RmZZdHp3Y19FbmNtUWJzMm5PdUlWYzdOQW1vVFhMRmEwckxmLWZ6RlNUNjUyV0xFQ1M5MDVjWGc5NUlVVw?oc=5",
+       "categories": [
+        "Sanksi / denda"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-28",
+       "title": "OJK Denda Tiga Perusahaan Sekuritas Rp10,07 Miliar Terkait Transaksi Saham DSSA",
+       "source": "Jawa Pos",
+       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU1Z3RTd4enpEVUhfZzlfSC1qWG9kYkpaSVZrTXZUTUthbENnWGVYY3NnWlJ0alFIWGJZdUV1eURzaTZzU25jS0w5SXVuMHV5LTdsYVgwVVVXSzk3dFlxOW01aWNQVW5rejBnTXBpRWVhNkJHeVo4NW51YjRRR3VGbW5kV1VtOFNzaVVtVzVnY2hBVkkyMFM5WEt3ZERmN21EQTh3LUpLc2pLd2Z3NzIzYzdwQkp0LTZFemppVEVES2VpUdIBxwFBVV95cUxNWjZiQzJLcy10OWZUQzB3WUI1alVYQWNTOEh4QXNsSXFzZUNqc1ZIbVRrNElYOFhRSlFyRnhZTldEenU4NTJQdjNQQmhwSXNXRm9BQXJJZVpKZHJqeldwc2hqZk9TOUtqTW14RUtDZTQyM2pDaDdZM2hkb082NC11Q3RMZ2JFanlaVVMtQjluWDE4WnJtbGZqbnpONkRkdHdmMXZmaGp6bnJNUllxaVNyYXd2QlpaOEVnRlhESXRRWVdpS3JObmZF?oc=5",
+       "categories": [
+        "Sanksi / denda"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-27",
+       "title": "Penyebab OJK Sanksi Sekuritas Terkait Transaksi Saham DSSA",
+       "source": "Bisnis.com - Market",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWE5kNlR3RmJtekVoRzRrMTktT3poM3c1VnBmRk12X0N0c1BrNmxpNjFUeFd0M3pQUmxyX2I0SUk2TDBqQkNlYXJMdFo4eW83dk9KUnB0MEt5UDZYOUxGRjNGVHotMWpPdWdMMXl0ZHV6WWNkeFYwN3RuMU9oYkQzclpXTWlzbGo5OWVERXM5NGVXclFJUjFteVpYN0tXOC1qSmM3QjA3djFpQ3VG?oc=5",
+       "categories": [
+        "Sanksi / denda"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-26",
+       "title": "Populer Ekonomi: OJK Sanksi Terkait Saham DSSA hingga 13 Tol Fungsional Gratis",
+       "source": "MetroTVNews.com",
+       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTUt0Vy16OXE2MUVTV2RoWEdBUzRwSktoaFJqS0RIWkQ0OTJJSWRlMGJzVVBBRkJQdG5kTkxlVnNiTzh6c19fN1F0am1NcS1OQ1lrNzczZVpqVVJvelhRVmp3MjlPSm5DQzRCeXBKZVFKMUNia216QjRVdUxxNTBOUkloa3EzckRsZEZ5LThzUWtPR2F5emY3NmlxcGNSNndSOVFnZWtTM01LblpkT2dUYm1yMVZ3RFhiOGJj?oc=5",
        "categories": [
         "Sanksi / denda"
        ],
@@ -19271,36 +19235,6 @@
        "title": "OJK Denda Tiga Sekuritas Rp10,075 Miliar Terkait Transaksi Saham DSSA",
        "source": "Infobanknews",
        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT2FWdm9idHlrNTl0NVEzanFTOUpDakdrWTA1MlhfQVpkUHhLZ0x0aTEwSVhYVi1KZHR4YmRKLXNsNFI4djNETXRsZFZBY01wOWF5NTJfVDFTLXhhVlhpTHBidGtBUmZPc2lwbjd0Q3NMSkJnU2VmdjFsam1oU2lDWDNGOFVJNGJOV244cl9ZX3prNDBFMnd6Yw?oc=5",
-       "categories": [
-        "Sanksi / denda"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-25",
-       "title": "OJK Sanksi Tiga Perusahaan Efek dan Delapan Pihak Terkait Transaksi Saham DSSA",
-       "source": "ekonomi.rakyat.news",
-       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOEpESkZPZ3NlalM1STVjV0VqM244aXZuMC10V25TOTYzQWptcmpaVjRHZlpCYnVkemxzR0lDeTRPWmNYZFkyLU9ORThacmpWX002dXBrYjFxcm80M0lDVDNYelVfQnRnbzhfYkhNUkVReU9wTGVEZ0dzZk9PaFJCT09uYWZrZDc2b3RjLTNvRng1Ri1fSGNYWFd6elNrOXgtTlVCYzRnbmFWYTNnb3dnU1pFMUFGb2ljLWfSAb8BQVVfeXFMUHBQTm1LbUxucVZUUERuS3hiYlplREhmWURQcnY2dVVEdXBsVHZjWUxFdGl4SVFHSHl0R25WV01vdUxDcXRJRjg0Z2dHTWFBS291NS1Wb2pGdERack1OTWxTSHlRUUtYMzJSeHA3WEdLTFRiYXJCUktRelV6Y2dKNzI1LVFoRVk5SFVuc0NTUjd5VFJPNTlMSHZVSFZ1TWRjSlh4YllFR2lwYUptUUVaRXVXdFMwdmtieTJHU2ExVmc?oc=5",
-       "categories": [
-        "Sanksi / denda"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-25",
-       "title": "OJK Denda Tiga Sekuritas Rp9,08 Miliar terkait DSSA, Delapan Individu Ikut Disanksi",
-       "source": "KabarBursa.com",
-       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOREtCRFZLbFRwZ2NTcWNVS0ppR2FiZV9hWm1MdmlZQksxTERUWGd4VWo2cVJlNE5USFJ1eTdpMzJCNnhDeUlLdktzMnptRzZ6RENCT2wxOHhxVm9IZmNieVpUcVhJOVhnNXpJM0I5QkpCV0hjSHJuMnltcm5fa2RDX2VLV2RFSEdyM2k5enFkMFJCanJwVjdFY3lrRmRwYy0yZkdVNmhndF9mRXFCVHYwVjlZNnV3NnplZkdTN2U1UG9Zdw?oc=5",
-       "categories": [
-        "Sanksi / denda"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-25",
-       "title": "OJK Denda Tiga Sekuritas Rp10,075 Miliar dalam Kasus DSSA",
-       "source": "https://www.suaralandak.co.id/",
-       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xZjFNckZfWUc1VWpqSDJ5QzJfWDVYVURKamhVcjBZb04yS3dmRDdWb01jT0lna19VOGF5cGtxRVFTSnNtYUU1M1dVR0t6bGpYaUJON21CWWFMd1BUTHdmQ0RZNDVFZ2FIaENZYw?oc=5",
        "categories": [
         "Sanksi / denda"
        ],
@@ -19405,6 +19339,16 @@
      ],
      "news": [
       {
+       "date": "2026-12-27",
+       "title": "PACK Siapkan Rights Issue Rp8,18 Triliun pada 2027",
+       "source": "https://www.suaralandak.co.id/",
+       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IV2VVNHo4eDFVWEVVRkJHTG5VT1MyZDRyR0ozQWJ4MU1naEZpVUpXSi1NVEhwTkdlcjViWndkVFFQeDFuTkZLTy1vb3NTQkIxaTlVdE1KQXQ1R3hoeTFfRmg3cFE3d3JOWTVr?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
        "date": "2026-12-23",
        "title": "Geber Ekspansi, PACK Gelar Rights Issue Rp 8,18 Triliun",
        "source": "KONTAN",
@@ -19429,16 +19373,6 @@
        "title": "Rights Issue Kongsi Haji Isam (PACK) di Harga Rp150 per Saham",
        "source": "Bloomberg Technoz",
        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU2MwMnFPdkpvbEVsUS12WE8xQmZGbWtmM0htU1Zvb0pIWG4yelRRYU12d21jQm9UYmlrTExRNnZQMllqNEpPR0tvQ3lyeUgtZG10blRCUDBXbURpZmtDM3lScEltRTFBcWRkaTNfX0luWWNScW5yLVFTNFk4cktUZGxMeXpLRldZRkJzNFpTZ3NWenZwTXJxYklOTUtkaXE0Y1lpVlJVdXVtd3d3NGQ4dg?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-22",
-       "title": "PACK Siap Rights Issue Rp8,17 Triliun, Rp5,73 Triliun untuk Akuisisi",
-       "source": "IDX Channel",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS1o4am5acWRPVEZua05xU0dQVjlCVHhxZXZFY19pRjl0OWZSSDdkeG9SYkFrVm0ybno3aXZnSVgxc1lscDRZZmNEQ1Zvc3F6LUsxSFNwc3Q3SThPRTVSMUJpSTEySjY0WmdRX1FhS1pfRWo1Q3BMUnJTRUQ4VzEzdHN2UGlSMlNhZTF5NHFuTllxWGNvdk9MWnNhNklFNGVnTGxOQm9NcURRTjl30gGsAUFVX3lxTFBLWjhqblpxZE9URm5rTnFTR1BWOUJUeHFldkVjX2lGOXQ5ZlJIN2R4b1JiQWtWbTJuejdpdmdJWDFzWWxwNFlmY0RDVm9zcXotSzFIU3BzdDdJOE9FNVIxQmlJMTJKNjRaZ1FfUWFLWl9FajVDcExSclNFRDhXMTN0c3ZQaVIyU2FlMXk0cW5OWXFYY292T0xac2E2SUU0ZWdMbE5Cb01xRFFOOXc?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -20483,18 +20417,7 @@
    "pb": 0.721803,
    "roe": 0.1216,
    "div_yield": 0.1062,
-   "news": [
-    {
-     "date": "2026-12-20",
-     "title": "BERITA POPULER: Ajaib Sekuritas Kena Sanksi hingga Potensi Dividen BBNI",
-     "source": "investor.id",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbVNnc0RoSDZ5VTlMUUZFM0lEZTh3NlJGcE5iM2hEeW5JWkJzbHM0eDFEX0djLTBjdW5pRkE3U0loTERXUmowZDJkc0lwVkt0YU9ILU8wNjNCOEdaYUtjaEVNMlg0UHVkckFwd2M2SWx4dXVfSXY1akNzcFhWSFpTUVFEaTlvdTJRU1JTLWwwNEgydk5fQTJjc2tBWTFtN2pyRVJURGdYQQ?oc=5",
-     "categories": [
-      "Sanksi / denda"
-     ],
-     "severity": "sedang"
-    }
-   ],
+   "news": null,
    "foreign_5d": -34061648000.0,
    "foreign_20d": -288049201000.0,
    "foreign_20d_pct": -0.086427,
@@ -20560,10 +20483,40 @@
    "div_yield": 0.0,
    "news": [
     {
-     "date": "2026-12-25",
-     "title": "OJK Denda Aldiracita Sekuritas Rp2,85 Miliar Terkait Kasus Saham DSSA",
-     "source": "KalderaNews",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSm1SVm9Qd1FJYmxDVlk4TkN5bkdQTGIwQVZqYy1TMm1Ha1R4RmV6UnFkNDdSbmo0WnRnNnhEajlMOW5wdm50SWE1Ung2aV9wemJlbmlvbW9wYlAxX1JhUU41SEJNUTVmZ19OczByQjM3enJRX1VWbTV1Y0dEbGE0bFVoS2JYendONVBIUzVmZkRXUUlqOWpuOEI2ODc2WE1iOFRFRXJRUDQ?oc=5",
+     "date": "2026-12-28",
+     "title": "OJK Denda Tiga Sekuritas Rp10,075 Miliar Terkait Transaksi Saham DSSA, Sejumlah Petinggi Dibekukan Izinnya",
+     "source": "Rakyatku.com",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONG5ZdWQ1U2g2cXZjbXJVNElVcW9ZWVpqRWRYOXNjOG9MTjlaWUZzb1haVzFOeGxHM1NBZnF1MTgwY3BLX2FoUkFsb3doamFMRExpQl8xbjJ2aXJ6d0ZBdjdoMVRNMndyX0dDTzIwZnhoWE1IaUdvN1h4c0FNUXVLUUZQN09wbTdvaEF0c1EyVDNETEh6TTFxcHNVdi1YaXZDYm9QWFo1OFd4QUQwMFN0Y1lQY3NkV0ViVjI3TzNsSEdrSFNaSHk2QU45ekNPMGV4U2tJ0gHYAUFVX3lxTE5wZHBRdnV2bGhKS05QOXhhS0dZd2xPQjFNZnBBdktiTWZCQXEtTjFuVk9rdGpxZGNUX2EweG0zX0VfNGg2c1lIN3JWUG56SXNWOEtMbFFVUVFvSXEtV2U2ekZLcjZPbTFzanZLS081WUh1ZFhyT0QzZlVwT0dwX29vY2RNQmxPWFo3dXdHaWVmVmFiMHNuVEVHaV93RmZZdHp3Y19FbmNtUWJzMm5PdUlWYzdOQW1vVFhMRmEwckxmLWZ6RlNUNjUyV0xFQ1M5MDVjWGc5NUlVVw?oc=5",
+     "categories": [
+      "Sanksi / denda"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-28",
+     "title": "OJK Denda Tiga Perusahaan Sekuritas Rp10,07 Miliar Terkait Transaksi Saham DSSA",
+     "source": "Jawa Pos",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU1Z3RTd4enpEVUhfZzlfSC1qWG9kYkpaSVZrTXZUTUthbENnWGVYY3NnWlJ0alFIWGJZdUV1eURzaTZzU25jS0w5SXVuMHV5LTdsYVgwVVVXSzk3dFlxOW01aWNQVW5rejBnTXBpRWVhNkJHeVo4NW51YjRRR3VGbW5kV1VtOFNzaVVtVzVnY2hBVkkyMFM5WEt3ZERmN21EQTh3LUpLc2pLd2Z3NzIzYzdwQkp0LTZFemppVEVES2VpUdIBxwFBVV95cUxNWjZiQzJLcy10OWZUQzB3WUI1alVYQWNTOEh4QXNsSXFzZUNqc1ZIbVRrNElYOFhRSlFyRnhZTldEenU4NTJQdjNQQmhwSXNXRm9BQXJJZVpKZHJqeldwc2hqZk9TOUtqTW14RUtDZTQyM2pDaDdZM2hkb082NC11Q3RMZ2JFanlaVVMtQjluWDE4WnJtbGZqbnpONkRkdHdmMXZmaGp6bnJNUllxaVNyYXd2QlpaOEVnRlhESXRRWVdpS3JObmZF?oc=5",
+     "categories": [
+      "Sanksi / denda"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-27",
+     "title": "Penyebab OJK Sanksi Sekuritas Terkait Transaksi Saham DSSA",
+     "source": "Bisnis.com - Market",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWE5kNlR3RmJtekVoRzRrMTktT3poM3c1VnBmRk12X0N0c1BrNmxpNjFUeFd0M3pQUmxyX2I0SUk2TDBqQkNlYXJMdFo4eW83dk9KUnB0MEt5UDZYOUxGRjNGVHotMWpPdWdMMXl0ZHV6WWNkeFYwN3RuMU9oYkQzclpXTWlzbGo5OWVERXM5NGVXclFJUjFteVpYN0tXOC1qSmM3QjA3djFpQ3VG?oc=5",
+     "categories": [
+      "Sanksi / denda"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-26",
+     "title": "Populer Ekonomi: OJK Sanksi Terkait Saham DSSA hingga 13 Tol Fungsional Gratis",
+     "source": "MetroTVNews.com",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTUt0Vy16OXE2MUVTV2RoWEdBUzRwSktoaFJqS0RIWkQ0OTJJSWRlMGJzVVBBRkJQdG5kTkxlVnNiTzh6c19fN1F0am1NcS1OQ1lrNzczZVpqVVJvelhRVmp3MjlPSm5DQzRCeXBKZVFKMUNia216QjRVdUxxNTBOUkloa3EzckRsZEZ5LThzUWtPR2F5emY3NmlxcGNSNndSOVFnZWtTM01LblpkT2dUYm1yMVZ3RFhiOGJj?oc=5",
      "categories": [
       "Sanksi / denda"
      ],
@@ -20574,36 +20527,6 @@
      "title": "OJK Denda Tiga Sekuritas Rp10,075 Miliar Terkait Transaksi Saham DSSA",
      "source": "Infobanknews",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT2FWdm9idHlrNTl0NVEzanFTOUpDakdrWTA1MlhfQVpkUHhLZ0x0aTEwSVhYVi1KZHR4YmRKLXNsNFI4djNETXRsZFZBY01wOWF5NTJfVDFTLXhhVlhpTHBidGtBUmZPc2lwbjd0Q3NMSkJnU2VmdjFsam1oU2lDWDNGOFVJNGJOV244cl9ZX3prNDBFMnd6Yw?oc=5",
-     "categories": [
-      "Sanksi / denda"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-25",
-     "title": "OJK Sanksi Tiga Perusahaan Efek dan Delapan Pihak Terkait Transaksi Saham DSSA",
-     "source": "ekonomi.rakyat.news",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOEpESkZPZ3NlalM1STVjV0VqM244aXZuMC10V25TOTYzQWptcmpaVjRHZlpCYnVkemxzR0lDeTRPWmNYZFkyLU9ORThacmpWX002dXBrYjFxcm80M0lDVDNYelVfQnRnbzhfYkhNUkVReU9wTGVEZ0dzZk9PaFJCT09uYWZrZDc2b3RjLTNvRng1Ri1fSGNYWFd6elNrOXgtTlVCYzRnbmFWYTNnb3dnU1pFMUFGb2ljLWfSAb8BQVVfeXFMUHBQTm1LbUxucVZUUERuS3hiYlplREhmWURQcnY2dVVEdXBsVHZjWUxFdGl4SVFHSHl0R25WV01vdUxDcXRJRjg0Z2dHTWFBS291NS1Wb2pGdERack1OTWxTSHlRUUtYMzJSeHA3WEdLTFRiYXJCUktRelV6Y2dKNzI1LVFoRVk5SFVuc0NTUjd5VFJPNTlMSHZVSFZ1TWRjSlh4YllFR2lwYUptUUVaRXVXdFMwdmtieTJHU2ExVmc?oc=5",
-     "categories": [
-      "Sanksi / denda"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-25",
-     "title": "OJK Denda Tiga Sekuritas Rp9,08 Miliar terkait DSSA, Delapan Individu Ikut Disanksi",
-     "source": "KabarBursa.com",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOREtCRFZLbFRwZ2NTcWNVS0ppR2FiZV9hWm1MdmlZQksxTERUWGd4VWo2cVJlNE5USFJ1eTdpMzJCNnhDeUlLdktzMnptRzZ6RENCT2wxOHhxVm9IZmNieVpUcVhJOVhnNXpJM0I5QkpCV0hjSHJuMnltcm5fa2RDX2VLV2RFSEdyM2k5enFkMFJCanJwVjdFY3lrRmRwYy0yZkdVNmhndF9mRXFCVHYwVjlZNnV3NnplZkdTN2U1UG9Zdw?oc=5",
-     "categories": [
-      "Sanksi / denda"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-25",
-     "title": "OJK Denda Tiga Sekuritas Rp10,075 Miliar dalam Kasus DSSA",
-     "source": "https://www.suaralandak.co.id/",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xZjFNckZfWUc1VWpqSDJ5QzJfWDVYVURKamhVcjBZb04yS3dmRDdWb01jT0lna19VOGF5cGtxRVFTSnNtYUU1M1dVR0t6bGpYaUJON21CWWFMd1BUTHdmQ0RZNDVFZ2FIaENZYw?oc=5",
      "categories": [
       "Sanksi / denda"
      ],
@@ -20963,10 +20886,10 @@
    "div_yield": 0.0312,
    "news": [
     {
-     "date": "2026-12-19",
-     "title": "BSI (BRIS) Gelar Rights Issue Februari 2027, Siapkan 6,8 Miliar Saham Baru",
-     "source": "IDX Channel",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRnB2cFJhOXEtc1hLWFdHc2MzYXFQTlRpV2FzWGwxN1p4OGtXN2hqVGNIbXk1azFnV210b2JVZm02RWRYNlZFUjZNT0FnU3VKUXRDdmdKcURxSEtSZlhVVEc5ZVV1S01DcXpVaHpjZTVsM2pqT0JzVDFjQnRzNlFfbGpwZlA4ZmdCWUJOTjZVbmtqY05mbG1qQmpMaEotUnNTb0VrLTNjWE1rSTA?oc=5",
+     "date": "2026-12-25",
+     "title": "BSI (BRIS) Siapkan Rights Issue Maksimal 6,8 Miliar Saham",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02aUpsOXo3RDVHQUU4N1NBTzAyczZtNU8xS2c3Vlh4OE1LY09DQWcyalVnRG9Ic0lvQ3dnRFRxMmx0VGx5aWxCSWo3aTBicUpNUUthZWNmTE9fSGs1SlI0X2FXS011Zw?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
@@ -21452,18 +21375,7 @@
    "pb": 0.642011,
    "roe": 0.10725,
    "div_yield": 0.147,
-   "news": [
-    {
-     "date": "2026-12-19",
-     "title": "BNGA Diterpa Rumor Delisting, Simak 27 Saham Bank Free Float di Bawah 15 Persen",
-     "source": "IDX Channel",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQlFWbmVCbUowWERVTWdWYUpaRWFCY25RNURxQXcwT2paSjdsMlduZWMtOGQ3Y1BWTjhqdVNkeE1CbnNQd0xEYkIxWWFEajI5eTZXSGhtTzhkVWN6bHVhUnYzbVRmRkhwUWRpUTBlRS05Vk9zd3YtTEVocVJ1dFVkeTA1OU53YVpTOG5Na1JzckhYbTJkeHROTkk3dFA0aDFtb2tyb3FVcnVQTmxfOXBCTDkxdnMtZw?oc=5",
-     "categories": [
-      "Suspensi / delisting"
-     ],
-     "severity": "tinggi"
-    }
-   ],
+   "news": null,
    "foreign_5d": -2163355500.0,
    "foreign_20d": -21881579500.0,
    "foreign_20d_pct": -0.118619,
@@ -22515,10 +22427,10 @@
    "chg_1d": 0.004926,
    "mcap": 13344150000000.0,
    "avg_value_20d": 5090627000.0,
-   "pe": 5.7355,
+   "pe": 5.820327,
    "pb": null,
    "roe": 0.47845,
-   "div_yield": 0.2009,
+   "div_yield": 0.1999,
    "news": null,
    "foreign_5d": -2816465000.0,
    "foreign_20d": -12063196500.0,
@@ -23033,6 +22945,16 @@
    "div_yield": 0.0,
    "news": [
     {
+     "date": "2026-12-27",
+     "title": "PACK Siapkan Rights Issue Rp8,18 Triliun pada 2027",
+     "source": "https://www.suaralandak.co.id/",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IV2VVNHo4eDFVWEVVRkJHTG5VT1MyZDRyR0ozQWJ4MU1naEZpVUpXSi1NVEhwTkdlcjViWndkVFFQeDFuTkZLTy1vb3NTQkIxaTlVdE1KQXQ1R3hoeTFfRmg3cFE3d3JOWTVr?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
      "date": "2026-12-23",
      "title": "Geber Ekspansi, PACK Gelar Rights Issue Rp 8,18 Triliun",
      "source": "KONTAN",
@@ -23057,16 +22979,6 @@
      "title": "Rights Issue Kongsi Haji Isam (PACK) di Harga Rp150 per Saham",
      "source": "Bloomberg Technoz",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU2MwMnFPdkpvbEVsUS12WE8xQmZGbWtmM0htU1Zvb0pIWG4yelRRYU12d21jQm9UYmlrTExRNnZQMllqNEpPR0tvQ3lyeUgtZG10blRCUDBXbURpZmtDM3lScEltRTFBcWRkaTNfX0luWWNScW5yLVFTNFk4cktUZGxMeXpLRldZRkJzNFpTZ3NWenZwTXJxYklOTUtkaXE0Y1lpVlJVdXVtd3d3NGQ4dg?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-22",
-     "title": "PACK Siap Rights Issue Rp8,17 Triliun, Rp5,73 Triliun untuk Akuisisi",
-     "source": "IDX Channel",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS1o4am5acWRPVEZua05xU0dQVjlCVHhxZXZFY19pRjl0OWZSSDdkeG9SYkFrVm0ybno3aXZnSVgxc1lscDRZZmNEQ1Zvc3F6LUsxSFNwc3Q3SThPRTVSMUJpSTEySjY0WmdRX1FhS1pfRWo1Q3BMUnJTRUQ4VzEzdHN2UGlSMlNhZTF5NHFuTllxWGNvdk9MWnNhNklFNGVnTGxOQm9NcURRTjl30gGsAUFVX3lxTFBLWjhqblpxZE9URm5rTnFTR1BWOUJUeHFldkVjX2lGOXQ5ZlJIN2R4b1JiQWtWbTJuejdpdmdJWDFzWWxwNFlmY0RDVm9zcXotSzFIU3BzdDdJOE9FNVIxQmlJMTJKNjRaZ1FfUWFLWl9FajVDcExSclNFRDhXMTN0c3ZQaVIyU2FlMXk0cW5OWXFYY292T0xac2E2SUU0ZWdMbE5Cb01xRFFOOXc?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
@@ -23338,18 +23250,7 @@
    "pb": 1.533432,
    "roe": 0.3847,
    "div_yield": 0.0305,
-   "news": [
-    {
-     "date": "2026-12-19",
-     "title": "Butuh Dana Beli Bahan Baku Emas, HRTA Private Placement 460 Juta Saham",
-     "source": "IDX Channel",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLUtBNjdJN3ZybVZXbWxNaERvejMyZndfOXBSOXFGd24yNEJBdlJXUkN1b1hvN2pYcXJpRTNlWjg5ZTFhdDQxTUNzNEJROWM2NG8zSmJFRXY2X25lNkZXU1p3OFlCS2NnNlQteFl6cXctR2VrZ1pBUzM2dTk0ZE1nSEdCTGNWRUVYbFpDaG9tQVFzWWJYYUtDZ1M1VW1PN3lyRzFkSGVkM1VOZw?oc=5",
-     "categories": [
-      "Private placement (dilusi)"
-     ],
-     "severity": "sedang"
-    }
-   ],
+   "news": null,
    "foreign_5d": -6472281000.0,
    "foreign_20d": -581408000.0,
    "foreign_20d_pct": -0.001878,
@@ -24670,27 +24571,57 @@
      "items": 50
     },
     "https://www.idxchannel.com/rss": {
-     "status": "OK",
-     "items": 10
+     "status": "ReadTimeout",
+     "items": 0
     }
    },
    "google": {
     "ok": 95,
     "fail": 0,
-    "items": 9440
+    "items": 9439
    },
    "skipped_budget": 0,
-   "recent_items": 741,
-   "stocks_flagged": 6,
-   "seconds": 84
+   "recent_items": 718,
+   "stocks_flagged": 3,
+   "seconds": 101
   },
   "items": {
    "DSSA": [
     {
-     "date": "2026-12-25",
-     "title": "OJK Denda Aldiracita Sekuritas Rp2,85 Miliar Terkait Kasus Saham DSSA",
-     "source": "KalderaNews",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSm1SVm9Qd1FJYmxDVlk4TkN5bkdQTGIwQVZqYy1TMm1Ha1R4RmV6UnFkNDdSbmo0WnRnNnhEajlMOW5wdm50SWE1Ung2aV9wemJlbmlvbW9wYlAxX1JhUU41SEJNUTVmZ19OczByQjM3enJRX1VWbTV1Y0dEbGE0bFVoS2JYendONVBIUzVmZkRXUUlqOWpuOEI2ODc2WE1iOFRFRXJRUDQ?oc=5",
+     "date": "2026-12-28",
+     "title": "OJK Denda Tiga Sekuritas Rp10,075 Miliar Terkait Transaksi Saham DSSA, Sejumlah Petinggi Dibekukan Izinnya",
+     "source": "Rakyatku.com",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONG5ZdWQ1U2g2cXZjbXJVNElVcW9ZWVpqRWRYOXNjOG9MTjlaWUZzb1haVzFOeGxHM1NBZnF1MTgwY3BLX2FoUkFsb3doamFMRExpQl8xbjJ2aXJ6d0ZBdjdoMVRNMndyX0dDTzIwZnhoWE1IaUdvN1h4c0FNUXVLUUZQN09wbTdvaEF0c1EyVDNETEh6TTFxcHNVdi1YaXZDYm9QWFo1OFd4QUQwMFN0Y1lQY3NkV0ViVjI3TzNsSEdrSFNaSHk2QU45ekNPMGV4U2tJ0gHYAUFVX3lxTE5wZHBRdnV2bGhKS05QOXhhS0dZd2xPQjFNZnBBdktiTWZCQXEtTjFuVk9rdGpxZGNUX2EweG0zX0VfNGg2c1lIN3JWUG56SXNWOEtMbFFVUVFvSXEtV2U2ekZLcjZPbTFzanZLS081WUh1ZFhyT0QzZlVwT0dwX29vY2RNQmxPWFo3dXdHaWVmVmFiMHNuVEVHaV93RmZZdHp3Y19FbmNtUWJzMm5PdUlWYzdOQW1vVFhMRmEwckxmLWZ6RlNUNjUyV0xFQ1M5MDVjWGc5NUlVVw?oc=5",
+     "categories": [
+      "Sanksi / denda"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-28",
+     "title": "OJK Denda Tiga Perusahaan Sekuritas Rp10,07 Miliar Terkait Transaksi Saham DSSA",
+     "source": "Jawa Pos",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU1Z3RTd4enpEVUhfZzlfSC1qWG9kYkpaSVZrTXZUTUthbENnWGVYY3NnWlJ0alFIWGJZdUV1eURzaTZzU25jS0w5SXVuMHV5LTdsYVgwVVVXSzk3dFlxOW01aWNQVW5rejBnTXBpRWVhNkJHeVo4NW51YjRRR3VGbW5kV1VtOFNzaVVtVzVnY2hBVkkyMFM5WEt3ZERmN21EQTh3LUpLc2pLd2Z3NzIzYzdwQkp0LTZFemppVEVES2VpUdIBxwFBVV95cUxNWjZiQzJLcy10OWZUQzB3WUI1alVYQWNTOEh4QXNsSXFzZUNqc1ZIbVRrNElYOFhRSlFyRnhZTldEenU4NTJQdjNQQmhwSXNXRm9BQXJJZVpKZHJqeldwc2hqZk9TOUtqTW14RUtDZTQyM2pDaDdZM2hkb082NC11Q3RMZ2JFanlaVVMtQjluWDE4WnJtbGZqbnpONkRkdHdmMXZmaGp6bnJNUllxaVNyYXd2QlpaOEVnRlhESXRRWVdpS3JObmZF?oc=5",
+     "categories": [
+      "Sanksi / denda"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-27",
+     "title": "Penyebab OJK Sanksi Sekuritas Terkait Transaksi Saham DSSA",
+     "source": "Bisnis.com - Market",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWE5kNlR3RmJtekVoRzRrMTktT3poM3c1VnBmRk12X0N0c1BrNmxpNjFUeFd0M3pQUmxyX2I0SUk2TDBqQkNlYXJMdFo4eW83dk9KUnB0MEt5UDZYOUxGRjNGVHotMWpPdWdMMXl0ZHV6WWNkeFYwN3RuMU9oYkQzclpXTWlzbGo5OWVERXM5NGVXclFJUjFteVpYN0tXOC1qSmM3QjA3djFpQ3VG?oc=5",
+     "categories": [
+      "Sanksi / denda"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-26",
+     "title": "Populer Ekonomi: OJK Sanksi Terkait Saham DSSA hingga 13 Tol Fungsional Gratis",
+     "source": "MetroTVNews.com",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTUt0Vy16OXE2MUVTV2RoWEdBUzRwSktoaFJqS0RIWkQ0OTJJSWRlMGJzVVBBRkJQdG5kTkxlVnNiTzh6c19fN1F0am1NcS1OQ1lrNzczZVpqVVJvelhRVmp3MjlPSm5DQzRCeXBKZVFKMUNia216QjRVdUxxNTBOUkloa3EzckRsZEZ5LThzUWtPR2F5emY3NmlxcGNSNndSOVFnZWtTM01LblpkT2dUYm1yMVZ3RFhiOGJj?oc=5",
      "categories": [
       "Sanksi / denda"
      ],
@@ -24705,75 +24636,31 @@
       "Sanksi / denda"
      ],
      "severity": "sedang"
-    },
-    {
-     "date": "2026-12-25",
-     "title": "OJK Sanksi Tiga Perusahaan Efek dan Delapan Pihak Terkait Transaksi Saham DSSA",
-     "source": "ekonomi.rakyat.news",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOEpESkZPZ3NlalM1STVjV0VqM244aXZuMC10V25TOTYzQWptcmpaVjRHZlpCYnVkemxzR0lDeTRPWmNYZFkyLU9ORThacmpWX002dXBrYjFxcm80M0lDVDNYelVfQnRnbzhfYkhNUkVReU9wTGVEZ0dzZk9PaFJCT09uYWZrZDc2b3RjLTNvRng1Ri1fSGNYWFd6elNrOXgtTlVCYzRnbmFWYTNnb3dnU1pFMUFGb2ljLWfSAb8BQVVfeXFMUHBQTm1LbUxucVZUUERuS3hiYlplREhmWURQcnY2dVVEdXBsVHZjWUxFdGl4SVFHSHl0R25WV01vdUxDcXRJRjg0Z2dHTWFBS291NS1Wb2pGdERack1OTWxTSHlRUUtYMzJSeHA3WEdLTFRiYXJCUktRelV6Y2dKNzI1LVFoRVk5SFVuc0NTUjd5VFJPNTlMSHZVSFZ1TWRjSlh4YllFR2lwYUptUUVaRXVXdFMwdmtieTJHU2ExVmc?oc=5",
-     "categories": [
-      "Sanksi / denda"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-25",
-     "title": "OJK Denda Tiga Sekuritas Rp9,08 Miliar terkait DSSA, Delapan Individu Ikut Disanksi",
-     "source": "KabarBursa.com",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOREtCRFZLbFRwZ2NTcWNVS0ppR2FiZV9hWm1MdmlZQksxTERUWGd4VWo2cVJlNE5USFJ1eTdpMzJCNnhDeUlLdktzMnptRzZ6RENCT2wxOHhxVm9IZmNieVpUcVhJOVhnNXpJM0I5QkpCV0hjSHJuMnltcm5fa2RDX2VLV2RFSEdyM2k5enFkMFJCanJwVjdFY3lrRmRwYy0yZkdVNmhndF9mRXFCVHYwVjlZNnV3NnplZkdTN2U1UG9Zdw?oc=5",
-     "categories": [
-      "Sanksi / denda"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-25",
-     "title": "OJK Denda Tiga Sekuritas Rp10,075 Miliar dalam Kasus DSSA",
-     "source": "https://www.suaralandak.co.id/",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xZjFNckZfWUc1VWpqSDJ5QzJfWDVYVURKamhVcjBZb04yS3dmRDdWb01jT0lna19VOGF5cGtxRVFTSnNtYUU1M1dVR0t6bGpYaUJON21CWWFMd1BUTHdmQ0RZNDVFZ2FIaENZYw?oc=5",
-     "categories": [
-      "Sanksi / denda"
-     ],
-     "severity": "sedang"
-    }
-   ],
-   "BBNI": [
-    {
-     "date": "2026-12-20",
-     "title": "BERITA POPULER: Ajaib Sekuritas Kena Sanksi hingga Potensi Dividen BBNI",
-     "source": "investor.id",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbVNnc0RoSDZ5VTlMUUZFM0lEZTh3NlJGcE5iM2hEeW5JWkJzbHM0eDFEX0djLTBjdW5pRkE3U0loTERXUmowZDJkc0lwVkt0YU9ILU8wNjNCOEdaYUtjaEVNMlg0UHVkckFwd2M2SWx4dXVfSXY1akNzcFhWSFpTUVFEaTlvdTJRU1JTLWwwNEgydk5fQTJjc2tBWTFtN2pyRVJURGdYQQ?oc=5",
-     "categories": [
-      "Sanksi / denda"
-     ],
-     "severity": "sedang"
     }
    ],
    "BRIS": [
     {
-     "date": "2026-12-19",
-     "title": "BSI (BRIS) Gelar Rights Issue Februari 2027, Siapkan 6,8 Miliar Saham Baru",
-     "source": "IDX Channel",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRnB2cFJhOXEtc1hLWFdHc2MzYXFQTlRpV2FzWGwxN1p4OGtXN2hqVGNIbXk1azFnV210b2JVZm02RWRYNlZFUjZNT0FnU3VKUXRDdmdKcURxSEtSZlhVVEc5ZVV1S01DcXpVaHpjZTVsM2pqT0JzVDFjQnRzNlFfbGpwZlA4ZmdCWUJOTjZVbmtqY05mbG1qQmpMaEotUnNTb0VrLTNjWE1rSTA?oc=5",
+     "date": "2026-12-25",
+     "title": "BSI (BRIS) Siapkan Rights Issue Maksimal 6,8 Miliar Saham",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02aUpsOXo3RDVHQUU4N1NBTzAyczZtNU8xS2c3Vlh4OE1LY09DQWcyalVnRG9Ic0lvQ3dnRFRxMmx0VGx5aWxCSWo3aTBicUpNUUthZWNmTE9fSGs1SlI0X2FXS011Zw?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
      "severity": "sedang"
     }
    ],
-   "BNGA": [
-    {
-     "date": "2026-12-19",
-     "title": "BNGA Diterpa Rumor Delisting, Simak 27 Saham Bank Free Float di Bawah 15 Persen",
-     "source": "IDX Channel",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQlFWbmVCbUowWERVTWdWYUpaRWFCY25RNURxQXcwT2paSjdsMlduZWMtOGQ3Y1BWTjhqdVNkeE1CbnNQd0xEYkIxWWFEajI5eTZXSGhtTzhkVWN6bHVhUnYzbVRmRkhwUWRpUTBlRS05Vk9zd3YtTEVocVJ1dFVkeTA1OU53YVpTOG5Na1JzckhYbTJkeHROTkk3dFA0aDFtb2tyb3FVcnVQTmxfOXBCTDkxdnMtZw?oc=5",
-     "categories": [
-      "Suspensi / delisting"
-     ],
-     "severity": "tinggi"
-    }
-   ],
    "PACK": [
+    {
+     "date": "2026-12-27",
+     "title": "PACK Siapkan Rights Issue Rp8,18 Triliun pada 2027",
+     "source": "https://www.suaralandak.co.id/",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IV2VVNHo4eDFVWEVVRkJHTG5VT1MyZDRyR0ozQWJ4MU1naEZpVUpXSi1NVEhwTkdlcjViWndkVFFQeDFuTkZLTy1vb3NTQkIxaTlVdE1KQXQ1R3hoeTFfRmg3cFE3d3JOWTVr?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
     {
      "date": "2026-12-23",
      "title": "Geber Ekspansi, PACK Gelar Rights Issue Rp 8,18 Triliun",
@@ -24806,33 +24693,11 @@
     },
     {
      "date": "2026-12-22",
-     "title": "PACK Siap Rights Issue Rp8,17 Triliun, Rp5,73 Triliun untuk Akuisisi",
-     "source": "IDX Channel",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS1o4am5acWRPVEZua05xU0dQVjlCVHhxZXZFY19pRjl0OWZSSDdkeG9SYkFrVm0ybno3aXZnSVgxc1lscDRZZmNEQ1Zvc3F6LUsxSFNwc3Q3SThPRTVSMUJpSTEySjY0WmdRX1FhS1pfRWo1Q3BMUnJTRUQ4VzEzdHN2UGlSMlNhZTF5NHFuTllxWGNvdk9MWnNhNklFNGVnTGxOQm9NcURRTjl30gGsAUFVX3lxTFBLWjhqblpxZE9URm5rTnFTR1BWOUJUeHFldkVjX2lGOXQ5ZlJIN2R4b1JiQWtWbTJuejdpdmdJWDFzWWxwNFlmY0RDVm9zcXotSzFIU3BzdDdJOE9FNVIxQmlJMTJKNjRaZ1FfUWFLWl9FajVDcExSclNFRDhXMTN0c3ZQaVIyU2FlMXk0cW5OWXFYY292T0xac2E2SUU0ZWdMbE5Cb01xRFFOOXc?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-22",
      "title": "Saham PACK ARB usai Update Rights Issue, Harga Pelaksanaan Rp150 per Saham",
      "source": "IDX Channel",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWG5CSE5GN1BJdVhSMU5uXzdtZjhBZlcwcU1rQmFBRFhWSklhUVM5ZUp6SkpDN1RPYWJSNkFQLWp0UlNKaThtMjRTRHBFYmREM1REaXlZVkVUeV9RblI3cHFtTkZ5Q2JweGRHNHZ3NTd1aHdkQ3Rwbno1RTJkMXF3bmJNTTM4ZXVacHExVW85MkljTFJZakVYX1lsakhNYVpTc0VqMV83cEhYWVJyUHk5MUxR0gG3AUFVX3lxTE5IVGRGMmhDSFFqMWpPZ3FMYzJjLWlIV0NqX1gxRjB1bjFYRkZEVGRIcWZNWXV1RDc4Vk9rcWxFcjE5bGZ0amhpTEJENmJ6cG9ZamdDY2k2N1FldnppblRPbjhhODJiZUZKQVdOWUh0U2wtUDF0aTFXVHpTX3NpTFJwUzNmanJPOVBNWTZJbHA5WGRUYVZQWmkyeHp1ZHFXd1RScVpWQmxzUEtUQS1YT0t0TTRPRVlYbw?oc=5",
      "categories": [
       "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    }
-   ],
-   "HRTA": [
-    {
-     "date": "2026-12-19",
-     "title": "Butuh Dana Beli Bahan Baku Emas, HRTA Private Placement 460 Juta Saham",
-     "source": "IDX Channel",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLUtBNjdJN3ZybVZXbWxNaERvejMyZndfOXBSOXFGd24yNEJBdlJXUkN1b1hvN2pYcXJpRTNlWjg5ZTFhdDQxTUNzNEJROWM2NG8zSmJFRXY2X25lNkZXU1p3OFlCS2NnNlQteFl6cXctR2VrZ1pBUzM2dTk0ZE1nSEdCTGNWRUVYbFpDaG9tQVFzWWJYYUtDZ1M1VW1PN3lyRzFkSGVkM1VOZw?oc=5",
-     "categories": [
-      "Private placement (dilusi)"
      ],
      "severity": "sedang"
     }
