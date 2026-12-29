@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29 06:29",
+ "generated_at": "2026-12-29 11:47",
  "as_of": "2026-12-28",
  "demo": false,
  "data_status": {
@@ -31,18 +31,12 @@
   }
  },
  "market": {
-  "bench": 5189.205078,
-  "bench_chg": 0.000531,
+  "bench": 5173.86084,
+  "bench_chg": -0.002957,
   "regime": "Bearish",
   "universe": 93,
   "scanned": 868,
   "series": [
-   [
-    "2026-06-23",
-    6101.33,
-    6695.25,
-    7825.55
-   ],
    [
     "2026-06-24",
     5883.88,
@@ -816,6 +810,12 @@
     5189.21,
     5234.28,
     6226.64
+   ],
+   [
+    "2026-12-28",
+    5173.86,
+    5220.48,
+    6211.33
    ]
   ],
   "above_sma50": false,
@@ -5606,29 +5606,29 @@
       },
       {
        "date": "2026-12-22",
-       "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi & Bayar Utang",
-       "source": "CNBC Indonesia",
-       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa283V0lCS1RPU3ZoVmxZUWhTN1o2ZkdfT09RMHJ3UlpzZDhHLW9yY29jcVloWkV1ZjM2ZzI2R0xJRURORndydkN4SGU0Q215cU54NGlLaXhWc3pPajVFR000ejlPUTBoSGhWemdCLU9jV2tqSzZDOGZRQlRDRmtRWmt5YTlfNVVpdGw0WjJQWkQ5YTNscGlKRWRycDdCMU8yM0xtdm8taTc3TVRkWEZnM0hmTEtkSGNtdm16cWJNMDlnb20xcnFoSdIBzgFBVV95cUxNYjQyd2I3RzZfLVlveXJ6cXBPeEtzZGxOWW5Qbm5fUk43SXRVTmx4TmltRVBkVnF4VXVNUVZQdFVTdVhHWmJIcjF3ODZmUE9ZXzhEME9SWWdRV3NicUExOEkwcmRxUzEtdzdDOHAyRmsySjlGMS1xMFp5QmJNQTc1RnM5d1puSHNLcWdMd1Q1ODNDRFo4MENfcXJRRm9EdWpNelp6SEJiWkhYNWFOdmNLc3d6X0VuTmlSM3VheTFNczBSeXl2SllKbmFCU2JFQQ?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-22",
-       "title": "Rights Issue Kongsi Haji Isam (PACK) di Harga Rp150 per Saham",
-       "source": "Bloomberg Technoz",
-       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU2MwMnFPdkpvbEVsUS12WE8xQmZGbWtmM0htU1Zvb0pIWG4yelRRYU12d21jQm9UYmlrTExRNnZQMllqNEpPR0tvQ3lyeUgtZG10blRCUDBXbURpZmtDM3lScEltRTFBcWRkaTNfX0luWWNScW5yLVFTNFk4cktUZGxMeXpLRldZRkJzNFpTZ3NWenZwTXJxYklOTUtkaXE0Y1lpVlJVdXVtd3d3NGQ4dg?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-22",
        "title": "Abadi Nusantara (PACK) Bakal Gelar Rights Issue, Cermati Prospek serta Risikonya",
        "source": "kontan.co.id",
        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZkh5TVpzUEdjX0NBZzFOSFZFdlRTWlNsLUhJTHBTZllBbTNxemd5aGdUTmt6ZnEyR2xZa3EteWY5emI1aWVGT1Z1ZmtXamY0dThfOGpVTTgzRXMwbG5RRFBFMm9iWXBlNHdyU1R6WjI3ZUd1a1FnNDlZdVBiOUhuUGw0bWNTY3hlY3E2VUZQVm44SGNWU2o1XzE0aDB0VnF0bXYxRHVhajc2Tm50alphRDltc9IBqwFBVV95cUxPTm1ldjFrdThETHVnYTNvaWY3M3EzOXRaVUNpMmM4QU1pcEdJSld2NjFGclVXelVELWtjbk1xN0tDVVNoakxXeW5PZjk0UTN5SGZXOVREdTRkSlZIVUxVWUg5Z2tESFQxS1Vicnp3WFpJVzNXZVJhSFgxZk5TanBPR2VMdC1NejVMOWxpdmRzeUpiQkZlYmh4Qk50Vlc1elVneHk1WXozU2YtU2s?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-22",
+       "title": "Saham PACK Anjlok ke ARB Usai Umumkan Rights Issue",
+       "source": "cwibc.co.id",
+       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aWGxob1FISWRzOThxUEY0TVoxY3RWY0NHeDd5RXk5THB4ZjZUSXFxaVlEZGRjTFZkY1ZLdEtHVlNUMlVEMC1DakdCelp0MXlnMXBXSzJxWW1DcEpnclRCVU9PNXU?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-22",
+       "title": "PACK Bidik Dana Rp8,17 Triliun Lewat Rights Issue",
+       "source": "cwibc.co.id",
+       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PNEk4TXZJOXZabEpJR1R2aE5ZR3MyZGFFakR0QlowTGh2azZuVDB3R2lIVmFybTZER2txckQzT2t0eU5PQVA4ZW84Yk55Q2RBV1dwTldiSUJOdDBMVW5j?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -9181,7 +9181,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 22: tren naik kuat",
-      "Outperform IHSG +27.8% (3 bulan)"
+      "Outperform IHSG +28.0% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -9291,7 +9291,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 21: tren naik kuat",
-      "Outperform IHSG +25.2% (3 bulan)"
+      "Outperform IHSG +25.5% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -9400,7 +9400,7 @@
      "atr_pct": 0.03175,
      "reasons": [
       "Harga di atas SMA50",
-      "Outperform IHSG +20.7% (3 bulan)",
+      "Outperform IHSG +20.9% (3 bulan)",
       "MACD di atas sinyal & di atas nol"
      ],
      "risks": [],
@@ -9511,7 +9511,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 23: tren naik kuat",
-      "Outperform IHSG +17.4% (3 bulan)"
+      "Outperform IHSG +17.7% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -9620,7 +9620,7 @@
      "atr_pct": 0.020591,
      "reasons": [
       "Harga di atas SMA50",
-      "Outperform IHSG +21.7% (3 bulan)",
+      "Outperform IHSG +22.0% (3 bulan)",
       "RSI 60 di rezim bullish"
      ],
      "risks": [],
@@ -9730,7 +9730,7 @@
      "atr_pct": 0.025536,
      "reasons": [
       "Harga di atas SMA50",
-      "Outperform IHSG +21.8% (3 bulan)",
+      "Outperform IHSG +22.1% (3 bulan)",
       "RSI 52 di rezim bullish"
      ],
      "risks": [],
@@ -9840,7 +9840,7 @@
      "atr_pct": 0.027204,
      "reasons": [
       "Harga di atas SMA50",
-      "Outperform IHSG +16.8% (3 bulan)",
+      "Outperform IHSG +17.1% (3 bulan)",
       "MACD di atas sinyal & di atas nol"
      ],
      "risks": [
@@ -9953,7 +9953,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 23: tren naik kuat",
-      "Outperform IHSG +14.2% (3 bulan)"
+      "Outperform IHSG +14.5% (3 bulan)"
      ],
      "risks": [
       "Struktur MA menengah melemah"
@@ -10064,7 +10064,7 @@
      "atr_pct": 0.021445,
      "reasons": [
       "Harga di atas SMA50",
-      "Outperform IHSG +12.7% (3 bulan)",
+      "Outperform IHSG +12.9% (3 bulan)",
       "MACD di atas sinyal & di atas nol"
      ],
      "risks": [
@@ -10177,7 +10177,7 @@
      "atr_pct": 0.028649,
      "reasons": [
       "Harga di atas SMA50",
-      "Outperform IHSG +21.3% (3 bulan)",
+      "Outperform IHSG +21.6% (3 bulan)",
       "Momentum 3 bulan +7.7%"
      ],
      "risks": [],
@@ -10287,7 +10287,7 @@
      "atr_pct": 0.070716,
      "reasons": [
       "Harga di atas SMA50",
-      "Outperform IHSG +10.9% (3 bulan)",
+      "Outperform IHSG +11.1% (3 bulan)",
       "RSI 55 di rezim bullish"
      ],
      "risks": [
@@ -10399,7 +10399,7 @@
      "atr_pct": 0.033004,
      "reasons": [
       "Harga di atas SMA50",
-      "Outperform IHSG +22.7% (3 bulan)",
+      "Outperform IHSG +22.9% (3 bulan)",
       "RSI 53 di rezim bullish"
      ],
      "risks": [
@@ -11374,9 +11374,9 @@
      "price": 1115.0,
      "chg_1d": 0.004505,
      "mcap": 28026897845980.0,
-     "score": -93.3,
+     "score": -92.9,
      "signal": "STRONG SELL",
-     "confidence": 0.933,
+     "confidence": 0.929,
      "atr_pct": 0.040185,
      "reasons": [
       "Harga di bawah SMA50",
@@ -11468,9 +11468,9 @@
      "price": 2550.0,
      "chg_1d": 0.007905,
      "mcap": 61278450048750.0,
-     "score": -91.9,
+     "score": -91.5,
      "signal": "STRONG SELL",
-     "confidence": 0.919,
+     "confidence": 0.915,
      "atr_pct": 0.029282,
      "reasons": [
       "Harga di bawah SMA50",
@@ -11562,9 +11562,9 @@
      "price": 790.0,
      "chg_1d": -0.006289,
      "mcap": 33143860328990.0,
-     "score": -90.4,
+     "score": -90.1,
      "signal": "STRONG SELL",
-     "confidence": 0.904,
+     "confidence": 0.901,
      "atr_pct": 0.037029,
      "reasons": [
       "Harga di bawah SMA50",
@@ -11656,9 +11656,9 @@
      "price": 895.0,
      "chg_1d": -0.01105,
      "mcap": 12435219472255.0,
-     "score": -87.3,
+     "score": -86.9,
      "signal": "STRONG SELL",
-     "confidence": 0.873,
+     "confidence": 0.869,
      "atr_pct": 0.031688,
      "reasons": [
       "Harga di bawah SMA50",
@@ -12973,29 +12973,29 @@
       },
       {
        "date": "2026-12-22",
-       "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi & Bayar Utang",
-       "source": "CNBC Indonesia",
-       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa283V0lCS1RPU3ZoVmxZUWhTN1o2ZkdfT09RMHJ3UlpzZDhHLW9yY29jcVloWkV1ZjM2ZzI2R0xJRURORndydkN4SGU0Q215cU54NGlLaXhWc3pPajVFR000ejlPUTBoSGhWemdCLU9jV2tqSzZDOGZRQlRDRmtRWmt5YTlfNVVpdGw0WjJQWkQ5YTNscGlKRWRycDdCMU8yM0xtdm8taTc3TVRkWEZnM0hmTEtkSGNtdm16cWJNMDlnb20xcnFoSdIBzgFBVV95cUxNYjQyd2I3RzZfLVlveXJ6cXBPeEtzZGxOWW5Qbm5fUk43SXRVTmx4TmltRVBkVnF4VXVNUVZQdFVTdVhHWmJIcjF3ODZmUE9ZXzhEME9SWWdRV3NicUExOEkwcmRxUzEtdzdDOHAyRmsySjlGMS1xMFp5QmJNQTc1RnM5d1puSHNLcWdMd1Q1ODNDRFo4MENfcXJRRm9EdWpNelp6SEJiWkhYNWFOdmNLc3d6X0VuTmlSM3VheTFNczBSeXl2SllKbmFCU2JFQQ?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-22",
-       "title": "Rights Issue Kongsi Haji Isam (PACK) di Harga Rp150 per Saham",
-       "source": "Bloomberg Technoz",
-       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU2MwMnFPdkpvbEVsUS12WE8xQmZGbWtmM0htU1Zvb0pIWG4yelRRYU12d21jQm9UYmlrTExRNnZQMllqNEpPR0tvQ3lyeUgtZG10blRCUDBXbURpZmtDM3lScEltRTFBcWRkaTNfX0luWWNScW5yLVFTNFk4cktUZGxMeXpLRldZRkJzNFpTZ3NWenZwTXJxYklOTUtkaXE0Y1lpVlJVdXVtd3d3NGQ4dg?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-22",
        "title": "Abadi Nusantara (PACK) Bakal Gelar Rights Issue, Cermati Prospek serta Risikonya",
        "source": "kontan.co.id",
        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZkh5TVpzUEdjX0NBZzFOSFZFdlRTWlNsLUhJTHBTZllBbTNxemd5aGdUTmt6ZnEyR2xZa3EteWY5emI1aWVGT1Z1ZmtXamY0dThfOGpVTTgzRXMwbG5RRFBFMm9iWXBlNHdyU1R6WjI3ZUd1a1FnNDlZdVBiOUhuUGw0bWNTY3hlY3E2VUZQVm44SGNWU2o1XzE0aDB0VnF0bXYxRHVhajc2Tm50alphRDltc9IBqwFBVV95cUxPTm1ldjFrdThETHVnYTNvaWY3M3EzOXRaVUNpMmM4QU1pcEdJSld2NjFGclVXelVELWtjbk1xN0tDVVNoakxXeW5PZjk0UTN5SGZXOVREdTRkSlZIVUxVWUg5Z2tESFQxS1Vicnp3WFpJVzNXZVJhSFgxZk5TanBPR2VMdC1NejVMOWxpdmRzeUpiQkZlYmh4Qk50Vlc1elVneHk1WXozU2YtU2s?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-22",
+       "title": "Saham PACK Anjlok ke ARB Usai Umumkan Rights Issue",
+       "source": "cwibc.co.id",
+       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aWGxob1FISWRzOThxUEY0TVoxY3RWY0NHeDd5RXk5THB4ZjZUSXFxaVlEZGRjTFZkY1ZLdEtHVlNUMlVEMC1DakdCelp0MXlnMXBXSzJxWW1DcEpnclRCVU9PNXU?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-22",
+       "title": "PACK Bidik Dana Rp8,17 Triliun Lewat Rights Issue",
+       "source": "cwibc.co.id",
+       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PNEk4TXZJOXZabEpJR1R2aE5ZR3MyZGFFakR0QlowTGh2azZuVDB3R2lIVmFybTZER2txckQzT2t0eU5PQVA4ZW84Yk55Q2RBV1dwTldiSUJOdDBMVW5j?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -13273,9 +13273,9 @@
      "price": 468.0,
      "chg_1d": 0.004292,
      "mcap": 7464600000000.0,
-     "score": -81.5,
+     "score": -81.2,
      "signal": "STRONG SELL",
-     "confidence": 0.815,
+     "confidence": 0.812,
      "atr_pct": 0.039201,
      "reasons": [
       "Harga di bawah SMA50",
@@ -13367,9 +13367,9 @@
      "price": 454.0,
      "chg_1d": -0.017316,
      "mcap": 7821046967800.0,
-     "score": -80.1,
+     "score": -79.7,
      "signal": "STRONG SELL",
-     "confidence": 0.801,
+     "confidence": 0.797,
      "atr_pct": 0.036563,
      "reasons": [
       "Harga di bawah SMA50",
@@ -13461,9 +13461,9 @@
      "price": 1440.0,
      "chg_1d": -0.017065,
      "mcap": 35842728648960.0,
-     "score": -78.7,
+     "score": -78.3,
      "signal": "STRONG SELL",
-     "confidence": 0.787,
+     "confidence": 0.783,
      "atr_pct": 0.025703,
      "reasons": [
       "Harga di bawah SMA50",
@@ -13471,7 +13471,7 @@
       "ADX 26: tren turun kuat"
      ],
      "risks": [
-      "Outperform IHSG +2.0% (3 bulan)"
+      "Outperform IHSG +2.2% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": -2163355500.0,
@@ -13557,9 +13557,9 @@
      "price": 1385.0,
      "chg_1d": 0.003623,
      "mcap": 52837750000000.0,
-     "score": -78.0,
+     "score": -77.6,
      "signal": "STRONG SELL",
-     "confidence": 0.78,
+     "confidence": 0.776,
      "atr_pct": 0.030932,
      "reasons": [
       "Harga di bawah SMA50",
@@ -13567,7 +13567,7 @@
       "ADX 22: tren turun kuat"
      ],
      "risks": [
-      "Outperform IHSG +2.3% (3 bulan)"
+      "Outperform IHSG +2.5% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": -18265282500.0,
@@ -13935,9 +13935,9 @@
      "price": 442.0,
      "chg_1d": 0.004545,
      "mcap": 8192777302710.0,
-     "score": -74.4,
+     "score": -74.0,
      "signal": "STRONG SELL",
-     "confidence": 0.744,
+     "confidence": 0.74,
      "atr_pct": 0.029513,
      "reasons": [
       "Harga di bawah SMA50",
@@ -14029,9 +14029,9 @@
      "price": 660.0,
      "chg_1d": 0.0,
      "mcap": 41645076000000.0,
-     "score": -69.3,
+     "score": -68.9,
      "signal": "STRONG SELL",
-     "confidence": 0.693,
+     "confidence": 0.689,
      "atr_pct": 0.033296,
      "reasons": [
       "Harga di bawah SMA50",
@@ -14123,9 +14123,9 @@
      "price": 545.0,
      "chg_1d": -0.035398,
      "mcap": 15534680000000.0,
-     "score": -68.3,
+     "score": -67.9,
      "signal": "STRONG SELL",
-     "confidence": 0.683,
+     "confidence": 0.679,
      "atr_pct": 0.046489,
      "reasons": [
       "Harga di bawah SMA50",
@@ -14133,7 +14133,7 @@
       "MACD di bawah sinyal & di bawah nol"
      ],
      "risks": [
-      "Outperform IHSG +0.2% (3 bulan)"
+      "Outperform IHSG +0.4% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": -1309012000.0,
@@ -14219,9 +14219,9 @@
      "price": 1220.0,
      "chg_1d": 0.016667,
      "mcap": 24489639012000.0,
-     "score": -63.3,
+     "score": -62.9,
      "signal": "STRONG SELL",
-     "confidence": 0.633,
+     "confidence": 0.629,
      "atr_pct": 0.032836,
      "reasons": [
       "Harga di bawah SMA50",
@@ -14313,9 +14313,9 @@
      "price": 1370.0,
      "chg_1d": -0.017921,
      "mcap": 9249609921930.0,
-     "score": -63.3,
+     "score": -62.9,
      "signal": "STRONG SELL",
-     "confidence": 0.633,
+     "confidence": 0.629,
      "atr_pct": 0.033877,
      "reasons": [
       "Harga di bawah SMA50",
@@ -14323,7 +14323,7 @@
       "ADX 21: tren turun kuat"
      ],
      "risks": [
-      "Outperform IHSG +8.1% (3 bulan)"
+      "Outperform IHSG +8.4% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": 26420342000.0,
@@ -14409,9 +14409,9 @@
      "price": 735.0,
      "chg_1d": 0.013793,
      "mcap": 11053946960700.0,
-     "score": -61.1,
+     "score": -60.8,
      "signal": "STRONG SELL",
-     "confidence": 0.611,
+     "confidence": 0.608,
      "atr_pct": 0.028258,
      "reasons": [
       "Harga di bawah SMA50",
@@ -14503,9 +14503,9 @@
      "price": 3260.0,
      "chg_1d": -0.009119,
      "mcap": 120373347702360.0,
-     "score": -60.5,
+     "score": -60.1,
      "signal": "STRONG SELL",
-     "confidence": 0.605,
+     "confidence": 0.601,
      "atr_pct": 0.025431,
      "reasons": [
       "Harga di bawah SMA50",
@@ -14513,7 +14513,7 @@
       "ADX 28: tren turun kuat"
      ],
      "risks": [
-      "Outperform IHSG +9.3% (3 bulan)"
+      "Outperform IHSG +9.5% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": -34061648000.0,
@@ -15173,7 +15173,7 @@
       "ADX 28: tren turun kuat"
      ],
      "risks": [
-      "Outperform IHSG +11.6% (3 bulan)"
+      "Outperform IHSG +11.8% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": 20088787500.0,
@@ -15259,9 +15259,9 @@
      "price": 590.0,
      "chg_1d": 0.008547,
      "mcap": 9196276568420.0,
-     "score": -54.9,
+     "score": -54.5,
      "signal": "SELL",
-     "confidence": 0.549,
+     "confidence": 0.545,
      "atr_pct": 0.048247,
      "reasons": [
       "Harga di bawah SMA50",
@@ -15353,9 +15353,9 @@
      "price": 3570.0,
      "chg_1d": 0.002809,
      "mcap": 258890037031920.0,
-     "score": -52.0,
+     "score": -51.6,
      "signal": "SELL",
-     "confidence": 0.52,
+     "confidence": 0.516,
      "atr_pct": 0.040438,
      "reasons": [
       "Harga di bawah SMA50",
@@ -15447,9 +15447,9 @@
      "price": 2880.0,
      "chg_1d": -0.00346,
      "mcap": 33179498640000.0,
-     "score": -48.5,
+     "score": -48.1,
      "signal": "SELL",
-     "confidence": 0.485,
+     "confidence": 0.481,
      "atr_pct": 0.030373,
      "reasons": [
       "Harga di bawah SMA50",
@@ -15457,7 +15457,7 @@
       "MACD di bawah sinyal & di bawah nol"
      ],
      "risks": [
-      "Outperform IHSG +8.1% (3 bulan)"
+      "Outperform IHSG +8.3% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": -3975712000.0,
@@ -15543,9 +15543,9 @@
      "price": 9075.0,
      "chg_1d": 0.002762,
      "mcap": 70666042722000.0,
-     "score": -45.7,
+     "score": -45.3,
      "signal": "SELL",
-     "confidence": 0.457,
+     "confidence": 0.453,
      "atr_pct": 0.030072,
      "reasons": [
       "Harga di bawah SMA50",
@@ -15553,7 +15553,7 @@
       "MACD di bawah sinyal & di bawah nol"
      ],
      "risks": [
-      "Outperform IHSG +5.2% (3 bulan)"
+      "Outperform IHSG +5.4% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": -34393565000.0,
@@ -15841,7 +15841,7 @@
       "MACD di bawah sinyal & di bawah nol"
      ],
      "risks": [
-      "Outperform IHSG +11.1% (3 bulan)"
+      "Outperform IHSG +11.3% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": -7323261200.0,
@@ -15937,7 +15937,7 @@
       "MACD di bawah sinyal & di bawah nol"
      ],
      "risks": [
-      "Outperform IHSG +10.3% (3 bulan)"
+      "Outperform IHSG +10.6% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": -971222500.0,
@@ -16033,7 +16033,7 @@
       "MACD di bawah sinyal & di bawah nol"
      ],
      "risks": [
-      "Outperform IHSG +10.4% (3 bulan)"
+      "Outperform IHSG +10.7% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": 8695499000.0,
@@ -20488,29 +20488,29 @@
       },
       {
        "date": "2026-12-22",
-       "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi & Bayar Utang",
-       "source": "CNBC Indonesia",
-       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa283V0lCS1RPU3ZoVmxZUWhTN1o2ZkdfT09RMHJ3UlpzZDhHLW9yY29jcVloWkV1ZjM2ZzI2R0xJRURORndydkN4SGU0Q215cU54NGlLaXhWc3pPajVFR000ejlPUTBoSGhWemdCLU9jV2tqSzZDOGZRQlRDRmtRWmt5YTlfNVVpdGw0WjJQWkQ5YTNscGlKRWRycDdCMU8yM0xtdm8taTc3TVRkWEZnM0hmTEtkSGNtdm16cWJNMDlnb20xcnFoSdIBzgFBVV95cUxNYjQyd2I3RzZfLVlveXJ6cXBPeEtzZGxOWW5Qbm5fUk43SXRVTmx4TmltRVBkVnF4VXVNUVZQdFVTdVhHWmJIcjF3ODZmUE9ZXzhEME9SWWdRV3NicUExOEkwcmRxUzEtdzdDOHAyRmsySjlGMS1xMFp5QmJNQTc1RnM5d1puSHNLcWdMd1Q1ODNDRFo4MENfcXJRRm9EdWpNelp6SEJiWkhYNWFOdmNLc3d6X0VuTmlSM3VheTFNczBSeXl2SllKbmFCU2JFQQ?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-22",
-       "title": "Rights Issue Kongsi Haji Isam (PACK) di Harga Rp150 per Saham",
-       "source": "Bloomberg Technoz",
-       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU2MwMnFPdkpvbEVsUS12WE8xQmZGbWtmM0htU1Zvb0pIWG4yelRRYU12d21jQm9UYmlrTExRNnZQMllqNEpPR0tvQ3lyeUgtZG10blRCUDBXbURpZmtDM3lScEltRTFBcWRkaTNfX0luWWNScW5yLVFTNFk4cktUZGxMeXpLRldZRkJzNFpTZ3NWenZwTXJxYklOTUtkaXE0Y1lpVlJVdXVtd3d3NGQ4dg?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      },
-      {
-       "date": "2026-12-22",
        "title": "Abadi Nusantara (PACK) Bakal Gelar Rights Issue, Cermati Prospek serta Risikonya",
        "source": "kontan.co.id",
        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZkh5TVpzUEdjX0NBZzFOSFZFdlRTWlNsLUhJTHBTZllBbTNxemd5aGdUTmt6ZnEyR2xZa3EteWY5emI1aWVGT1Z1ZmtXamY0dThfOGpVTTgzRXMwbG5RRFBFMm9iWXBlNHdyU1R6WjI3ZUd1a1FnNDlZdVBiOUhuUGw0bWNTY3hlY3E2VUZQVm44SGNWU2o1XzE0aDB0VnF0bXYxRHVhajc2Tm50alphRDltc9IBqwFBVV95cUxPTm1ldjFrdThETHVnYTNvaWY3M3EzOXRaVUNpMmM4QU1pcEdJSld2NjFGclVXelVELWtjbk1xN0tDVVNoakxXeW5PZjk0UTN5SGZXOVREdTRkSlZIVUxVWUg5Z2tESFQxS1Vicnp3WFpJVzNXZVJhSFgxZk5TanBPR2VMdC1NejVMOWxpdmRzeUpiQkZlYmh4Qk50Vlc1elVneHk1WXozU2YtU2s?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-22",
+       "title": "Saham PACK Anjlok ke ARB Usai Umumkan Rights Issue",
+       "source": "cwibc.co.id",
+       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aWGxob1FISWRzOThxUEY0TVoxY3RWY0NHeDd5RXk5THB4ZjZUSXFxaVlEZGRjTFZkY1ZLdEtHVlNUMlVEMC1DakdCelp0MXlnMXBXSzJxWW1DcEpnclRCVU9PNXU?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      },
+      {
+       "date": "2026-12-22",
+       "title": "PACK Bidik Dana Rp8,17 Triliun Lewat Rights Issue",
+       "source": "cwibc.co.id",
+       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PNEk4TXZJOXZabEpJR1R2aE5ZR3MyZGFFakR0QlowTGh2azZuVDB3R2lIVmFybTZER2txckQzT2t0eU5PQVA4ZW84Yk55Q2RBV1dwTldiSUJOdDBMVW5j?oc=5",
        "categories": [
         "Right issue (dilusi)"
        ],
@@ -21235,7 +21235,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -4.2,
+    "score": -3.9,
     "signal": "HOLD"
    },
    "long": {
@@ -21363,7 +21363,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -52.0,
+    "score": -51.6,
     "signal": "SELL"
    },
    "long": {
@@ -21427,7 +21427,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": 33.3,
+    "score": 33.6,
     "signal": "BUY"
    },
    "long": {
@@ -21459,7 +21459,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -60.5,
+    "score": -60.1,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -21606,7 +21606,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": 23.7,
+    "score": 24.1,
     "signal": "HOLD"
    },
    "long": {
@@ -21702,7 +21702,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -45.7,
+    "score": -45.3,
     "signal": "SELL"
    },
    "long": {
@@ -21862,7 +21862,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -91.9,
+    "score": -91.5,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -21894,7 +21894,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -78.0,
+    "score": -77.6,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -22129,7 +22129,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": 4.1,
+    "score": 4.5,
     "signal": "HOLD"
    },
    "long": {
@@ -22193,7 +22193,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -69.3,
+    "score": -68.9,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -22225,7 +22225,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -13.5,
+    "score": -13.1,
     "signal": "HOLD"
    },
    "long": {
@@ -22385,7 +22385,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -14.6,
+    "score": -14.3,
     "signal": "HOLD"
    },
    "long": {
@@ -22449,7 +22449,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -78.7,
+    "score": -78.3,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -22513,7 +22513,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -13.4,
+    "score": -13.0,
     "signal": "HOLD"
    },
    "long": {
@@ -22577,7 +22577,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -48.5,
+    "score": -48.1,
     "signal": "SELL"
    },
    "long": {
@@ -22609,7 +22609,7 @@
     "signal": "STRONG SELL"
    },
    "medium": {
-    "score": -90.4,
+    "score": -90.1,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -22833,7 +22833,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -93.3,
+    "score": -92.9,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -22897,7 +22897,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -63.3,
+    "score": -62.9,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -22993,7 +22993,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": 25.7,
+    "score": 26.1,
     "signal": "HOLD"
    },
    "long": {
@@ -23313,7 +23313,7 @@
     "signal": "STRONG SELL"
    },
    "medium": {
-    "score": -68.3,
+    "score": -67.9,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -23505,7 +23505,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -87.3,
+    "score": -86.9,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -23633,7 +23633,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -61.1,
+    "score": -60.8,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -23665,7 +23665,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": 25.2,
+    "score": 25.6,
     "signal": "HOLD"
    },
    "long": {
@@ -23793,7 +23793,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -63.3,
+    "score": -62.9,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -23825,7 +23825,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -54.9,
+    "score": -54.5,
     "signal": "SELL"
    },
    "long": {
@@ -23933,29 +23933,29 @@
     },
     {
      "date": "2026-12-22",
-     "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi & Bayar Utang",
-     "source": "CNBC Indonesia",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa283V0lCS1RPU3ZoVmxZUWhTN1o2ZkdfT09RMHJ3UlpzZDhHLW9yY29jcVloWkV1ZjM2ZzI2R0xJRURORndydkN4SGU0Q215cU54NGlLaXhWc3pPajVFR000ejlPUTBoSGhWemdCLU9jV2tqSzZDOGZRQlRDRmtRWmt5YTlfNVVpdGw0WjJQWkQ5YTNscGlKRWRycDdCMU8yM0xtdm8taTc3TVRkWEZnM0hmTEtkSGNtdm16cWJNMDlnb20xcnFoSdIBzgFBVV95cUxNYjQyd2I3RzZfLVlveXJ6cXBPeEtzZGxOWW5Qbm5fUk43SXRVTmx4TmltRVBkVnF4VXVNUVZQdFVTdVhHWmJIcjF3ODZmUE9ZXzhEME9SWWdRV3NicUExOEkwcmRxUzEtdzdDOHAyRmsySjlGMS1xMFp5QmJNQTc1RnM5d1puSHNLcWdMd1Q1ODNDRFo4MENfcXJRRm9EdWpNelp6SEJiWkhYNWFOdmNLc3d6X0VuTmlSM3VheTFNczBSeXl2SllKbmFCU2JFQQ?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-22",
-     "title": "Rights Issue Kongsi Haji Isam (PACK) di Harga Rp150 per Saham",
-     "source": "Bloomberg Technoz",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU2MwMnFPdkpvbEVsUS12WE8xQmZGbWtmM0htU1Zvb0pIWG4yelRRYU12d21jQm9UYmlrTExRNnZQMllqNEpPR0tvQ3lyeUgtZG10blRCUDBXbURpZmtDM3lScEltRTFBcWRkaTNfX0luWWNScW5yLVFTNFk4cktUZGxMeXpLRldZRkJzNFpTZ3NWenZwTXJxYklOTUtkaXE0Y1lpVlJVdXVtd3d3NGQ4dg?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-22",
      "title": "Abadi Nusantara (PACK) Bakal Gelar Rights Issue, Cermati Prospek serta Risikonya",
      "source": "kontan.co.id",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZkh5TVpzUEdjX0NBZzFOSFZFdlRTWlNsLUhJTHBTZllBbTNxemd5aGdUTmt6ZnEyR2xZa3EteWY5emI1aWVGT1Z1ZmtXamY0dThfOGpVTTgzRXMwbG5RRFBFMm9iWXBlNHdyU1R6WjI3ZUd1a1FnNDlZdVBiOUhuUGw0bWNTY3hlY3E2VUZQVm44SGNWU2o1XzE0aDB0VnF0bXYxRHVhajc2Tm50alphRDltc9IBqwFBVV95cUxPTm1ldjFrdThETHVnYTNvaWY3M3EzOXRaVUNpMmM4QU1pcEdJSld2NjFGclVXelVELWtjbk1xN0tDVVNoakxXeW5PZjk0UTN5SGZXOVREdTRkSlZIVUxVWUg5Z2tESFQxS1Vicnp3WFpJVzNXZVJhSFgxZk5TanBPR2VMdC1NejVMOWxpdmRzeUpiQkZlYmh4Qk50Vlc1elVneHk1WXozU2YtU2s?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-22",
+     "title": "Saham PACK Anjlok ke ARB Usai Umumkan Rights Issue",
+     "source": "cwibc.co.id",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aWGxob1FISWRzOThxUEY0TVoxY3RWY0NHeDd5RXk5THB4ZjZUSXFxaVlEZGRjTFZkY1ZLdEtHVlNUMlVEMC1DakdCelp0MXlnMXBXSzJxWW1DcEpnclRCVU9PNXU?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-22",
+     "title": "PACK Bidik Dana Rp8,17 Triliun Lewat Rights Issue",
+     "source": "cwibc.co.id",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PNEk4TXZJOXZabEpJR1R2aE5ZR3MyZGFFakR0QlowTGh2azZuVDB3R2lIVmFybTZER2txckQzT2t0eU5PQVA4ZW84Yk55Q2RBV1dwTldiSUJOdDBMVW5j?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
@@ -24004,7 +24004,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -74.4,
+    "score": -74.0,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -24068,7 +24068,7 @@
     "signal": "STRONG SELL"
    },
    "medium": {
-    "score": -80.1,
+    "score": -79.7,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -24100,7 +24100,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -81.5,
+    "score": -81.2,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -25543,17 +25543,17 @@
     }
    },
    "google": {
-    "ok": 85,
-    "fail": 8,
-    "items": 8442,
+    "ok": 90,
+    "fail": 3,
+    "items": 8944,
     "errors": {
-     "HTTP 429": 8
+     "HTTP 429": 3
     }
    },
    "skipped_budget": 0,
-   "recent_items": 748,
+   "recent_items": 793,
    "stocks_flagged": 3,
-   "seconds": 88
+   "seconds": 84
   },
   "items": {
    "DSSA": [
@@ -25643,29 +25643,29 @@
     },
     {
      "date": "2026-12-22",
-     "title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi & Bayar Utang",
-     "source": "CNBC Indonesia",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa283V0lCS1RPU3ZoVmxZUWhTN1o2ZkdfT09RMHJ3UlpzZDhHLW9yY29jcVloWkV1ZjM2ZzI2R0xJRURORndydkN4SGU0Q215cU54NGlLaXhWc3pPajVFR000ejlPUTBoSGhWemdCLU9jV2tqSzZDOGZRQlRDRmtRWmt5YTlfNVVpdGw0WjJQWkQ5YTNscGlKRWRycDdCMU8yM0xtdm8taTc3TVRkWEZnM0hmTEtkSGNtdm16cWJNMDlnb20xcnFoSdIBzgFBVV95cUxNYjQyd2I3RzZfLVlveXJ6cXBPeEtzZGxOWW5Qbm5fUk43SXRVTmx4TmltRVBkVnF4VXVNUVZQdFVTdVhHWmJIcjF3ODZmUE9ZXzhEME9SWWdRV3NicUExOEkwcmRxUzEtdzdDOHAyRmsySjlGMS1xMFp5QmJNQTc1RnM5d1puSHNLcWdMd1Q1ODNDRFo4MENfcXJRRm9EdWpNelp6SEJiWkhYNWFOdmNLc3d6X0VuTmlSM3VheTFNczBSeXl2SllKbmFCU2JFQQ?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-22",
-     "title": "Rights Issue Kongsi Haji Isam (PACK) di Harga Rp150 per Saham",
-     "source": "Bloomberg Technoz",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU2MwMnFPdkpvbEVsUS12WE8xQmZGbWtmM0htU1Zvb0pIWG4yelRRYU12d21jQm9UYmlrTExRNnZQMllqNEpPR0tvQ3lyeUgtZG10blRCUDBXbURpZmtDM3lScEltRTFBcWRkaTNfX0luWWNScW5yLVFTNFk4cktUZGxMeXpLRldZRkJzNFpTZ3NWenZwTXJxYklOTUtkaXE0Y1lpVlJVdXVtd3d3NGQ4dg?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    },
-    {
-     "date": "2026-12-22",
      "title": "Abadi Nusantara (PACK) Bakal Gelar Rights Issue, Cermati Prospek serta Risikonya",
      "source": "kontan.co.id",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZkh5TVpzUEdjX0NBZzFOSFZFdlRTWlNsLUhJTHBTZllBbTNxemd5aGdUTmt6ZnEyR2xZa3EteWY5emI1aWVGT1Z1ZmtXamY0dThfOGpVTTgzRXMwbG5RRFBFMm9iWXBlNHdyU1R6WjI3ZUd1a1FnNDlZdVBiOUhuUGw0bWNTY3hlY3E2VUZQVm44SGNWU2o1XzE0aDB0VnF0bXYxRHVhajc2Tm50alphRDltc9IBqwFBVV95cUxPTm1ldjFrdThETHVnYTNvaWY3M3EzOXRaVUNpMmM4QU1pcEdJSld2NjFGclVXelVELWtjbk1xN0tDVVNoakxXeW5PZjk0UTN5SGZXOVREdTRkSlZIVUxVWUg5Z2tESFQxS1Vicnp3WFpJVzNXZVJhSFgxZk5TanBPR2VMdC1NejVMOWxpdmRzeUpiQkZlYmh4Qk50Vlc1elVneHk1WXozU2YtU2s?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-22",
+     "title": "Saham PACK Anjlok ke ARB Usai Umumkan Rights Issue",
+     "source": "cwibc.co.id",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aWGxob1FISWRzOThxUEY0TVoxY3RWY0NHeDd5RXk5THB4ZjZUSXFxaVlEZGRjTFZkY1ZLdEtHVlNUMlVEMC1DakdCelp0MXlnMXBXSzJxWW1DcEpnclRCVU9PNXU?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    },
+    {
+     "date": "2026-12-22",
+     "title": "PACK Bidik Dana Rp8,17 Triliun Lewat Rights Issue",
+     "source": "cwibc.co.id",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PNEk4TXZJOXZabEpJR1R2aE5ZR3MyZGFFakR0QlowTGh2azZuVDB3R2lIVmFybTZER2txckQzT2t0eU5PQVA4ZW84Yk55Q2RBV1dwTldiSUJOdDBMVW5j?oc=5",
      "categories": [
       "Right issue (dilusi)"
      ],
