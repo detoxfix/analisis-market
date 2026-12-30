@@ -2377,17 +2377,17 @@
   "sector": "Consumer Cyclical",
   "industry": "Leisure",
   "pe": null,
-  "pb": 664.4566,
+  "pb": 714.9034,
   "roe": -1.71367,
   "der": null,
   "div_yield_raw": 0.0,
-  "eps_ttm": -83.12,
+  "eps_ttm": -83.11,
   "bvps": 6.938,
   "fin_currency": "IDR",
   "v": 3,
   "eps_growth": null,
   "rev_growth": -0.827,
   "shares": 1293916404.0,
-  "ts": "2026-12-23T17:31:21"
+  "ts": "2026-12-30T21:42:52"
  }
 }
