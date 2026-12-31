@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01 00:59",
+ "generated_at": "2027-01-01 03:39",
  "as_of": "2026-12-30",
  "demo": false,
  "data_status": {
@@ -24795,17 +24795,14 @@
     }
    },
    "google": {
-    "ok": 76,
-    "fail": 15,
-    "items": 7533,
-    "errors": {
-     "HTTP 429": 15
-    }
+    "ok": 91,
+    "fail": 0,
+    "items": 9032
    },
    "skipped_budget": 0,
-   "recent_items": 674,
+   "recent_items": 839,
    "stocks_flagged": 2,
-   "seconds": 82
+   "seconds": 91
   },
   "items": {
    "DSSA": [
