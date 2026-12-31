@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31 10:47",
+ "generated_at": "2027-01-01 00:59",
  "as_of": "2026-12-30",
  "demo": false,
  "data_status": {
@@ -4452,18 +4452,7 @@
       "IHSG di bawah EMA20 (pasar lemah)"
      ],
      "risks": [],
-     "news": [
-      {
-       "date": "2026-12-25",
-       "title": "BSI (BRIS) Siapkan Rights Issue Maksimal 6,8 Miliar Saham",
-       "source": "TradingView",
-       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02aUpsOXo3RDVHQUU4N1NBTzAyczZtNU8xS2c3Vlh4OE1LY09DQWcyalVnRG9Ic0lvQ3dnRFRxMmx0VGx5aWxCSWo3aTBicUpNUUthZWNmTE9fSGs1SlI0X2FXS011Zw?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      }
-     ],
+     "news": null,
      "foreign_5d": 82485950000.0,
      "foreign_20d": 55995003000.0,
      "foreign_20d_pct": 0.022438,
@@ -6854,9 +6843,9 @@
       },
       {
        "date": "2026-12-31",
-       "title": "21 Orang Ditetapkan Tersangka Kasus Penipuan Reksa Dana MPAM dan Manipulasi Saham DSSA",
-       "source": "",
-       "link": "https://www.idxchannel.com/news/21-orang-ditetapkan-tersangka-kasus-penipuan-reksa-dana-mpam-dan-manipulasi-saham-dssa",
+       "title": "DPO! 3 Tersangka Manipulasi Saham DSSA Masih Diburu Polisi",
+       "source": "Validnews.id",
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdFMtNEtwa1ZYbU15c2xLTTBMclItMDhGc09PU20yVHdHUWgtUmdCTGNYei1qUkpPYnZ0TG9jcUlCOG9TNXFsYnpRZkpzV3JiM1NJQTFuRmJvZWpIQWpVaHRJSnVQRHZvVGJ0SmFpMUpQRTZKZ0c1NXZFQ3ZlZzNQR1FTU0N4NlVGOVhaZFI1SzVxN1NfN2g5VjEwaHU5NU5ZbW5Wd0t5NnVnM0E?oc=5",
        "categories": [
         "Kasus hukum"
        ],
@@ -6864,9 +6853,9 @@
       },
       {
        "date": "2026-12-31",
-       "title": "Inilah 18 Tersangka Kasus Saham DSSA dan Minna Padi",
-       "source": "KalderaNews",
-       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUDZ2d05hV3dZdm13REp1TGxuVTlOdmNyQ3J2Qm5acHpyOUQxQWFLczVDdm9MUFJiQ2V0QXIyYzZtMDVjRHNqZXpyelRIWkpMb2FJSGNra1BfVy1LaUFCR0c4YXJKazBhUDc4Wl93SnNUb1pTN1hxSUF4cGZiVzBtQ0JnVkVJZDJzUnphdlVwWGVIdw?oc=5",
+       "title": "18 Orang Jadi Tersangka Dugaan Manipulasi Saham DSSA, 22 Rekening Terlibat Transaksi Semu",
+       "source": "CATRAWARTA",
+       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMHNscTBlaFctQUZWNEstc3dCMVhKaUpyc3M5YjdrZXZPMnMwQWN0S1FKYlpBRGF2UkpDUEV4cUswdGJobHRnV1lrQ0tIMUN0dWtWNVI0NXlQeExHTnlRZFdqVjhVcmZVUHRwbG1ZVnprMlBqd3V1TlRHbkpSRHBwSE9FUW54djZXTERHRXhmbFdrMlFJM1ZuSXR0QkRaVTlpakJiLXNlaUJ6RDVyekYwbHU5ZWh5a3A2aHd5bGF5OA?oc=5",
        "categories": [
         "Kasus hukum"
        ],
@@ -11453,9 +11442,9 @@
       },
       {
        "date": "2026-12-31",
-       "title": "21 Orang Ditetapkan Tersangka Kasus Penipuan Reksa Dana MPAM dan Manipulasi Saham DSSA",
-       "source": "",
-       "link": "https://www.idxchannel.com/news/21-orang-ditetapkan-tersangka-kasus-penipuan-reksa-dana-mpam-dan-manipulasi-saham-dssa",
+       "title": "DPO! 3 Tersangka Manipulasi Saham DSSA Masih Diburu Polisi",
+       "source": "Validnews.id",
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdFMtNEtwa1ZYbU15c2xLTTBMclItMDhGc09PU20yVHdHUWgtUmdCTGNYei1qUkpPYnZ0TG9jcUlCOG9TNXFsYnpRZkpzV3JiM1NJQTFuRmJvZWpIQWpVaHRJSnVQRHZvVGJ0SmFpMUpQRTZKZ0c1NXZFQ3ZlZzNQR1FTU0N4NlVGOVhaZFI1SzVxN1NfN2g5VjEwaHU5NU5ZbW5Wd0t5NnVnM0E?oc=5",
        "categories": [
         "Kasus hukum"
        ],
@@ -11463,9 +11452,9 @@
       },
       {
        "date": "2026-12-31",
-       "title": "Inilah 18 Tersangka Kasus Saham DSSA dan Minna Padi",
-       "source": "KalderaNews",
-       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUDZ2d05hV3dZdm13REp1TGxuVTlOdmNyQ3J2Qm5acHpyOUQxQWFLczVDdm9MUFJiQ2V0QXIyYzZtMDVjRHNqZXpyelRIWkpMb2FJSGNra1BfVy1LaUFCR0c4YXJKazBhUDc4Wl93SnNUb1pTN1hxSUF4cGZiVzBtQ0JnVkVJZDJzUnphdlVwWGVIdw?oc=5",
+       "title": "18 Orang Jadi Tersangka Dugaan Manipulasi Saham DSSA, 22 Rekening Terlibat Transaksi Semu",
+       "source": "CATRAWARTA",
+       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMHNscTBlaFctQUZWNEstc3dCMVhKaUpyc3M5YjdrZXZPMnMwQWN0S1FKYlpBRGF2UkpDUEV4cUswdGJobHRnV1lrQ0tIMUN0dWtWNVI0NXlQeExHTnlRZFdqVjhVcmZVUHRwbG1ZVnprMlBqd3V1TlRHbkpSRHBwSE9FUW54djZXTERHRXhmbFdrMlFJM1ZuSXR0QkRaVTlpakJiLXNlaUJ6RDVyekYwbHU5ZWh5a3A2aHd5bGF5OA?oc=5",
        "categories": [
         "Kasus hukum"
        ],
@@ -13741,18 +13730,7 @@
       "Momentum 3 bulan -25.4%"
      ],
      "risks": [],
-     "news": [
-      {
-       "date": "2026-12-25",
-       "title": "BSI (BRIS) Siapkan Rights Issue Maksimal 6,8 Miliar Saham",
-       "source": "TradingView",
-       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02aUpsOXo3RDVHQUU4N1NBTzAyczZtNU8xS2c3Vlh4OE1LY09DQWcyalVnRG9Ic0lvQ3dnRFRxMmx0VGx5aWxCSWo3aTBicUpNUUthZWNmTE9fSGs1SlI0X2FXS011Zw?oc=5",
-       "categories": [
-        "Right issue (dilusi)"
-       ],
-       "severity": "sedang"
-      }
-     ],
+     "news": null,
      "foreign_5d": 82485950000.0,
      "foreign_20d": 55995003000.0,
      "foreign_20d_pct": 0.022438,
@@ -19662,9 +19640,9 @@
       },
       {
        "date": "2026-12-31",
-       "title": "21 Orang Ditetapkan Tersangka Kasus Penipuan Reksa Dana MPAM dan Manipulasi Saham DSSA",
-       "source": "",
-       "link": "https://www.idxchannel.com/news/21-orang-ditetapkan-tersangka-kasus-penipuan-reksa-dana-mpam-dan-manipulasi-saham-dssa",
+       "title": "DPO! 3 Tersangka Manipulasi Saham DSSA Masih Diburu Polisi",
+       "source": "Validnews.id",
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdFMtNEtwa1ZYbU15c2xLTTBMclItMDhGc09PU20yVHdHUWgtUmdCTGNYei1qUkpPYnZ0TG9jcUlCOG9TNXFsYnpRZkpzV3JiM1NJQTFuRmJvZWpIQWpVaHRJSnVQRHZvVGJ0SmFpMUpQRTZKZ0c1NXZFQ3ZlZzNQR1FTU0N4NlVGOVhaZFI1SzVxN1NfN2g5VjEwaHU5NU5ZbW5Wd0t5NnVnM0E?oc=5",
        "categories": [
         "Kasus hukum"
        ],
@@ -19672,9 +19650,9 @@
       },
       {
        "date": "2026-12-31",
-       "title": "Inilah 18 Tersangka Kasus Saham DSSA dan Minna Padi",
-       "source": "KalderaNews",
-       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUDZ2d05hV3dZdm13REp1TGxuVTlOdmNyQ3J2Qm5acHpyOUQxQWFLczVDdm9MUFJiQ2V0QXIyYzZtMDVjRHNqZXpyelRIWkpMb2FJSGNra1BfVy1LaUFCR0c4YXJKazBhUDc4Wl93SnNUb1pTN1hxSUF4cGZiVzBtQ0JnVkVJZDJzUnphdlVwWGVIdw?oc=5",
+       "title": "18 Orang Jadi Tersangka Dugaan Manipulasi Saham DSSA, 22 Rekening Terlibat Transaksi Semu",
+       "source": "CATRAWARTA",
+       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMHNscTBlaFctQUZWNEstc3dCMVhKaUpyc3M5YjdrZXZPMnMwQWN0S1FKYlpBRGF2UkpDUEV4cUswdGJobHRnV1lrQ0tIMUN0dWtWNVI0NXlQeExHTnlRZFdqVjhVcmZVUHRwbG1ZVnprMlBqd3V1TlRHbkpSRHBwSE9FUW54djZXTERHRXhmbFdrMlFJM1ZuSXR0QkRaVTlpakJiLXNlaUJ6RDVyekYwbHU5ZWh5a3A2aHd5bGF5OA?oc=5",
        "categories": [
         "Kasus hukum"
        ],
@@ -20914,9 +20892,9 @@
     },
     {
      "date": "2026-12-31",
-     "title": "21 Orang Ditetapkan Tersangka Kasus Penipuan Reksa Dana MPAM dan Manipulasi Saham DSSA",
-     "source": "",
-     "link": "https://www.idxchannel.com/news/21-orang-ditetapkan-tersangka-kasus-penipuan-reksa-dana-mpam-dan-manipulasi-saham-dssa",
+     "title": "DPO! 3 Tersangka Manipulasi Saham DSSA Masih Diburu Polisi",
+     "source": "Validnews.id",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdFMtNEtwa1ZYbU15c2xLTTBMclItMDhGc09PU20yVHdHUWgtUmdCTGNYei1qUkpPYnZ0TG9jcUlCOG9TNXFsYnpRZkpzV3JiM1NJQTFuRmJvZWpIQWpVaHRJSnVQRHZvVGJ0SmFpMUpQRTZKZ0c1NXZFQ3ZlZzNQR1FTU0N4NlVGOVhaZFI1SzVxN1NfN2g5VjEwaHU5NU5ZbW5Wd0t5NnVnM0E?oc=5",
      "categories": [
       "Kasus hukum"
      ],
@@ -20924,9 +20902,9 @@
     },
     {
      "date": "2026-12-31",
-     "title": "Inilah 18 Tersangka Kasus Saham DSSA dan Minna Padi",
-     "source": "KalderaNews",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUDZ2d05hV3dZdm13REp1TGxuVTlOdmNyQ3J2Qm5acHpyOUQxQWFLczVDdm9MUFJiQ2V0QXIyYzZtMDVjRHNqZXpyelRIWkpMb2FJSGNra1BfVy1LaUFCR0c4YXJKazBhUDc4Wl93SnNUb1pTN1hxSUF4cGZiVzBtQ0JnVkVJZDJzUnphdlVwWGVIdw?oc=5",
+     "title": "18 Orang Jadi Tersangka Dugaan Manipulasi Saham DSSA, 22 Rekening Terlibat Transaksi Semu",
+     "source": "CATRAWARTA",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMHNscTBlaFctQUZWNEstc3dCMVhKaUpyc3M5YjdrZXZPMnMwQWN0S1FKYlpBRGF2UkpDUEV4cUswdGJobHRnV1lrQ0tIMUN0dWtWNVI0NXlQeExHTnlRZFdqVjhVcmZVUHRwbG1ZVnprMlBqd3V1TlRHbkpSRHBwSE9FUW54djZXTERHRXhmbFdrMlFJM1ZuSXR0QkRaVTlpakJiLXNlaUJ6RDVyekYwbHU5ZWh5a3A2aHd5bGF5OA?oc=5",
      "categories": [
       "Kasus hukum"
      ],
@@ -21294,18 +21272,7 @@
    "pb": 0.913723,
    "roe": 0.15801,
    "div_yield": 0.0312,
-   "news": [
-    {
-     "date": "2026-12-25",
-     "title": "BSI (BRIS) Siapkan Rights Issue Maksimal 6,8 Miliar Saham",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02aUpsOXo3RDVHQUU4N1NBTzAyczZtNU8xS2c3Vlh4OE1LY09DQWcyalVnRG9Ic0lvQ3dnRFRxMmx0VGx5aWxCSWo3aTBicUpNUUthZWNmTE9fSGs1SlI0X2FXS011Zw?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
-    }
-   ],
+   "news": null,
    "foreign_5d": 82485950000.0,
    "foreign_20d": 55995003000.0,
    "foreign_20d_pct": 0.022438,
@@ -24828,17 +24795,17 @@
     }
    },
    "google": {
-    "ok": 89,
-    "fail": 2,
-    "items": 8832,
+    "ok": 76,
+    "fail": 15,
+    "items": 7533,
     "errors": {
-     "HTTP 429": 2
+     "HTTP 429": 15
     }
    },
    "skipped_budget": 0,
-   "recent_items": 834,
-   "stocks_flagged": 3,
-   "seconds": 79
+   "recent_items": 674,
+   "stocks_flagged": 2,
+   "seconds": 82
   },
   "items": {
    "DSSA": [
@@ -24864,9 +24831,9 @@
     },
     {
      "date": "2026-12-31",
-     "title": "21 Orang Ditetapkan Tersangka Kasus Penipuan Reksa Dana MPAM dan Manipulasi Saham DSSA",
-     "source": "",
-     "link": "https://www.idxchannel.com/news/21-orang-ditetapkan-tersangka-kasus-penipuan-reksa-dana-mpam-dan-manipulasi-saham-dssa",
+     "title": "DPO! 3 Tersangka Manipulasi Saham DSSA Masih Diburu Polisi",
+     "source": "Validnews.id",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdFMtNEtwa1ZYbU15c2xLTTBMclItMDhGc09PU20yVHdHUWgtUmdCTGNYei1qUkpPYnZ0TG9jcUlCOG9TNXFsYnpRZkpzV3JiM1NJQTFuRmJvZWpIQWpVaHRJSnVQRHZvVGJ0SmFpMUpQRTZKZ0c1NXZFQ3ZlZzNQR1FTU0N4NlVGOVhaZFI1SzVxN1NfN2g5VjEwaHU5NU5ZbW5Wd0t5NnVnM0E?oc=5",
      "categories": [
       "Kasus hukum"
      ],
@@ -24874,9 +24841,9 @@
     },
     {
      "date": "2026-12-31",
-     "title": "Inilah 18 Tersangka Kasus Saham DSSA dan Minna Padi",
-     "source": "KalderaNews",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUDZ2d05hV3dZdm13REp1TGxuVTlOdmNyQ3J2Qm5acHpyOUQxQWFLczVDdm9MUFJiQ2V0QXIyYzZtMDVjRHNqZXpyelRIWkpMb2FJSGNra1BfVy1LaUFCR0c4YXJKazBhUDc4Wl93SnNUb1pTN1hxSUF4cGZiVzBtQ0JnVkVJZDJzUnphdlVwWGVIdw?oc=5",
+     "title": "18 Orang Jadi Tersangka Dugaan Manipulasi Saham DSSA, 22 Rekening Terlibat Transaksi Semu",
+     "source": "CATRAWARTA",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMHNscTBlaFctQUZWNEstc3dCMVhKaUpyc3M5YjdrZXZPMnMwQWN0S1FKYlpBRGF2UkpDUEV4cUswdGJobHRnV1lrQ0tIMUN0dWtWNVI0NXlQeExHTnlRZFdqVjhVcmZVUHRwbG1ZVnprMlBqd3V1TlRHbkpSRHBwSE9FUW54djZXTERHRXhmbFdrMlFJM1ZuSXR0QkRaVTlpakJiLXNlaUJ6RDVyekYwbHU5ZWh5a3A2aHd5bGF5OA?oc=5",
      "categories": [
       "Kasus hukum"
      ],
@@ -24891,18 +24858,6 @@
       "Kasus hukum"
      ],
      "severity": "tinggi"
-    }
-   ],
-   "BRIS": [
-    {
-     "date": "2026-12-25",
-     "title": "BSI (BRIS) Siapkan Rights Issue Maksimal 6,8 Miliar Saham",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02aUpsOXo3RDVHQUU4N1NBTzAyczZtNU8xS2c3Vlh4OE1LY09DQWcyalVnRG9Ic0lvQ3dnRFRxMmx0VGx5aWxCSWo3aTBicUpNUUthZWNmTE9fSGs1SlI0X2FXS011Zw?oc=5",
-     "categories": [
-      "Right issue (dilusi)"
-     ],
-     "severity": "sedang"
     }
    ],
    "PACK": [
