@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31 04:41",
+ "generated_at": "2026-12-31 10:47",
  "as_of": "2026-12-30",
  "demo": false,
  "data_status": {
@@ -31,18 +31,12 @@
   }
  },
  "market": {
-  "bench": 5120.603027,
-  "bench_chg": -0.010294,
+  "bench": 5151.48877,
+  "bench_chg": 0.006032,
   "regime": "Bearish",
   "universe": 91,
   "scanned": 868,
   "series": [
-   [
-    "2026-06-25",
-    5999.04,
-    6653.7,
-    7805.93
-   ],
    [
     "2026-06-26",
     5896.13,
@@ -816,6 +810,12 @@
     5120.6,
     5219.19,
     6195.76
+   ],
+   [
+    "2026-12-30",
+    5151.49,
+    5222.29,
+    6181.43
    ]
   ],
   "above_sma50": false,
@@ -4452,7 +4452,18 @@
       "IHSG di bawah EMA20 (pasar lemah)"
      ],
      "risks": [],
-     "news": null,
+     "news": [
+      {
+       "date": "2026-12-25",
+       "title": "BSI (BRIS) Siapkan Rights Issue Maksimal 6,8 Miliar Saham",
+       "source": "TradingView",
+       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02aUpsOXo3RDVHQUU4N1NBTzAyczZtNU8xS2c3Vlh4OE1LY09DQWcyalVnRG9Ic0lvQ3dnRFRxMmx0VGx5aWxCSWo3aTBicUpNUUthZWNmTE9fSGs1SlI0X2FXS011Zw?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      }
+     ],
      "foreign_5d": 82485950000.0,
      "foreign_20d": 55995003000.0,
      "foreign_20d_pct": 0.022438,
@@ -6823,49 +6834,49 @@
      "news": [
       {
        "date": "2026-12-31",
-       "title": "18 Orang Jadi Tersangka Kasus Manipulasi Saham DSSA, 3 Orang Masih Buron",
-       "source": "BicaraIndonesia.net",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ0NJVW1zd1BDOE9KWENaVGNYT2xoeEdGTHpHNFI5VndnMHJZVW1KamtCNUVvZ1pubEd4R3EzYUtXeXBkbVFudnBIUERpYXhQdzY5dW9qVC1KVmdubTVqVlRjWTZzMEZJVzJyVWotalhWRWMyMlU2V09WQTRrbk5EOTdRT1BxeS14blhlcFhHbHl5QVBTUjloQmpicEdFNGdfZXAyM0hZVQ?oc=5",
+       "title": "Terkuak! Ini Peran Dirut Supra Sekuritas di Kasus Goreng Saham DSSA",
+       "source": "",
+       "link": "https://www.cnbcindonesia.com/market/20261231081918-17-798620/terkuak-ini-peran-dirut-supra-sekuritas-di-kasus-goreng-saham-dssa",
        "categories": [
         "Kasus hukum"
        ],
        "severity": "tinggi"
       },
       {
-       "date": "2026-12-30",
-       "title": "Bareskrim Masih Kejar 3 DPO Kasus Goreng Saham DSSA",
+       "date": "2026-12-31",
+       "title": "Kronologi Terbongkarnya Kasus DSSA dan MPAM hingga Penetapan Tersangka",
        "source": "",
-       "link": "https://www.cnbcindonesia.com/market/20261230181637-17-798555/bareskrim-masih-kejar-3-dpo-kasus-goreng-saham-dssa",
+       "link": "https://www.cnbcindonesia.com/market/20261231075046-17-798606/kronologi-terbongkarnya-kasus-dssa-dan-mpam-hingga-penetapan-tersangka",
        "categories": [
         "Kasus hukum"
        ],
        "severity": "tinggi"
       },
       {
-       "date": "2026-12-30",
-       "title": "Potret Tumpukan Uang Kasus Manipulasi Saham DSSA dan Minna Padi AM",
+       "date": "2026-12-31",
+       "title": "21 Orang Ditetapkan Tersangka Kasus Penipuan Reksa Dana MPAM dan Manipulasi Saham DSSA",
        "source": "",
-       "link": "https://www.cnbcindonesia.com/market/20261230170401-18-798523/potret-tumpukan-uang-kasus-manipulasi-saham-dssa-minna-padi-am",
+       "link": "https://www.idxchannel.com/news/21-orang-ditetapkan-tersangka-kasus-penipuan-reksa-dana-mpam-dan-manipulasi-saham-dssa",
        "categories": [
         "Kasus hukum"
        ],
        "severity": "tinggi"
       },
       {
-       "date": "2026-12-30",
-       "title": "Video: Bareskrim Umumkan 18 Tersangka Dugaan Manipulasi Saham DSSA",
-       "source": "",
-       "link": "https://www.cnbcindonesia.com/market/20261230153758-19-798491/video-bareskrim-umumkan-18-tersangka-dugaan-manipulasi-saham-dssa",
+       "date": "2026-12-31",
+       "title": "Inilah 18 Tersangka Kasus Saham DSSA dan Minna Padi",
+       "source": "KalderaNews",
+       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUDZ2d05hV3dZdm13REp1TGxuVTlOdmNyQ3J2Qm5acHpyOUQxQWFLczVDdm9MUFJiQ2V0QXIyYzZtMDVjRHNqZXpyelRIWkpMb2FJSGNra1BfVy1LaUFCR0c4YXJKazBhUDc4Wl93SnNUb1pTN1hxSUF4cGZiVzBtQ0JnVkVJZDJzUnphdlVwWGVIdw?oc=5",
        "categories": [
         "Kasus hukum"
        ],
        "severity": "tinggi"
       },
       {
-       "date": "2026-12-30",
-       "title": "Direktur Utama Supra Sekuritas Jadi Tersangka Manipulasi Saham DSSA",
-       "source": "",
-       "link": "https://www.cnbcindonesia.com/market/20261230150705-17-798483/direktur-utama-supra-sekuritas-jadi-tersangka-manipulasi-saham-dssa",
+       "date": "2026-12-31",
+       "title": "Daftar 18 Tersangka Kasus Manipulasi Saham DSSA, 3 Masih DPO",
+       "source": "Bloomberg Technoz",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY0Nvam5BcENxNDFwZGV0dmNMS0w0RDUwTUo4c3pVYkxGcXNnazZMN3RQdktuQXpGYXZnek5xcEZYMko5SVNYemdBeDFjb295SktzS3lpWlJ0a3dYVXhyX3Jrd2dkeHBQaXIybDZfUWMtVTFxdmo4eExvNThtQlA2QklvejRmaDZCREFmajlzSG5DSkhIbHp6dE5fTGhYVUt1UmtCQjJRcHZpMmQyZDhZUQ?oc=5",
        "categories": [
         "Kasus hukum"
        ],
@@ -8536,7 +8547,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "SMA50 > SMA100 & SMA50 menanjak (uptrend menengah)",
-      "Outperform IHSG +18.7% (3 bulan)"
+      "Outperform IHSG +18.2% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -8646,7 +8657,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 23: tren naik kuat",
-      "Outperform IHSG +14.9% (3 bulan)"
+      "Outperform IHSG +14.4% (3 bulan)"
      ],
      "risks": [
       "Momentum 3 bulan -1.4%"
@@ -8758,7 +8769,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "SMA50 > SMA100 & SMA50 menanjak (uptrend menengah)",
-      "Outperform IHSG +27.7% (3 bulan)"
+      "Outperform IHSG +27.2% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -8868,7 +8879,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 20: tren naik kuat",
-      "Outperform IHSG +26.8% (3 bulan)"
+      "Outperform IHSG +26.3% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -8977,7 +8988,7 @@
      "atr_pct": 0.032269,
      "reasons": [
       "Harga di atas SMA50",
-      "Outperform IHSG +25.9% (3 bulan)",
+      "Outperform IHSG +25.4% (3 bulan)",
       "MACD di atas sinyal & di atas nol"
      ],
      "risks": [],
@@ -9198,7 +9209,7 @@
      "reasons": [
       "Harga di atas SMA50",
       "ADX 20: tren naik kuat",
-      "Outperform IHSG +18.5% (3 bulan)"
+      "Outperform IHSG +18.0% (3 bulan)"
      ],
      "risks": [],
      "news": null,
@@ -9307,7 +9318,7 @@
      "atr_pct": 0.063074,
      "reasons": [
       "Harga di atas SMA50",
-      "Outperform IHSG +16.7% (3 bulan)",
+      "Outperform IHSG +16.1% (3 bulan)",
       "MACD di atas sinyal & di atas nol"
      ],
      "risks": [],
@@ -9417,7 +9428,7 @@
      "atr_pct": 0.020052,
      "reasons": [
       "Harga di atas SMA50",
-      "Outperform IHSG +14.9% (3 bulan)",
+      "Outperform IHSG +14.3% (3 bulan)",
       "MACD di atas sinyal & di atas nol"
      ],
      "risks": [
@@ -9529,7 +9540,7 @@
      "atr_pct": 0.026587,
      "reasons": [
       "Harga di atas SMA50",
-      "Outperform IHSG +24.2% (3 bulan)",
+      "Outperform IHSG +23.7% (3 bulan)",
       "RSI 52 di rezim bullish"
      ],
      "risks": [],
@@ -9639,7 +9650,7 @@
      "atr_pct": 0.024934,
      "reasons": [
       "Harga di atas SMA50",
-      "Outperform IHSG +22.5% (3 bulan)",
+      "Outperform IHSG +22.0% (3 bulan)",
       "RSI 51 di rezim bullish"
      ],
      "risks": [],
@@ -9749,7 +9760,7 @@
      "atr_pct": 0.033269,
      "reasons": [
       "Harga di atas SMA50",
-      "Outperform IHSG +19.6% (3 bulan)",
+      "Outperform IHSG +19.1% (3 bulan)",
       "RSI 50 di rezim bullish"
      ],
      "risks": [],
@@ -9859,7 +9870,7 @@
      "atr_pct": 0.031093,
      "reasons": [
       "Harga di atas SMA50",
-      "Outperform IHSG +14.2% (3 bulan)",
+      "Outperform IHSG +13.7% (3 bulan)",
       "MACD di atas sinyal & di atas nol"
      ],
      "risks": [
@@ -10845,9 +10856,9 @@
      "price": 620.0,
      "chg_1d": -0.015873,
      "mcap": 39121132000000.0,
-     "score": -95.5,
+     "score": -96.3,
      "signal": "STRONG SELL",
-     "confidence": 0.955,
+     "confidence": 0.963,
      "atr_pct": 0.03772,
      "reasons": [
       "Harga di bawah SMA50",
@@ -10939,9 +10950,9 @@
      "price": 1090.0,
      "chg_1d": 0.009259,
      "mcap": 27398492064680.0,
-     "score": -94.2,
+     "score": -94.9,
      "signal": "STRONG SELL",
-     "confidence": 0.942,
+     "confidence": 0.949,
      "atr_pct": 0.041763,
      "reasons": [
       "Harga di bawah SMA50",
@@ -11033,9 +11044,9 @@
      "price": 2500.0,
      "chg_1d": 0.012146,
      "mcap": 60076911812500.0,
-     "score": -93.3,
+     "score": -94.1,
      "signal": "STRONG SELL",
-     "confidence": 0.933,
+     "confidence": 0.941,
      "atr_pct": 0.032059,
      "reasons": [
       "Harga di bawah SMA50",
@@ -11127,9 +11138,9 @@
      "price": 464.0,
      "chg_1d": 0.017544,
      "mcap": 7993316724800.0,
-     "score": -91.6,
+     "score": -92.3,
      "signal": "STRONG SELL",
-     "confidence": 0.916,
+     "confidence": 0.923,
      "atr_pct": 0.035905,
      "reasons": [
       "Harga di bawah SMA50",
@@ -11221,9 +11232,9 @@
      "price": 790.0,
      "chg_1d": 0.0,
      "mcap": 33143860328990.0,
-     "score": -89.0,
+     "score": -89.7,
      "signal": "STRONG SELL",
-     "confidence": 0.89,
+     "confidence": 0.897,
      "atr_pct": 0.036643,
      "reasons": [
       "Harga di bawah SMA50",
@@ -11422,49 +11433,49 @@
      "news": [
       {
        "date": "2026-12-31",
-       "title": "18 Orang Jadi Tersangka Kasus Manipulasi Saham DSSA, 3 Orang Masih Buron",
-       "source": "BicaraIndonesia.net",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ0NJVW1zd1BDOE9KWENaVGNYT2xoeEdGTHpHNFI5VndnMHJZVW1KamtCNUVvZ1pubEd4R3EzYUtXeXBkbVFudnBIUERpYXhQdzY5dW9qVC1KVmdubTVqVlRjWTZzMEZJVzJyVWotalhWRWMyMlU2V09WQTRrbk5EOTdRT1BxeS14blhlcFhHbHl5QVBTUjloQmpicEdFNGdfZXAyM0hZVQ?oc=5",
+       "title": "Terkuak! Ini Peran Dirut Supra Sekuritas di Kasus Goreng Saham DSSA",
+       "source": "",
+       "link": "https://www.cnbcindonesia.com/market/20261231081918-17-798620/terkuak-ini-peran-dirut-supra-sekuritas-di-kasus-goreng-saham-dssa",
        "categories": [
         "Kasus hukum"
        ],
        "severity": "tinggi"
       },
       {
-       "date": "2026-12-30",
-       "title": "Bareskrim Masih Kejar 3 DPO Kasus Goreng Saham DSSA",
+       "date": "2026-12-31",
+       "title": "Kronologi Terbongkarnya Kasus DSSA dan MPAM hingga Penetapan Tersangka",
        "source": "",
-       "link": "https://www.cnbcindonesia.com/market/20261230181637-17-798555/bareskrim-masih-kejar-3-dpo-kasus-goreng-saham-dssa",
+       "link": "https://www.cnbcindonesia.com/market/20261231075046-17-798606/kronologi-terbongkarnya-kasus-dssa-dan-mpam-hingga-penetapan-tersangka",
        "categories": [
         "Kasus hukum"
        ],
        "severity": "tinggi"
       },
       {
-       "date": "2026-12-30",
-       "title": "Potret Tumpukan Uang Kasus Manipulasi Saham DSSA dan Minna Padi AM",
+       "date": "2026-12-31",
+       "title": "21 Orang Ditetapkan Tersangka Kasus Penipuan Reksa Dana MPAM dan Manipulasi Saham DSSA",
        "source": "",
-       "link": "https://www.cnbcindonesia.com/market/20261230170401-18-798523/potret-tumpukan-uang-kasus-manipulasi-saham-dssa-minna-padi-am",
+       "link": "https://www.idxchannel.com/news/21-orang-ditetapkan-tersangka-kasus-penipuan-reksa-dana-mpam-dan-manipulasi-saham-dssa",
        "categories": [
         "Kasus hukum"
        ],
        "severity": "tinggi"
       },
       {
-       "date": "2026-12-30",
-       "title": "Video: Bareskrim Umumkan 18 Tersangka Dugaan Manipulasi Saham DSSA",
-       "source": "",
-       "link": "https://www.cnbcindonesia.com/market/20261230153758-19-798491/video-bareskrim-umumkan-18-tersangka-dugaan-manipulasi-saham-dssa",
+       "date": "2026-12-31",
+       "title": "Inilah 18 Tersangka Kasus Saham DSSA dan Minna Padi",
+       "source": "KalderaNews",
+       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUDZ2d05hV3dZdm13REp1TGxuVTlOdmNyQ3J2Qm5acHpyOUQxQWFLczVDdm9MUFJiQ2V0QXIyYzZtMDVjRHNqZXpyelRIWkpMb2FJSGNra1BfVy1LaUFCR0c4YXJKazBhUDc4Wl93SnNUb1pTN1hxSUF4cGZiVzBtQ0JnVkVJZDJzUnphdlVwWGVIdw?oc=5",
        "categories": [
         "Kasus hukum"
        ],
        "severity": "tinggi"
       },
       {
-       "date": "2026-12-30",
-       "title": "Direktur Utama Supra Sekuritas Jadi Tersangka Manipulasi Saham DSSA",
-       "source": "",
-       "link": "https://www.cnbcindonesia.com/market/20261230150705-17-798483/direktur-utama-supra-sekuritas-jadi-tersangka-manipulasi-saham-dssa",
+       "date": "2026-12-31",
+       "title": "Daftar 18 Tersangka Kasus Manipulasi Saham DSSA, 3 Masih DPO",
+       "source": "Bloomberg Technoz",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY0Nvam5BcENxNDFwZGV0dmNMS0w0RDUwTUo4c3pVYkxGcXNnazZMN3RQdktuQXpGYXZnek5xcEZYMko5SVNYemdBeDFjb295SktzS3lpWlJ0a3dYVXhyX3Jrd2dkeHBQaXIybDZfUWMtVTFxdmo4eExvNThtQlA2QklvejRmaDZCREFmajlzSG5DSkhIbHp6dE5fTGhYVUt1UmtCQjJRcHZpMmQyZDhZUQ?oc=5",
        "categories": [
         "Kasus hukum"
        ],
@@ -12682,9 +12693,9 @@
      "price": 900.0,
      "chg_1d": 0.005587,
      "mcap": 12504689972100.0,
-     "score": -83.8,
+     "score": -84.5,
      "signal": "STRONG SELL",
-     "confidence": 0.838,
+     "confidence": 0.845,
      "atr_pct": 0.029439,
      "reasons": [
       "Harga di bawah SMA50",
@@ -12692,7 +12703,7 @@
       "ADX 26: tren turun kuat"
      ],
      "risks": [
-      "Outperform IHSG +0.8% (3 bulan)"
+      "Outperform IHSG +0.3% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": -9489359000.0,
@@ -12778,9 +12789,9 @@
      "price": 3190.0,
      "chg_1d": -0.042042,
      "mcap": 231333114322640.0,
-     "score": -81.9,
+     "score": -82.6,
      "signal": "STRONG SELL",
-     "confidence": 0.819,
+     "confidence": 0.826,
      "atr_pct": 0.047146,
      "reasons": [
       "Harga di bawah SMA50",
@@ -12872,9 +12883,9 @@
      "price": 1410.0,
      "chg_1d": -0.017422,
      "mcap": 35096005135440.0,
-     "score": -79.9,
+     "score": -80.7,
      "signal": "STRONG SELL",
-     "confidence": 0.799,
+     "confidence": 0.807,
      "atr_pct": 0.025601,
      "reasons": [
       "Harga di bawah SMA50",
@@ -12882,7 +12893,7 @@
       "ADX 27: tren turun kuat"
      ],
      "risks": [
-      "Outperform IHSG +2.6% (3 bulan)"
+      "Outperform IHSG +2.1% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": -2163355500.0,
@@ -13626,9 +13637,9 @@
      "price": 8600.0,
      "chg_1d": 0.017751,
      "mcap": 66967269136000.0,
-     "score": -74.1,
+     "score": -74.9,
      "signal": "STRONG SELL",
-     "confidence": 0.741,
+     "confidence": 0.749,
      "atr_pct": 0.036127,
      "reasons": [
       "Harga di bawah SMA50",
@@ -13720,9 +13731,9 @@
      "price": 1055.0,
      "chg_1d": 0.004762,
      "mcap": 48179610909145.0,
-     "score": -73.7,
+     "score": -74.4,
      "signal": "STRONG SELL",
-     "confidence": 0.737,
+     "confidence": 0.744,
      "atr_pct": 0.03905,
      "reasons": [
       "Harga di bawah SMA50",
@@ -13730,7 +13741,18 @@
       "Momentum 3 bulan -25.4%"
      ],
      "risks": [],
-     "news": null,
+     "news": [
+      {
+       "date": "2026-12-25",
+       "title": "BSI (BRIS) Siapkan Rights Issue Maksimal 6,8 Miliar Saham",
+       "source": "TradingView",
+       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02aUpsOXo3RDVHQUU4N1NBTzAyczZtNU8xS2c3Vlh4OE1LY09DQWcyalVnRG9Ic0lvQ3dnRFRxMmx0VGx5aWxCSWo3aTBicUpNUUthZWNmTE9fSGs1SlI0X2FXS011Zw?oc=5",
+       "categories": [
+        "Right issue (dilusi)"
+       ],
+       "severity": "sedang"
+      }
+     ],
      "foreign_5d": 82485950000.0,
      "foreign_20d": 55995003000.0,
      "foreign_20d_pct": 0.022438,
@@ -13814,9 +13836,9 @@
      "price": 1350.0,
      "chg_1d": -0.007353,
      "mcap": 9114579120150.0,
-     "score": -73.5,
+     "score": -74.2,
      "signal": "STRONG SELL",
-     "confidence": 0.735,
+     "confidence": 0.742,
      "atr_pct": 0.034216,
      "reasons": [
       "Harga di bawah SMA50",
@@ -13824,7 +13846,7 @@
       "ADX 25: tren turun kuat"
      ],
      "risks": [
-      "Outperform IHSG +5.1% (3 bulan)"
+      "Outperform IHSG +4.6% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": 26420342000.0,
@@ -13910,9 +13932,9 @@
      "price": 442.0,
      "chg_1d": 0.004545,
      "mcap": 8192777302710.0,
-     "score": -72.8,
+     "score": -73.5,
      "signal": "STRONG SELL",
-     "confidence": 0.728,
+     "confidence": 0.735,
      "atr_pct": 0.027894,
      "reasons": [
       "Harga di bawah SMA50",
@@ -14004,9 +14026,9 @@
      "price": 474.0,
      "chg_1d": 0.004237,
      "mcap": 7560300000000.0,
-     "score": -70.9,
+     "score": -71.6,
      "signal": "STRONG SELL",
-     "confidence": 0.709,
+     "confidence": 0.716,
      "atr_pct": 0.03714,
      "reasons": [
       "Harga di bawah SMA50",
@@ -14286,9 +14308,9 @@
      "price": 2780.0,
      "chg_1d": 0.010909,
      "mcap": 32027432715000.0,
-     "score": -68.0,
+     "score": -68.7,
      "signal": "STRONG SELL",
-     "confidence": 0.68,
+     "confidence": 0.687,
      "atr_pct": 0.034233,
      "reasons": [
       "Harga di bawah SMA50",
@@ -14296,7 +14318,7 @@
       "MACD di bawah sinyal & di bawah nol"
      ],
      "risks": [
-      "Outperform IHSG +1.3% (3 bulan)"
+      "Outperform IHSG +0.8% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": -3975712000.0,
@@ -14382,9 +14404,9 @@
      "price": 560.0,
      "chg_1d": 0.018182,
      "mcap": 15962240000000.0,
-     "score": -66.8,
+     "score": -67.5,
      "signal": "STRONG SELL",
-     "confidence": 0.668,
+     "confidence": 0.675,
      "atr_pct": 0.043931,
      "reasons": [
       "Harga di bawah SMA50",
@@ -14392,7 +14414,7 @@
       "ADX 23: tren turun kuat"
      ],
      "risks": [
-      "Outperform IHSG +3.8% (3 bulan)"
+      "Outperform IHSG +3.3% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": -1309012000.0,
@@ -14478,9 +14500,9 @@
      "price": 600.0,
      "chg_1d": 0.008403,
      "mcap": 9352145662800.0,
-     "score": -66.3,
+     "score": -67.1,
      "signal": "STRONG SELL",
-     "confidence": 0.663,
+     "confidence": 0.671,
      "atr_pct": 0.047838,
      "reasons": [
       "Harga di bawah SMA50",
@@ -14760,9 +14782,9 @@
      "price": 358.0,
      "chg_1d": -0.005556,
      "mcap": 21157121135698.0,
-     "score": -54.3,
+     "score": -55.1,
      "signal": "SELL",
-     "confidence": 0.543,
+     "confidence": 0.551,
      "atr_pct": 0.034866,
      "reasons": [
       "Harga di bawah SMA50",
@@ -14770,7 +14792,7 @@
       "ADX 20: tren turun kuat"
      ],
      "risks": [
-      "Outperform IHSG +2.8% (3 bulan)"
+      "Outperform IHSG +2.3% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": 694017000.0,
@@ -14856,9 +14878,9 @@
      "price": 152.0,
      "chg_1d": 0.006623,
      "mcap": 7326112887200.0,
-     "score": -49.7,
+     "score": -50.5,
      "signal": "SELL",
-     "confidence": 0.497,
+     "confidence": 0.505,
      "atr_pct": 0.023827,
      "reasons": [
       "Harga di bawah SMA50",
@@ -14866,7 +14888,7 @@
       "MACD di bawah sinyal & di bawah nol"
      ],
      "risks": [
-      "Outperform IHSG +8.6% (3 bulan)"
+      "Outperform IHSG +8.1% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": -7323261200.0,
@@ -14944,102 +14966,6 @@
      ]
     },
     {
-     "ticker": "BBNI.JK",
-     "code": "BBNI",
-     "name": "PT Bank Negara Indonesia (Persero) Tbk",
-     "sector": "Financial Services",
-     "horizon": "medium",
-     "price": 3300.0,
-     "chg_1d": -0.006024,
-     "mcap": 121850321293800.0,
-     "score": -49.6,
-     "signal": "SELL",
-     "confidence": 0.496,
-     "atr_pct": 0.025001,
-     "reasons": [
-      "Harga di bawah SMA50",
-      "Struktur MA menengah melemah",
-      "ADX 28: tren turun kuat"
-     ],
-     "risks": [
-      "Outperform IHSG +11.7% (3 bulan)"
-     ],
-     "news": null,
-     "foreign_5d": -34061648000.0,
-     "foreign_20d": -288049201000.0,
-     "foreign_20d_pct": -0.086427,
-     "foreign_days": 20,
-     "foreign_last": "2026-11-20",
-     "action": "Kurangi 50% posisi",
-     "sell_portion": 0.5,
-     "sell_zone_low": 3300.0,
-     "sell_zone_high": 3340.0,
-     "breakdown_level": 3200.0,
-     "when_sell": "Kurangi saat pantulan ke area jual. Sisa posisi: cut loss bila close di bawah level breakdown. Jangan buka posisi beli baru selama sinyal SELL.",
-     "spark": [
-      3460.0,
-      3440.0,
-      3410.0,
-      3430.0,
-      3380.0,
-      3400.0,
-      3410.0,
-      3410.0,
-      2970.0,
-      2960.0,
-      3220.0,
-      3250.0,
-      3410.0,
-      3420.0,
-      3470.0,
-      3310.0,
-      3350.0,
-      3240.0,
-      3320.0,
-      3290.0,
-      3200.0,
-      3170.0,
-      3320.0,
-      3400.0,
-      3380.0,
-      3400.0,
-      3370.0,
-      3470.0,
-      3530.0,
-      3600.0,
-      3640.0,
-      3570.0,
-      3580.0,
-      3560.0,
-      3540.0,
-      3570.0,
-      3580.0,
-      3580.0,
-      3610.0,
-      3670.0,
-      3690.0,
-      3650.0,
-      3620.0,
-      3640.0,
-      3600.0,
-      3580.0,
-      3550.0,
-      3550.0,
-      3400.0,
-      3380.0,
-      3290.0,
-      3290.0,
-      3200.0,
-      3320.0,
-      3300.0,
-      3300.0,
-      3290.0,
-      3260.0,
-      3320.0,
-      3300.0
-     ]
-    },
-    {
      "ticker": "AKRA.JK",
      "code": "AKRA",
      "name": "PT AKR Corporindo Tbk",
@@ -15048,9 +14974,9 @@
      "price": 1260.0,
      "chg_1d": 0.016129,
      "mcap": 25292577996000.0,
-     "score": -49.5,
+     "score": -50.3,
      "signal": "SELL",
-     "confidence": 0.495,
+     "confidence": 0.503,
      "atr_pct": 0.033123,
      "reasons": [
       "Harga di bawah SMA50",
@@ -15058,8 +14984,7 @@
       "ADX 27: tren turun kuat"
      ],
      "risks": [
-      "RSI 54 di rezim bullish",
-      "Outperform IHSG +0.3% (3 bulan)"
+      "RSI 54 di rezim bullish"
      ],
      "news": null,
      "foreign_5d": 4207806500.0,
@@ -15137,6 +15062,102 @@
      ]
     },
     {
+     "ticker": "BBNI.JK",
+     "code": "BBNI",
+     "name": "PT Bank Negara Indonesia (Persero) Tbk",
+     "sector": "Financial Services",
+     "horizon": "medium",
+     "price": 3300.0,
+     "chg_1d": -0.006024,
+     "mcap": 121850321293800.0,
+     "score": -49.6,
+     "signal": "SELL",
+     "confidence": 0.496,
+     "atr_pct": 0.025001,
+     "reasons": [
+      "Harga di bawah SMA50",
+      "Struktur MA menengah melemah",
+      "ADX 28: tren turun kuat"
+     ],
+     "risks": [
+      "Outperform IHSG +11.2% (3 bulan)"
+     ],
+     "news": null,
+     "foreign_5d": -34061648000.0,
+     "foreign_20d": -288049201000.0,
+     "foreign_20d_pct": -0.086427,
+     "foreign_days": 20,
+     "foreign_last": "2026-11-20",
+     "action": "Kurangi 50% posisi",
+     "sell_portion": 0.5,
+     "sell_zone_low": 3300.0,
+     "sell_zone_high": 3340.0,
+     "breakdown_level": 3200.0,
+     "when_sell": "Kurangi saat pantulan ke area jual. Sisa posisi: cut loss bila close di bawah level breakdown. Jangan buka posisi beli baru selama sinyal SELL.",
+     "spark": [
+      3460.0,
+      3440.0,
+      3410.0,
+      3430.0,
+      3380.0,
+      3400.0,
+      3410.0,
+      3410.0,
+      2970.0,
+      2960.0,
+      3220.0,
+      3250.0,
+      3410.0,
+      3420.0,
+      3470.0,
+      3310.0,
+      3350.0,
+      3240.0,
+      3320.0,
+      3290.0,
+      3200.0,
+      3170.0,
+      3320.0,
+      3400.0,
+      3380.0,
+      3400.0,
+      3370.0,
+      3470.0,
+      3530.0,
+      3600.0,
+      3640.0,
+      3570.0,
+      3580.0,
+      3560.0,
+      3540.0,
+      3570.0,
+      3580.0,
+      3580.0,
+      3610.0,
+      3670.0,
+      3690.0,
+      3650.0,
+      3620.0,
+      3640.0,
+      3600.0,
+      3580.0,
+      3550.0,
+      3550.0,
+      3400.0,
+      3380.0,
+      3290.0,
+      3290.0,
+      3200.0,
+      3320.0,
+      3300.0,
+      3300.0,
+      3290.0,
+      3260.0,
+      3320.0,
+      3300.0
+     ]
+    },
+    {
      "ticker": "LSIP.JK",
      "code": "LSIP",
      "name": "PT Perusahaan Perkebunan London Sumatra Indonesia Tbk",
@@ -15155,7 +15176,7 @@
       "ADX 29: tren turun kuat"
      ],
      "risks": [
-      "Outperform IHSG +12.9% (3 bulan)"
+      "Outperform IHSG +12.4% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": 20088787500.0,
@@ -15337,9 +15358,9 @@
      "price": 1410.0,
      "chg_1d": -0.010526,
      "mcap": 53791500000000.0,
-     "score": -37.8,
+     "score": -38.6,
      "signal": "SELL",
-     "confidence": 0.378,
+     "confidence": 0.386,
      "atr_pct": 0.030558,
      "reasons": [
       "Harga di bawah SMA50",
@@ -15347,7 +15368,7 @@
       "MACD di bawah sinyal & di bawah nol"
      ],
      "risks": [
-      "Outperform IHSG +9.4% (3 bulan)"
+      "Outperform IHSG +8.9% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": -18265282500.0,
@@ -15443,7 +15464,7 @@
       "MACD di bawah sinyal & di bawah nol"
      ],
      "risks": [
-      "Outperform IHSG +11.8% (3 bulan)"
+      "Outperform IHSG +11.3% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": 8695499000.0,
@@ -15539,7 +15560,7 @@
       "MACD di bawah sinyal & di bawah nol"
      ],
      "risks": [
-      "Outperform IHSG +13.1% (3 bulan)"
+      "Outperform IHSG +12.6% (3 bulan)"
      ],
      "news": null,
      "foreign_5d": -41074625000.0,
@@ -19621,49 +19642,49 @@
      "news": [
       {
        "date": "2026-12-31",
-       "title": "18 Orang Jadi Tersangka Kasus Manipulasi Saham DSSA, 3 Orang Masih Buron",
-       "source": "BicaraIndonesia.net",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ0NJVW1zd1BDOE9KWENaVGNYT2xoeEdGTHpHNFI5VndnMHJZVW1KamtCNUVvZ1pubEd4R3EzYUtXeXBkbVFudnBIUERpYXhQdzY5dW9qVC1KVmdubTVqVlRjWTZzMEZJVzJyVWotalhWRWMyMlU2V09WQTRrbk5EOTdRT1BxeS14blhlcFhHbHl5QVBTUjloQmpicEdFNGdfZXAyM0hZVQ?oc=5",
+       "title": "Terkuak! Ini Peran Dirut Supra Sekuritas di Kasus Goreng Saham DSSA",
+       "source": "",
+       "link": "https://www.cnbcindonesia.com/market/20261231081918-17-798620/terkuak-ini-peran-dirut-supra-sekuritas-di-kasus-goreng-saham-dssa",
        "categories": [
         "Kasus hukum"
        ],
        "severity": "tinggi"
       },
       {
-       "date": "2026-12-30",
-       "title": "Bareskrim Masih Kejar 3 DPO Kasus Goreng Saham DSSA",
+       "date": "2026-12-31",
+       "title": "Kronologi Terbongkarnya Kasus DSSA dan MPAM hingga Penetapan Tersangka",
        "source": "",
-       "link": "https://www.cnbcindonesia.com/market/20261230181637-17-798555/bareskrim-masih-kejar-3-dpo-kasus-goreng-saham-dssa",
+       "link": "https://www.cnbcindonesia.com/market/20261231075046-17-798606/kronologi-terbongkarnya-kasus-dssa-dan-mpam-hingga-penetapan-tersangka",
        "categories": [
         "Kasus hukum"
        ],
        "severity": "tinggi"
       },
       {
-       "date": "2026-12-30",
-       "title": "Potret Tumpukan Uang Kasus Manipulasi Saham DSSA dan Minna Padi AM",
+       "date": "2026-12-31",
+       "title": "21 Orang Ditetapkan Tersangka Kasus Penipuan Reksa Dana MPAM dan Manipulasi Saham DSSA",
        "source": "",
-       "link": "https://www.cnbcindonesia.com/market/20261230170401-18-798523/potret-tumpukan-uang-kasus-manipulasi-saham-dssa-minna-padi-am",
+       "link": "https://www.idxchannel.com/news/21-orang-ditetapkan-tersangka-kasus-penipuan-reksa-dana-mpam-dan-manipulasi-saham-dssa",
        "categories": [
         "Kasus hukum"
        ],
        "severity": "tinggi"
       },
       {
-       "date": "2026-12-30",
-       "title": "Video: Bareskrim Umumkan 18 Tersangka Dugaan Manipulasi Saham DSSA",
-       "source": "",
-       "link": "https://www.cnbcindonesia.com/market/20261230153758-19-798491/video-bareskrim-umumkan-18-tersangka-dugaan-manipulasi-saham-dssa",
+       "date": "2026-12-31",
+       "title": "Inilah 18 Tersangka Kasus Saham DSSA dan Minna Padi",
+       "source": "KalderaNews",
+       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUDZ2d05hV3dZdm13REp1TGxuVTlOdmNyQ3J2Qm5acHpyOUQxQWFLczVDdm9MUFJiQ2V0QXIyYzZtMDVjRHNqZXpyelRIWkpMb2FJSGNra1BfVy1LaUFCR0c4YXJKazBhUDc4Wl93SnNUb1pTN1hxSUF4cGZiVzBtQ0JnVkVJZDJzUnphdlVwWGVIdw?oc=5",
        "categories": [
         "Kasus hukum"
        ],
        "severity": "tinggi"
       },
       {
-       "date": "2026-12-30",
-       "title": "Direktur Utama Supra Sekuritas Jadi Tersangka Manipulasi Saham DSSA",
-       "source": "",
-       "link": "https://www.cnbcindonesia.com/market/20261230150705-17-798483/direktur-utama-supra-sekuritas-jadi-tersangka-manipulasi-saham-dssa",
+       "date": "2026-12-31",
+       "title": "Daftar 18 Tersangka Kasus Manipulasi Saham DSSA, 3 Masih DPO",
+       "source": "Bloomberg Technoz",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY0Nvam5BcENxNDFwZGV0dmNMS0w0RDUwTUo4c3pVYkxGcXNnazZMN3RQdktuQXpGYXZnek5xcEZYMko5SVNYemdBeDFjb295SktzS3lpWlJ0a3dYVXhyX3Jrd2dkeHBQaXIybDZfUWMtVTFxdmo4eExvNThtQlA2QklvejRmaDZCREFmajlzSG5DSkhIbHp6dE5fTGhYVUt1UmtCQjJRcHZpMmQyZDhZUQ?oc=5",
        "categories": [
         "Kasus hukum"
        ],
@@ -20721,7 +20742,7 @@
     "signal": "STRONG SELL"
    },
    "medium": {
-    "score": -81.9,
+    "score": -82.6,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -20849,7 +20870,7 @@
     "signal": "STRONG BUY"
    },
    "medium": {
-    "score": -12.7,
+    "score": -13.5,
     "signal": "HOLD"
    },
    "long": {
@@ -20873,49 +20894,49 @@
    "news": [
     {
      "date": "2026-12-31",
-     "title": "18 Orang Jadi Tersangka Kasus Manipulasi Saham DSSA, 3 Orang Masih Buron",
-     "source": "BicaraIndonesia.net",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ0NJVW1zd1BDOE9KWENaVGNYT2xoeEdGTHpHNFI5VndnMHJZVW1KamtCNUVvZ1pubEd4R3EzYUtXeXBkbVFudnBIUERpYXhQdzY5dW9qVC1KVmdubTVqVlRjWTZzMEZJVzJyVWotalhWRWMyMlU2V09WQTRrbk5EOTdRT1BxeS14blhlcFhHbHl5QVBTUjloQmpicEdFNGdfZXAyM0hZVQ?oc=5",
+     "title": "Terkuak! Ini Peran Dirut Supra Sekuritas di Kasus Goreng Saham DSSA",
+     "source": "",
+     "link": "https://www.cnbcindonesia.com/market/20261231081918-17-798620/terkuak-ini-peran-dirut-supra-sekuritas-di-kasus-goreng-saham-dssa",
      "categories": [
       "Kasus hukum"
      ],
      "severity": "tinggi"
     },
     {
-     "date": "2026-12-30",
-     "title": "Bareskrim Masih Kejar 3 DPO Kasus Goreng Saham DSSA",
+     "date": "2026-12-31",
+     "title": "Kronologi Terbongkarnya Kasus DSSA dan MPAM hingga Penetapan Tersangka",
      "source": "",
-     "link": "https://www.cnbcindonesia.com/market/20261230181637-17-798555/bareskrim-masih-kejar-3-dpo-kasus-goreng-saham-dssa",
+     "link": "https://www.cnbcindonesia.com/market/20261231075046-17-798606/kronologi-terbongkarnya-kasus-dssa-dan-mpam-hingga-penetapan-tersangka",
      "categories": [
       "Kasus hukum"
      ],
      "severity": "tinggi"
     },
     {
-     "date": "2026-12-30",
-     "title": "Potret Tumpukan Uang Kasus Manipulasi Saham DSSA dan Minna Padi AM",
+     "date": "2026-12-31",
+     "title": "21 Orang Ditetapkan Tersangka Kasus Penipuan Reksa Dana MPAM dan Manipulasi Saham DSSA",
      "source": "",
-     "link": "https://www.cnbcindonesia.com/market/20261230170401-18-798523/potret-tumpukan-uang-kasus-manipulasi-saham-dssa-minna-padi-am",
+     "link": "https://www.idxchannel.com/news/21-orang-ditetapkan-tersangka-kasus-penipuan-reksa-dana-mpam-dan-manipulasi-saham-dssa",
      "categories": [
       "Kasus hukum"
      ],
      "severity": "tinggi"
     },
     {
-     "date": "2026-12-30",
-     "title": "Video: Bareskrim Umumkan 18 Tersangka Dugaan Manipulasi Saham DSSA",
-     "source": "",
-     "link": "https://www.cnbcindonesia.com/market/20261230153758-19-798491/video-bareskrim-umumkan-18-tersangka-dugaan-manipulasi-saham-dssa",
+     "date": "2026-12-31",
+     "title": "Inilah 18 Tersangka Kasus Saham DSSA dan Minna Padi",
+     "source": "KalderaNews",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUDZ2d05hV3dZdm13REp1TGxuVTlOdmNyQ3J2Qm5acHpyOUQxQWFLczVDdm9MUFJiQ2V0QXIyYzZtMDVjRHNqZXpyelRIWkpMb2FJSGNra1BfVy1LaUFCR0c4YXJKazBhUDc4Wl93SnNUb1pTN1hxSUF4cGZiVzBtQ0JnVkVJZDJzUnphdlVwWGVIdw?oc=5",
      "categories": [
       "Kasus hukum"
      ],
      "severity": "tinggi"
     },
     {
-     "date": "2026-12-30",
-     "title": "Direktur Utama Supra Sekuritas Jadi Tersangka Manipulasi Saham DSSA",
-     "source": "",
-     "link": "https://www.cnbcindonesia.com/market/20261230150705-17-798483/direktur-utama-supra-sekuritas-jadi-tersangka-manipulasi-saham-dssa",
+     "date": "2026-12-31",
+     "title": "Daftar 18 Tersangka Kasus Manipulasi Saham DSSA, 3 Masih DPO",
+     "source": "Bloomberg Technoz",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY0Nvam5BcENxNDFwZGV0dmNMS0w0RDUwTUo4c3pVYkxGcXNnazZMN3RQdktuQXpGYXZnek5xcEZYMko5SVNYemdBeDFjb295SktzS3lpWlJ0a3dYVXhyX3Jrd2dkeHBQaXIybDZfUWMtVTFxdmo4eExvNThtQlA2QklvejRmaDZCREFmajlzSG5DSkhIbHp6dE5fTGhYVUt1UmtCQjJRcHZpMmQyZDhZUQ?oc=5",
      "categories": [
       "Kasus hukum"
      ],
@@ -21060,7 +21081,7 @@
     "signal": "STRONG SELL"
    },
    "medium": {
-    "score": -74.1,
+    "score": -74.9,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -21220,7 +21241,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -93.3,
+    "score": -94.1,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -21252,7 +21273,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -37.8,
+    "score": -38.6,
     "signal": "SELL"
    },
    "long": {
@@ -21273,7 +21294,18 @@
    "pb": 0.913723,
    "roe": 0.15801,
    "div_yield": 0.0312,
-   "news": null,
+   "news": [
+    {
+     "date": "2026-12-25",
+     "title": "BSI (BRIS) Siapkan Rights Issue Maksimal 6,8 Miliar Saham",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02aUpsOXo3RDVHQUU4N1NBTzAyczZtNU8xS2c3Vlh4OE1LY09DQWcyalVnRG9Ic0lvQ3dnRFRxMmx0VGx5aWxCSWo3aTBicUpNUUthZWNmTE9fSGs1SlI0X2FXS011Zw?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
+    }
+   ],
    "foreign_5d": 82485950000.0,
    "foreign_20d": 55995003000.0,
    "foreign_20d_pct": 0.022438,
@@ -21284,7 +21316,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -73.7,
+    "score": -74.4,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -21444,7 +21476,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": 11.5,
+    "score": 10.8,
     "signal": "HOLD"
    },
    "long": {
@@ -21572,7 +21604,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -95.5,
+    "score": -96.3,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -21732,7 +21764,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -17.0,
+    "score": -17.8,
     "signal": "HOLD"
    },
    "long": {
@@ -21828,7 +21860,7 @@
     "signal": "STRONG SELL"
    },
    "medium": {
-    "score": -79.9,
+    "score": -80.7,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -21892,7 +21924,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": 21.3,
+    "score": 20.6,
     "signal": "HOLD"
    },
    "long": {
@@ -21988,7 +22020,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -89.0,
+    "score": -89.7,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -22052,7 +22084,7 @@
     "signal": "STRONG SELL"
    },
    "medium": {
-    "score": -68.0,
+    "score": -68.7,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -22180,7 +22212,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -94.2,
+    "score": -94.9,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -22244,7 +22276,7 @@
     "signal": "BUY"
    },
    "medium": {
-    "score": -49.5,
+    "score": -50.3,
     "signal": "SELL"
    },
    "long": {
@@ -22308,7 +22340,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -54.3,
+    "score": -55.1,
     "signal": "SELL"
    },
    "long": {
@@ -22485,10 +22517,10 @@
    "chg_1d": 0.046296,
    "mcap": 18884487102344.0,
    "avg_value_20d": 20124820260.0,
-   "pe": 8.230769,
-   "pb": 0.532621,
+   "pe": 8.692307,
+   "pb": 0.562487,
    "roe": 0.06545,
-   "div_yield": 0.1198,
+   "div_yield": 0.1135,
    "news": null,
    "foreign_5d": -8661908400.0,
    "foreign_20d": -3989138600.0,
@@ -22596,7 +22628,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -66.8,
+    "score": -67.5,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -22820,7 +22852,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -83.8,
+    "score": -84.5,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -22916,7 +22948,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": 28.2,
+    "score": 27.5,
     "signal": "HOLD"
    },
    "long": {
@@ -22980,7 +23012,7 @@
     "signal": "HOLD"
    },
    "medium": {
-    "score": -66.3,
+    "score": -67.1,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -23044,7 +23076,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -73.5,
+    "score": -74.2,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -23172,7 +23204,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -72.8,
+    "score": -73.5,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -23204,7 +23236,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -91.6,
+    "score": -92.3,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -23268,7 +23300,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -70.9,
+    "score": -71.6,
     "signal": "STRONG SELL"
    },
    "long": {
@@ -23343,7 +23375,7 @@
     "signal": "SELL"
    },
    "medium": {
-    "score": -49.7,
+    "score": -50.5,
     "signal": "SELL"
    },
    "long": {
@@ -24796,69 +24828,81 @@
     }
    },
    "google": {
-    "ok": 87,
-    "fail": 4,
-    "items": 8633,
+    "ok": 89,
+    "fail": 2,
+    "items": 8832,
     "errors": {
-     "HTTP 429": 4
+     "HTTP 429": 2
     }
    },
    "skipped_budget": 0,
-   "recent_items": 786,
-   "stocks_flagged": 2,
-   "seconds": 80
+   "recent_items": 834,
+   "stocks_flagged": 3,
+   "seconds": 79
   },
   "items": {
    "DSSA": [
     {
      "date": "2026-12-31",
-     "title": "18 Orang Jadi Tersangka Kasus Manipulasi Saham DSSA, 3 Orang Masih Buron",
-     "source": "BicaraIndonesia.net",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ0NJVW1zd1BDOE9KWENaVGNYT2xoeEdGTHpHNFI5VndnMHJZVW1KamtCNUVvZ1pubEd4R3EzYUtXeXBkbVFudnBIUERpYXhQdzY5dW9qVC1KVmdubTVqVlRjWTZzMEZJVzJyVWotalhWRWMyMlU2V09WQTRrbk5EOTdRT1BxeS14blhlcFhHbHl5QVBTUjloQmpicEdFNGdfZXAyM0hZVQ?oc=5",
+     "title": "Terkuak! Ini Peran Dirut Supra Sekuritas di Kasus Goreng Saham DSSA",
+     "source": "",
+     "link": "https://www.cnbcindonesia.com/market/20261231081918-17-798620/terkuak-ini-peran-dirut-supra-sekuritas-di-kasus-goreng-saham-dssa",
      "categories": [
       "Kasus hukum"
      ],
      "severity": "tinggi"
     },
     {
-     "date": "2026-12-30",
-     "title": "Bareskrim Masih Kejar 3 DPO Kasus Goreng Saham DSSA",
+     "date": "2026-12-31",
+     "title": "Kronologi Terbongkarnya Kasus DSSA dan MPAM hingga Penetapan Tersangka",
      "source": "",
-     "link": "https://www.cnbcindonesia.com/market/20261230181637-17-798555/bareskrim-masih-kejar-3-dpo-kasus-goreng-saham-dssa",
+     "link": "https://www.cnbcindonesia.com/market/20261231075046-17-798606/kronologi-terbongkarnya-kasus-dssa-dan-mpam-hingga-penetapan-tersangka",
      "categories": [
       "Kasus hukum"
      ],
      "severity": "tinggi"
     },
     {
-     "date": "2026-12-30",
-     "title": "Potret Tumpukan Uang Kasus Manipulasi Saham DSSA dan Minna Padi AM",
+     "date": "2026-12-31",
+     "title": "21 Orang Ditetapkan Tersangka Kasus Penipuan Reksa Dana MPAM dan Manipulasi Saham DSSA",
      "source": "",
-     "link": "https://www.cnbcindonesia.com/market/20261230170401-18-798523/potret-tumpukan-uang-kasus-manipulasi-saham-dssa-minna-padi-am",
+     "link": "https://www.idxchannel.com/news/21-orang-ditetapkan-tersangka-kasus-penipuan-reksa-dana-mpam-dan-manipulasi-saham-dssa",
      "categories": [
       "Kasus hukum"
      ],
      "severity": "tinggi"
     },
     {
-     "date": "2026-12-30",
-     "title": "Video: Bareskrim Umumkan 18 Tersangka Dugaan Manipulasi Saham DSSA",
-     "source": "",
-     "link": "https://www.cnbcindonesia.com/market/20261230153758-19-798491/video-bareskrim-umumkan-18-tersangka-dugaan-manipulasi-saham-dssa",
+     "date": "2026-12-31",
+     "title": "Inilah 18 Tersangka Kasus Saham DSSA dan Minna Padi",
+     "source": "KalderaNews",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUDZ2d05hV3dZdm13REp1TGxuVTlOdmNyQ3J2Qm5acHpyOUQxQWFLczVDdm9MUFJiQ2V0QXIyYzZtMDVjRHNqZXpyelRIWkpMb2FJSGNra1BfVy1LaUFCR0c4YXJKazBhUDc4Wl93SnNUb1pTN1hxSUF4cGZiVzBtQ0JnVkVJZDJzUnphdlVwWGVIdw?oc=5",
      "categories": [
       "Kasus hukum"
      ],
      "severity": "tinggi"
     },
     {
-     "date": "2026-12-30",
-     "title": "Direktur Utama Supra Sekuritas Jadi Tersangka Manipulasi Saham DSSA",
-     "source": "",
-     "link": "https://www.cnbcindonesia.com/market/20261230150705-17-798483/direktur-utama-supra-sekuritas-jadi-tersangka-manipulasi-saham-dssa",
+     "date": "2026-12-31",
+     "title": "Daftar 18 Tersangka Kasus Manipulasi Saham DSSA, 3 Masih DPO",
+     "source": "Bloomberg Technoz",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY0Nvam5BcENxNDFwZGV0dmNMS0w0RDUwTUo4c3pVYkxGcXNnazZMN3RQdktuQXpGYXZnek5xcEZYMko5SVNYemdBeDFjb295SktzS3lpWlJ0a3dYVXhyX3Jrd2dkeHBQaXIybDZfUWMtVTFxdmo4eExvNThtQlA2QklvejRmaDZCREFmajlzSG5DSkhIbHp6dE5fTGhYVUt1UmtCQjJRcHZpMmQyZDhZUQ?oc=5",
      "categories": [
       "Kasus hukum"
      ],
      "severity": "tinggi"
+    }
+   ],
+   "BRIS": [
+    {
+     "date": "2026-12-25",
+     "title": "BSI (BRIS) Siapkan Rights Issue Maksimal 6,8 Miliar Saham",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02aUpsOXo3RDVHQUU4N1NBTzAyczZtNU8xS2c3Vlh4OE1LY09DQWcyalVnRG9Ic0lvQ3dnRFRxMmx0VGx5aWxCSWo3aTBicUpNUUthZWNmTE9fSGs1SlI0X2FXS011Zw?oc=5",
+     "categories": [
+      "Right issue (dilusi)"
+     ],
+     "severity": "sedang"
     }
    ],
    "PACK": [

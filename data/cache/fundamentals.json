@@ -2358,11 +2358,11 @@
   "name": "PT Dayamitra Telekomunikasi Tbk.",
   "sector": "Communication Services",
   "industry": "Telecom Services",
-  "pe": 8.230769,
-  "pb": 0.532621,
+  "pe": 8.692307,
+  "pb": 0.562487,
   "roe": 0.06545,
   "der": 0.6997,
-  "div_yield_raw": 11.98,
+  "div_yield_raw": 11.35,
   "eps_ttm": 26.0,
   "bvps": 401.787,
   "fin_currency": "IDR",
@@ -2370,7 +2370,7 @@
   "eps_growth": -0.091,
   "rev_growth": 0.013,
   "shares": 80303054344.0,
-  "ts": "2026-12-24T03:35:13"
+  "ts": "2026-12-31T03:48:35"
  },
  "BIKE.JK": {
   "name": "PT Bhineka Inovasi Ketahanan Energi Tbk",
