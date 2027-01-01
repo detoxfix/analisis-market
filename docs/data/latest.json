@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01 03:39",
+ "generated_at": "2027-01-01 10:54",
  "as_of": "2026-12-30",
  "demo": false,
  "data_status": {
@@ -24778,8 +24778,8 @@
      "items": 100
     },
     "https://www.kabarbursa.com/feed/insight-emiten.xml": {
-     "status": "OK",
-     "items": 50
+     "status": "HTTP 415",
+     "items": 0
     },
     "https://www.antaranews.com/rss/ekonomi-bursa.xml": {
      "status": "OK",
@@ -24795,14 +24795,17 @@
     }
    },
    "google": {
-    "ok": 91,
-    "fail": 0,
-    "items": 9032
+    "ok": 90,
+    "fail": 1,
+    "items": 8932,
+    "errors": {
+     "HTTP 429": 1
+    }
    },
    "skipped_budget": 0,
-   "recent_items": 839,
+   "recent_items": 826,
    "stocks_flagged": 2,
-   "seconds": 91
+   "seconds": 78
   },
   "items": {
    "DSSA": [
